@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/hipolabs/:path*", "destination": "http://universities.hipolabs.com/:path*" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,46 @@
+import {
+  AU,
+  CA,
+  CH,
+  CN,
+  CZ,
+  DE,
+  FR,
+  GB,
+  HU,
+  IT,
+  JP,
+  KR,
+  MY,
+  NL,
+  PL,
+  SG,
+  TR,
+  US,
+  UZ,
+} from 'country-flag-icons/react/3x2';
+import type { CountryCode } from '@/types';
+
+export const FLAGS: Record<CountryCode, typeof US> = {
+  AU,
+  CA,
+  CH,
+  CN,
+  CZ,
+  DE,
+  FR,
+  GB,
+  HU,
+  IT,
+  JP,
+  KR,
+  MY,
+  NL,
+  PL,
+  SG,
+  TR,
+  US,
+  UZ,
+};
+
+export const hasFlag = (code?: string): boolean => !!code && code in FLAGS;

@@ -1,0 +1,264 @@
+import type { ComponentType } from 'react';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  BookOpen,
+  CalendarDays,
+  ClipboardCheck,
+  FileText,
+  GraduationCap,
+  LayoutGrid,
+  MapPin,
+  Rocket,
+  Wallet,
+} from 'lucide-react';
+import { useTranslation } from 'react-i18next';
+import { ButtonLink } from '@/components/ui/Button';
+import { buttonClass } from '@/components/ui/buttonStyles';
+import { Flag } from '@/components/ui/Flag';
+import { Monogram } from '@/components/ui/Monogram';
+import { Photo } from '@/components/ui/Photo';
+import { Skeleton } from '@/components/ui/Skeleton';
+import { ErrorState, EmptyState } from '@/components/ui/StateMessage';
+import { Tabs, type TabItem } from '@/components/ui/Tabs';
+import { CompareButton, SaveButton } from '@/components/university/CollectionButtons';
+import { RankBadge } from '@/components/university/RankBadge';
+import { TuitionValue } from '@/components/university/UniversityCard';
+import { AdmissionTab } from '@/components/university/detail/AdmissionTab';
+import { CostsTab } from '@/components/university/detail/CostsTab';
+import { DeadlinesTab } from '@/components/university/detail/DeadlinesTab';
+import { DocumentsTab } from '@/components/university/detail/DocumentsTab';
+import { OverviewTab } from '@/components/university/detail/OverviewTab';
+import { PrepareTab } from '@/components/university/detail/PrepareTab';
+import { ProgramsTab } from '@/components/university/detail/ProgramsTab';
+import { useUniversity } from '@/hooks/queries';
+import { useLocale } from '@/hooks/useLocale';
+import { formatNumber } from '@/lib/format';
+import type { University } from '@/types';
+
+type TabId =
+  'overview' | 'admission' | 'documents' | 'deadlines' | 'costs' | 'programs' | 'prepare';
+
+const PANELS: Record<TabId, ComponentType<{ university: University }>> = {
+  overview: OverviewTab,
+  admission: AdmissionTab,
+  documents: DocumentsTab,
+  deadlines: DeadlinesTab,
+  costs: CostsTab,
+  programs: ProgramsTab,
+  prepare: PrepareTab,
+};
+
+function DetailSkeleton() {
+  return (
+    <div aria-busy="true" role="status">
+      <Skeleton className="h-64 rounded-none sm:h-80" />
+      <div className="container-page -mt-16 space-y-4">
+        <Skeleton className="h-40" />
+        <Skeleton className="h-12" />
+        <Skeleton className="h-72" />
+      </div>
+    </div>
+  );
+}
+
+export default function UniversityPage() {
+  const { id = '' } = useParams();
+  const { t } = useTranslation();
+  const { l, locale } = useLocale();
+  const [params, setParams] = useSearchParams();
+  const { data: u, isLoading, isError, refetch } = useUniversity(id);
+
+  const tabs: TabItem<TabId>[] = [
+    { id: 'overview', label: t('university.tabs.overview'), icon: LayoutGrid },
+    { id: 'admission', label: t('university.tabs.admission'), icon: GraduationCap },
+    { id: 'documents', label: t('university.tabs.documents'), icon: FileText },
+    { id: 'deadlines', label: t('university.tabs.deadlines'), icon: CalendarDays },
+    { id: 'costs', label: t('university.tabs.costs'), icon: Wallet },
+    { id: 'programs', label: t('university.tabs.programs'), icon: BookOpen },
+    { id: 'prepare', label: t('university.tabs.prepare'), icon: Rocket },
+  ];
+  const requested = params.get('tab') as TabId | null;
+  const tab: TabId = requested && requested in PANELS ? requested : 'overview';
+  const setTab = (next: TabId) =>
+    setParams(
+      (prev) => {
+        const p = new URLSearchParams(prev);
+        if (next === 'overview') p.delete('tab');
+        else p.set('tab', next);
+        return p;
+      },
+      { replace: true },
+    );
+
+  if (isLoading) return <DetailSkeleton />;
+  if (isError)
+    return (
+      <div className="container-page py-16">
+        <ErrorState onRetry={() => void refetch()} />
+      </div>
+    );
+  if (!u)
+    return (
+      <div className="container-page py-16">
+        <EmptyState
+          title={t('university.notFound')}
+          action={
+            <ButtonLink to="/universities" variant="outline">
+              <ArrowLeft className="size-4" aria-hidden />
+              {t('university.backToList')}
+            </ButtonLink>
+          }
+        />
+      </div>
+    );
+
+  const Panel = PANELS[tab];
+  const backTo = u.section === 'local' ? '/uzbekistan' : '/universities';
+
+  return (
+    <article>
+      <div className="relative">
+        <Photo
+          src={u.photo}
+          alt={`${u.name} campus`}
+          fallbackLabel={u.shortName}
+          eager
+          className="h-56 sm:h-72 lg:h-80"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/5 to-transparent"
+          aria-hidden
+        />
+        <div className="container-page absolute inset-x-0 top-5">
+          <Link
+            to={backTo}
+            className="bg-surface/90 text-ink hover:bg-surface inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold backdrop-blur"
+          >
+            <ArrowLeft className="size-4" aria-hidden />
+            {t(`sections.${u.section}.title`)}
+          </Link>
+        </div>
+      </div>
+
+      <div className="container-page">
+        <motion.header
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.35 }}
+          className="card relative -mt-20 p-5 sm:-mt-24 sm:p-7"
+        >
+          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div className="flex gap-4 sm:gap-5">
+              <Monogram name={u.shortName} className="size-16 sm:size-20" />
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-2">
+                  <RankBadge university={u} className="bg-surface-2 shadow-none" />
+                </div>
+                <h1 className="mt-2 text-2xl leading-tight font-extrabold sm:text-3xl lg:text-4xl">
+                  {u.name}
+                </h1>
+                <p className="text-muted mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
+                  <span className="inline-flex items-center gap-1.5">
+                    <MapPin className="size-4" aria-hidden />
+                    <span className="sr-only">{t('university.location')}:</span>
+                    {l(u.city)}, {t(`countries.${u.country}`)}
+                    <Flag code={u.country} />
+                  </span>
+                  <a
+                    href={u.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary inline-flex items-center gap-1 font-semibold hover:underline"
+                  >
+                    {t('common.website')}
+                    <ArrowUpRight className="size-3.5" aria-hidden />
+                    <span className="sr-only">({t('common.opensInNewTab')})</span>
+                  </a>
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <SaveButton id={u.id} name={u.name} />
+              <CompareButton id={u.id} name={u.name} className="border-line border" />
+            </div>
+          </div>
+          <dl className="border-line mt-6 grid grid-cols-2 gap-4 border-t pt-5 sm:grid-cols-4">
+            <div>
+              <dt className="text-muted text-xs">{t('common.tuition')}</dt>
+              <dd className="mt-0.5 font-semibold">
+                <TuitionValue university={u} />
+              </dd>
+            </div>
+            <div>
+              <dt className="text-muted text-xs">{t('common.acceptance')}</dt>
+              <dd className="mt-0.5 font-semibold tabular-nums">{u.acceptanceRate}%</dd>
+            </div>
+            <div>
+              <dt className="text-muted text-xs">
+                {u.requirements.dtmGrant
+                  ? t('university.requirements.dtmGrant')
+                  : t('university.requirements.ielts')}
+              </dt>
+              <dd className="mt-0.5 font-semibold tabular-nums">
+                {u.requirements.dtmGrant ?? u.requirements.ielts ?? '—'}
+              </dd>
+            </div>
+            <div>
+              <dt className="text-muted text-xs">{t('common.students')}</dt>
+              <dd className="mt-0.5 font-semibold tabular-nums">
+                {formatNumber(u.students, locale)}
+              </dd>
+            </div>
+          </dl>
+        </motion.header>
+
+        <div className="border-line bg-bg/95 sticky top-16 z-20 mt-6 border-b backdrop-blur">
+          <Tabs
+            items={tabs}
+            value={tab}
+            onChange={setTab}
+            label={t('university.tabs.label')}
+            idPrefix="uni"
+          />
+        </div>
+
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={tab}
+            id={`uni-panel-${tab}`}
+            role="tabpanel"
+            aria-labelledby={`uni-tab-${tab}`}
+            tabIndex={0}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.18 }}
+            className="mt-6 focus-visible:outline-offset-4"
+          >
+            <Panel university={u} />
+          </motion.div>
+        </AnimatePresence>
+
+        <aside className="border-line mt-8 flex flex-col gap-4 rounded-xl border border-dashed p-5 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-muted flex items-start gap-2.5 text-sm">
+            <ClipboardCheck className="mt-0.5 size-4 shrink-0" aria-hidden />
+            {t('university.dataNote')}
+          </p>
+          {tab !== 'prepare' && (
+            <button
+              type="button"
+              onClick={() => setTab('prepare')}
+              className={buttonClass('accent', 'md', 'shrink-0')}
+            >
+              <Rocket className="size-4" aria-hidden />
+              {t('university.tabs.prepare')}
+            </button>
+          )}
+        </aside>
+      </div>
+    </article>
+  );
+}

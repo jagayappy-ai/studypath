@@ -1,0 +1,135 @@
+# StudyPath
+
+StudyPath — Oʻzbekistonlik oʻquvchilar uchun universitet tanlash va unga kirishga tayyorlanish sayti. Sayt xorijiy va Oʻzbekiston universitetlarining talablarini, hujjatlarini, muddatlarini, narxlarini, stipendiyalarini hamda bosqichma-bosqich tayyorgarlik rejasini koʻrsatadi.
+
+Sayt uch tilda ishlaydi: **oʻzbekcha (lotin, asosiy til)**, **ruscha** va **inglizcha**. Kunduzgi va tungi rejimlari bor.
+
+> Hozircha bu faqat frontend: backend va login yoʻq. Barcha maʼlumotlar `src/data` papkasidan olinadi va `src/services` orqali beriladi, shuning uchun keyinchalik ularni haqiqiy API bilan oson almashtirish mumkin.
+
+---
+
+## 1. Kompyuterda ishga tushirish
+
+Kerakli dastur: **Node.js 20 yoki undan yangi** ([nodejs.org](https://nodejs.org) dan yuklab oling).
+
+```bash
+npm install      # kutubxonalarni oʻrnatish (faqat birinchi marta)
+npm run dev      # saytni ishga tushirish
+```
+
+Soʻng brauzerda **http://localhost:5173** manzilini oching.
+
+Boshqa buyruqlar:
+
+| Buyruq                 | Nima qiladi                                             |
+| ---------------------- | ------------------------------------------------------- |
+| `npm run build`        | Tayyor (production) versiyani `dist/` papkasiga yigʻadi |
+| `npm run preview`      | Yigʻilgan versiyani lokal koʻrish                       |
+| `npm run lint`         | ESLint bilan kodni tekshirish                           |
+| `npm run format`       | Prettier bilan kodni formatlash                         |
+| `npm run typecheck`    | TypeScript xatolarini tekshirish                        |
+
+---
+
+## 2. Vercel’ga bepul joylash (sayt doim onlayn boʻladi)
+
+Vercel’ga joylagandan keyin sayt `https://studypath.vercel.app` kabi havolada doim ishlaydi — kompyuteringizda hech narsa ishga tushirib turish shart emas.
+
+### 1-usul: GitHub orqali (tavsiya etiladi)
+
+1. [github.com](https://github.com) da yangi repozitoriy yarating (masalan, `studypath`).
+2. Loyihani GitHub’ga yuklang:
+   ```bash
+   git init
+   git add .
+   git commit -m "StudyPath"
+   git branch -M main
+   git remote add origin https://github.com/<foydalanuvchi-nomingiz>/studypath.git
+   git push -u origin main
+   ```
+3. [vercel.com](https://vercel.com) saytiga GitHub akkauntingiz bilan kiring.
+4. **Add New → Project** tugmasini bosing va `studypath` repozitoriysini tanlang (**Import**).
+5. Vercel sozlamalarni oʻzi aniqlaydi (Framework: **Vite**, Build command: `npm run build`, Output: `dist`). Hech narsani oʻzgartirmasdan **Deploy** tugmasini bosing.
+6. 1–2 daqiqadan soʻng sayt tayyor boʻladi. Manzilni **Settings → Domains** boʻlimida `studypath.vercel.app` ga oʻzgartirishingiz mumkin (agar bu nom band boʻlmasa).
+
+Shundan keyin GitHub’ga har safar `git push` qilganingizda Vercel saytni avtomatik yangilaydi.
+
+### 2-usul: Vercel CLI orqali
+
+```bash
+npm install -g vercel
+vercel          # birinchi marta: savollarga javob bering
+vercel --prod   # asosiy manzilga joylash
+```
+
+`vercel.json` fayli allaqachon tayyor: u sahifalar orasidagi oʻtishlar (`/university/mit` kabi havolalar) toʻgʻri ishlashini va Hipolabs katalogi uchun proksini taʼminlaydi.
+
+---
+
+## 3. Muhit oʻzgaruvchilari (`.env`)
+
+`.env.example` faylidan nusxa olib, `.env` deb nomlang:
+
+| Oʻzgaruvchi          | Maʼnosi                                                                                   |
+| -------------------- | ----------------------------------------------------------------------------------------- |
+| `VITE_API_BASE_URL`  | Kelajakdagi backend manzili. Boʻsh boʻlsa, sayt `src/data` dagi maʼlumotlardan foydalanadi |
+| `VITE_HIPOLABS_URL`  | Jahon universitetlari katalogi manzili (standart: `/api/hipolabs` proksi)                  |
+
+Vercel’da bu oʻzgaruvchilar **Project → Settings → Environment Variables** boʻlimida qoʻshiladi.
+
+---
+
+## 4. Loyiha tuzilmasi
+
+```
+src/
+├── auth/          # Kelajakdagi login/parol tizimi uchun (hozircha boʻsh)
+├── components/
+│   ├── filters/   # Filtrlar paneli, saralash
+│   ├── layout/    # Header, Footer, til va rejim tugmalari
+│   ├── search/    # Qidiruv va avtomatik takliflar
+│   ├── ui/        # Umumiy komponentlar: Button, Badge, Skeleton, Tabs...
+│   └── university/ # Universitet kartasi va batafsil sahifa boʻlimlari
+├── context/       # Mavzu (tema), saqlanganlar/solishtirish, xabarlar
+├── data/          # Universitetlar, kasblar, stipendiyalar (mock maʼlumotlar)
+├── hooks/         # TanStack Query hooklari, URL filtrlari va boshqalar
+├── i18n/          # uz.json, ru.json, en.json tarjimalar
+├── layouts/       # Sahifa karkasi
+├── lib/           # Formatlash va yordamchi funksiyalar
+├── pages/         # Sahifalar
+├── services/      # Maʼlumotlarga kirish qatlami (API client shu yerda)
+└── types/         # TypeScript turlari
+```
+
+### Maʼlumotlar
+
+- **32 ta xorijiy universitet** (top-100 va undan tashqaridagilar) va **16 ta Oʻzbekiston universiteti**.
+- **60 ta kasb** oʻzbek, rus va ingliz tilidagi sinonimlari bilan (`src/data/professions.ts`). Masalan: *shifokor*, *dasturchi*, *врач*, *lawyer*.
+- Universitet tavsiflari va tayyorgarlik rejalari uch tilda.
+- Qoʻshimcha manba: bepul [Hipolabs](http://universities.hipolabs.com) katalogi (nomi, davlati, sayti). U ishlamasa, sayt avtomatik ravishda oʻz maʼlumotlarini koʻrsatadi.
+
+> Raqamlar (ballar, narxlar, sanalar) soʻnggi qabul mavsumlariga asoslangan va taxminiy. Rasmiy saytlarda tekshirib turing.
+
+### Servislar (keyinchalik backend bilan almashtirish uchun)
+
+```ts
+getUniversities(filters)    // filtrlangan, saralangan, sahifalangan roʻyxat
+getUniversityById(id)      // bitta universitet
+searchByField(field)       // yoʻnalish nomi boʻyicha qidiruv (3 tilda)
+searchByProfession(query)  // kasb boʻyicha qidiruv (3 tilda)
+```
+
+Hammasi `Promise` qaytaradi. `VITE_API_BASE_URL` berilsa, ular `src/services/apiClient.ts` orqali backend’ga soʻrov yuboradi.
+
+---
+
+## 5. Kelajakdagi backend (login/parol)
+
+- `src/auth/` papkasi login tizimi uchun ajratilgan (rejalashtirilgan fayllar `src/auth/README.md` da).
+- `src/services/apiClient.ts` — umumiy HTTP client: manzil `VITE_API_BASE_URL` dan olinadi, token `setTokenGetter()` orqali har bir soʻrovga avtomatik qoʻshiladi.
+
+---
+
+## Texnologiyalar
+
+React 19 · Vite · TypeScript · Tailwind CSS 4 · React Router · react-i18next · TanStack Query · framer-motion · lucide-react · ESLint · Prettier

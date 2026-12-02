@@ -1,0 +1,500 @@
+{
+  "meta": {
+    "title": "StudyPath — find your university and know how to get in"
+  },
+  "nav": {
+    "home": "Home",
+    "foreign": "Abroad",
+    "local": "Uzbekistan",
+    "search": "Search",
+    "compare": "Compare",
+    "favorites": "Saved",
+    "about": "About",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to content",
+    "primary": "Main navigation"
+  },
+  "theme": {
+    "toLight": "Switch to day mode",
+    "toDark": "Switch to night mode"
+  },
+  "language": {
+    "label": "Site language"
+  },
+  "common": {
+    "details": "Details",
+    "save": "Save",
+    "saved": "Saved",
+    "compare": "Compare",
+    "inCompare": "In comparison",
+    "remove": "Remove",
+    "retry": "Try again",
+    "back": "Back",
+    "perYear": "per year",
+    "from": "from",
+    "to": "to",
+    "any": "Any",
+    "all": "All",
+    "reset": "Reset",
+    "clearAll": "Clear all",
+    "filters": "Filters",
+    "showResults": "Show results",
+    "rank": "Rank",
+    "worldRank": "World rank",
+    "nationalRank": "National rank",
+    "tuition": "Tuition",
+    "acceptance": "Acceptance rate",
+    "students": "Students",
+    "founded": "Founded",
+    "website": "Official website",
+    "free": "Free",
+    "notRequired": "Not required",
+    "required": "Required",
+    "optional": "Optional",
+    "years_one": "{{count}} year",
+    "years_other": "{{count}} years",
+    "universities_one": "{{count}} university",
+    "universities_other": "{{count}} universities",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results",
+    "viewAll": "View all",
+    "opensInNewTab": "opens in a new tab",
+    "approx": "approx.",
+    "contractUzs": "{{amount}} so'm per year"
+  },
+  "months": {
+    "1": "January",
+    "2": "February",
+    "3": "March",
+    "4": "April",
+    "5": "May",
+    "6": "June",
+    "7": "July",
+    "8": "August",
+    "9": "September",
+    "10": "October",
+    "11": "November",
+    "12": "December"
+  },
+  "sections": {
+    "foreign": {
+      "title": "Universities abroad",
+      "subtitle": "Top-ranked universities and strong options outside the top 100, with requirements explained for applicants from Uzbekistan.",
+      "short": "Abroad"
+    },
+    "local": {
+      "title": "Universities in Uzbekistan",
+      "subtitle": "DTM passing scores, grant and contract quotas, fees, documents and admission dates for the country's leading universities.",
+      "short": "Uzbekistan"
+    }
+  },
+  "home": {
+    "eyebrow": "For school students and graduates from Uzbekistan",
+    "title": "Pick a university. Know exactly how to get in.",
+    "titleAccent": "how to get in",
+    "subtitle": "Scores, documents, deadlines, costs and a month-by-month preparation plan for {{count}} universities abroad and at home.",
+    "ctaForeign": "Universities abroad",
+    "ctaLocal": "Universities in Uzbekistan",
+    "floatingLabel": "universities",
+    "stats": {
+      "universities": "universities with full admission guides",
+      "countries": "countries",
+      "scholarships": "scholarships and grants",
+      "professions": "professions matched to fields"
+    },
+    "strip": {
+      "title": "Where students are applying",
+      "subtitle": "A few universities worth a look — from the world top 10 to affordable options in Europe and Asia."
+    },
+    "how": {
+      "title": "How StudyPath works",
+      "subtitle": "Three steps from “I don't know where to apply” to a clear plan.",
+      "step1": {
+        "title": "Say what you want to become",
+        "text": "Type a profession or field — doctor, programmer, lawyer. We show which degrees lead there."
+      },
+      "step2": {
+        "title": "Compare real requirements",
+        "text": "Filter by country, cost, scholarships and language, then put up to three universities side by side."
+      },
+      "step3": {
+        "title": "Follow your plan",
+        "text": "Each university has a document checklist, a deadline timeline and a preparation plan you can start today."
+      }
+    },
+    "local": {
+      "title": "Applying at home?",
+      "text": "See last year's DTM passing scores for grant and contract places, quotas and contract fees for {{count}} universities in Uzbekistan.",
+      "cta": "Open the Uzbekistan section"
+    }
+  },
+  "search": {
+    "fieldLabel": "Field or profession",
+    "placeholder": "e.g. Computer Science, doctor, dasturchi, юрист",
+    "countryLabel": "Country",
+    "degreeLabel": "Degree",
+    "anyCountry": "Any country",
+    "anyDegree": "Any degree",
+    "submit": "Search",
+    "suggestions": "Suggestions",
+    "profession": "Profession",
+    "field": "Field of study",
+    "noSuggestions": "No matches yet — press Enter to search anyway",
+    "pageTitle": "Search by field or profession",
+    "pageSubtitle": "Type what you want to study or who you want to become, in Uzbek, Russian or English.",
+    "leadsTo": "Fields of study that lead to “{{query}}”",
+    "leadsToHint": "Untick a field to narrow the results.",
+    "matchedProfessions": "Matched professions",
+    "foreignGroup": "Abroad",
+    "localGroup": "In Uzbekistan",
+    "nothingTyped": "Start with a field or profession",
+    "nothingTypedText": "Try “medicine”, “dasturchi”, “экономист” or “architect”.",
+    "noFieldMatch": "We couldn't link “{{query}}” to a field of study, so we searched university names instead.",
+    "directory": {
+      "title": "More universities worldwide",
+      "subtitle": "From an open global directory. These entries have no admission guide yet — use the official website.",
+      "live": "Live data",
+      "offline": "Directory unavailable — showing StudyPath data instead",
+      "empty": "Nothing found in the directory for this search.",
+      "inStudyPath": "Full guide"
+    },
+    "popular": "Popular searches"
+  },
+  "filters": {
+    "title": "Filters",
+    "search": "Name",
+    "searchPlaceholder": "University name",
+    "country": "Country",
+    "city": "City",
+    "degree": "Degree level",
+    "field": "Field of study",
+    "tuition": "Tuition per year (USD)",
+    "tuitionMin": "Minimum",
+    "tuitionMax": "Maximum",
+    "scholarship": "Scholarship available",
+    "intake": "Intake month",
+    "language": "Language of instruction",
+    "ranking": "Ranking range",
+    "rankFrom": "From",
+    "rankTo": "To",
+    "showMore": "Show {{count}} more",
+    "showLess": "Show less",
+    "active": "Active filters"
+  },
+  "sort": {
+    "label": "Sort by",
+    "rank": "Ranking",
+    "tuition-asc": "Tuition: low to high",
+    "tuition-desc": "Tuition: high to low",
+    "acceptance-desc": "Acceptance: easiest first",
+    "acceptance-asc": "Acceptance: most selective first"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page {{page}}",
+    "status": "Page {{page}} of {{total}}"
+  },
+  "list": {
+    "showing": "Showing {{from}}–{{to}} of {{total}}",
+    "outsideTop": "Outside top 100"
+  },
+  "empty": {
+    "title": "No universities match these filters",
+    "text": "Try removing a filter or widening the tuition range.",
+    "action": "Reset filters"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "We couldn't load the data. Check your connection and try again."
+  },
+  "university": {
+    "tabs": {
+      "label": "University information",
+      "overview": "Overview",
+      "admission": "Admission",
+      "documents": "Documents",
+      "deadlines": "Deadlines",
+      "costs": "Costs & scholarships",
+      "programs": "Programs",
+      "prepare": "Start preparing now"
+    },
+    "location": "Location",
+    "about": "About the university",
+    "keyFacts": "Key facts",
+    "languages": "Teaching languages",
+    "intakes": "Intakes",
+    "degrees": "Degree levels",
+    "fields": "Fields of study",
+    "requirements": {
+      "title": "Admission requirements",
+      "subtitle": "Minimum or typical scores of admitted students. Competitive applicants usually score higher.",
+      "gpa": "School GPA (5-point scale)",
+      "ielts": "IELTS Academic",
+      "toefl": "TOEFL iBT",
+      "duolingo": "Duolingo English Test",
+      "sat": "SAT",
+      "act": "ACT",
+      "dtmGrant": "DTM score — state grant",
+      "dtmContract": "DTM score — contract",
+      "dtmMax": "out of 189",
+      "internalExam": "Own entrance exam",
+      "internalExamText": "The university runs its own test (usually English and maths) instead of the DTM exam.",
+      "notes": "Note"
+    },
+    "quotas": {
+      "title": "Places and fees",
+      "grant": "Grant places",
+      "contract": "Contract places",
+      "fee": "Contract fee"
+    },
+    "documents": {
+      "title": "Document checklist",
+      "subtitle": "Tick documents as you prepare them. Your progress is saved on this device.",
+      "progress": "{{done}} of {{total}} ready"
+    },
+    "deadlines": {
+      "title": "Admission timeline",
+      "subtitle": "Dates for the next intake. Always confirm on the official website.",
+      "passed": "Passed",
+      "next": "Next",
+      "daysLeft_one": "{{count}} day left",
+      "daysLeft_other": "{{count}} days left"
+    },
+    "costs": {
+      "title": "Tuition",
+      "range": "Tuition range",
+      "living": "Living costs are not included. Budget for housing, food and insurance separately.",
+      "scholarships": "Scholarships and funding",
+      "none": "This university doesn't list scholarships for international students. Look for government programs in the search instead."
+    },
+    "programs": {
+      "title": "Programs",
+      "field": "Program",
+      "degree": "Degree",
+      "duration": "Duration",
+      "language": "Language",
+      "tuition": "Tuition / year"
+    },
+    "prepare": {
+      "title": "Your preparation plan",
+      "subtitle": "A step-by-step plan built from this university's requirements. Start from the step that matches the time you have.",
+      "monthsBefore_one": "{{count}} month before",
+      "monthsBefore_other": "{{count}} months before",
+      "atDeadline": "After applying",
+      "startBy": "Start by {{date}}",
+      "late": "Running late? Do this step now."
+    },
+    "notFound": "We couldn't find this university.",
+    "backToList": "Back to the list",
+    "dataNote": "Figures are based on recent admission cycles and may change. Check the official website before applying.",
+    "compareFull": "You can compare up to 3 universities. Remove one first."
+  },
+  "degrees": {
+    "bachelor": "Bachelor's",
+    "master": "Master's",
+    "phd": "PhD"
+  },
+  "coverage": {
+    "full": "Full funding",
+    "partial": "Partial",
+    "tuition": "Tuition discount",
+    "grant": "State grant"
+  },
+  "docs": {
+    "transcript": {
+      "name": "School transcript",
+      "hint": "Grades for the last 3–4 years, translated into English and notarized."
+    },
+    "diploma": {
+      "name": "Certificate or diploma",
+      "hint": "School leaving certificate (attestat) or previous degree diploma."
+    },
+    "passport": {
+      "name": "Passport",
+      "hint": "Valid for at least 6 months after the start of studies."
+    },
+    "photo": { "name": "Photos 3×4", "hint": "Usually 6 photos on a white background." },
+    "motivation-letter": {
+      "name": "Motivation letter",
+      "hint": "500–650 words on why this field and this university."
+    },
+    "recommendation-letters": {
+      "name": "Recommendation letters",
+      "hint": "Two letters from teachers who know you well."
+    },
+    "cv": {
+      "name": "CV / activities list",
+      "hint": "Olympiads, projects, volunteering, work experience."
+    },
+    "language-certificate": {
+      "name": "Language certificate",
+      "hint": "IELTS, TOEFL or Duolingo, valid for 2 years."
+    },
+    "test-scores": {
+      "name": "SAT / ACT scores",
+      "hint": "Send officially from College Board or ACT."
+    },
+    "portfolio": { "name": "Portfolio", "hint": "10–20 of your best creative or design works." },
+    "medical-certificate": {
+      "name": "Medical certificate (form 086)",
+      "hint": "Issued by your local clinic."
+    },
+    "financial-proof": {
+      "name": "Proof of funds",
+      "hint": "Bank statement or sponsor letter, needed for the visa."
+    },
+    "research-proposal": {
+      "name": "Research proposal",
+      "hint": "For PhD: 2–5 pages on your planned research."
+    },
+    "dtm-certificate": {
+      "name": "DTM test result",
+      "hint": "Downloaded from my.uzbmb.uz after the exam."
+    },
+    "military-id": {
+      "name": "Military registration",
+      "hint": "For male applicants, if applicable."
+    }
+  },
+  "deadlineTypes": {
+    "application-open": "Applications open",
+    "early": "Early deadline",
+    "regular": "Main deadline",
+    "scholarship": "Scholarship deadline",
+    "decision": "Decisions released",
+    "enrollment": "Confirm your place",
+    "dtm-registration": "DTM registration closes",
+    "dtm-exam": "DTM entrance exam",
+    "classes-start": "Classes start"
+  },
+  "instructionLanguages": {
+    "en": "English",
+    "uz": "Uzbek",
+    "ru": "Russian",
+    "de": "German",
+    "fr": "French",
+    "ja": "Japanese",
+    "ko": "Korean",
+    "zh": "Chinese",
+    "nl": "Dutch",
+    "it": "Italian",
+    "tr": "Turkish"
+  },
+  "countries": {
+    "US": "United States",
+    "GB": "United Kingdom",
+    "CH": "Switzerland",
+    "SG": "Singapore",
+    "CA": "Canada",
+    "DE": "Germany",
+    "JP": "Japan",
+    "KR": "South Korea",
+    "AU": "Australia",
+    "CN": "China",
+    "NL": "Netherlands",
+    "FR": "France",
+    "IT": "Italy",
+    "TR": "Türkiye",
+    "HU": "Hungary",
+    "CZ": "Czech Republic",
+    "PL": "Poland",
+    "MY": "Malaysia",
+    "UZ": "Uzbekistan"
+  },
+  "fields": {
+    "computer-science": "Computer Science",
+    "software-engineering": "Software Engineering",
+    "data-science": "Data Science & AI",
+    "electrical-engineering": "Electrical Engineering",
+    "mechanical-engineering": "Mechanical Engineering",
+    "civil-engineering": "Civil Engineering",
+    "architecture": "Architecture",
+    "design": "Design",
+    "medicine": "Medicine",
+    "dentistry": "Dentistry",
+    "pharmacy": "Pharmacy",
+    "nursing": "Nursing",
+    "biology": "Biology",
+    "chemistry": "Chemistry",
+    "physics": "Physics",
+    "mathematics": "Mathematics",
+    "environmental-science": "Environmental Science",
+    "agriculture": "Agriculture",
+    "economics": "Economics",
+    "business": "Business & Management",
+    "finance": "Finance",
+    "accounting": "Accounting",
+    "marketing": "Marketing",
+    "logistics": "Logistics",
+    "tourism": "Tourism & Hospitality",
+    "law": "Law",
+    "international-relations": "International Relations",
+    "political-science": "Political Science",
+    "psychology": "Psychology",
+    "education": "Education",
+    "linguistics": "Languages & Linguistics",
+    "journalism": "Journalism & Media"
+  },
+  "compare": {
+    "title": "Compare universities",
+    "subtitle": "Put up to three universities side by side.",
+    "add": "Add a university",
+    "addPlaceholder": "Choose a university",
+    "emptyTitle": "Nothing to compare yet",
+    "emptyText": "Press “Compare” on any university card or page to add it here.",
+    "browse": "Browse universities",
+    "clear": "Clear comparison",
+    "rows": {
+      "section": "Section",
+      "location": "Location",
+      "rank": "Rank",
+      "tuition": "Tuition / year",
+      "acceptance": "Acceptance rate",
+      "gpa": "GPA",
+      "ielts": "IELTS",
+      "toefl": "TOEFL",
+      "sat": "SAT",
+      "dtm": "DTM grant / contract",
+      "scholarships": "Scholarships",
+      "languages": "Languages",
+      "intakes": "Intakes",
+      "deadline": "Main deadline",
+      "students": "Students"
+    }
+  },
+  "favorites": {
+    "title": "Saved universities",
+    "subtitle": "Universities you've saved are stored on this device.",
+    "emptyTitle": "You haven't saved anything yet",
+    "emptyText": "Press “Save” on a university to keep it here for later.",
+    "browse": "Browse universities"
+  },
+  "about": {
+    "title": "About StudyPath",
+    "lead": "StudyPath helps students from Uzbekistan choose a university and understand, step by step, what it takes to get in.",
+    "whyTitle": "Why we built it",
+    "whyText": "Admission information is scattered across dozens of websites in different languages. Students lose time and miss deadlines simply because nobody put the pieces together. StudyPath collects scores, documents, deadlines, costs and scholarships in one clear format, in Uzbek, Russian and English.",
+    "dataTitle": "Where the data comes from",
+    "dataText": "Rankings are based on the QS World University Rankings; requirements, fees and dates come from official university pages and recent admission cycles. For Uzbek universities we use published DTM results and quotas. The global directory comes from the open Hipolabs universities list.",
+    "disclaimerTitle": "Please double-check",
+    "disclaimerText": "Rules and numbers change every year. Treat StudyPath as a starting point and always confirm details on the university's official website before applying.",
+    "next": "What's next",
+    "nextText": "Personal accounts, saved preparation progress across devices and reminders before deadlines."
+  },
+  "notFound": {
+    "title": "This page doesn't exist",
+    "text": "The link may be broken or the page may have moved.",
+    "home": "Go to the home page",
+    "search": "Search universities"
+  },
+  "footer": {
+    "tagline": "A clear path from school to university.",
+    "sections": "Sections",
+    "help": "Help",
+    "rights": "Information is for guidance only. Confirm details with universities.",
+    "madeIn": "Made in Tashkent"
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "meta": {
+    "title": "StudyPath — universitetingizni toping va qanday kirishni bilib oling"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "foreign": "Xorijda",
+    "local": "Oʻzbekiston",
+    "search": "Qidiruv",
+    "compare": "Solishtirish",
+    "favorites": "Saqlanganlar",
+    "about": "Loyiha haqida",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "skipToContent": "Asosiy qismga oʻtish",
+    "primary": "Asosiy navigatsiya"
+  },
+  "theme": {
+    "toLight": "Kunduzgi rejimga oʻtish",
+    "toDark": "Tungi rejimga oʻtish"
+  },
+  "language": {
+    "label": "Sayt tili"
+  },
+  "common": {
+    "details": "Batafsil",
+    "save": "Saqlash",
+    "saved": "Saqlangan",
+    "compare": "Solishtirish",
+    "inCompare": "Solishtirishda",
+    "remove": "Olib tashlash",
+    "retry": "Qayta urinish",
+    "back": "Orqaga",
+    "perYear": "yiliga",
+    "from": "dan",
+    "to": "gacha",
+    "any": "Istalgan",
+    "all": "Hammasi",
+    "reset": "Tozalash",
+    "clearAll": "Hammasini tozalash",
+    "filters": "Filtrlar",
+    "showResults": "Natijalarni koʻrsatish",
+    "rank": "Reyting",
+    "worldRank": "Jahon reytingi",
+    "nationalRank": "Milliy reyting",
+    "tuition": "Kontrakt narxi",
+    "acceptance": "Qabul darajasi",
+    "students": "Talabalar",
+    "founded": "Tashkil etilgan",
+    "website": "Rasmiy sayt",
+    "free": "Bepul",
+    "notRequired": "Talab qilinmaydi",
+    "required": "Majburiy",
+    "optional": "Ixtiyoriy",
+    "years_one": "{{count}} yil",
+    "years_other": "{{count}} yil",
+    "universities_one": "{{count}} ta universitet",
+    "universities_other": "{{count}} ta universitet",
+    "results_one": "{{count}} ta natija",
+    "results_other": "{{count}} ta natija",
+    "viewAll": "Hammasini koʻrish",
+    "opensInNewTab": "yangi oynada ochiladi",
+    "approx": "taxm.",
+    "contractUzs": "yiliga {{amount}} soʻm"
+  },
+  "months": {
+    "1": "Yanvar",
+    "2": "Fevral",
+    "3": "Mart",
+    "4": "Aprel",
+    "5": "May",
+    "6": "Iyun",
+    "7": "Iyul",
+    "8": "Avgust",
+    "9": "Sentabr",
+    "10": "Oktabr",
+    "11": "Noyabr",
+    "12": "Dekabr"
+  },
+  "sections": {
+    "foreign": {
+      "title": "Xorijiy universitetlar",
+      "subtitle": "Dunyoning eng kuchli universitetlari va top-100 dan tashqaridagi yaxshi variantlar — talablar Oʻzbekistondan boʻlgan abituriyentlar uchun tushuntirilgan.",
+      "short": "Xorijda"
+    },
+    "local": {
+      "title": "Oʻzbekiston universitetlari",
+      "subtitle": "Yetakchi oliygohlarning DTM oʻtish ballari, grant va kontrakt kvotalari, narxlar, hujjatlar va qabul muddatlari.",
+      "short": "Oʻzbekiston"
+    }
+  },
+  "home": {
+    "eyebrow": "Oʻzbekistonlik maktab oʻquvchilari va bitiruvchilari uchun",
+    "title": "Universitetni tanlang. Qanday kirishni aniq biling.",
+    "titleAccent": "Qanday kirishni aniq biling.",
+    "subtitle": "Xorijdagi va Oʻzbekistondagi {{count}} ta universitet uchun ballar, hujjatlar, muddatlar, narxlar va oyma-oy tayyorgarlik rejasi.",
+    "ctaForeign": "Xorijiy universitetlar",
+    "ctaLocal": "Oʻzbekiston universitetlari",
+    "floatingLabel": "universitet",
+    "stats": {
+      "universities": "toʻliq qabul qoʻllanmasi bor universitet",
+      "countries": "davlat",
+      "scholarships": "stipendiya va grant",
+      "professions": "kasb yoʻnalishlarga bogʻlangan"
+    },
+    "strip": {
+      "title": "Talabalar qayerga hujjat topshiryapti",
+      "subtitle": "Eʼtiborga loyiq universitetlar: dunyo top-10 talidan tortib Yevropa va Osiyodagi arzon variantlargacha."
+    },
+    "how": {
+      "title": "StudyPath qanday ishlaydi",
+      "subtitle": "“Qayerga topshirishni bilmayman”dan aniq rejagacha — uch qadam.",
+      "step1": {
+        "title": "Kim boʻlmoqchi ekaningizni yozing",
+        "text": "Kasb yoki yoʻnalishni kiriting — shifokor, dasturchi, yurist. Unga qaysi mutaxassisliklar olib borishini koʻrsatamiz."
+      },
+      "step2": {
+        "title": "Haqiqiy talablarni solishtiring",
+        "text": "Davlat, narx, stipendiya va til boʻyicha saralang, soʻng uchtagacha universitetni yonma-yon qoʻying."
+      },
+      "step3": {
+        "title": "Rejangizga amal qiling",
+        "text": "Har bir universitetda hujjatlar roʻyxati, muddatlar jadvali va bugundan boshlash mumkin boʻlgan tayyorgarlik rejasi bor."
+      }
+    },
+    "local": {
+      "title": "Oʻzbekistonda oʻqimoqchimisiz?",
+      "text": "Oʻzbekistondagi {{count}} ta oliygohning grant va kontrakt boʻyicha oʻtgan yilgi DTM oʻtish ballari, kvotalari va kontrakt narxlari.",
+      "cta": "Oʻzbekiston boʻlimini ochish"
+    }
+  },
+  "search": {
+    "fieldLabel": "Yoʻnalish yoki kasb",
+    "placeholder": "masalan: Computer Science, shifokor, врач, lawyer",
+    "countryLabel": "Davlat",
+    "degreeLabel": "Daraja",
+    "anyCountry": "Istalgan davlat",
+    "anyDegree": "Istalgan daraja",
+    "submit": "Qidirish",
+    "suggestions": "Takliflar",
+    "profession": "Kasb",
+    "field": "Yoʻnalish",
+    "noSuggestions": "Mos kelgan narsa yoʻq — baribir qidirish uchun Enter bosing",
+    "pageTitle": "Yoʻnalish yoki kasb boʻyicha qidiruv",
+    "pageSubtitle": "Nimani oʻqimoqchi yoki kim boʻlmoqchi ekaningizni oʻzbek, rus yoki ingliz tilida yozing.",
+    "leadsTo": "“{{query}}” ga olib boradigan yoʻnalishlar",
+    "leadsToHint": "Natijalarni toraytirish uchun yoʻnalish belgisini olib tashlang.",
+    "matchedProfessions": "Topilgan kasblar",
+    "foreignGroup": "Xorijda",
+    "localGroup": "Oʻzbekistonda",
+    "nothingTyped": "Yoʻnalish yoki kasbdan boshlang",
+    "nothingTypedText": "“tibbiyot”, “programmist”, “экономист” yoki “architect” deb yozib koʻring.",
+    "noFieldMatch": "“{{query}}” ni biror yoʻnalishga bogʻlay olmadik, shuning uchun universitet nomlari boʻyicha qidirdik.",
+    "directory": {
+      "title": "Dunyodagi boshqa universitetlar",
+      "subtitle": "Ochiq jahon katalogidan. Ular uchun hali qabul qoʻllanmasi yoʻq — rasmiy saytdan foydalaning.",
+      "live": "Jonli maʼlumot",
+      "offline": "Katalog ishlamayapti — StudyPath maʼlumotlari koʻrsatilmoqda",
+      "empty": "Bu soʻrov boʻyicha katalogda hech narsa topilmadi.",
+      "inStudyPath": "Toʻliq qoʻllanma"
+    },
+    "popular": "Mashhur soʻrovlar"
+  },
+  "filters": {
+    "title": "Filtrlar",
+    "search": "Nomi",
+    "searchPlaceholder": "Universitet nomi",
+    "country": "Davlat",
+    "city": "Shahar",
+    "degree": "Taʼlim darajasi",
+    "field": "Yoʻnalish",
+    "tuition": "Yillik narx (USD)",
+    "tuitionMin": "Eng kam",
+    "tuitionMax": "Eng koʻp",
+    "scholarship": "Stipendiya mavjud",
+    "intake": "Oʻqish boshlanadigan oy",
+    "language": "Taʼlim tili",
+    "ranking": "Reyting oraligʻi",
+    "rankFrom": "Dan",
+    "rankTo": "Gacha",
+    "showMore": "Yana {{count}} ta",
+    "showLess": "Yigʻish",
+    "active": "Faol filtrlar"
+  },
+  "sort": {
+    "label": "Saralash",
+    "rank": "Reyting boʻyicha",
+    "tuition-asc": "Avval arzonlari",
+    "tuition-desc": "Avval qimmatlari",
+    "acceptance-desc": "Avval kirish osonlari",
+    "acceptance-asc": "Avval tanlovi qattiqlari"
+  },
+  "pagination": {
+    "label": "Sahifalar",
+    "prev": "Oldingi",
+    "next": "Keyingi",
+    "page": "{{page}}-sahifa",
+    "status": "{{total}} tadan {{page}}-sahifa"
+  },
+  "list": {
+    "showing": "{{total}} tadan {{from}}–{{to}} koʻrsatilmoqda",
+    "outsideTop": "Top-100 dan tashqarida"
+  },
+  "empty": {
+    "title": "Bu filtrlarga mos universitet topilmadi",
+    "text": "Filtrlardan birini olib tashlang yoki narx oraligʻini kengaytiring.",
+    "action": "Filtrlarni tozalash"
+  },
+  "error": {
+    "title": "Nimadir notoʻgʻri ketdi",
+    "text": "Maʼlumotlarni yuklab boʻlmadi. Internetni tekshirib, qayta urinib koʻring."
+  },
+  "university": {
+    "tabs": {
+      "label": "Universitet haqida maʼlumot",
+      "overview": "Umumiy",
+      "admission": "Talablar",
+      "documents": "Hujjatlar",
+      "deadlines": "Muddatlar",
+      "costs": "Narx va stipendiyalar",
+      "programs": "Dasturlar",
+      "prepare": "Hozirdan tayyorlaning"
+    },
+    "location": "Manzil",
+    "about": "Universitet haqida",
+    "keyFacts": "Asosiy maʼlumotlar",
+    "languages": "Taʼlim tillari",
+    "intakes": "Oʻqish boshlanishi",
+    "degrees": "Darajalar",
+    "fields": "Yoʻnalishlar",
+    "requirements": {
+      "title": "Qabul talablari",
+      "subtitle": "Qabul qilinganlarning eng past yoki odatiy ballari. Kuchli nomzodlar odatda yuqoriroq natija koʻrsatadi.",
+      "gpa": "Attestat oʻrtacha bahosi (5 ballik)",
+      "ielts": "IELTS Academic",
+      "toefl": "TOEFL iBT",
+      "duolingo": "Duolingo English Test",
+      "sat": "SAT",
+      "act": "ACT",
+      "dtmGrant": "DTM bali — davlat granti",
+      "dtmContract": "DTM bali — kontrakt",
+      "dtmMax": "189 dan",
+      "internalExam": "Oʻz kirish imtihoni",
+      "internalExamText": "Universitet DTM oʻrniga oʻz testini oʻtkazadi (odatda ingliz tili va matematika).",
+      "notes": "Izoh"
+    },
+    "quotas": {
+      "title": "Oʻrinlar va narx",
+      "grant": "Grant oʻrinlari",
+      "contract": "Kontrakt oʻrinlari",
+      "fee": "Kontrakt narxi"
+    },
+    "documents": {
+      "title": "Hujjatlar roʻyxati",
+      "subtitle": "Hujjat tayyor boʻlgach, belgilab qoʻying. Natija shu qurilmada saqlanadi.",
+      "progress": "{{total}} tadan {{done}} tasi tayyor"
+    },
+    "deadlines": {
+      "title": "Qabul jadvali",
+      "subtitle": "Keyingi qabul sanalari. Har doim rasmiy saytda tekshiring.",
+      "passed": "Oʻtdi",
+      "next": "Navbatdagi",
+      "daysLeft_one": "{{count}} kun qoldi",
+      "daysLeft_other": "{{count}} kun qoldi"
+    },
+    "costs": {
+      "title": "Oʻqish narxi",
+      "range": "Narx oraligʻi",
+      "living": "Yashash xarajatlari kiritilmagan. Turar joy, ovqat va sugʻurta uchun alohida byudjet ajrating.",
+      "scholarships": "Stipendiyalar va moliyalashtirish",
+      "none": "Universitet xorijlik talabalar uchun stipendiya koʻrsatmagan. Qidiruv orqali davlat dasturlarini izlab koʻring."
+    },
+    "programs": {
+      "title": "Dasturlar",
+      "field": "Dastur",
+      "degree": "Daraja",
+      "duration": "Muddat",
+      "language": "Til",
+      "tuition": "Narx / yil"
+    },
+    "prepare": {
+      "title": "Tayyorgarlik rejangiz",
+      "subtitle": "Shu universitet talablari asosida tuzilgan bosqichma-bosqich reja. Qolgan vaqtingizga mos bosqichdan boshlang.",
+      "monthsBefore_one": "{{count}} oy oldin",
+      "monthsBefore_other": "{{count}} oy oldin",
+      "atDeadline": "Ariza topshirgandan keyin",
+      "startBy": "{{date}} gacha boshlang",
+      "late": "Kech qoldingizmi? Bu bosqichni hoziroq bajaring."
+    },
+    "notFound": "Bu universitet topilmadi.",
+    "backToList": "Roʻyxatga qaytish",
+    "dataNote": "Raqamlar soʻnggi qabul mavsumlariga asoslangan va oʻzgarishi mumkin. Topshirishdan oldin rasmiy saytni tekshiring.",
+    "compareFull": "Bir vaqtda 3 tagacha universitetni solishtirish mumkin. Avval bittasini olib tashlang."
+  },
+  "degrees": {
+    "bachelor": "Bakalavriat",
+    "master": "Magistratura",
+    "phd": "Doktorantura"
+  },
+  "coverage": {
+    "full": "Toʻliq moliyalashtirish",
+    "partial": "Qisman",
+    "tuition": "Kontrakt chegirmasi",
+    "grant": "Davlat granti"
+  },
+  "docs": {
+    "transcript": {
+      "name": "Baholar tabeli",
+      "hint": "Oxirgi 3–4 yil baholari, ingliz tiliga tarjima qilinib notarial tasdiqlangan."
+    },
+    "diploma": {
+      "name": "Attestat yoki diplom",
+      "hint": "Umumiy oʻrta taʼlim attestati yoki oldingi bosqich diplomi."
+    },
+    "passport": {
+      "name": "Pasport",
+      "hint": "Oʻqish boshlangandan keyin kamida 6 oy amal qilishi kerak."
+    },
+    "photo": { "name": "3×4 rasm", "hint": "Odatda oq fonda 6 dona." },
+    "motivation-letter": {
+      "name": "Motivatsion xat",
+      "hint": "Nega aynan shu yoʻnalish va shu universitet — 500–650 soʻz."
+    },
+    "recommendation-letters": {
+      "name": "Tavsiyanomalar",
+      "hint": "Sizni yaxshi biladigan ikki oʻqituvchidan."
+    },
+    "cv": {
+      "name": "Rezyume / faolliklar roʻyxati",
+      "hint": "Olimpiadalar, loyihalar, volontyorlik, ish tajribasi."
+    },
+    "language-certificate": {
+      "name": "Til sertifikati",
+      "hint": "IELTS, TOEFL yoki Duolingo, 2 yil amal qiladi."
+    },
+    "test-scores": {
+      "name": "SAT / ACT natijalari",
+      "hint": "College Board yoki ACT orqali rasmiy yuboriladi."
+    },
+    "portfolio": {
+      "name": "Portfolio",
+      "hint": "10–20 ta eng yaxshi ijodiy yoki dizayn ishlaringiz."
+    },
+    "medical-certificate": {
+      "name": "Tibbiy maʼlumotnoma (086-shakl)",
+      "hint": "Yashash joyingizdagi poliklinikadan olinadi."
+    },
+    "financial-proof": {
+      "name": "Moliyaviy kafolat",
+      "hint": "Bank koʻchirmasi yoki homiy xati, viza uchun kerak."
+    },
+    "research-proposal": {
+      "name": "Ilmiy tadqiqot rejasi",
+      "hint": "Doktorantura uchun: rejalashtirilgan tadqiqot haqida 2–5 bet."
+    },
+    "dtm-certificate": {
+      "name": "DTM test natijasi",
+      "hint": "Imtihondan keyin my.uzbmb.uz saytidan yuklab olinadi."
+    },
+    "military-id": {
+      "name": "Harbiy hisob guvohnomasi",
+      "hint": "Yigitlar uchun, agar talab qilinsa."
+    }
+  },
+  "deadlineTypes": {
+    "application-open": "Ariza qabuli boshlanadi",
+    "early": "Erta muddat",
+    "regular": "Asosiy muddat",
+    "scholarship": "Stipendiya muddati",
+    "decision": "Natijalar eʼlon qilinadi",
+    "enrollment": "Oʻrinni tasdiqlash",
+    "dtm-registration": "DTM roʻyxatdan oʻtish tugaydi",
+    "dtm-exam": "DTM kirish imtihoni",
+    "classes-start": "Darslar boshlanadi"
+  },
+  "instructionLanguages": {
+    "en": "Ingliz tili",
+    "uz": "Oʻzbek tili",
+    "ru": "Rus tili",
+    "de": "Nemis tili",
+    "fr": "Fransuz tili",
+    "ja": "Yapon tili",
+    "ko": "Koreys tili",
+    "zh": "Xitoy tili",
+    "nl": "Niderland tili",
+    "it": "Italyan tili",
+    "tr": "Turk tili"
+  },
+  "countries": {
+    "US": "AQSH",
+    "GB": "Buyuk Britaniya",
+    "CH": "Shveytsariya",
+    "SG": "Singapur",
+    "CA": "Kanada",
+    "DE": "Germaniya",
+    "JP": "Yaponiya",
+    "KR": "Janubiy Koreya",
+    "AU": "Avstraliya",
+    "CN": "Xitoy",
+    "NL": "Niderlandiya",
+    "FR": "Fransiya",
+    "IT": "Italiya",
+    "TR": "Turkiya",
+    "HU": "Vengriya",
+    "CZ": "Chexiya",
+    "PL": "Polsha",
+    "MY": "Malayziya",
+    "UZ": "Oʻzbekiston"
+  },
+  "fields": {
+    "computer-science": "Kompyuter fanlari",
+    "software-engineering": "Dasturiy injiniring",
+    "data-science": "Data Science va sunʼiy intellekt",
+    "electrical-engineering": "Elektrotexnika",
+    "mechanical-engineering": "Mashinasozlik",
+    "civil-engineering": "Qurilish muhandisligi",
+    "architecture": "Arxitektura",
+    "design": "Dizayn",
+    "medicine": "Tibbiyot",
+    "dentistry": "Stomatologiya",
+    "pharmacy": "Farmatsiya",
+    "nursing": "Hamshiralik ishi",
+    "biology": "Biologiya",
+    "chemistry": "Kimyo",
+    "physics": "Fizika",
+    "mathematics": "Matematika",
+    "environmental-science": "Ekologiya",
+    "agriculture": "Qishloq xoʻjaligi",
+    "economics": "Iqtisodiyot",
+    "business": "Biznes va menejment",
+    "finance": "Moliya",
+    "accounting": "Buxgalteriya hisobi",
+    "marketing": "Marketing",
+    "logistics": "Logistika",
+    "tourism": "Turizm va mehmondoʻstlik",
+    "law": "Huquqshunoslik",
+    "international-relations": "Xalqaro munosabatlar",
+    "political-science": "Siyosatshunoslik",
+    "psychology": "Psixologiya",
+    "education": "Pedagogika",
+    "linguistics": "Tillar va tilshunoslik",
+    "journalism": "Jurnalistika va media"
+  },
+  "compare": {
+    "title": "Universitetlarni solishtirish",
+    "subtitle": "Uchtagacha universitetni yonma-yon solishtiring.",
+    "add": "Universitet qoʻshish",
+    "addPlaceholder": "Universitetni tanlang",
+    "emptyTitle": "Hali solishtirish uchun hech narsa yoʻq",
+    "emptyText": "Universitet kartasi yoki sahifasidagi “Solishtirish” tugmasini bosing.",
+    "browse": "Universitetlarni koʻrish",
+    "clear": "Solishtirishni tozalash",
+    "rows": {
+      "section": "Boʻlim",
+      "location": "Manzil",
+      "rank": "Reyting",
+      "tuition": "Narx / yil",
+      "acceptance": "Qabul darajasi",
+      "gpa": "Oʻrtacha baho",
+      "ielts": "IELTS",
+      "toefl": "TOEFL",
+      "sat": "SAT",
+      "dtm": "DTM grant / kontrakt",
+      "scholarships": "Stipendiyalar",
+      "languages": "Tillar",
+      "intakes": "Oʻqish boshlanishi",
+      "deadline": "Asosiy muddat",
+      "students": "Talabalar"
+    }
+  },
+  "favorites": {
+    "title": "Saqlangan universitetlar",
+    "subtitle": "Saqlangan universitetlar shu qurilmada saqlanadi.",
+    "emptyTitle": "Hali hech narsa saqlamadingiz",
+    "emptyText": "Keyinroq qaytish uchun universitetdagi “Saqlash” tugmasini bosing.",
+    "browse": "Universitetlarni koʻrish"
+  },
+  "about": {
+    "title": "StudyPath haqida",
+    "lead": "StudyPath oʻzbekistonlik talabalarga universitet tanlashga va kirish uchun nima kerakligini bosqichma-bosqich tushunishga yordam beradi.",
+    "whyTitle": "Nega yaratdik",
+    "whyText": "Qabul haqidagi maʼlumotlar turli tillardagi oʻnlab saytlarga sochilib ketgan. Talabalar vaqt yoʻqotadi va muddatlarni oʻtkazib yuboradi — chunki hech kim hammasini bir joyga yigʻmagan. StudyPath ballar, hujjatlar, muddatlar, narxlar va stipendiyalarni oʻzbek, rus va ingliz tillarida bitta tushunarli koʻrinishda jamlaydi.",
+    "dataTitle": "Maʼlumotlar qayerdan olinadi",
+    "dataText": "Reytinglar QS World University Rankings asosida; talablar, narxlar va sanalar universitetlarning rasmiy sahifalari va soʻnggi qabul mavsumlaridan olingan. Oʻzbekiston oliygohlari uchun DTM eʼlon qilgan natijalar va kvotalardan foydalanamiz. Jahon katalogi ochiq Hipolabs roʻyxatidan olinadi.",
+    "disclaimerTitle": "Albatta qayta tekshiring",
+    "disclaimerText": "Qoidalar va raqamlar har yili oʻzgaradi. StudyPath’dan boshlangʻich nuqta sifatida foydalaning va topshirishdan oldin har doim universitetning rasmiy saytida tekshiring.",
+    "next": "Keyingi rejalar",
+    "nextText": "Shaxsiy kabinetlar, tayyorgarlik natijalarini barcha qurilmalarda saqlash va muddatlardan oldin eslatmalar."
+  },
+  "notFound": {
+    "title": "Bunday sahifa yoʻq",
+    "text": "Havola notoʻgʻri boʻlishi yoki sahifa koʻchirilgan boʻlishi mumkin.",
+    "home": "Bosh sahifaga",
+    "search": "Universitetlarni qidirish"
+  },
+  "footer": {
+    "tagline": "Maktabdan universitetgacha aniq yoʻl.",
+    "sections": "Boʻlimlar",
+    "help": "Yordam",
+    "rights": "Maʼlumotlar yoʻnalish berish uchun. Tafsilotlarni universitetlardan aniqlang.",
+    "madeIn": "Toshkentda yaratildi"
+  }
+}
