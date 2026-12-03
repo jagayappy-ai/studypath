@@ -2,7 +2,8 @@ import fs from 'node:fs';
 import { defineConfig, devices } from '@playwright/test';
 
 // The tests sign up real (temporary) accounts on the Supabase project in .env.
-if (fs.existsSync('.env')) process.loadEnvFile('.env');
+// The admin tests also read ADMIN_EMAIL and ADMIN_PASSWORD from .env.local.
+for (const file of ['.env', '.env.local']) if (fs.existsSync(file)) process.loadEnvFile(file);
 
 export default defineConfig({
   testDir: 'tests/e2e',
@@ -20,10 +21,19 @@ export default defineConfig({
     baseURL: 'http://localhost:4173',
     ...devices['Desktop Chrome'],
   },
-  webServer: {
-    command: 'npm run preview -- --port 4173 --strictPort',
-    url: 'http://localhost:4173',
-    reuseExistingServer: !process.env.CI,
-    timeout: 120_000,
-  },
+  // Run `npm run build` and `npm run build:admin` first.
+  webServer: [
+    {
+      command: 'npm run preview -- --port 4173 --strictPort',
+      url: 'http://localhost:4173',
+      reuseExistingServer: !process.env.CI,
+      timeout: 120_000,
+    },
+    {
+      command: 'npm run preview:admin -- --port 4174 --strictPort',
+      url: 'http://localhost:4174',
+      reuseExistingServer: !process.env.CI,
+      timeout: 120_000,
+    },
+  ],
 });

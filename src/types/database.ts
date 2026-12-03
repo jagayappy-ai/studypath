@@ -358,6 +358,25 @@ export type Database = {
         };
         Relationships: [];
       };
+      deleted_universities: {
+        Row: {
+          deleted_at: string;
+          deleted_by: string | null;
+          id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          deleted_at?: string;
+          deleted_by?: string | null;
+          id: string;
+        };
+        Update: {
+          deleted_at?: string;
+          deleted_by?: string | null;
+          id?: string;
+        };
+        Relationships: [];
+      };
       exchange_rates: {
         Row: {
           code: string;
@@ -1145,6 +1164,7 @@ export type Database = {
           last_sign_in_at: string;
         }[];
       };
+      admin_stats: { Args: Record<PropertyKey, never>; Returns: Json };
       browse_universities: { Args: { f: Json }; Returns: Json };
       checker_rows: { Args: Record<PropertyKey, never>; Returns: Json };
       delete_account: { Args: Record<PropertyKey, never>; Returns: undefined };

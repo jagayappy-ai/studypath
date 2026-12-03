@@ -70,6 +70,11 @@ export type CardRow = Omit<UniversityRow, 'search_text'> & {
 
 /** Name of hand-collected rows in the database. */
 export const MANUAL_SOURCE = 'StudyPath (hand-collected)';
+/** Rows written in the admin panel win over every other source. */
+export const ADMIN_SOURCE = 'StudyPath admin';
+
+const rank = (r: { source_name: string; verified: boolean }) =>
+  r.source_name === ADMIN_SOURCE ? 2 : r.verified ? 1 : 0;
 
 /** Throws the Supabase error, or returns the data. */
 export function must<T>(result: { data: T | null; error: { message: string } | null }): T {
@@ -103,6 +108,8 @@ export interface Reference {
   professions: Profession[];
   prep: { track: string; condition: string | null; step: PrepStep }[];
   countryRules: Map<string, CountryRules>;
+  /** Flag image uploaded in the admin panel, by country code. */
+  countryFlags: Map<string, string>;
   meta: DataMeta;
 }
 
@@ -125,7 +132,7 @@ const fullText = (v: Json | null | undefined): LocalizedText => {
 };
 
 async function loadReference(): Promise<Reference> {
-  const [fields, professions, links, prep, rules, sources, rates] = await Promise.all([
+  const [fields, professions, links, prep, rules, sources, rates, countries] = await Promise.all([
     supabase.from('fields').select('*').order('sort'),
     supabase.from('professions').select('id, names'),
     supabase
@@ -136,6 +143,7 @@ async function loadReference(): Promise<Reference> {
     supabase.from('admission_requirements').select('country_code, details').eq('scope', 'country'),
     supabase.from('data_sources').select('id, url, fetched_at'),
     supabase.from('exchange_rates').select('rate_uzs, rate_date').eq('code', 'USD').maybeSingle(),
+    supabase.from('countries').select('code, name_uz, name_ru, name_en, flag_url'),
   ]);
 
   const fieldsOf = new Map<string, FieldId[]>();
@@ -192,8 +200,19 @@ async function loadReference(): Promise<Reference> {
         .filter((r) => r.country_code && r.details)
         .map((r) => [r.country_code!, r.details as unknown as CountryRules]),
     ),
+    countryFlags: new Map(
+      must(countries).flatMap((c) => (c.flag_url ? [[c.code, c.flag_url] as const] : [])),
+    ),
     meta,
   };
+
+  // Country names from the database, so a country added by an admin is named.
+  for (const c of must(countries))
+    for (const lng of ['uz', 'ru', 'en'] as const) {
+      const name = c[`name_${lng}`];
+      if (name && !i18n.exists(`countries.${c.code}`, { lng }))
+        i18n.addResource(lng, 'translation', `countries.${c.code}`, name);
+    }
 
   // Field names come from the database, so a field added in the admin panel
   // is named everywhere the app shows t('fields.<id>').
@@ -237,10 +256,10 @@ function sourceOf(
   };
 }
 
-/** Merges requirement rows: values from official sources first. */
+/** Merges requirement rows: admin values first, then official sources. */
 function mergeRequirements(reqs: RequirementLite[], section: string): Requirement | undefined {
   if (!reqs.length) return undefined;
-  const ordered = [...reqs].sort((a, b) => Number(b.verified) - Number(a.verified));
+  const ordered = [...reqs].sort((a, b) => rank(b) - rank(a));
   const pick = <K extends keyof RequirementLite>(key: K) => {
     for (const r of ordered) if (r[key] !== null && r[key] !== undefined) return r[key];
     return undefined;
@@ -286,7 +305,9 @@ export function toUniversity(
   const reqs = row.reqs ?? [];
   const manual = reqs.find((r) => r.source_name === MANUAL_SOURCE);
   const official = reqs.find((r) => r.verified);
-  const withLists = reqs.find((r) => (r.documents as unknown[] | undefined)?.length);
+  const withLists = [...reqs]
+    .sort((a, b) => rank(b) - rank(a))
+    .find((r) => (r.documents as unknown[] | undefined)?.length);
   const requirements = mergeRequirements(reqs, row.section);
   const foreign = row.section === 'foreign';
   const branch = row.kind === 'branch';

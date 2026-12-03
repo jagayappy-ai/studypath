@@ -9,6 +9,7 @@ Saytdagi maʼlumotlar **haqiqiy manbalardan** olinadi va **oʻzi yangilanadi** (
 > Saytdan foydalanish uchun hisob kerak. Hisobga kirmagan mehmon faqat `/welcome`, `/login`, `/register`, `/privacy` va `/terms` sahifalarini koʻradi. Hisoblar va foydalanuvchi maʼlumotlari **Supabase**da saqlanadi.
 
 Jonli sayt: **https://studypath-uz.vercel.app**
+Admin panel: **https://studypath-admin.vercel.app** (saytda unga havola yoʻq, faqat administratorlar kira oladi)
 
 ---
 
@@ -33,10 +34,14 @@ Boshqa buyruqlar:
 | `npm run lint`         | ESLint bilan kodni tekshirish                           |
 | `npm run format`       | Prettier bilan kodni formatlash                         |
 | `npm run typecheck`    | TypeScript xatolarini tekshirish                        |
-| `npm run data:update`  | Barcha manbalardan maʼlumotlarni qayta yuklash          |
-| `npm run data:build`   | Yuklangan maʼlumotlardan sayt fayllarini yigʻish        |
+| `npm run data:update`  | Barcha manbalardan maʼlumotlarni yuklab, Supabase’ga yozish |
+| `npm run data:sync`    | Yuklangan maʼlumotlarni Supabase’ga qayta yozish        |
+| `npm run check:data`   | Saytda maʼlumot fayllari yoʻqligini tekshirish          |
+| `npm run dev:admin`    | Admin panelni ishga tushirish (http://localhost:5174)    |
+| `npm run build:admin`  | Admin panelni `dist-admin/` ga yigʻish                  |
+| `npm run admin:create` | Admin hisobini yaratish (6-boʻlim)                      |
 | `npm run icons`        | Logotipdan favicon va ilova ikonkalarini yaratish       |
-| `npm run test:e2e`     | Playwright testlari (7 xil ekran, kunduzgi/tungi rejim) |
+| `npm run test:e2e`     | Playwright testlari (avval `build` va `build:admin`)    |
 | `npm run db:push`      | Yangi migratsiyalarni Supabase bazasiga yuborish        |
 | `npm run db:types`     | Bazadan TypeScript turlarini qayta yaratish             |
 
@@ -85,7 +90,6 @@ vercel --prod   # asosiy manzilga joylash
 | ------------------------------- | ------------------------------------------------------------------------------------------- |
 | `VITE_SUPABASE_URL`             | Supabase loyiha manzili (Supabase → Project Settings → API)                                 |
 | `VITE_SUPABASE_PUBLISHABLE_KEY` | Supabase’ning **publishable** (ochiq) kaliti. U brauzerga beriladi, shuning uchun xavfsiz   |
-| `VITE_API_BASE_URL`             | Universitetlar uchun alohida API manzili. Boʻsh boʻlsa, sayt `public/data` fayllarini oladi |
 | `VITE_HIPOLABS_URL`             | Jahon universitetlari katalogi manzili (standart: `/api/hipolabs` proksi)                    |
 
 `.env` fayli git’ga tushmaydi (`.gitignore` da). **Hech qachon `service_role` yoki boshqa maxfiy kalitni saytga yoki repozitoriyga qoʻymang**: sayt faqat publishable kalit bilan ishlaydi, maʼlumotlarni esa bazadagi RLS qoidalari himoya qiladi.
@@ -98,12 +102,6 @@ vercel env add VITE_SUPABASE_PUBLISHABLE_KEY production
 ```
 
 Oʻzgaruvchi qoʻshilgandan keyin saytni qayta joylang (`git push` yoki `vercel --prod`).
-
--------------------- | ----------------------------------------------------------------------------------------- |
-| `VITE_API_BASE_URL`  | Kelajakdagi backend manzili. Boʻsh boʻlsa, sayt `src/data` dagi maʼlumotlardan foydalanadi |
-| `VITE_HIPOLABS_URL`  | Jahon universitetlari katalogi manzili (standart: `/api/hipolabs` proksi)                  |
-
-Vercel’da bu oʻzgaruvchilar **Project → Settings → Environment Variables** boʻlimida qoʻshiladi.
 
 ---
 
@@ -118,14 +116,15 @@ src/
 │   ├── ui/        # Umumiy komponentlar: Button, Badge, Skeleton, Tabs...
 │   └── university/ # Universitet kartasi va batafsil sahifa boʻlimlari
 ├── context/       # Hisob (AuthProvider), mavzu, saqlanganlar/solishtirish, xabarlar
-├── data/          # Kasblar, qoʻlda yigʻilgan maʼlumotlar va generated/ (avtomatik)
 ├── hooks/         # TanStack Query hooklari, URL filtrlari va boshqalar
 ├── i18n/          # uz.json, ru.json, en.json tarjimalar
 ├── layouts/       # Sahifa karkasi
 ├── lib/           # Formatlash va yordamchi funksiyalar
 ├── pages/         # Sahifalar
-├── services/      # Maʼlumotlarga kirish qatlami (API client va Supabase soʻrovlari)
+├── services/      # Maʼlumotlarga kirish qatlami: hammasi Supabase’dan oʻqiladi
 └── types/         # TypeScript turlari (database.ts Supabase’dan yaratiladi)
+
+admin/             # Admin panel (alohida ilova, saytning komponentlari va tarjimalaridan foydalanadi)
 
 supabase/
 ├── config.jsonc   # Auth sozlamalari (Site URL, parol uzunligi, tasdiqlashsiz kirish)
@@ -134,54 +133,58 @@ supabase/
 
 ### Maʼlumotlar va ularning manbalari
 
+Saytda bironta maʼlumot fayli yoʻq: universitetlar, yoʻnalishlar, ballar, talablar, kasblar va davlatlar **Supabase bazasidan** oʻqiladi (TanStack Query bilan keshlanadi). `npm run check:data` va ESLint qoidasi `src/` ga JSON yoki `data/` import qilinsa xato beradi; CI ham buni tekshiradi.
+
+Har bir qatorda manba ustunlari bor: `source_name`, `source_url`, `fetched_at`, `verified`.
+
 | Maʼlumot | Manba | Holati |
 | --- | --- | --- |
-| Oʻzbekistondagi 165 ta universitet va filial, 5 900+ yoʻnalish, test fanlari, kvotalar, kontrakt narxi, kontrakt oʻtish ballari (yillar boʻyicha) | [my.uzbmb.uz](https://my.uzbmb.uz/university/1) — Bilim va malakalarni baholash agentligi | Rasmiy, tekshirilgan |
-| Xorijdagi 777 ta universitet (45 davlat): nomlar, shahar, tashkil etilgan yil, talabalar soni, sayt | [Wikidata](https://www.wikidata.org) | Tekshirilgan |
-| Rasmiy logotiplar va kampus suratlari (muallif va litsenziya bilan) | [Wikimedia Commons](https://commons.wikimedia.org) | Tekshirilgan |
-| Soʻm → dollar kursi | [cbu.uz](https://cbu.uz) — Markaziy bank | Rasmiy |
-| Xorijiy universitetlarning fakultetlari va yoʻnalishlari (597 ta universitet) | [Wikidata](https://www.wikidata.org) — fakultet, maktab va kafedralar | Tekshirilgan (yoʻnalishga bogʻlash bizniki) |
+| Oʻzbekistondagi 165 ta universitet va filial, 5 919 ta yoʻnalish, test fanlari, kvotalar, kontrakt narxi, 7 638 ta oʻtish bali (yillar boʻyicha) | [my.uzbmb.uz](https://my.uzbmb.uz/university/1) — Bilim va malakalarni baholash agentligi (DTM) | Rasmiy |
+| AQShdagi 69 ta universitet: SAT/ACT oraligʻi, qabul foizi, oʻqish narxi, 10 863 ta dastur | [College Scorecard](https://collegescorecard.ed.gov) — AQSh Taʼlim vazirligi | Rasmiy |
+| Xorijdagi 777 ta universitet (45 davlat): nomlar, shahar, tashkil etilgan yil, talabalar soni, sayt, fakultetlar | [Wikidata](https://www.wikidata.org) | Ochiq maʼlumot |
+| Rasmiy logotiplar va kampus suratlari (muallif va litsenziya bilan) | [Wikimedia Commons](https://commons.wikimedia.org) | Ochiq maʼlumot |
 | Wikidata’da yoʻq saytlar, global katalog | [Hipolabs](https://github.com/Hipo/university-domains-list) | Ochiq maʼlumot |
-| Xalqaro filiallar roʻyxati (Westminster, Inha, Turin, MDIS, Amity, Webster va b.) | Qoʻlda, rasmiy saytlar tekshirilgan (`scripts/manual/uz-branches.json`) | Qoʻlda |
-| Oʻz imtihoni bor universitetlar va xorij davlatlarining odatiy kirish talablari (IELTS/TOEFL/Duolingo, SAT, GRE, imtihonlar, muddatlar) | Qoʻlda (`src/data/admissionRules.ts`) | **Taxminiy** |
-| QS reytingi, IELTS/SAT talablari, xorijdagi oʻqish narxi, muddatlar, stipendiyalar (32 ta universitet) | Qoʻlda yigʻilgan (`src/data/foreignUniversities.ts`) | **Taxminiy** |
+| Soʻm → dollar kursi | [cbu.uz](https://cbu.uz) — Markaziy bank | Rasmiy |
+| 93 ta universitetning IELTS/TOEFL/SAT talablari, 26 ta dastur, 32 ta stipendiya | Qoʻlda yigʻilgan | **Tekshirilmagan** |
+| Davlatlar boʻyicha odatiy talablar (910 ta universitetga umumiy yoʻl-yoʻriq) | Umumiy qoidalar | **Tekshirilmagan** |
 
-- Fakulteti Wikidata’da yoʻq universitetlarning yoʻnalishlari nomidan taxmin qilinadi va saytda “taxminiy” deb belgilanadi.
+- Rasmiy manbadan olinmagan har bir raqam saytda “Tekshirilmagan” deb belgilanadi. Maʼlumot boʻlmasa, raqam taxmin qilinmaydi: oʻrniga “Rasmiy saytdan tekshiring” va universitetning rasmiy havolasi koʻrsatiladi.
+- Grant oʻtish ballari DTM saytida eʼlon qilinmaydi, shuning uchun koʻrsatilmaydi.
 - DTM test tuzilmasi: 1-fan 30 × 3,1 = 93, 2-fan 30 × 2,1 = 63, majburiy blok 3 × 10 × 1,1 = 33, jami 189 (`src/lib/dtm.ts`).
-- Grant oʻtish ballari manbada eʼlon qilinmaydi, shuning uchun saytda koʻrsatilmaydi (taxmin qilib yozilmaydi).
-- Har bir raqam yonida manba va yangilangan sana yoki “taxminiy” belgisi koʻrsatiladi.
-- **114 ta kasb** oʻzbek, rus va ingliz tilidagi sinonimlari bilan (`src/data/professions.ts`): *kiberxavfsizlik*, *кибербезопасность*, *dasturchi*, *shifokor*, *AI engineer* va h.k.
+- Admin panelda kiritilgan qiymatlar saytda birinchi koʻrsatiladi va avtomatik yangilanishda oʻzgarmaydi.
 
 ### Maʼlumotlar qanday yangilanadi
 
 ```
 scripts/
 ├── fetch-uzbekistan.mjs  # my.uzbmb.uz: universitetlar, yoʻnalishlar, ballar
+├── fetch-scorecard.mjs   # College Scorecard API (SCORECARD_API_KEY kerak)
 ├── fetch-wikidata.mjs    # Wikidata: xorijiy va oʻzbek universitetlari haqidagi faktlar
-├── fetch-faculties.mjs   # Wikidata: xorijiy universitetlar fakultetlari → yoʻnalishlar
+├── fetch-faculties.mjs   # Wikidata: fakultetlar → yoʻnalishlar
 ├── fetch-hipolabs.mjs    # Hipolabs katalogi
 ├── fetch-rates.mjs       # Markaziy bank kursi
-├── fetch-media.mjs       # Logotip va suratlar → public/logos, public/photos (WebP)
-├── build-data.mjs        # Hammasini birlashtirib src/data/generated ga yozadi
-└── update-data.mjs       # Yuqoridagilarning hammasini ketma-ket ishga tushiradi
+├── fetch-media.mjs       # Logotip va suratlar → Supabase Storage (media)
+├── sync-supabase.mjs     # Hammasini Supabase jadvallariga yozadi
+└── update-data.mjs       # Yuqoridagilarning hammasini ketma-ket ishga tushiradi va sync_runs ga yozadi
 ```
 
-- Yuklangan xom maʼlumotlar `data/sources/` da, sayt oʻqiydigan fayllar `src/data/generated/` va `public/data/` da saqlanadi.
-- **GitHub Actions** (`.github/workflows/update-data.yml`) har oyning 1-sanasida va qabul mavsumida (iyul–sentabr) har kuni ishga tushadi. Oʻzgarish boʻlsa, commit qilib push qiladi va Vercel saytni avtomatik yangilaydi.
-- Biror manba ishlamasa yoki sahifa tuzilishi oʻzgarsa, **eski maʼlumot saqlanib qoladi** (hech qachon oʻchirilmaydi), workflow esa qizil (xato) boʻlib tugaydi — GitHub sizga email yuboradi.
-- Oʻtgan yillar ballari saqlanib boradi: portal faqat oxirgi yillarni koʻrsatsa ham, tarix oʻsib boradi.
-- Qoʻlda ishga tushirish: GitHub’da **Actions → Update data → Run workflow**.
+- Skriptlar Supabase’ga **service role** kaliti bilan yozadi. Bu kalit faqat kompyuterdagi `.env.local` faylida (git’ga tushmaydi) va GitHub’da `SUPABASE_SERVICE_ROLE_KEY` secret sifatida turadi — saytda ham, repozitoriyda ham yoʻq.
+- **GitHub Actions** (`.github/workflows/update-data.yml`) har oyning 1-sanasida va iyul–sentabr oylarida har kuni ishga tushadi. Har bir ishga tushish `sync_runs` jadvaliga yoziladi va admin panelda koʻrinadi.
+- Admin paneldagi «Hozir yangilash» tugmasi soʻrov qoldiradi; `.github/workflows/sync-requests.yml` uni 10 daqiqa ichida topib, yangilashni boshlaydi.
+- Biror manba ishlamasa, eski maʼlumot saqlanib qoladi, workflow esa xato bilan tugaydi (GitHub email yuboradi).
+- Admin tahrirlagan yoki oʻchirgan universitetlarga avtomatik yangilash tegmaydi.
 
-### Servislar (keyinchalik backend bilan almashtirish uchun)
+### Servislar
 
 ```ts
-getUniversities(filters)    // filtrlangan, saralangan, sahifalangan roʻyxat
-getUniversityById(id)      // bitta universitet
+getUniversities(filters)    // filtrlangan, saralangan, sahifalangan roʻyxat (browse_universities)
+getUniversityById(id)      // bitta universitet: talablar, dasturlar, stipendiyalar
 searchByField(field)       // yoʻnalish nomi boʻyicha qidiruv (3 tilda)
 searchByProfession(query)  // kasb boʻyicha qidiruv (3 tilda)
+searchUniversityNames(q)   // universitetni nomi boʻyicha topish
 ```
 
-Hammasi `Promise` qaytaradi. `VITE_API_BASE_URL` berilsa, ular `src/services/apiClient.ts` orqali backend’ga soʻrov yuboradi.
+Hammasi `Promise` qaytaradi va Supabase’dan oʻqiydi (`src/services/`).
 
 ---
 
@@ -207,8 +210,9 @@ Kod: `src/lib/supabase.ts` (yagona Supabase mijozi), `src/context/AuthProvider.t
 | `compare_items`    | Solishtirish roʻyxati (koʻpi bilan 3 ta)                         |
 | `saved_searches`   | Saqlangan qidiruvlar (soʻz va filtrlar)                          |
 | `admission_checks` | «Kira olamanmi?» sahifasidagi tekshiruvlar (fanlar va ball)      |
+| `abroad_checks`    | «Xorijga» tekshiruvlari (baho, sertifikat, byudjet va natija)    |
 
-Har bir jadvalda **RLS (Row Level Security)** yoqilgan: foydalanuvchi faqat oʻz qatorlarini oʻqiy, qoʻsha, oʻzgartira va oʻchira oladi. Hisobni oʻchirish `delete_account()` funksiyasi orqali boʻladi: u faqat chaqirgan foydalanuvchining oʻzini oʻchiradi, uning barcha qatorlari ham birga oʻchadi.
+Har bir jadvalda **RLS (Row Level Security)** yoqilgan: foydalanuvchi faqat oʻz qatorlarini oʻqiy, qoʻsha, oʻzgartira va oʻchira oladi. Universitetlar, dasturlar, talablar, davlatlar va kasblar jadvallarini hisobga kirgan har kim oʻqiydi, lekin faqat administratorlar (`admins` jadvali) oʻzgartira oladi. Rasm va logotiplar `media` Storage bucket’ida. Hisobni oʻchirish `delete_account()` funksiyasi orqali boʻladi: u faqat chaqirgan foydalanuvchining oʻzini oʻchiradi, uning barcha qatorlari ham birga oʻchadi.
 
 ### Migratsiyalar
 
@@ -236,7 +240,32 @@ Supabase’ning standart pochta xizmati faqat loyiha jamoasi aʼzolariga xat yub
 
 ### Testlar
 
-`npm run test:e2e` testlari haqiqiy Supabase loyihasida vaqtinchalik hisoblar yaratadi va oxirida ularni oʻchiradi. Ular roʻyxatdan oʻtish, kirish, chiqish, notoʻgʻri parol, himoyalangan sahifalar, saqlanganlar, profil, til va mavzu, hamda RLS (bir foydalanuvchi boshqasining maʼlumotini koʻra olmasligi)ni tekshiradi.
+```bash
+npm run build && npm run build:admin
+npm run test:e2e
+```
+
+Testlar haqiqiy Supabase loyihasida vaqtinchalik hisoblar yaratadi va oxirida ularni oʻchiradi. Ular roʻyxatdan oʻtish, kirish, chiqish oynasi, himoyalangan sahifalar, nom boʻyicha qidiruv, yoʻnalish sahifalari, «Xorijga» tekshiruvi, yangi versiya xabari, barcha ekran oʻlchamlari, RLS va admin panelni (oddiy foydalanuvchi kira olmasligi, universitet qoʻshish saytda koʻrinishi) tekshiradi. Admin testlari uchun `.env.local` da `ADMIN_EMAIL` va `ADMIN_PASSWORD` boʻlishi kerak.
+
+---
+
+## 6. Admin panel
+
+Admin panel — alohida ilova (`admin/`), alohida Vercel loyihasi: **https://studypath-admin.vercel.app**. Saytda unga hech qanday havola yoʻq.
+
+Imkoniyatlari: statistika, universitetlar (3 tilda nom va tavsif, davlat va shahar, sayt, logotip va rasm yuklash, “tekshirilgan” belgisi), qabul talablari (imtihonlar, minimal ballar, fanlar, hujjatlar, muddatlar, narx, manba havolasi), dasturlar va yillar boʻyicha oʻtish ballari, davlatlar (bayroq bilan), yoʻnalishlar va kasblar, foydalanuvchilar roʻyxati (faqat koʻrish) va maʼlumot yangilash jurnali. Uch tilda, kunduzgi/tungi rejimda, telefondan ham ishlaydi.
+
+**Kim kira oladi.** Faqat `admins` jadvalidagi hisoblar. Boshqa hisob bilan kirilsa, “Ruxsat yoʻq” chiqadi va hisobdan chiqariladi. Bazadagi RLS ham xuddi shu qoidani tekshiradi.
+
+**Admin hisobini yaratish** (bir marta, parol kodga yozilmaydi):
+
+```bash
+ADMIN_EMAIL=... ADMIN_PASSWORD=... npm run admin:create
+```
+
+Skript hisobni yaratadi (yoki parolini yangilaydi) va uni `admins` jadvaliga qoʻshadi.
+
+**Vercel’ga joylash.** Shu repozitoriydan ikkinchi Vercel loyihasi (`studypath-admin`) yaratiladi. Unda `STUDYPATH_APP=admin` oʻzgaruvchisi va saytdagi kabi `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` qoʻyiladi. `scripts/vercel-build.mjs` shu oʻzgaruvchiga qarab sayt yoki admin panelni yigʻadi.
 
 ---
 

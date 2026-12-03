@@ -14,17 +14,33 @@ const MIN_LOADER_MS = 700;
 /**
  * Sign-out with a confirmation dialog. After "Chiqish" a full-screen loader
  * covers the page while the session ends and the visitor is taken to
- * /welcome, so no signed-in page shows in between.
+ * /welcome (or redirectTo), so no signed-in page shows in between.
  */
-export function LogoutProvider({ children }: { children: ReactNode }) {
+export function LogoutProvider({
+  children,
+  redirectTo = '/welcome',
+}: {
+  children: ReactNode;
+  redirectTo?: string;
+}) {
   const { t } = useTranslation();
-  const { signOut } = useAuth();
+  const { signOut, status } = useAuth();
   const navigate = useNavigate();
   const [open, setOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [covering, setCovering] = useState(false);
   const stay = useRef<HTMLButtonElement>(null);
   const opener = useRef<HTMLElement | null>(null);
+  const leaving = useRef(false);
+
+  // Runs after the route guards have reacted to the ended session, so this
+  // address wins over their redirect to /login.
+  useEffect(() => {
+    if (leaving.current && status === 'guest') {
+      leaving.current = false;
+      navigate(redirectTo, { replace: true });
+    }
+  }, [status, navigate, redirectTo]);
 
   const requestLogout = useCallback(() => {
     opener.current = document.activeElement as HTMLElement | null;
@@ -67,8 +83,8 @@ export function LogoutProvider({ children }: { children: ReactNode }) {
     setBusy(true);
     const started = Date.now();
     setCovering(true);
+    leaving.current = true;
     await signOut().catch(() => {});
-    navigate('/welcome', { replace: true });
     const left = MIN_LOADER_MS - (Date.now() - started);
     if (left > 0) await new Promise((r) => setTimeout(r, left));
     setOpen(false);

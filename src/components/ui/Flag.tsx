@@ -1,5 +1,6 @@
 import { cn } from '@/lib/cn';
 import { hasFlag } from '@/lib/flags';
+import { currentReference } from '@/services/db';
 
 interface FlagProps {
   code: string;
@@ -8,9 +9,12 @@ interface FlagProps {
   className?: string;
 }
 
-/** Small flag (static SVG from /flags) with a hairline border so white flags stay visible. */
+/** Small flag (static SVG from /flags, or one uploaded in the admin panel) with a hairline border. */
 export function Flag({ code, label, className }: FlagProps) {
-  if (!hasFlag(code)) return null;
+  const src =
+    currentReference()?.countryFlags.get(code) ??
+    (hasFlag(code) ? `/flags/${code}.svg` : undefined);
+  if (!src) return null;
   return (
     <span
       className={cn(
@@ -22,7 +26,7 @@ export function Flag({ code, label, className }: FlagProps) {
       aria-hidden={label ? undefined : true}
     >
       <img
-        src={`/flags/${code}.svg`}
+        src={src}
         alt=""
         width={21}
         height={14}

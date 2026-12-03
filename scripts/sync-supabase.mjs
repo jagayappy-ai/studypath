@@ -216,11 +216,15 @@ export async function sync({ log = console.log } = {}) {
       (r) => r.id,
     ),
   );
+  // Universities an admin deleted stay deleted.
+  const deleted = new Set(
+    (await selectAll(db, 'deleted_universities', 'id')).map((r) => r.id),
+  );
   const scByQid = scorecard?.schools ?? {};
-  const all = [...built];
+  const all = built.filter((u) => !deleted.has(u.id));
   const seen = new Set(all.map((u) => u.id));
   for (const c of seed.curated)
-    if (!seen.has(c.id))
+    if (!seen.has(c.id) && !deleted.has(c.id))
       all.push({ ...c, section: 'foreign', names: { en: c.name }, notability: 0 });
 
   const uniRows = all.map((g) => {

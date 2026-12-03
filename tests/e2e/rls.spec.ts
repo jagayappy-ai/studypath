@@ -90,6 +90,74 @@ test('visitors without an account read nothing', async () => {
   expect(del.error).not.toBeNull();
 });
 
+test('abroad checks belong to their owner', async () => {
+  const saved = await alice.client
+    .from('abroad_checks')
+    .insert({ input: { gpa: 4.5 }, summary: { match: 1, reach: 0, no: 0 } })
+    .select('id')
+    .single();
+  expect(saved.error).toBeNull();
+  const theirs = await bob.client.from('abroad_checks').select('id').eq('id', saved.data!.id);
+  expect(theirs.data).toEqual([]);
+  const removed = await bob.client.from('abroad_checks').delete().eq('id', saved.data!.id).select();
+  expect(removed.data ?? []).toEqual([]);
+  const forged = await bob.client
+    .from('abroad_checks')
+    .insert({ user_id: alice.id, input: {}, summary: {} });
+  expect(forged.error).not.toBeNull();
+  const mine = await alice.client.from('abroad_checks').select('id');
+  expect(mine.data).toEqual([{ id: saved.data!.id }]);
+});
+
+test('signed-in users read university data but cannot change it', async () => {
+  const read = await bob.client.from('universities').select('id, name').eq('id', 'mit').single();
+  expect(read.data?.name).toContain('Massachusetts');
+
+  const insert = await bob.client
+    .from('universities')
+    .insert({ id: 'rls-fake', name: 'Fake', country_code: 'US', section: 'foreign' });
+  expect(insert.error).not.toBeNull();
+  const update = await bob.client
+    .from('universities')
+    .update({ name: 'Hacked' })
+    .eq('id', 'mit')
+    .select();
+  expect(update.data ?? []).toEqual([]);
+  const remove = await bob.client.from('universities').delete().eq('id', 'mit').select();
+  expect(remove.data ?? []).toEqual([]);
+  for (const table of ['countries', 'programs', 'admission_requirements', 'fields'] as const) {
+    const res = await bob.client.from(table).delete().not('verified', 'is', null).select();
+    expect(res.data ?? [], `bob cannot delete ${table}`).toEqual([]);
+  }
+  const upload = await bob.client.storage
+    .from('media')
+    .upload(`logos/rls-${Date.now()}.txt`, new Blob(['x']), { contentType: 'text/plain' });
+  expect(upload.error).not.toBeNull();
+});
+
+test('only admins reach the admin tables and functions', async () => {
+  const self = await bob.client.from('admins').insert({ user_id: bob.id });
+  expect(self.error).not.toBeNull();
+  const admins = await bob.client.from('admins').select('user_id');
+  expect(admins.data ?? []).toEqual([]);
+  const runs = await bob.client.from('sync_runs').select('id');
+  expect(runs.data ?? []).toEqual([]);
+  const hide = await bob.client.from('deleted_universities').insert({ id: 'mit' });
+  expect(hide.error).not.toBeNull();
+  for (const fn of ['admin_stats', 'admin_list_users', 'request_sync'] as const) {
+    const res = await bob.client.rpc(fn);
+    expect(res.error, `${fn} is refused`).not.toBeNull();
+  }
+});
+
+test('visitors without an account read no university data', async () => {
+  const anon = newClient();
+  for (const table of ['universities', 'programs', 'countries', 'abroad_checks'] as const) {
+    const res = await anon.from(table).select('*').limit(1);
+    expect(res.data ?? [], `anonymous ${table}`).toEqual([]);
+  }
+});
+
 test('the comparison list holds at most three universities', async () => {
   const add = await bob.client.from('compare_items').insert([
     { university_id: 'mit', position: 0 },

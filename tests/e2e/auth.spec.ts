@@ -37,7 +37,10 @@ async function openAccountMenu(page: Page) {
 async function logout(page: Page) {
   await openAccountMenu(page);
   await page.getByRole('menuitem', { name: 'Chiqish' }).click();
-  await expect(page).toHaveURL(/\/login$/);
+  const dialog = page.getByRole('alertdialog', { name: 'Hisobdan chiqasizmi?' });
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole('button', { name: 'Chiqish' }).click();
+  await expect(page).toHaveURL(/\/welcome$/);
 }
 
 async function login(page: Page, user: TestUser) {
