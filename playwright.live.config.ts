@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import { defineConfig, devices } from '@playwright/test';
 
 // Smoke test of the deployed site: npx playwright test -c playwright.live.config.ts
-if (fs.existsSync('.env')) process.loadEnvFile('.env');
+for (const file of ['.env', '.env.local']) if (fs.existsSync(file)) process.loadEnvFile(file);
 
 export default defineConfig({
   testDir: 'tests/live',

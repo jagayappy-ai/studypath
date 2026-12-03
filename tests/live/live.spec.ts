@@ -1,6 +1,8 @@
 import { expect, test } from '@playwright/test';
 import { newClient, newUser, track, deleteTrackedUsers } from '../e2e/support/accounts';
 
+const ADMIN_URL = process.env.LIVE_ADMIN_URL || 'https://studypath-admin.vercel.app';
+
 test.afterAll(async () => {
   const { failed } = await deleteTrackedUsers();
   expect(failed).toEqual([]);
@@ -43,7 +45,8 @@ test('live site: accounts work end to end', async ({ page }) => {
   // Log out: access is blocked again.
   await page.getByRole('button', { name: /^Hisob:/ }).click();
   await page.getByRole('menuitem', { name: 'Chiqish' }).click();
-  // Logged out on the home page, so the site root shows the welcome page.
+  const dialog = page.getByRole('alertdialog', { name: 'Hisobdan chiqasizmi?' });
+  await dialog.getByRole('button', { name: 'Chiqish' }).click();
   await expect(page).toHaveURL(/\/welcome$/);
   await expect(page.getByRole('button', { name: /^Hisob:/ })).toHaveCount(0);
   await page.goto('/universities');
@@ -70,4 +73,39 @@ test('live site: accounts work end to end', async ({ page }) => {
     .toEqual([{ university_id: 'mit' }]);
   const profile = await client.from('profiles').select('full_name').single();
   expect(profile.data?.full_name).toBe(user.fullName);
+
+  // New pages: a field page and the abroad checker.
+  await page.goto('/field/computer-science');
+  await expect(page.getByText('Qaysi kasblarga olib boradi')).toBeVisible();
+  await page.goto('/checker?tab=abroad');
+  await page.getByLabel('Maktab oʻrtacha bahosi (5 ballik)').fill('4.6');
+  await page.getByRole('button', { name: 'Tekshirish' }).click();
+  await expect(page.getByRole('group', { name: 'Natijalar guruhlari' })).toBeVisible({
+    timeout: 30_000,
+  });
+
+  // The admin panel turns this account away.
+  await page.goto(`${ADMIN_URL}/login`);
+  await page.locator('input[type=email]').fill(user.email);
+  await page.locator('input[autocomplete=current-password]').fill(user.password);
+  await page.locator('button[type=submit]').click();
+  await expect(page.getByRole('alert')).toContainText(/Ruxsat yo'q|Нет доступа|Access denied/, {
+    timeout: 20_000,
+  });
+});
+
+test('live admin panel: the admin signs in', async ({ page }) => {
+  test.skip(!process.env.ADMIN_EMAIL || !process.env.ADMIN_PASSWORD, 'no admin account set');
+  await page.goto(`${ADMIN_URL}/`);
+  await expect(page).toHaveURL(/\/login$/);
+  await page.locator('input[type=email]').fill(process.env.ADMIN_EMAIL!);
+  await page.locator('input[autocomplete=current-password]').fill(process.env.ADMIN_PASSWORD!);
+  await page.locator('button[type=submit]').click();
+  await expect(page.locator('[data-stat=universities]')).toHaveText(/\d/);
+  for (const path of ['/universities', '/countries', '/fields', '/users', '/sync']) {
+    await page.goto(`${ADMIN_URL}${path}`);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  }
+  await page.goto(`${ADMIN_URL}/universities/mit`);
+  await expect(page.getByTestId('requirements-list')).toBeVisible();
 });
