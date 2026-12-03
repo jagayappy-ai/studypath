@@ -50,12 +50,12 @@ export function Header() {
 
   const iconLink = ({ isActive }: { isActive: boolean }) =>
     cn(
-      'inline-flex h-9 items-center gap-1.5 rounded-lg px-2.5 text-sm font-medium transition-colors',
+      'inline-flex h-11 items-center gap-1.5 rounded-lg px-2.5 text-sm font-medium transition-colors',
       isActive ? 'bg-primary-soft text-primary' : 'text-muted hover:bg-surface-2 hover:text-ink',
     );
 
   return (
-    <header className="border-line bg-bg/90 supports-[backdrop-filter]:bg-bg/80 sticky top-0 z-40 border-b backdrop-blur-md">
+    <header className="border-line bg-bg/90 supports-[backdrop-filter]:bg-bg/80 sticky top-0 z-40 border-b pt-[env(safe-area-inset-top)] backdrop-blur-md">
       <a
         href="#main"
         className="focus:bg-primary focus:text-on-primary sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:px-3 focus:py-2"
@@ -90,11 +90,13 @@ export function Header() {
               <Counter n={favorites.length} />
             </NavLink>
           </div>
-          <LanguageSwitcher className="hidden sm:inline-flex" />
+          <div className="hidden sm:block">
+            <LanguageSwitcher />
+          </div>
           <ThemeToggle />
           <button
             type="button"
-            className="border-line bg-surface grid size-9 place-items-center rounded-lg border lg:hidden"
+            className="border-line bg-surface grid size-11 place-items-center rounded-lg border lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? t('nav.closeMenu') : t('nav.openMenu')}
@@ -114,7 +116,7 @@ export function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
-            className="border-line bg-bg absolute inset-x-0 top-16 h-[calc(100dvh-4rem)] overflow-y-auto border-t lg:hidden"
+            className="border-line bg-bg absolute inset-x-0 top-full h-[calc(100dvh-4rem-env(safe-area-inset-top))] overflow-y-auto overscroll-contain border-t pb-[env(safe-area-inset-bottom)] lg:hidden"
           >
             <ul className="container-page flex flex-col gap-1 py-6">
               {[
@@ -129,7 +131,7 @@ export function Header() {
                     end={item.to === '/'}
                     className={({ isActive }) =>
                       cn(
-                        'font-display flex items-center justify-between rounded-lg px-3 py-3 text-xl font-bold',
+                        'font-display flex min-h-12 items-center justify-between rounded-lg px-3 py-3 text-xl font-bold',
                         isActive ? 'bg-primary-soft text-primary' : 'text-ink',
                       )
                     }

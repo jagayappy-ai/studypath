@@ -12,7 +12,7 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-label={label}
       title={label}
-      className="border-line bg-surface text-ink hover:border-muted/60 grid size-9 place-items-center rounded-lg border transition-colors"
+      className="border-line bg-surface text-ink hover:border-muted/60 grid size-11 place-items-center rounded-lg border transition-colors"
     >
       {theme === 'dark' ? (
         <Sun className="size-4" aria-hidden />

@@ -21,7 +21,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
             aria-pressed={active}
             onClick={() => void i18n.changeLanguage(lng)}
             className={cn(
-              'h-8 rounded-md px-2.5 text-xs font-bold tracking-wide uppercase transition-colors',
+              'h-11 min-w-11 rounded-md px-2.5 text-xs font-bold tracking-wide uppercase transition-colors',
               active ? 'bg-primary text-on-primary' : 'text-muted hover:text-ink',
             )}
           >

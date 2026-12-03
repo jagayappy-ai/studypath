@@ -54,7 +54,7 @@ export function Footer() {
         </nav>
       </div>
       <div className="border-line border-t">
-        <div className="container-page text-muted flex flex-col gap-2 py-5 text-xs sm:flex-row sm:justify-between">
+        <div className="container-page text-muted flex flex-col gap-2 py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-xs sm:flex-row sm:justify-between">
           <p>
             © {new Date().getFullYear()} StudyPath. {t('footer.rights')}
           </p>
