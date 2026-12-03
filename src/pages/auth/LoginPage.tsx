@@ -1,0 +1,100 @@
+import { useState } from 'react';
+import { useForm } from 'react-hook-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { Link, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { AuthCheckbox } from '@/components/auth/AuthCheckbox';
+import { DemoNote } from '@/components/auth/DemoNote';
+import { FloatingField, PasswordField } from '@/components/auth/FloatingField';
+import { AuthHeading, FormAlert, SubmitButton } from '@/components/auth/FormParts';
+import { useAuth } from '@/context/auth';
+import { authErrorKey, type AuthErrorKey } from '@/lib/authErrors';
+import { loginSchema, type LoginValues } from '@/lib/authSchemas';
+
+type Notice = 'reset' | 'loggedOut';
+
+export default function LoginPage() {
+  const { t } = useTranslation();
+  const { login } = useAuth();
+  const location = useLocation();
+  const notice = (location.state as { notice?: Notice } | null)?.notice;
+  const [serverError, setServerError] = useState<AuthErrorKey | null>(null);
+  const {
+    register,
+    handleSubmit,
+    setValue,
+    setFocus,
+    formState: { errors, isSubmitting },
+  } = useForm<LoginValues>({
+    resolver: zodResolver(loginSchema),
+    defaultValues: { email: '', password: '', remember: true },
+    mode: 'onTouched',
+  });
+
+  const onSubmit = handleSubmit(async (values) => {
+    setServerError(null);
+    try {
+      await login(values);
+      // AuthLayout sends the user on once the session is set.
+    } catch (error) {
+      setServerError(authErrorKey(error));
+      if (authErrorKey(error) === 'invalidCredentials') setFocus('password');
+    }
+  });
+
+  return (
+    <>
+      <AuthHeading title={t('auth.login.title')} subtitle={t('auth.login.subtitle')} />
+      <DemoNote
+        onUse={(email, password) => {
+          setValue('email', email, { shouldValidate: true });
+          setValue('password', password, { shouldValidate: true });
+        }}
+      />
+      <form onSubmit={onSubmit} noValidate className="space-y-4">
+        {serverError && <FormAlert tone="error">{t(`auth.errors.${serverError}`)}</FormAlert>}
+        {!serverError && notice && (
+          <FormAlert tone="success">{t(`auth.notice.${notice}`)}</FormAlert>
+        )}
+        <FloatingField
+          label={t('auth.fields.email')}
+          type="email"
+          autoComplete="email"
+          inputMode="email"
+          autoCapitalize="none"
+          spellCheck={false}
+          error={errors.email?.message}
+          {...register('email')}
+        />
+        <PasswordField
+          label={t('auth.fields.password')}
+          autoComplete="current-password"
+          error={errors.password?.message}
+          {...register('password')}
+        />
+        <div className="flex flex-wrap items-center justify-between gap-x-4">
+          <AuthCheckbox label={t('auth.login.remember')} {...register('remember')} />
+          <Link
+            to="/forgot-password"
+            className="text-primary inline-flex min-h-11 items-center text-sm font-semibold underline-offset-2 hover:underline"
+          >
+            {t('auth.login.forgot')}
+          </Link>
+        </div>
+        <SubmitButton loading={isSubmitting} loadingText={t('auth.login.loading')}>
+          {t('auth.login.submit')}
+        </SubmitButton>
+      </form>
+      <p className="text-muted mt-7 text-center text-sm">
+        {t('auth.login.noAccount')}{' '}
+        <Link
+          to="/register"
+          state={location.state}
+          className="text-primary font-semibold underline-offset-2 hover:underline"
+        >
+          {t('auth.login.create')}
+        </Link>
+      </p>
+    </>
+  );
+}

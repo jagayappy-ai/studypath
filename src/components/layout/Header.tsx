@@ -8,11 +8,13 @@ import { cn } from '@/lib/cn';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { Logo } from './Logo';
 import { ThemeToggle } from './ThemeToggle';
+import { UserMenu } from './UserMenu';
 
 const NAV = [
   { to: '/universities', key: 'nav.foreign' },
   { to: '/uzbekistan', key: 'nav.local' },
   { to: '/search', key: 'nav.search' },
+  { to: '/checker', key: 'nav.checker' },
   { to: '/about', key: 'nav.about' },
 ] as const;
 
@@ -42,7 +44,7 @@ export function Header() {
 
   const linkClass = ({ isActive }: { isActive: boolean }) =>
     cn(
-      'relative rounded-md px-3 py-2 text-[15px] font-medium transition-colors',
+      'relative rounded-md px-2.5 py-2 text-[15px] font-medium whitespace-nowrap transition-colors',
       isActive
         ? 'text-ink after:absolute after:inset-x-3 after:-bottom-[13px] after:h-0.5 after:rounded-full after:bg-accent'
         : 'text-muted hover:text-ink',
@@ -64,7 +66,7 @@ export function Header() {
       </a>
       <div className="container-page flex h-16 items-center gap-4">
         <Logo />
-        <nav aria-label={t('nav.primary')} className="ml-4 hidden lg:block">
+        <nav aria-label={t('nav.primary')} className="ml-2 hidden xl:block">
           <ul className="flex items-center gap-1">
             {NAV.map((item) => (
               <li key={item.to}>
@@ -79,24 +81,27 @@ export function Header() {
           <div className="hidden items-center gap-1 md:flex">
             <NavLink to="/compare" className={iconLink}>
               <GitCompareArrows className="size-4" aria-hidden />
-              <span className="hidden xl:inline">{t('nav.compare')}</span>
-              <span className="sr-only xl:hidden">{t('nav.compare')}</span>
+              <span className="hidden 2xl:inline">{t('nav.compare')}</span>
+              <span className="sr-only 2xl:hidden">{t('nav.compare')}</span>
               <Counter n={compare.length} />
             </NavLink>
             <NavLink to="/favorites" className={iconLink}>
               <Bookmark className="size-4" aria-hidden />
-              <span className="hidden xl:inline">{t('nav.favorites')}</span>
-              <span className="sr-only xl:hidden">{t('nav.favorites')}</span>
+              <span className="hidden 2xl:inline">{t('nav.favorites')}</span>
+              <span className="sr-only 2xl:hidden">{t('nav.favorites')}</span>
               <Counter n={favorites.length} />
             </NavLink>
           </div>
           <div className="hidden sm:block">
             <LanguageSwitcher />
           </div>
-          <ThemeToggle />
+          <div className="hidden sm:block">
+            <ThemeToggle />
+          </div>
+          <UserMenu />
           <button
             type="button"
-            className="border-line bg-surface grid size-11 place-items-center rounded-lg border lg:hidden"
+            className="border-line bg-surface grid size-11 place-items-center rounded-lg border xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? t('nav.closeMenu') : t('nav.openMenu')}
@@ -116,7 +121,7 @@ export function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
-            className="border-line bg-bg absolute inset-x-0 top-full h-[calc(100dvh-4rem-env(safe-area-inset-top))] overflow-y-auto overscroll-contain border-t pb-[env(safe-area-inset-bottom)] lg:hidden"
+            className="border-line bg-bg absolute inset-x-0 top-full h-[calc(100dvh-4rem-env(safe-area-inset-top))] overflow-y-auto overscroll-contain border-t pb-[env(safe-area-inset-bottom)] xl:hidden"
           >
             <ul className="container-page flex flex-col gap-1 py-6">
               {[
@@ -142,8 +147,9 @@ export function Header() {
                   </NavLink>
                 </li>
               ))}
-              <li className="mt-6 px-3 sm:hidden">
+              <li className="mt-6 flex items-center gap-3 px-3 sm:hidden">
                 <LanguageSwitcher />
+                <ThemeToggle />
               </li>
             </ul>
           </motion.nav>
