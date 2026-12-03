@@ -13,6 +13,7 @@ import { useDataMeta } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
 import { formatDate } from '@/lib/format';
 import type { DataMeta } from '@/types';
+import { useSeo } from '@/hooks/useSeo';
 
 type SourceKey = keyof DataMeta['sources'];
 const SOURCES: SourceKey[] = ['dtm', 'wikidata', 'media', 'rates', 'hipolabs'];
@@ -63,6 +64,7 @@ function DataSources() {
 }
 
 export default function AboutPage() {
+  useSeo({ page: 'about', path: '/about' });
   const { t } = useTranslation();
   const blocks = [
     { icon: Heart, title: t('about.whyTitle'), text: t('about.whyText') },

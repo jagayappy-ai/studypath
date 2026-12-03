@@ -31,18 +31,17 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     return () => mq.removeEventListener('change', onChange);
   }, []);
 
-  const toggle = useCallback(() => {
-    setTheme((prev) => {
-      const next = prev === 'dark' ? 'light' : 'dark';
-      try {
-        localStorage.setItem(KEY, next);
-      } catch {
-        /* storage unavailable */
-      }
-      return next;
-    });
+  const choose = useCallback((next: Theme) => {
+    try {
+      localStorage.setItem(KEY, next);
+    } catch {
+      /* storage unavailable */
+    }
+    setTheme(next);
   }, []);
 
-  const value = useMemo(() => ({ theme, toggle }), [theme, toggle]);
+  const toggle = useCallback(() => choose(theme === 'dark' ? 'light' : 'dark'), [theme, choose]);
+
+  const value = useMemo(() => ({ theme, toggle, setTheme: choose }), [theme, toggle, choose]);
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
 }

@@ -12,8 +12,10 @@ import { UniversityGrid } from '@/components/university/UniversityGrid';
 import { useUniversities } from '@/hooks/queries';
 import { useFilterParams } from '@/hooks/useFilterParams';
 import type { Section } from '@/types';
+import { useSeo } from '@/hooks/useSeo';
 
 export default function UniversitiesPage({ section }: { section: Section }) {
+  useSeo({ page: section === 'foreign' ? 'foreign' : 'local' });
   const { t } = useTranslation();
   const { filters, update, reset, activeCount } = useFilterParams();
   const [resetKey, setResetKey] = useState(0);

@@ -1,7 +1,4 @@
 {
-  "meta": {
-    "title": "StudyPath — universitetingizni toping va qanday kirishni bilib oling"
-  },
   "nav": {
     "home": "Bosh sahifa",
     "foreign": "Xorijda",
@@ -69,7 +66,8 @@
     "approx": "taxm.",
     "contractUzs": "yiliga {{amount}} soʻm",
     "uzs": "{{amount}} soʻm",
-    "noData": "Maʼlumot yoʻq"
+    "noData": "Maʼlumot yoʻq",
+    "loading": "Yuklanmoqda…"
   },
   "months": {
     "1": "Yanvar",
@@ -167,7 +165,10 @@
       "empty": "Bu soʻrov boʻyicha katalogda hech narsa topilmadi.",
       "inStudyPath": "Toʻliq qoʻllanma"
     },
-    "popular": "Mashhur soʻrovlar"
+    "popular": "Mashhur soʻrovlar",
+    "saveSearch": "Qidiruvni saqlash",
+    "searchSaved": "Qidiruv profilingizga saqlandi.",
+    "saveFailed": "Qidiruvni saqlab boʻlmadi. Qayta urinib koʻring."
   },
   "filters": {
     "title": "Filtrlar",
@@ -609,7 +610,12 @@
     "sections": "Boʻlimlar",
     "help": "Yordam",
     "rights": "Maʼlumotlar yoʻnalish berish uchun. Tafsilotlarni universitetlardan aniqlang.",
-    "madeIn": "Toshkentda yaratildi"
+    "madeIn": "Toshkentda yaratildi",
+    "account": "Hisob",
+    "welcome": "StudyPath haqida",
+    "legal": "Huquqiy maʼlumot",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari"
   },
   "ownership": {
     "state": "Davlat",
@@ -685,7 +691,6 @@
       "title": "Xush kelibsiz",
       "subtitle": "Saqlangan universitetlaringizni koʻrish uchun hisobingizga kiring.",
       "remember": "Meni eslab qol",
-      "forgot": "Parolni unutdingizmi?",
       "submit": "Kirish",
       "loading": "Kirilmoqda…",
       "noAccount": "Hisobingiz yoʻqmi?",
@@ -694,32 +699,15 @@
     "register": {
       "title": "Hisob yaratish",
       "subtitle": "Bir daqiqa vaqt oladi. Tanlovlaringiz hisobingizda saqlanadi.",
-      "terms": "<terms>Foydalanish shartlari</terms> va maxfiylik qoidalariga roziman",
+      "terms": "<terms>Foydalanish shartlari</terms> va <privacy>maxfiylik siyosati</privacy>ga roziman",
       "submit": "Hisob yaratish",
       "loading": "Yaratilmoqda…",
       "haveAccount": "Hisobingiz bormi?",
       "login": "Kirish",
       "loginInstead": "Kirish sahifasiga oʻting."
     },
-    "forgot": {
-      "title": "Parolni tiklash",
-      "subtitle": "Elektron pochtangizni yozing, parolni yangilash havolasini yuboramiz.",
-      "submit": "Havolani yuborish",
-      "loading": "Yuborilmoqda…",
-      "sentTitle": "Pochtangizni tekshiring",
-      "sentText": "Agar {{email}} manzili bilan hisob boʻlsa, unga parolni yangilash havolasini yubordik. Xat bir necha daqiqada keladi.",
-      "back": "Kirish sahifasiga qaytish"
-    },
-    "reset": {
-      "title": "Yangi parol",
-      "subtitle": "Kamida 8 ta belgi, harf va raqam bilan yangi parol oʻylab toping.",
-      "submit": "Parolni saqlash",
-      "loading": "Saqlanmoqda…",
-      "again": "Yangi havola soʻrang."
-    },
     "notice": {
-      "reset": "Parol yangilandi. Endi yangi parol bilan kiring.",
-      "loggedOut": "Hisobdan chiqdingiz."
+      "deleted": "Hisobingiz va barcha maʼlumotlaringiz oʻchirildi."
     },
     "strength": {
       "hint": "Uzunroq parol va belgilar xavfsizroq",
@@ -742,19 +730,15 @@
     "errors": {
       "invalidCredentials": "Elektron pochta yoki parol notoʻgʻri. Qaytadan urinib koʻring.",
       "emailTaken": "Bu elektron pochta bilan hisob allaqachon bor.",
-      "invalidToken": "Havola eskirgan yoki notoʻgʻri.",
       "wrongPassword": "Joriy parol notoʻgʻri.",
       "rateLimited": "Urinishlar juda koʻp. Bir necha daqiqadan keyin qayta urinib koʻring.",
       "network": "Serverga ulanib boʻlmadi. Internetni tekshirib, qayta urinib koʻring.",
-      "generic": "Nimadir xato ketdi. Birozdan keyin qayta urinib koʻring."
-    },
-    "demo": {
-      "title": "Sinov rejimi",
-      "text": "Server hali ulanmagan: hisoblar faqat shu oynada saqlanadi va sahifa yangilanganda oʻchadi.",
-      "fill": "Sinov hisobi bilan toʻldirish ({{email}})",
-      "resetText": "Sinov rejimida xat yuborilmaydi.",
-      "resetLink": "Parolni yangilash havolasini ochish",
-      "profile": "Sinov rejimi: maʼlumotlar sahifa yangilanguncha saqlanadi."
+      "generic": "Nimadir xato ketdi. Birozdan keyin qayta urinib koʻring.",
+      "weakPassword": "Bu parol juda oddiy. Uzunroq, harf va raqamli parol tanlang.",
+      "samePassword": "Yangi parol eskisidan farq qilishi kerak.",
+      "emailInvalid": "Bu elektron pochta manzilini qabul qilib boʻlmadi. Boshqasini kiriting.",
+      "noSession": "Hisob yaratildi, lekin kirish amalga oshmadi. Kirish sahifasidan kiring.",
+      "notConfigured": "Sayt sozlanmagan: Supabase manzili yoki kaliti berilmagan. Hisobga kirish ishlamaydi."
     }
   },
   "profile": {
@@ -768,7 +752,27 @@
     "saving": "Saqlanmoqda…",
     "saved": "Oʻzgarishlar saqlandi.",
     "changePassword": "Parolni almashtirish",
-    "passwordChanged": "Parol almashtirildi."
+    "passwordChanged": "Parol almashtirildi.",
+    "listsTitle": "Saqlanganlarim",
+    "listsText": "Universitetlar, solishtirish roʻyxati, qidiruvlar va ball tekshiruvlari.",
+    "searchesTitle": "Saqlangan qidiruvlar",
+    "checksTitle": "Mening tekshiruvlarim",
+    "emptyFavorites": "Hali universitet saqlamadingiz.",
+    "emptyCompare": "Solishtirish roʻyxati boʻsh.",
+    "emptySearches": "Qidiruv sahifasida «Qidiruvni saqlash» tugmasini bosing.",
+    "emptyChecks": "«Kira olamanmi?» sahifasida balingizni tekshirsangiz, shu yerda chiqadi.",
+    "allUniversities": "Barcha universitetlar",
+    "filters_one": "{{count}} ta filtr",
+    "filters_other": "{{count}} ta filtr",
+    "remove": "Oʻchirish: {{name}}",
+    "deleteTitle": "Hisobni oʻchirish",
+    "deleteText": "Hisob va unga bogʻliq barcha maʼlumotlar butunlay oʻchadi.",
+    "deleteButton": "Hisobni oʻchirish",
+    "deleteConfirmTitle": "Hisobni rostdan oʻchirasizmi?",
+    "deleteConfirmText": "Saqlangan universitetlar, solishtirish roʻyxati, qidiruvlar va tekshiruvlar ham oʻchadi. Buni qaytarib boʻlmaydi.",
+    "deleteConfirm": "Ha, oʻchirish",
+    "deleting": "Oʻchirilmoqda…",
+    "cancel": "Bekor qilish"
   },
   "terms": {
     "title": "Foydalanish shartlari",
@@ -778,9 +782,9 @@
     "dataTitle": "Maʼlumotlar aniqligi",
     "dataText": "Ballar, kvotalar va kontrakt narxlari ochiq rasmiy manbalardan olinadi. Ular har yili oʻzgaradi, shuning uchun saytdagi raqamlar kafolat emas.",
     "accountTitle": "Hisob",
-    "accountText": "Hisob uchun ism, elektron pochta va parol kerak. Parolingizni hech kimga bermang. Hisobni istalgan vaqtda oʻchirishni soʻrashingiz mumkin.",
+    "accountText": "Hisob uchun ism, elektron pochta va parol kerak. Saytning barcha boʻlimlari faqat hisobga kirganlar uchun ochiq. Parolingizni hech kimga bermang. Hisobni istalgan vaqtda profil sahifasidan oʻzingiz oʻchirishingiz mumkin.",
     "privacyTitle": "Maxfiylik",
-    "privacyText": "Biz faqat ism, elektron pochta, saqlangan universitetlar va solishtirish roʻyxatini saqlaymiz. Maʼlumotlaringizni sotmaymiz va reklama uchun bermaymiz."
+    "privacyText": "Biz faqat ism, elektron pochta va oʻzingiz saqlagan narsalarni saqlaymiz. Maʼlumotlaringizni sotmaymiz va reklama uchun bermaymiz. Batafsil maʼlumot maxfiylik siyosatida."
   },
   "howto": {
     "title": "Qanday kiriladi",
@@ -968,6 +972,115 @@
     "passing": "Kontrakt bali, {{year}}",
     "trend": "{{year}} yilda: {{score}}",
     "points": "ball",
-    "empty": "Bu guruhda yoʻnalish topilmadi. Boshqa guruhni yoki filtrlarni oʻzgartirib koʻring."
+    "empty": "Bu guruhda yoʻnalish topilmadi. Boshqa guruhni yoki filtrlarni oʻzgartirib koʻring.",
+    "savedNote": "Tekshiruvlaringiz profilingizdagi «Mening tekshiruvlarim» boʻlimiga saqlanadi."
+  },
+  "crash": {
+    "title": "Sahifada xatolik yuz berdi",
+    "text": "Kutilmagan xato chiqdi. Sahifani yangilab koʻring, muammo qolsa birozdan keyin qayta kiring.",
+    "reload": "Sahifani yangilash"
+  },
+  "offline": {
+    "text": "Internet aloqasi yoʻq. Ulanish tiklanganda sahifa yana ishlaydi."
+  },
+  "collections": {
+    "loadError": "Saqlangan roʻyxatlarni yuklab boʻlmadi. Internetni tekshiring.",
+    "saveError": "Oʻzgarishni saqlab boʻlmadi. Qayta urinib koʻring."
+  },
+  "welcome": {
+    "eyebrow": "Universitet tanlash uchun yordamchi",
+    "title": "Qayerda oʻqishni va qanday kirishni bir joyda bilib oling",
+    "text": "Oʻzbekiston va xorijdagi universitetlar, yoʻnalishlar, oʻtish ballari va qabul talablari. Bepul hisob oching va tanlovlaringizni saqlab boring.",
+    "register": "Roʻyxatdan oʻtish",
+    "login": "Kirish",
+    "features": {
+      "universities": "Oʻzbekiston va xorijdagi minglab universitetlar",
+      "search": "Kasb yoki yoʻnalish boʻyicha aqlli qidiruv",
+      "checker": "DTM balingiz bilan qayerga kira olishingizni tekshiring"
+    }
+  },
+  "privacy": {
+    "title": "Maxfiylik siyosati",
+    "lead": "Qanday maʼlumot yigʻamiz, nima uchun va uni qanday himoya qilamiz.",
+    "updated": "Oxirgi yangilanish: {{date}}",
+    "collectTitle": "Qanday maʼlumot saqlaymiz",
+    "collectText": "Hisob uchun ismingiz, elektron pochtangiz va parolingiz (shifrlangan holda). Shuningdek, oʻzingiz saqlagan narsalar: universitetlar, solishtirish roʻyxati, qidiruvlar, ball tekshiruvlari, tanlagan til va mavzu.",
+    "useTitle": "Nima uchun ishlatamiz",
+    "useText": "Faqat hisobingizga kirish va saqlaganlaringizni har qanday qurilmada koʻrsatish uchun. Reklama yubormaymiz, maʼlumotlaringizni sotmaymiz va boshqalarga bermaymiz.",
+    "storageTitle": "Qayerda saqlanadi",
+    "storageText": "Maʼlumotlar Supabase maʼlumotlar bazasida saqlanadi. Har bir foydalanuvchi faqat oʻz yozuvlarini koʻra va oʻzgartira oladi: buni bazaning oʻzi tekshiradi.",
+    "browserTitle": "Brauzeringizda nima qoladi",
+    "browserText": "Hisobga kirganingizni eslab qolish uchun brauzerda kirish kaliti saqlanadi. «Meni eslab qol» belgilanmasa, u brauzer yopilganda oʻchadi. Til va mavzu tanlovi ham shu yerda turadi.",
+    "rightsTitle": "Sizning huquqlaringiz",
+    "rightsText": "Profil sahifasida ismingizni va parolingizni oʻzgartirishingiz, saqlanganlarni oʻchirishingiz mumkin. «Hisobni oʻchirish» tugmasi hisobingizni va unga bogʻliq barcha maʼlumotlarni butunlay oʻchiradi.",
+    "changesTitle": "Oʻzgarishlar",
+    "changesText": "Siyosat oʻzgarsa, shu sahifani yangilaymiz va sanasini oʻzgartiramiz."
+  },
+  "seo": {
+    "welcome": {
+      "title": "StudyPath — universitetingizni toping va qanday kirishni bilib oling",
+      "description": "Oʻzbekiston va xorijdagi universitetlar, yoʻnalishlar, oʻtish ballari va qabul talablari bir joyda. Bepul hisob oching."
+    },
+    "login": {
+      "title": "Kirish",
+      "description": "StudyPath hisobingizga kiring va saqlangan universitetlaringizni koʻring."
+    },
+    "register": {
+      "title": "Roʻyxatdan oʻtish",
+      "description": "Bepul StudyPath hisobini oching: universitetlarni saqlang, solishtiring va DTM balingizni tekshiring."
+    },
+    "terms": {
+      "title": "Foydalanish shartlari",
+      "description": "StudyPath saytidan foydalanish shartlari."
+    },
+    "privacy": {
+      "title": "Maxfiylik siyosati",
+      "description": "StudyPath qanday maʼlumot saqlaydi va uni qanday himoya qiladi."
+    },
+    "home": {
+      "title": "StudyPath — universitetingizni toping va qanday kirishni bilib oling",
+      "description": "Universitetlar, yoʻnalishlar va qabul talablari bir joyda."
+    },
+    "foreign": {
+      "title": "Xorijdagi universitetlar",
+      "description": "Dunyo universitetlari: reyting, narx, til va qabul talablari."
+    },
+    "local": {
+      "title": "Oʻzbekiston universitetlari",
+      "description": "Oʻzbekiston oliy taʼlim muassasalari, yoʻnalishlari va oʻtish ballari."
+    },
+    "search": {
+      "title": "Qidiruv",
+      "description": "Kasb yoki yoʻnalish boʻyicha mos universitetlarni toping."
+    },
+    "university": {
+      "title": "Universitet",
+      "description": "Universitet haqida maʼlumot va qabul talablari.",
+      "about": "{{name}} ({{where}}): yoʻnalishlar, narxlar va qanday kirish mumkinligi."
+    },
+    "compare": {
+      "title": "Solishtirish",
+      "description": "Universitetlarni yonma-yon solishtiring."
+    },
+    "favorites": {
+      "title": "Saqlanganlar",
+      "description": "Siz saqlagan universitetlar."
+    },
+    "checker": {
+      "title": "Kira olamanmi?",
+      "description": "DTM balingiz bilan qaysi yoʻnalishlarga kirish imkoningiz borligini tekshiring."
+    },
+    "about": {
+      "title": "Loyiha haqida",
+      "description": "StudyPath nima va maʼlumotlar qayerdan olinadi."
+    },
+    "profile": {
+      "title": "Profil",
+      "description": "Hisob sozlamalari va saqlanganlaringiz."
+    },
+    "notFound": {
+      "title": "Sahifa topilmadi",
+      "description": "Bunday sahifa yoʻq."
+    }
   }
 }

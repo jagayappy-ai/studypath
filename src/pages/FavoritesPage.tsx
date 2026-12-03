@@ -6,8 +6,10 @@ import { EmptyState } from '@/components/ui/StateMessage';
 import { UniversityGrid } from '@/components/university/UniversityGrid';
 import { useCollections } from '@/context/collections';
 import { useUniversitiesByIds } from '@/hooks/queries';
+import { useSeo } from '@/hooks/useSeo';
 
 export default function FavoritesPage() {
+  useSeo({ page: 'favorites', path: '/favorites' });
   const { t } = useTranslation();
   const { favorites } = useCollections();
   const { data, isLoading, isError, refetch } = useUniversitiesByIds(favorites);

@@ -1,13 +1,11 @@
 import { Suspense, useEffect } from 'react';
-import { Link, Navigate, Outlet, useLocation } from 'react-router-dom';
+import { Link, Outlet, useLocation } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { LanguageSwitcher } from '@/components/layout/LanguageSwitcher';
 import { Logo } from '@/components/layout/Logo';
 import { ThemeToggle } from '@/components/layout/ThemeToggle';
 import { PageLoader } from '@/components/ui/PageLoader';
-import { useAuth } from '@/context/auth';
-import { redirectTarget } from '@/lib/redirect';
 
 const PHOTO = {
   author: 'Bekhruzbek Ochilov',
@@ -37,21 +35,13 @@ function PhotoCredit({ className }: { className?: string }) {
  * right. On phones the photo shrinks to a banner and the card spans the width.
  */
 export function AuthLayout() {
-  const { t, i18n } = useTranslation();
-  const { status } = useAuth();
+  const { t } = useTranslation();
   const location = useLocation();
-  const guestOnly = location.pathname === '/login' || location.pathname === '/register';
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
   }, [location.pathname]);
 
-  useEffect(() => {
-    document.title = t('meta.title');
-  }, [t, i18n.language]);
-
-  if (guestOnly && status === 'authenticated')
-    return <Navigate to={redirectTarget(location.state)} replace />;
 
   return (
     <div className="bg-bg relative min-h-dvh lg:bg-[#0c1128]">

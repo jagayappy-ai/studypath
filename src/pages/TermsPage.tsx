@@ -1,9 +1,11 @@
 import { useTranslation } from 'react-i18next';
 import { PageHeader } from '@/components/ui/PageHeader';
+import { useSeo } from '@/hooks/useSeo';
 
 const SECTIONS = ['use', 'data', 'account', 'privacy'] as const;
 
 export default function TermsPage() {
+  useSeo({ page: 'terms', path: '/terms' });
   const { t } = useTranslation();
   return (
     <>

@@ -39,7 +39,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html}', 'favicon.svg', 'icons/*.png'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//, /^\/data\//],
+        navigateFallbackDenylist: [/^\/api\//, /^\/data\//, /\.(xml|txt|png)$/],
         runtimeCaching: [
           {
             // Fonts are split by alphabet; cache only the ones the browser asks for.

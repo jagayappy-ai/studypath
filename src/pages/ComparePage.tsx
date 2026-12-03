@@ -16,6 +16,7 @@ import { useUniversitiesByIds, useUniversityIndex } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
 import { formatDate, formatNumber } from '@/lib/format';
 import type { University } from '@/types';
+import { useSeo } from '@/hooks/useSeo';
 
 type Row = {
   label: string;
@@ -35,6 +36,7 @@ const lowest = (get: (u: University) => number | undefined) => (list: University
 };
 
 export default function ComparePage() {
+  useSeo({ page: 'compare', path: '/compare' });
   const { t } = useTranslation();
   const { l, locale, name, country } = useLocale();
   const where = useWhere();

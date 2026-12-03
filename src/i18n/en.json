@@ -1,7 +1,4 @@
 {
-  "meta": {
-    "title": "StudyPath — find your university and know how to get in"
-  },
   "nav": {
     "home": "Home",
     "foreign": "Abroad",
@@ -69,7 +66,8 @@
     "approx": "approx.",
     "contractUzs": "{{amount}} so'm per year",
     "uzs": "{{amount}} so'm",
-    "noData": "No data"
+    "noData": "No data",
+    "loading": "Loading…"
   },
   "months": {
     "1": "January",
@@ -167,7 +165,10 @@
       "empty": "Nothing found in the directory for this search.",
       "inStudyPath": "Full guide"
     },
-    "popular": "Popular searches"
+    "popular": "Popular searches",
+    "saveSearch": "Save search",
+    "searchSaved": "Search saved to your profile.",
+    "saveFailed": "Could not save the search. Please try again."
   },
   "filters": {
     "title": "Filters",
@@ -609,7 +610,12 @@
     "sections": "Sections",
     "help": "Help",
     "rights": "Information is for guidance only. Confirm details with universities.",
-    "madeIn": "Made in Tashkent"
+    "madeIn": "Made in Tashkent",
+    "account": "Account",
+    "welcome": "About StudyPath",
+    "legal": "Legal",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use"
   },
   "ownership": {
     "state": "State",
@@ -685,7 +691,6 @@
       "title": "Welcome back",
       "subtitle": "Log in to see the universities you saved.",
       "remember": "Remember me",
-      "forgot": "Forgot password?",
       "submit": "Log in",
       "loading": "Logging in…",
       "noAccount": "No account?",
@@ -694,32 +699,15 @@
     "register": {
       "title": "Create an account",
       "subtitle": "It takes a minute. Your shortlist is kept in your account.",
-      "terms": "I agree to the <terms>terms of use</terms> and privacy rules",
+      "terms": "I agree to the <terms>terms of use</terms> and the <privacy>privacy policy</privacy>",
       "submit": "Create account",
       "loading": "Creating…",
       "haveAccount": "Already have an account?",
       "login": "Log in",
       "loginInstead": "Go to the login page."
     },
-    "forgot": {
-      "title": "Reset your password",
-      "subtitle": "Enter your email and we will send you a link to set a new password.",
-      "submit": "Send link",
-      "loading": "Sending…",
-      "sentTitle": "Check your inbox",
-      "sentText": "If an account exists for {{email}}, we have sent it a link to reset the password. It should arrive within a few minutes.",
-      "back": "Back to log in"
-    },
-    "reset": {
-      "title": "New password",
-      "subtitle": "Choose a new password: at least 8 characters with letters and numbers.",
-      "submit": "Save password",
-      "loading": "Saving…",
-      "again": "Ask for a new link."
-    },
     "notice": {
-      "reset": "Password updated. Log in with your new password.",
-      "loggedOut": "You have logged out."
+      "deleted": "Your account and all your data have been deleted."
     },
     "strength": {
       "hint": "Longer passwords with symbols are safer",
@@ -742,19 +730,15 @@
     "errors": {
       "invalidCredentials": "Wrong email or password. Please try again.",
       "emailTaken": "An account with this email already exists.",
-      "invalidToken": "This link has expired or is not valid.",
       "wrongPassword": "Your current password is not correct.",
-      "rateLimited": "Too many attempts. Try again in a few minutes.",
+      "rateLimited": "Too many attempts. Please try again in a few minutes.",
       "network": "We could not reach the server. Check your connection and try again.",
-      "generic": "Something went wrong. Please try again a little later."
-    },
-    "demo": {
-      "title": "Demo mode",
-      "text": "No server is connected yet: accounts live only in this tab and disappear when the page reloads.",
-      "fill": "Fill in the demo account ({{email}})",
-      "resetText": "No email is sent in demo mode.",
-      "resetLink": "Open the password reset link",
-      "profile": "Demo mode: data is kept until the page reloads."
+      "generic": "Something went wrong. Please try again a little later.",
+      "weakPassword": "This password is too easy to guess. Choose a longer one with letters and numbers.",
+      "samePassword": "The new password must be different from the old one.",
+      "emailInvalid": "This email address was not accepted. Please use another one.",
+      "noSession": "Your account was created but you could not be signed in. Please log in.",
+      "notConfigured": "The site is not configured: the Supabase address or key is missing. Signing in does not work."
     }
   },
   "profile": {
@@ -768,7 +752,27 @@
     "saving": "Saving…",
     "saved": "Changes saved.",
     "changePassword": "Change password",
-    "passwordChanged": "Password changed."
+    "passwordChanged": "Password changed.",
+    "listsTitle": "My saved items",
+    "listsText": "Universities, the comparison list, searches and score checks.",
+    "searchesTitle": "Saved searches",
+    "checksTitle": "My checks",
+    "emptyFavorites": "You have not saved any universities yet.",
+    "emptyCompare": "Your comparison list is empty.",
+    "emptySearches": "Press \"Save search\" on the search page.",
+    "emptyChecks": "Check your score on the \"Can I get in?\" page and it will show up here.",
+    "allUniversities": "All universities",
+    "filters_one": "{{count}} filter",
+    "filters_other": "{{count}} filters",
+    "remove": "Remove: {{name}}",
+    "deleteTitle": "Delete account",
+    "deleteText": "Your account and all data linked to it will be permanently deleted.",
+    "deleteButton": "Delete account",
+    "deleteConfirmTitle": "Delete your account?",
+    "deleteConfirmText": "Your saved universities, comparison list, searches and checks will be deleted too. This cannot be undone.",
+    "deleteConfirm": "Yes, delete",
+    "deleting": "Deleting…",
+    "cancel": "Cancel"
   },
   "terms": {
     "title": "Terms of use",
@@ -778,9 +782,9 @@
     "dataTitle": "How accurate the data is",
     "dataText": "Scores, quotas and contract fees come from open official sources. They change every year, so the figures on this site are not a guarantee.",
     "accountTitle": "Your account",
-    "accountText": "An account needs a name, an email and a password. Never share your password. You can ask for your account to be deleted at any time.",
+    "accountText": "An account needs a name, email and password. Every section of the site is open only to signed-in users. Never share your password. You can delete your account yourself at any time on the profile page.",
     "privacyTitle": "Privacy",
-    "privacyText": "We keep only your name, email, saved universities and comparison list. We do not sell your data or share it for advertising."
+    "privacyText": "We only store your name, email and what you save yourself. We do not sell your data or share it for advertising. See the privacy policy for details."
   },
   "howto": {
     "title": "How to get in",
@@ -968,6 +972,115 @@
     "passing": "Contract score, {{year}}",
     "trend": "In {{year}}: {{score}}",
     "points": "points",
-    "empty": "No directions in this group. Try another group or change the filters."
+    "empty": "No directions in this group. Try another group or change the filters.",
+    "savedNote": "Your checks are saved to \"My checks\" on your profile."
+  },
+  "crash": {
+    "title": "Something went wrong on this page",
+    "text": "An unexpected error happened. Reload the page, and if it keeps happening, come back a little later.",
+    "reload": "Reload page"
+  },
+  "offline": {
+    "text": "You are offline. The site will work again once the connection is back."
+  },
+  "collections": {
+    "loadError": "Could not load your saved lists. Check your connection.",
+    "saveError": "Could not save the change. Please try again."
+  },
+  "welcome": {
+    "eyebrow": "Your guide to choosing a university",
+    "title": "Find where to study and how to get in, all in one place",
+    "text": "Universities in Uzbekistan and abroad, programmes, passing scores and admission requirements. Create a free account and keep track of your choices.",
+    "register": "Create account",
+    "login": "Log in",
+    "features": {
+      "universities": "Thousands of universities in Uzbekistan and abroad",
+      "search": "Smart search by career or field of study",
+      "checker": "See where your DTM score can get you in"
+    }
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "lead": "What we collect, why, and how we protect it.",
+    "updated": "Last updated: {{date}}",
+    "collectTitle": "What we store",
+    "collectText": "For your account: your name, email and password (stored encrypted). Plus what you save yourself: universities, the comparison list, searches, score checks, and your language and theme.",
+    "useTitle": "Why we use it",
+    "useText": "Only to sign you in and show what you saved on any device. We do not send ads, sell your data or share it with anyone.",
+    "storageTitle": "Where it is stored",
+    "storageText": "Data is stored in a Supabase database. Every user can only see and change their own rows, and the database itself enforces this.",
+    "browserTitle": "What stays in your browser",
+    "browserText": "A sign-in key is kept in your browser so you stay logged in. If \"Remember me\" is not ticked, it is removed when the browser closes. Your language and theme choice are kept there too.",
+    "rightsTitle": "Your rights",
+    "rightsText": "On the profile page you can change your name and password and remove anything you saved. The \"Delete account\" button permanently deletes your account and all data linked to it.",
+    "changesTitle": "Changes",
+    "changesText": "If this policy changes, we will update this page and its date."
+  },
+  "seo": {
+    "welcome": {
+      "title": "StudyPath — find your university and learn how to get in",
+      "description": "Universities in Uzbekistan and abroad, programmes, passing scores and admission requirements in one place. Create a free account."
+    },
+    "login": {
+      "title": "Log in",
+      "description": "Log in to your StudyPath account to see your saved universities."
+    },
+    "register": {
+      "title": "Create account",
+      "description": "Create a free StudyPath account: save and compare universities and check your DTM score."
+    },
+    "terms": {
+      "title": "Terms of use",
+      "description": "Terms of use for the StudyPath website."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "What StudyPath stores and how it is protected."
+    },
+    "home": {
+      "title": "StudyPath — find your university and learn how to get in",
+      "description": "Universities, programmes and admission requirements in one place."
+    },
+    "foreign": {
+      "title": "Universities abroad",
+      "description": "Universities worldwide: rankings, tuition, language and admission requirements."
+    },
+    "local": {
+      "title": "Universities in Uzbekistan",
+      "description": "Higher education institutions in Uzbekistan, their programmes and passing scores."
+    },
+    "search": {
+      "title": "Search",
+      "description": "Find universities that match a career or field of study."
+    },
+    "university": {
+      "title": "University",
+      "description": "University details and admission requirements.",
+      "about": "{{name}} ({{where}}): programmes, tuition and how to get in."
+    },
+    "compare": {
+      "title": "Compare",
+      "description": "Compare universities side by side."
+    },
+    "favorites": {
+      "title": "Saved",
+      "description": "Universities you have saved."
+    },
+    "checker": {
+      "title": "Can I get in?",
+      "description": "Check which programmes your DTM score can get you into."
+    },
+    "about": {
+      "title": "About",
+      "description": "What StudyPath is and where the data comes from."
+    },
+    "profile": {
+      "title": "Profile",
+      "description": "Account settings and saved items."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "This page does not exist."
+    }
   }
 }

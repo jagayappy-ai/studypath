@@ -1,8 +1,10 @@
 import { Compass, Home, Search } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { ButtonLink } from '@/components/ui/Button';
+import { useSeo } from '@/hooks/useSeo';
 
 export default function NotFoundPage() {
+  useSeo({ page: 'notFound' });
   const { t } = useTranslation();
   return (
     <section className="container-page grid min-h-[60vh] place-items-center py-16">

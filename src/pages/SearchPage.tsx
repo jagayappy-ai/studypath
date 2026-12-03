@@ -1,6 +1,14 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ArrowUpRight, Briefcase, Globe2, Info, Search as SearchIcon } from 'lucide-react';
+import {
+  ArrowUpRight,
+  Bookmark,
+  BookmarkCheck,
+  Briefcase,
+  Globe2,
+  Info,
+  Search as SearchIcon,
+} from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
@@ -25,6 +33,12 @@ import { useLocale } from '@/hooks/useLocale';
 import { directoryKeywordFor, POPULAR_QUERIES } from '@/services';
 import type { FieldId, ProgramMatch, Section, UniversityFilters } from '@/types';
 import { cn } from '@/lib/cn';
+import { useSeo } from '@/hooks/useSeo';
+import { useSaveSearch } from '@/hooks/userQueries';
+import { useToast } from '@/context/toast';
+
+/** URL parameters that are not part of a saved search. */
+const NOT_SAVED = ['q', 'page', 'lpage'];
 
 const GROUP_SIZE = 6;
 
@@ -160,6 +174,7 @@ function Directory({ term }: { term: string }) {
 }
 
 export default function SearchPage() {
+  useSeo({ page: 'search', path: '/search' });
   const { t } = useTranslation();
   const { locale } = useLocale();
   const navigate = useNavigate();
@@ -174,6 +189,27 @@ export default function SearchPage() {
   }
   const [resetKey, setResetKey] = useState(0);
   const resolution = useSearchResolution(q);
+  const { notify } = useToast();
+  const saveSearch = useSaveSearch();
+  const [savedUrl, setSavedUrl] = useState('');
+  const currentUrl = params.toString();
+  const onSave = () => {
+    const filters: Record<string, string> = {};
+    params.forEach((value, key) => {
+      if (!NOT_SAVED.includes(key) && value) filters[key] = value;
+    });
+    saveSearch.mutate(
+      { query: q, filters },
+      {
+        onSuccess: () => {
+          setSavedUrl(currentUrl);
+          notify(t('search.searchSaved'));
+        },
+        onError: () => notify(t('search.saveFailed')),
+      },
+    );
+  };
+  const isSaved = savedUrl === currentUrl;
 
   const resolvedFields = resolution.data?.fields ?? [];
   const selected: FieldId[] = filters.fields?.length
@@ -244,6 +280,22 @@ export default function SearchPage() {
               {t('search.submit')}
             </Button>
           </form>
+          {q && (
+            <Button
+              variant="outline"
+              className="mt-4"
+              onClick={onSave}
+              disabled={saveSearch.isPending || isSaved}
+              aria-busy={saveSearch.isPending}
+            >
+              {isSaved ? (
+                <BookmarkCheck className="text-primary size-4" aria-hidden />
+              ) : (
+                <Bookmark className="size-4" aria-hidden />
+              )}
+              {isSaved ? t('common.saved') : t('search.saveSearch')}
+            </Button>
+          )}
           <p className="text-muted mt-4 flex flex-wrap items-center gap-2 text-sm">
             <span>{t('search.popular')}:</span>
             {POPULAR_QUERIES[locale].map((p) => (

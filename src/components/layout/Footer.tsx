@@ -1,57 +1,86 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { useAuth } from '@/context/auth';
 import { Logo } from './Logo';
+
+interface FooterLink {
+  to: string;
+  label: string;
+}
+
+function Column({ title, links }: { title: string; links: FooterLink[] }) {
+  return (
+    <nav aria-label={title}>
+      <h2 className="mb-3 text-sm font-bold">{title}</h2>
+      <ul className="text-sm">
+        {links.map((l) => (
+          <li key={l.to}>
+            <Link
+              className="text-muted hover:text-ink inline-flex min-h-11 items-center transition-colors"
+              to={l.to}
+            >
+              {l.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
 
 export function Footer() {
   const { t } = useTranslation();
-  const linkCls = 'text-muted transition-colors hover:text-ink';
+  const { status } = useAuth();
+  const signedIn = status === 'authenticated';
+  const legal: FooterLink[] = [
+    { to: '/privacy', label: t('footer.privacy') },
+    { to: '/terms', label: t('footer.terms') },
+  ];
   return (
     <footer className="border-line bg-surface mt-24 border-t">
-      <div className="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr]">
+      <div
+        className={
+          signedIn
+            ? 'container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr]'
+            : 'container-page grid gap-10 py-12 sm:grid-cols-[2fr_1fr_1fr]'
+        }
+      >
         <div>
           <Logo />
           <p className="text-muted mt-3 max-w-xs">{t('footer.tagline')}</p>
         </div>
-        <nav aria-label={t('footer.sections')}>
-          <h2 className="mb-3 text-sm font-bold">{t('footer.sections')}</h2>
-          <ul className="space-y-2 text-sm">
-            <li>
-              <Link className={linkCls} to="/universities">
-                {t('sections.foreign.title')}
-              </Link>
-            </li>
-            <li>
-              <Link className={linkCls} to="/uzbekistan">
-                {t('sections.local.title')}
-              </Link>
-            </li>
-            <li>
-              <Link className={linkCls} to="/search">
-                {t('search.pageTitle')}
-              </Link>
-            </li>
-          </ul>
-        </nav>
-        <nav aria-label={t('footer.help')}>
-          <h2 className="mb-3 text-sm font-bold">{t('footer.help')}</h2>
-          <ul className="space-y-2 text-sm">
-            <li>
-              <Link className={linkCls} to="/compare">
-                {t('nav.compare')}
-              </Link>
-            </li>
-            <li>
-              <Link className={linkCls} to="/favorites">
-                {t('nav.favorites')}
-              </Link>
-            </li>
-            <li>
-              <Link className={linkCls} to="/about">
-                {t('nav.about')}
-              </Link>
-            </li>
-          </ul>
-        </nav>
+        {signedIn ? (
+          <>
+            <Column
+              title={t('footer.sections')}
+              links={[
+                { to: '/universities', label: t('sections.foreign.title') },
+                { to: '/uzbekistan', label: t('sections.local.title') },
+                { to: '/search', label: t('search.pageTitle') },
+                { to: '/checker', label: t('nav.checker') },
+              ]}
+            />
+            <Column
+              title={t('footer.help')}
+              links={[
+                { to: '/compare', label: t('nav.compare') },
+                { to: '/favorites', label: t('nav.favorites') },
+                { to: '/profile', label: t('nav.profile') },
+                { to: '/about', label: t('nav.about') },
+              ]}
+            />
+          </>
+        ) : (
+          <Column
+            title={t('footer.account')}
+            links={[
+              { to: '/welcome', label: t('footer.welcome') },
+              { to: '/login', label: t('nav.login') },
+              { to: '/register', label: t('auth.register.submit') },
+            ]}
+          />
+        )}
+        <Column title={t('footer.legal')} links={legal} />
       </div>
       <div className="border-line border-t">
         <div className="container-page text-muted flex flex-col gap-2 py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-xs sm:flex-row sm:justify-between">

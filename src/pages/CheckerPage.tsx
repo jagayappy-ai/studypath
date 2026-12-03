@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowDownRight, ArrowUpRight, Calculator, Info, MapPin } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, Calculator, Info, MapPin, Save } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { InstructionLanguage, StudyForm } from '@/types';
 import { DtmTestScheme } from '@/components/admission/DtmTestScheme';
@@ -16,6 +16,11 @@ import { cn } from '@/lib/cn';
 import { DTM_MAX, chanceOf, type Chance } from '@/lib/dtm';
 import { formatNumber, normalize } from '@/lib/format';
 import type { CheckerRow } from '@/services/checkerService';
+import { useSeo } from '@/hooks/useSeo';
+import { useAdmissionChecks, useSaveCheck } from '@/hooks/userQueries';
+
+/** Wait this long after the last change before saving a check. */
+const SAVE_DELAY = 1500;
 
 const GROUPS: Exclude<Chance, 'unlikely'>[] = ['likely', 'borderline', 'reach'];
 const PAGE = 20;
@@ -112,6 +117,7 @@ function ResultCard({ row, score }: { row: CheckerRow; score: number }) {
 }
 
 export default function CheckerPage() {
+  useSeo({ page: 'checker', path: '/checker' });
   const { t } = useTranslation();
   const subject = useSubject();
   const q = useCheckerData();
@@ -186,6 +192,24 @@ export default function CheckerPage() {
 
   const list = grouped[group];
   const ready = Boolean(s1 && s2 && validScore);
+
+  // Save each finished check to the profile once the user stops typing.
+  const checks = useAdmissionChecks();
+  const { mutate: saveCheck } = useSaveCheck();
+  const lastSaved = useRef('');
+  const latest = checks.data?.[0];
+  useEffect(() => {
+    if (!ready || !checks.isSuccess) return;
+    const value = Math.round(score! * 10) / 10;
+    const key = `${s1}|${s2}|${value}`;
+    const latestKey = latest ? `${(latest.subjects as string[]).join('|')}|${latest.score}` : '';
+    if (key === lastSaved.current || key === latestKey) return;
+    const timer = window.setTimeout(() => {
+      lastSaved.current = key;
+      saveCheck({ subjects: [s1, s2], score: value });
+    }, SAVE_DELAY);
+    return () => window.clearTimeout(timer);
+  }, [ready, s1, s2, score, checks.isSuccess, latest, saveCheck]);
 
   return (
     <>
@@ -271,6 +295,10 @@ export default function CheckerPage() {
                   className="accent-primary mt-3 h-11 w-full cursor-pointer"
                 />
               </label>
+              <p className="text-muted flex items-start gap-2 text-xs leading-relaxed">
+                <Save className="mt-px size-3.5 shrink-0" aria-hidden />
+                {t('checker.savedNote')}
+              </p>
               {s1 && s2 && (
                 <details className="border-line rounded-xl border">
                   <summary className="text-primary flex min-h-11 cursor-pointer items-center px-3.5 text-sm font-semibold">

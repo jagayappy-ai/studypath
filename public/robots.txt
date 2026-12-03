@@ -1,0 +1,15 @@
+# Only the welcome, sign-in and legal pages are public.
+User-agent: *
+Allow: /
+Disallow: /$
+Disallow: /universities
+Disallow: /uzbekistan
+Disallow: /search
+Disallow: /university/
+Disallow: /compare
+Disallow: /favorites
+Disallow: /checker
+Disallow: /about
+Disallow: /profile
+
+Sitemap: https://studypath-uz.vercel.app/sitemap.xml

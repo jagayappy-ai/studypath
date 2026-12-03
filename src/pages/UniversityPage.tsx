@@ -38,6 +38,7 @@ import { useUniversity } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
 import { formatNumber } from '@/lib/format';
 import type { University } from '@/types';
+import { useSeo } from '@/hooks/useSeo';
 
 type TabId =
   'overview' | 'admission' | 'documents' | 'deadlines' | 'costs' | 'programs' | 'prepare';
@@ -72,6 +73,12 @@ export default function UniversityPage() {
   const where = useWhere();
   const [params, setParams] = useSearchParams();
   const { data: u, isLoading, isError, refetch } = useUniversity(id);
+  useSeo({
+    page: 'university',
+    path: `/university/${id}`,
+    title: u ? name(u) : undefined,
+    description: u ? t('seo.university.about', { name: name(u), where: where(u) }) : undefined,
+  });
 
   const allTabs: TabItem<TabId>[] = [
     { id: 'overview', label: t('university.tabs.overview'), icon: LayoutGrid },

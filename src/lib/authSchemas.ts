@@ -42,12 +42,6 @@ export const registerSchema = z
   })
   .refine((v) => v.password === v.confirm, { message: 'passwordMismatch', path: ['confirm'] });
 
-export const forgotSchema = z.object({ email });
-
-export const resetSchema = z
-  .object({ password: newPassword, confirm: z.string().min(1, 'passwordRequired') })
-  .refine((v) => v.password === v.confirm, { message: 'passwordMismatch', path: ['confirm'] });
-
 export const profileSchema = z.object({ name });
 
 export const changePasswordSchema = z
@@ -60,8 +54,6 @@ export const changePasswordSchema = z
 
 export type LoginValues = z.infer<typeof loginSchema>;
 export type RegisterValues = z.infer<typeof registerSchema>;
-export type ForgotValues = z.infer<typeof forgotSchema>;
-export type ResetValues = z.infer<typeof resetSchema>;
 export type ProfileValues = z.infer<typeof profileSchema>;
 export type ChangePasswordValues = z.infer<typeof changePasswordSchema>;
 

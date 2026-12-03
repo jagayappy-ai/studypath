@@ -4,18 +4,20 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { Link, useLocation } from 'react-router-dom';
 import { Trans, useTranslation } from 'react-i18next';
 import { AuthCheckbox } from '@/components/auth/AuthCheckbox';
-import { DemoNote } from '@/components/auth/DemoNote';
 import { FieldError, FloatingField, PasswordField } from '@/components/auth/FloatingField';
 import { AuthHeading, FormAlert, SubmitButton } from '@/components/auth/FormParts';
 import { PasswordStrength } from '@/components/auth/PasswordStrength';
 import { useAuth } from '@/context/auth';
+import { useSeo } from '@/hooks/useSeo';
+import { supabaseConfigured } from '@/lib/supabase';
 import { authErrorKey, type AuthErrorKey } from '@/lib/authErrors';
 import { registerSchema, type RegisterValues } from '@/lib/authSchemas';
 
 export default function RegisterPage() {
   const { t } = useTranslation();
-  const { register: signUp } = useAuth();
+  const { signUp } = useAuth();
   const location = useLocation();
+  useSeo({ page: 'register', path: '/register' });
   const [serverError, setServerError] = useState<AuthErrorKey | null>(null);
   const {
     register,
@@ -33,7 +35,7 @@ export default function RegisterPage() {
   const onSubmit = handleSubmit(async ({ name, email, password }) => {
     setServerError(null);
     try {
-      await signUp({ name, email, password });
+      await signUp({ fullName: name, email, password });
     } catch (error) {
       const key = authErrorKey(error);
       setServerError(key);
@@ -44,8 +46,10 @@ export default function RegisterPage() {
   return (
     <>
       <AuthHeading title={t('auth.register.title')} subtitle={t('auth.register.subtitle')} />
-      <DemoNote />
       <form onSubmit={onSubmit} noValidate className="space-y-4">
+        {!supabaseConfigured && (
+          <FormAlert tone="error">{t('auth.errors.notConfigured')}</FormAlert>
+        )}
         {serverError && (
           <FormAlert tone="error">
             {t(`auth.errors.${serverError}`)}
@@ -101,6 +105,13 @@ export default function RegisterPage() {
                   terms: (
                     <Link
                       to="/terms"
+                      target="_blank"
+                      className="text-primary font-semibold underline-offset-2 hover:underline"
+                    />
+                  ),
+                  privacy: (
+                    <Link
+                      to="/privacy"
                       target="_blank"
                       className="text-primary font-semibold underline-offset-2 hover:underline"
                     />

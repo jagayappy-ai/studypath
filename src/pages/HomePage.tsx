@@ -22,6 +22,7 @@ import { useLocale } from '@/hooks/useLocale';
 import { professions } from '@/data/professions';
 import { POPULAR_QUERIES } from '@/services';
 import type { CountryCode } from '@/types';
+import { useSeo } from '@/hooks/useSeo';
 
 /** Headline with the key phrase underlined by a hand-drawn amber stroke. */
 function Headline() {
@@ -312,6 +313,7 @@ function LocalBand() {
 }
 
 export default function HomePage() {
+  useSeo({ page: 'home', path: '/' });
   const { t } = useTranslation();
   const { locale } = useLocale();
   const { data: stats } = useSiteStats();

@@ -3,6 +3,7 @@ import { NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Bookmark, GitCompareArrows, Menu, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { useAuth } from '@/context/auth';
 import { useCollections } from '@/context/collections';
 import { cn } from '@/lib/cn';
 import { LanguageSwitcher } from './LanguageSwitcher';
@@ -30,6 +31,7 @@ function Counter({ n }: { n: number }) {
 export function Header() {
   const { t } = useTranslation();
   const { favorites, compare } = useCollections();
+  const signedIn = useAuth().status === 'authenticated';
   const [open, setOpen] = useState(false);
   const location = useLocation();
 
@@ -66,32 +68,36 @@ export function Header() {
       </a>
       <div className="container-page flex h-16 items-center gap-4">
         <Logo />
-        <nav aria-label={t('nav.primary')} className="ml-2 hidden xl:block">
-          <ul className="flex items-center gap-1">
-            {NAV.map((item) => (
-              <li key={item.to}>
-                <NavLink to={item.to} className={linkClass}>
-                  {t(item.key)}
-                </NavLink>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        {signedIn && (
+          <nav aria-label={t('nav.primary')} className="ml-2 hidden xl:block">
+            <ul className="flex items-center gap-1">
+              {NAV.map((item) => (
+                <li key={item.to}>
+                  <NavLink to={item.to} className={linkClass}>
+                    {t(item.key)}
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
         <div className="ml-auto flex items-center gap-2">
-          <div className="hidden items-center gap-1 md:flex">
-            <NavLink to="/compare" className={iconLink}>
-              <GitCompareArrows className="size-4" aria-hidden />
-              <span className="hidden 2xl:inline">{t('nav.compare')}</span>
-              <span className="sr-only 2xl:hidden">{t('nav.compare')}</span>
-              <Counter n={compare.length} />
-            </NavLink>
-            <NavLink to="/favorites" className={iconLink}>
-              <Bookmark className="size-4" aria-hidden />
-              <span className="hidden 2xl:inline">{t('nav.favorites')}</span>
-              <span className="sr-only 2xl:hidden">{t('nav.favorites')}</span>
-              <Counter n={favorites.length} />
-            </NavLink>
-          </div>
+          {signedIn && (
+            <div className="hidden items-center gap-1 md:flex">
+              <NavLink to="/compare" className={iconLink}>
+                <GitCompareArrows className="size-4" aria-hidden />
+                <span className="hidden 2xl:inline">{t('nav.compare')}</span>
+                <span className="sr-only 2xl:hidden">{t('nav.compare')}</span>
+                <Counter n={compare.length} />
+              </NavLink>
+              <NavLink to="/favorites" className={iconLink}>
+                <Bookmark className="size-4" aria-hidden />
+                <span className="hidden 2xl:inline">{t('nav.favorites')}</span>
+                <span className="sr-only 2xl:hidden">{t('nav.favorites')}</span>
+                <Counter n={favorites.length} />
+              </NavLink>
+            </div>
+          )}
           <div className="hidden sm:block">
             <LanguageSwitcher />
           </div>
@@ -124,12 +130,21 @@ export function Header() {
             className="border-line bg-bg absolute inset-x-0 top-full h-[calc(100dvh-4rem-env(safe-area-inset-top))] overflow-y-auto overscroll-contain border-t pb-[env(safe-area-inset-bottom)] xl:hidden"
           >
             <ul className="container-page flex flex-col gap-1 py-6">
-              {[
-                { to: '/', key: 'nav.home' } as const,
-                ...NAV,
-                { to: '/compare', key: 'nav.compare' } as const,
-                { to: '/favorites', key: 'nav.favorites' } as const,
-              ].map((item) => (
+              {(signedIn
+                ? [
+                    { to: '/', key: 'nav.home' } as const,
+                    ...NAV,
+                    { to: '/compare', key: 'nav.compare' } as const,
+                    { to: '/favorites', key: 'nav.favorites' } as const,
+                    { to: '/profile', key: 'nav.profile' } as const,
+                  ]
+                : [
+                    { to: '/welcome', key: 'footer.welcome' } as const,
+                    { to: '/register', key: 'auth.register.submit' } as const,
+                    { to: '/privacy', key: 'footer.privacy' } as const,
+                    { to: '/terms', key: 'footer.terms' } as const,
+                  ]
+              ).map((item) => (
                 <li key={item.to}>
                   <NavLink
                     to={item.to}

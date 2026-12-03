@@ -8,10 +8,12 @@ import { CollectionsProvider } from '@/context/CollectionsProvider';
 import { ToastProvider } from '@/context/ToastProvider';
 import { AuthLayout } from '@/layouts/AuthLayout';
 import { MainLayout } from '@/layouts/MainLayout';
-import { RequireAuth } from '@/components/auth/RequireAuth';
+import { AuthGate, GuestOnly, RequireAuth } from '@/components/auth/RouteGuards';
+import { ErrorBoundary } from '@/components/ErrorBoundary';
+import { OfflineBanner } from '@/components/OfflineBanner';
 import { PageLoader } from '@/components/ui/PageLoader';
-import HomePage from '@/pages/HomePage';
 
+const HomePage = lazy(() => import('@/pages/HomePage'));
 const UniversitiesPage = lazy(() => import('@/pages/UniversitiesPage'));
 const SearchPage = lazy(() => import('@/pages/SearchPage'));
 const UniversityPage = lazy(() => import('@/pages/UniversityPage'));
@@ -21,10 +23,10 @@ const AboutPage = lazy(() => import('@/pages/AboutPage'));
 const ProfilePage = lazy(() => import('@/pages/ProfilePage'));
 const CheckerPage = lazy(() => import('@/pages/CheckerPage'));
 const TermsPage = lazy(() => import('@/pages/TermsPage'));
+const PrivacyPage = lazy(() => import('@/pages/PrivacyPage'));
+const WelcomePage = lazy(() => import('@/pages/WelcomePage'));
 const LoginPage = lazy(() => import('@/pages/auth/LoginPage'));
 const RegisterPage = lazy(() => import('@/pages/auth/RegisterPage'));
-const ForgotPasswordPage = lazy(() => import('@/pages/auth/ForgotPasswordPage'));
-const ResetPasswordPage = lazy(() => import('@/pages/auth/ResetPasswordPage'));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'));
 
 const queryClient = new QueryClient({
@@ -42,50 +44,55 @@ export default function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <ThemeProvider>
-        <AuthProvider>
-          <CollectionsProvider>
-            <ToastProvider>
+        <ToastProvider>
+          <AuthProvider>
+            <CollectionsProvider>
               <MotionConfig reducedMotion="user">
                 <BrowserRouter>
-                  <Suspense fallback={<PageLoader />}>
-                    <Routes>
-                      <Route element={<MainLayout />}>
-                        <Route index element={<HomePage />} />
-                        <Route
-                          path="universities"
-                          element={<UniversitiesPage section="foreign" />}
-                        />
-                        <Route path="uzbekistan" element={<UniversitiesPage section="local" />} />
-                        <Route path="search" element={<SearchPage />} />
-                        <Route path="university/:id" element={<UniversityPage />} />
-                        <Route path="compare" element={<ComparePage />} />
-                        <Route path="favorites" element={<FavoritesPage />} />
-                        <Route path="about" element={<AboutPage />} />
-                        <Route path="checker" element={<CheckerPage />} />
-                        <Route path="terms" element={<TermsPage />} />
-                        <Route
-                          path="profile"
-                          element={
-                            <RequireAuth>
-                              <ProfilePage />
-                            </RequireAuth>
-                          }
-                        />
-                        <Route path="*" element={<NotFoundPage />} />
-                      </Route>
-                      <Route element={<AuthLayout />}>
-                        <Route path="login" element={<LoginPage />} />
-                        <Route path="register" element={<RegisterPage />} />
-                        <Route path="forgot-password" element={<ForgotPasswordPage />} />
-                        <Route path="reset-password" element={<ResetPasswordPage />} />
-                      </Route>
-                    </Routes>
-                  </Suspense>
+                  <ErrorBoundary>
+                    <Suspense fallback={<PageLoader />}>
+                      <Routes>
+                        <Route element={<AuthGate />}>
+                          <Route element={<GuestOnly />}>
+                            <Route path="welcome" element={<WelcomePage />} />
+                            <Route element={<AuthLayout />}>
+                              <Route path="login" element={<LoginPage />} />
+                              <Route path="register" element={<RegisterPage />} />
+                            </Route>
+                          </Route>
+                          <Route element={<MainLayout />}>
+                            <Route path="terms" element={<TermsPage />} />
+                            <Route path="privacy" element={<PrivacyPage />} />
+                            <Route element={<RequireAuth />}>
+                              <Route index element={<HomePage />} />
+                              <Route
+                                path="universities"
+                                element={<UniversitiesPage section="foreign" />}
+                              />
+                              <Route
+                                path="uzbekistan"
+                                element={<UniversitiesPage section="local" />}
+                              />
+                              <Route path="search" element={<SearchPage />} />
+                              <Route path="university/:id" element={<UniversityPage />} />
+                              <Route path="compare" element={<ComparePage />} />
+                              <Route path="favorites" element={<FavoritesPage />} />
+                              <Route path="checker" element={<CheckerPage />} />
+                              <Route path="about" element={<AboutPage />} />
+                              <Route path="profile" element={<ProfilePage />} />
+                              <Route path="*" element={<NotFoundPage />} />
+                            </Route>
+                          </Route>
+                        </Route>
+                      </Routes>
+                    </Suspense>
+                  </ErrorBoundary>
+                  <OfflineBanner />
                 </BrowserRouter>
               </MotionConfig>
-            </ToastProvider>
-          </CollectionsProvider>
-        </AuthProvider>
+            </CollectionsProvider>
+          </AuthProvider>
+        </ToastProvider>
       </ThemeProvider>
     </QueryClientProvider>
   );

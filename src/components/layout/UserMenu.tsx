@@ -14,7 +14,7 @@ const itemClass =
 /** "Kirish" button for guests, avatar with a small menu for signed-in users. */
 export function UserMenu() {
   const { t } = useTranslation();
-  const { status, user, logout } = useAuth();
+  const { status, user, displayName, signOut } = useAuth();
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const menuId = useId();
@@ -63,9 +63,9 @@ export function UserMenu() {
 
   const onLogout = async () => {
     setOpen(false);
-    // Leave pages that need an account first, so they do not bounce to /login.
-    if (location.pathname.startsWith('/profile')) navigate('/', { replace: true });
-    await logout().catch(() => {});
+    await signOut().catch(() => {});
+    // Every page needs an account, so the guard now shows the login page.
+    navigate('/login', { replace: true });
   };
 
   const onMenuKey = (e: KeyboardEvent<HTMLDivElement>) => {
@@ -86,14 +86,14 @@ export function UserMenu() {
         aria-haspopup="menu"
         aria-expanded={open}
         aria-controls={menuId}
-        aria-label={t('nav.account', { name: user.name })}
+        aria-label={t('nav.account', { name: displayName })}
         className={cn(
           'grid size-11 place-items-center rounded-full transition-shadow',
           open && 'ring-primary/25 ring-4',
         )}
       >
         <span className="bg-accent font-display grid size-9 place-items-center rounded-full text-sm font-extrabold text-[#2b1a00]">
-          {userInitials(user.name)}
+          {userInitials(displayName)}
         </span>
       </button>
       <AnimatePresence>
@@ -110,7 +110,7 @@ export function UserMenu() {
             className="border-line bg-surface absolute top-[calc(100%+0.5rem)] right-0 z-50 w-64 origin-top-right rounded-2xl border p-2 shadow-[var(--shadow-lift)]"
           >
             <div className="border-line mb-1 border-b px-3 pt-2 pb-3">
-              <p className="text-ink truncate text-sm font-semibold">{user.name}</p>
+              <p className="text-ink truncate text-sm font-semibold">{displayName}</p>
               <p className="text-muted truncate text-xs">{user.email}</p>
             </div>
             <Link role="menuitem" to="/profile" className={cn(itemClass, 'text-ink')}>

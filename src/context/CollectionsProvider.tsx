@@ -1,111 +1,165 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { useLocalStorageState } from '@/hooks/useLocalStorageState';
-import { getList, putList, type ListKind } from '@/services/authService';
+import { useTranslation } from 'react-i18next';
+import * as data from '@/services/userData';
 import { useAuth } from './auth';
 import { CollectionsContext, MAX_COMPARE } from './collections';
+import { useToast } from './toast';
 
-const merge = (server: string[], local: string[]) => [...new Set([...server, ...local])];
+interface Lists {
+  favorites: string[];
+  compare: string[];
+}
+
+const EMPTY: Lists = { favorites: [], compare: [] };
+
+/** Lists kept in the browser by earlier versions of the site; no longer used. */
+const OLD_KEYS = ['studypath.favorites', 'studypath.compare'];
 
 /**
- * Keeps one list in step with the account: after sign-in the server list and
- * the guest list are merged, then every change is saved back (debounced).
+ * Saved universities and the comparison list of the signed-in user, stored in
+ * Supabase. Changes show at once and are rolled back if saving fails.
  */
-function useAccountSync(
-  kind: ListKind,
-  list: string[],
-  setList: (next: string[]) => void,
-  limit = Infinity,
-) {
+export function CollectionsProvider({ children }: { children: ReactNode }) {
+  const { t } = useTranslation();
+  const { notify } = useToast();
   const { status, user } = useAuth();
   const userId = status === 'authenticated' ? user?.id : undefined;
-  const [syncedFor, setSyncedFor] = useState<string | null>(null);
-  const saved = useRef<string>('');
-  const latest = useRef(list);
+  const [lists, setLists] = useState<Lists & { owner?: string }>(EMPTY);
+
   useEffect(() => {
-    latest.current = list;
-  }, [list]);
+    try {
+      for (const key of OLD_KEYS) localStorage.removeItem(key);
+    } catch {
+      /* storage unavailable */
+    }
+  }, []);
+
+  // A list read from the database is only shown if nothing changed while it
+  // was loading; otherwise it is read again once every pending save is done.
+  const version = useRef(0);
+  const pending = useRef(0);
+  const stale = useRef(false);
+
+  const reload = useCallback(async () => {
+    if (!userId) return;
+    for (;;) {
+      const started = version.current;
+      const [favorites, compare] = await Promise.all([data.listFavorites(), data.listCompare()]);
+      if (pending.current > 0) {
+        stale.current = true;
+        return;
+      }
+      if (version.current === started) {
+        setLists({ favorites, compare, owner: userId });
+        return;
+      }
+    }
+  }, [userId]);
 
   useEffect(() => {
     if (!userId) return;
     let alive = true;
-    getList(kind)
-      .then(async (server) => {
+    const started = version.current;
+    Promise.all([data.listFavorites(), data.listCompare()])
+      .then(([favorites, compare]) => {
         if (!alive) return;
-        const merged = merge(server, latest.current).slice(0, limit);
-        setList(merged);
-        saved.current = JSON.stringify(server);
-        if (JSON.stringify(merged) !== saved.current) {
-          await putList(kind, merged);
-          saved.current = JSON.stringify(merged);
+        if (version.current !== started || pending.current > 0) {
+          // Saves still running reload when they finish; otherwise read again now.
+          if (pending.current > 0) stale.current = true;
+          else reload().catch(() => notify(t('collections.loadError')));
+          return;
         }
+        setLists({ favorites, compare, owner: userId });
       })
-      .catch(() => {
-        /* offline: the local list keeps working and is saved on the next change */
-      })
-      .finally(() => alive && setSyncedFor(userId));
+      .catch(() => notify(t('collections.loadError')));
     return () => {
       alive = false;
     };
-  }, [kind, userId, limit, setList]);
+  }, [userId, notify, t, reload]);
 
-  const ready = userId !== undefined && syncedFor === userId;
-  useEffect(() => {
-    if (!ready) return;
-    const body = JSON.stringify(list);
-    if (body === saved.current) return;
-    const timer = setTimeout(() => {
-      putList(kind, list)
-        .then(() => {
-          saved.current = body;
+  // Lists of a previous user are never shown to the next one.
+  const current = userId && lists.owner === userId ? lists : EMPTY;
+
+  /** Shows the change at once; when saves settle, stale lists are read again. */
+  const change = useCallback(
+    (next: (prev: Lists) => Lists, save: () => Promise<void>) => {
+      version.current++;
+      pending.current++;
+      setLists((prev) => ({ ...next(prev.owner === userId ? prev : EMPTY), owner: userId }));
+      save()
+        .catch(() => {
+          notify(t('collections.saveError'));
+          stale.current = true;
         })
-        .catch(() => {});
-    }, 400);
-    return () => clearTimeout(timer);
-  }, [kind, list, ready]);
-}
-
-/**
- * Favorites and the comparison list. Guests keep them in localStorage;
- * signed-in users also have them saved to their account.
- */
-export function CollectionsProvider({ children }: { children: ReactNode }) {
-  const [favorites, setFavorites] = useLocalStorageState<string[]>('studypath.favorites', []);
-  const [compare, setCompare] = useLocalStorageState<string[]>('studypath.compare', []);
-
-  useAccountSync('favorites', favorites, setFavorites);
-  useAccountSync('compare', compare, setCompare, MAX_COMPARE);
+        .finally(() => {
+          pending.current--;
+          if (pending.current === 0 && stale.current) {
+            stale.current = false;
+            reload().catch(() => notify(t('collections.loadError')));
+          }
+        });
+    },
+    [userId, notify, t, reload],
+  );
 
   const toggleFavorite = useCallback(
+    (id: string) => {
+      if (!userId) return;
+      const saved = current.favorites.includes(id);
+      change(
+        (prev) => ({
+          ...prev,
+          favorites: saved ? prev.favorites.filter((x) => x !== id) : [...prev.favorites, id],
+        }),
+        () => (saved ? data.removeFavorite(id) : data.addFavorites([id])),
+      );
+    },
+    [userId, current.favorites, change],
+  );
+
+  const removeCompare = useCallback(
     (id: string) =>
-      setFavorites((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id])),
-    [setFavorites],
+      change(
+        (prev) => ({ ...prev, compare: prev.compare.filter((x) => x !== id) }),
+        () => data.removeCompare(id),
+      ),
+    [change],
   );
 
   const toggleCompare = useCallback(
     (id: string) => {
-      if (compare.includes(id)) {
-        setCompare(compare.filter((x) => x !== id));
+      if (!userId) return false;
+      if (current.compare.includes(id)) {
+        removeCompare(id);
         return true;
       }
-      if (compare.length >= MAX_COMPARE) return false;
-      setCompare([...compare, id]);
+      if (current.compare.length >= MAX_COMPARE) return false;
+      change(
+        (prev) => ({ ...prev, compare: [...prev.compare, id] }),
+        () => data.addCompare([id]),
+      );
       return true;
     },
-    [compare, setCompare],
+    [userId, current.compare, change, removeCompare],
+  );
+
+  const clearCompare = useCallback(
+    () => change((prev) => ({ ...prev, compare: [] }), data.clearCompare),
+    [change],
   );
 
   const value = useMemo(
     () => ({
-      favorites,
-      compare,
-      isFavorite: (id: string) => favorites.includes(id),
+      favorites: current.favorites,
+      compare: current.compare,
+      isFavorite: (id: string) => current.favorites.includes(id),
       toggleFavorite,
-      isCompared: (id: string) => compare.includes(id),
+      isCompared: (id: string) => current.compare.includes(id),
       toggleCompare,
-      removeCompare: (id: string) => setCompare((prev) => prev.filter((x) => x !== id)),
-      clearCompare: () => setCompare([]),
+      removeCompare,
+      clearCompare,
     }),
-    [favorites, compare, toggleFavorite, toggleCompare, setCompare],
+    [current, toggleFavorite, toggleCompare, removeCompare, clearCompare],
   );
 
   return <CollectionsContext.Provider value={value}>{children}</CollectionsContext.Provider>;
