@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Faculté de Psychologie, des Sciences de l'Education et de la Formation",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q125212201"
+ },
+ {
+  "name": "IAE Lille University School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q3151898"
+ },
+ {
+  "name": "Université de Lille. Faculté des Sciences et Technologies. Département de mathématiques (Villeneuve d'Ascq)",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q141787378"
+ }
+]

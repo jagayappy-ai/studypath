@@ -1,0 +1,301 @@
+[
+ {
+  "name": "College of Music, Seoul National University",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q130608580"
+ },
+ {
+  "name": "Graduate School of Public Administration, Seoul National University",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q130382667"
+ },
+ {
+  "name": "Seoul National University College of Agriculture and Life Sciences",
+  "fields": [
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q106549461"
+ },
+ {
+  "name": "Seoul National University College of Agriculture and Life Sciences Department of Food and Animal Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology",
+   "agriculture",
+   "food-technology"
+  ],
+  "qid": "Q101013137"
+ },
+ {
+  "name": "Seoul National University College of Agriculture and Life Sciences Department of Food and Animal Biotechnology Animal Science and Biotechnology Course",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology",
+   "agriculture",
+   "food-technology"
+  ],
+  "qid": "Q101013138"
+ },
+ {
+  "name": "Seoul National University College of Business Administration",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q99287345"
+ },
+ {
+  "name": "Seoul National University College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q99290470"
+ },
+ {
+  "name": "Seoul National University College of Human Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q123688230"
+ },
+ {
+  "name": "Seoul National University College of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101013139"
+ },
+ {
+  "name": "Seoul National University College of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q99298799"
+ },
+ {
+  "name": "Seoul National University College of Medicine Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101013140"
+ },
+ {
+  "name": "Seoul National University College of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q12601196"
+ },
+ {
+  "name": "Seoul National University College of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101013143"
+ },
+ {
+  "name": "Seoul National University College of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q99289585"
+ },
+ {
+  "name": "Seoul National University College of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101013146"
+ },
+ {
+  "name": "Seoul National University College of Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q101013148"
+ },
+ {
+  "name": "Seoul National University Department of Architecture and Architectural Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "architecture"
+  ],
+  "qid": "Q101012937"
+ },
+ {
+  "name": "Seoul National University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101013151"
+ },
+ {
+  "name": "Seoul National University Department of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101013027"
+ },
+ {
+  "name": "Seoul National University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101013153"
+ },
+ {
+  "name": "Seoul National University Department of Electrical and Computer Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q99290472"
+ },
+ {
+  "name": "Seoul National University Department of English Language and Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101013154"
+ },
+ {
+  "name": "Seoul National University Department of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101013155"
+ },
+ {
+  "name": "Seoul National University Department of Obstetrics and Gynecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101013160"
+ },
+ {
+  "name": "Seoul National University Department of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101013163"
+ },
+ {
+  "name": "Seoul National University Department of Political Science and International Relations",
+  "fields": [
+   "international-relations",
+   "political-science"
+  ],
+  "qid": "Q101013168"
+ },
+ {
+  "name": "Seoul National University Department of Preventive Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101013169"
+ },
+ {
+  "name": "Seoul National University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101013172"
+ },
+ {
+  "name": "Seoul National University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101013173"
+ },
+ {
+  "name": "Seoul National University Graduate School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q99287346"
+ },
+ {
+  "name": "Seoul National University Graduate School of Convergence Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q113115428"
+ },
+ {
+  "name": "Seoul National University Graduate School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q85980641"
+ },
+ {
+  "name": "Seoul National University School of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101013174"
+ },
+ {
+  "name": "Seoul National University School of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101013177"
+ },
+ {
+  "name": "Seoul National University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q12601191"
+ },
+ {
+  "name": "Seoul National University's former College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q18605281"
+ },
+ {
+  "name": "Seoul National University's former College of Engineering, Department of Mines Building",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q55730863"
+ },
+ {
+  "name": "SNU Graduate School of Environmental Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q130382651"
+ }
+]

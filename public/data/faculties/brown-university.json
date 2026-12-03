@@ -1,0 +1,60 @@
+[
+ {
+  "name": "Alpert Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q4734850"
+ },
+ {
+  "name": "Brown University Department of Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107554238"
+ },
+ {
+  "name": "Brown University Department of Earth, Environmental and Planetary Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q130365318"
+ },
+ {
+  "name": "Brown University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q123684705"
+ },
+ {
+  "name": "Brown University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q127601835"
+ },
+ {
+  "name": "Brown University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q117474126"
+ },
+ {
+  "name": "Brown University School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q4976343"
+ },
+ {
+  "name": "Brown University School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q105676352"
+ }
+]

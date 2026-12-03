@@ -1,0 +1,20 @@
+[
+ {
+  "name": "Tampere University Faculty of Information Technology and Communication",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "journalism"
+  ],
+  "qid": "Q65245253"
+ },
+ {
+  "name": "Tampere University Teacher Training School",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q11896306"
+ }
+]

@@ -1,0 +1,89 @@
+[
+ {
+  "name": "Department of Architecture, TungHai University",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q10344357"
+ },
+ {
+  "name": "Department of Biology, Tunghai University",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q27902507"
+ },
+ {
+  "name": "Department of Chinese Literature, Tunghai University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q139255495"
+ },
+ {
+  "name": "Department of Law, Tunghai University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q124512708"
+ },
+ {
+  "name": "Department of Political Science, Tunghai University",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q121436286"
+ },
+ {
+  "name": "Tunghai University College of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101014066"
+ },
+ {
+  "name": "Tunghai University College of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101014069"
+ },
+ {
+  "name": "Tunghai University College of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014070"
+ },
+ {
+  "name": "Tunghai University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101014073"
+ },
+ {
+  "name": "Tunghai University Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101014075"
+ },
+ {
+  "name": "Tunghai University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101014077"
+ },
+ {
+  "name": "Tunghai University Department of Public Management and Policy",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101014078"
+ }
+]

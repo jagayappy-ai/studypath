@@ -1,0 +1,223 @@
+[
+ {
+  "name": "Department of Biomedical Engineering, University of Southern California",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q45132094"
+ },
+ {
+  "name": "Keck School of Medicine of USC",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q4119822"
+ },
+ {
+  "name": "Mork Family Department of Chemical Engineering & Materials",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q135669402"
+ },
+ {
+  "name": "Raubenheimer Music Faculty Building",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q135669393"
+ },
+ {
+  "name": "School of Cinematic Arts Station",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q135669438"
+ },
+ {
+  "name": "University of Southern California Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q116312243"
+ },
+ {
+  "name": "University of Southern California Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q135922048"
+ },
+ {
+  "name": "University of Southern California School of International Relations",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q7896340"
+ },
+ {
+  "name": "University of Southern California School of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q105169372"
+ },
+ {
+  "name": "University of Southern California. Division of Cinema",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q121035561"
+ },
+ {
+  "name": "University of Southern California. School of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q5740081"
+ },
+ {
+  "name": "USC Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q24765400"
+ },
+ {
+  "name": "USC College of Architecture and Fine Arts",
+  "fields": [
+   "architecture",
+   "arts"
+  ],
+  "qid": "Q139714249"
+ },
+ {
+  "name": "USC Division of Biokinesiology and Physical Therapy",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q16980264"
+ },
+ {
+  "name": "USC Gould School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7866339"
+ },
+ {
+  "name": "USC Kaufman School of Dance",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q105605508"
+ },
+ {
+  "name": "USC Leventhal School of Accounting",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q134483204"
+ },
+ {
+  "name": "USC Marshall School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q846829"
+ },
+ {
+  "name": "USC Roski School of Art and Design",
+  "fields": [
+   "design",
+   "arts"
+  ],
+  "qid": "Q134483205"
+ },
+ {
+  "name": "USC Roski School of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q28961295"
+ },
+ {
+  "name": "USC Rossier School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q7866350"
+ },
+ {
+  "name": "USC School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7866351"
+ },
+ {
+  "name": "USC School of Architecture and Fine Arts",
+  "fields": [
+   "architecture",
+   "arts"
+  ],
+  "qid": "Q139714163"
+ },
+ {
+  "name": "USC School of Cinematic Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q1583249"
+ },
+ {
+  "name": "USC School of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q139714128"
+ },
+ {
+  "name": "USC School of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q60765208"
+ },
+ {
+  "name": "USC Sol Price School of Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q16981173"
+ },
+ {
+  "name": "USC Suzanne Dworak-Peck School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q42325118"
+ },
+ {
+  "name": "USC Thornton School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q5386547"
+ },
+ {
+  "name": "USC Viterbi School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7866378"
+ }
+]

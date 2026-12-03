@@ -1,0 +1,412 @@
+[
+ {
+  "name": "Boston University College of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q4948174"
+ },
+ {
+  "name": "Boston University Department of Accounting",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q101015429"
+ },
+ {
+  "name": "Boston University Department of Anatomy and Neurobiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101015430"
+ },
+ {
+  "name": "Boston University Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101015431"
+ },
+ {
+  "name": "Boston University Department of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101015432"
+ },
+ {
+  "name": "Boston University Department of Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101015435"
+ },
+ {
+  "name": "Boston University Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101015436"
+ },
+ {
+  "name": "Boston University Department of Bioinformatics",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101015439"
+ },
+ {
+  "name": "Boston University Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101015440"
+ },
+ {
+  "name": "Boston University Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q101015442"
+ },
+ {
+  "name": "Boston University Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101015443"
+ },
+ {
+  "name": "Boston University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101015444"
+ },
+ {
+  "name": "Boston University Department of Community Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101015446"
+ },
+ {
+  "name": "Boston University Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101015447"
+ },
+ {
+  "name": "Boston University Department of Earth Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101015450"
+ },
+ {
+  "name": "Boston University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101015451"
+ },
+ {
+  "name": "Boston University Department of Educational Leadership and Development",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101015453"
+ },
+ {
+  "name": "Boston University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015456"
+ },
+ {
+  "name": "Boston University Department of Environmental Health",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101015457"
+ },
+ {
+  "name": "Boston University Department of Family Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101015459"
+ },
+ {
+  "name": "Boston University Department of Film and Television",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101015460"
+ },
+ {
+  "name": "Boston University Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101015462"
+ },
+ {
+  "name": "Boston University Department of General Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101015463"
+ },
+ {
+  "name": "Boston University Department of Geography and Environment",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q101015464"
+ },
+ {
+  "name": "Boston University Department of Health Law Bioethics and Human Rights",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q101015467"
+ },
+ {
+  "name": "Boston University Department of Health Policy and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101015469"
+ },
+ {
+  "name": "Boston University Department of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101015470"
+ },
+ {
+  "name": "Boston University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q72585547"
+ },
+ {
+  "name": "Boston University Department of History of Art and Architecture",
+  "fields": [
+   "architecture",
+   "history"
+  ],
+  "qid": "Q101015471"
+ },
+ {
+  "name": "Boston University Department of International Relations",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q101015473"
+ },
+ {
+  "name": "Boston University Department of Literacy and Language Counseling and Development",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015475"
+ },
+ {
+  "name": "Boston University Department of Mass Communication Advertising and Public Relations",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101015476"
+ },
+ {
+  "name": "Boston University Department of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101015477"
+ },
+ {
+  "name": "Boston University Department of Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101015478"
+ },
+ {
+  "name": "Boston University Department of Modern Languages and Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015479"
+ },
+ {
+  "name": "Boston University Department of Molecular and Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101015480"
+ },
+ {
+  "name": "Boston University Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101015482"
+ },
+ {
+  "name": "Boston University Department of Pediatric Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101015491"
+ },
+ {
+  "name": "Boston University Department of Pharmacology and Experimental Therapeutics",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101015493"
+ },
+ {
+  "name": "Boston University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101015495"
+ },
+ {
+  "name": "Boston University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101015499"
+ },
+ {
+  "name": "Boston University Department of Physiology and Biophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101015500"
+ },
+ {
+  "name": "Boston University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101015501"
+ },
+ {
+  "name": "Boston University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101015503"
+ },
+ {
+  "name": "Boston University Department of Religion",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101015504"
+ },
+ {
+  "name": "Boston University Department of Romance Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015505"
+ },
+ {
+  "name": "Boston University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101015506"
+ },
+ {
+  "name": "Boston University Department of Speech Language and Hearing Sciences",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015507"
+ },
+ {
+  "name": "Boston University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q3064264"
+ },
+ {
+  "name": "Boston University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q4119659"
+ },
+ {
+  "name": "Boston University School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q14715416"
+ },
+ {
+  "name": "Boston University School of Theatre",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101015510"
+ },
+ {
+  "name": "Boston University School of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q4948187"
+ },
+ {
+  "name": "Department of Electricial and Computer Engineering, Boston University",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q45134521"
+ },
+ {
+  "name": "Department of Orthopaedic Surgery, Boston University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45133054"
+ },
+ {
+  "name": "Henry M. Goldman School of Dental Medicine",
+  "fields": [
+   "dentistry",
+   "medicine"
+  ],
+  "qid": "Q5580238"
+ },
+ {
+  "name": "Questrom School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q4948184"
+ }
+]

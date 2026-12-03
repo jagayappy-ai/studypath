@@ -1,0 +1,528 @@
+[
+ {
+  "name": "Gilder Lehrman Institute of American History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q5561549"
+ },
+ {
+  "name": "Yale Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q28042601"
+ },
+ {
+  "name": "Yale Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q133696170"
+ },
+ {
+  "name": "Yale Divinity School",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q10723329"
+ },
+ {
+  "name": "Yale Institute of International Studies",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q26878574"
+ },
+ {
+  "name": "Yale Institute of Sacred Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q8047388"
+ },
+ {
+  "name": "Yale Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q1143289"
+ },
+ {
+  "name": "Yale School of Engineering and Applied Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q8047425"
+ },
+ {
+  "name": "Yale School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q8047426"
+ },
+ {
+  "name": "Yale School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q1961140"
+ },
+ {
+  "name": "Yale School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q2784420"
+ },
+ {
+  "name": "Yale School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q8047427"
+ },
+ {
+  "name": "Yale School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q8047428"
+ },
+ {
+  "name": "Yale School of the Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q8047424"
+ },
+ {
+  "name": "Yale University Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027161"
+ },
+ {
+  "name": "Yale University Department of Applied Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101027162"
+ },
+ {
+  "name": "Yale University Department of Applied Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101027163"
+ },
+ {
+  "name": "Yale University Department of Archaeological Studies",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101027165"
+ },
+ {
+  "name": "Yale University Department of Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101027168"
+ },
+ {
+  "name": "Yale University Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q101027170"
+ },
+ {
+  "name": "Yale University Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101027173"
+ },
+ {
+  "name": "Yale University Department of Cardiovascular Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027175"
+ },
+ {
+  "name": "Yale University Department of Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027178"
+ },
+ {
+  "name": "Yale University Department of Cellular and Molecular Physiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027181"
+ },
+ {
+  "name": "Yale University Department of Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101027183"
+ },
+ {
+  "name": "Yale University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101027186"
+ },
+ {
+  "name": "Yale University Department of Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027192"
+ },
+ {
+  "name": "Yale University Department of Comparative Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027193"
+ },
+ {
+  "name": "Yale University Department of Computational Biology and Bioinformatics",
+  "fields": [
+   "computer-science",
+   "biology"
+  ],
+  "qid": "Q101027196"
+ },
+ {
+  "name": "Yale University Department of East Asian Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027208"
+ },
+ {
+  "name": "Yale University Department of East Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027210"
+ },
+ {
+  "name": "Yale University Department of Ecology and Evolutionary Biology",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101027212"
+ },
+ {
+  "name": "Yale University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101027213"
+ },
+ {
+  "name": "Yale University Department of Electrical Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101027215"
+ },
+ {
+  "name": "Yale University Department of Emergency Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027217"
+ },
+ {
+  "name": "Yale University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027222"
+ },
+ {
+  "name": "Yale University Department of Environmental Health Sciences",
+  "fields": [
+   "medicine",
+   "environmental-science"
+  ],
+  "qid": "Q101027224"
+ },
+ {
+  "name": "Yale University Department of Film Studies",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101027229"
+ },
+ {
+  "name": "Yale University Department of General Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027234"
+ },
+ {
+  "name": "Yale University Department of Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027236"
+ },
+ {
+  "name": "Yale University Department of Geology and Geophysics",
+  "fields": [
+   "physics",
+   "geology-mining"
+  ],
+  "qid": "Q101027238"
+ },
+ {
+  "name": "Yale University Department of Germanic Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027243"
+ },
+ {
+  "name": "Yale University Department of Health Policy and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101027247"
+ },
+ {
+  "name": "Yale University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101027251"
+ },
+ {
+  "name": "Yale University Department of History of Art",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101027253"
+ },
+ {
+  "name": "Yale University Department of History of Medicine",
+  "fields": [
+   "medicine",
+   "history"
+  ],
+  "qid": "Q101027255"
+ },
+ {
+  "name": "Yale University Department of History of Science and Medicine",
+  "fields": [
+   "medicine",
+   "history"
+  ],
+  "qid": "Q101027258"
+ },
+ {
+  "name": "Yale University Department of Immunobiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027259"
+ },
+ {
+  "name": "Yale University Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027262"
+ },
+ {
+  "name": "Yale University Department of Investigative Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027264"
+ },
+ {
+  "name": "Yale University Department of Italian Language and Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027267"
+ },
+ {
+  "name": "Yale University Department of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027273"
+ },
+ {
+  "name": "Yale University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101027277"
+ },
+ {
+  "name": "Yale University Department of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101027278"
+ },
+ {
+  "name": "Yale University Department of Molecular Biophysics and Biochemistry",
+  "fields": [
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101027280"
+ },
+ {
+  "name": "Yale University Department of Molecular Cellular and Developmental Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027281"
+ },
+ {
+  "name": "Yale University Department of Near Eastern Languages and Civilizations",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027282"
+ },
+ {
+  "name": "Yale University Department of Neurobiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027284"
+ },
+ {
+  "name": "Yale University Department of Obstetrics Gynecology and Reproductive Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101027287"
+ },
+ {
+  "name": "Yale University Department of Occupational and Environmental Medicine",
+  "fields": [
+   "medicine",
+   "environmental-science"
+  ],
+  "qid": "Q101027288"
+ },
+ {
+  "name": "Yale University Department of Palliative and End-of-Life Care Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101027291"
+ },
+ {
+  "name": "Yale University Department of Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101027295"
+ },
+ {
+  "name": "Yale University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101027296"
+ },
+ {
+  "name": "Yale University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101027297"
+ },
+ {
+  "name": "Yale University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101027298"
+ },
+ {
+  "name": "Yale University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101027300"
+ },
+ {
+  "name": "Yale University Department of Pulmonary Critical Care and Sleep Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027301"
+ },
+ {
+  "name": "Yale University Department of Religious Studies",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101027302"
+ },
+ {
+  "name": "Yale University Department of Slavic Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027305"
+ },
+ {
+  "name": "Yale University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027307"
+ },
+ {
+  "name": "Yale University Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101027309"
+ },
+ {
+  "name": "Yale University Department of Vascular Biology and Transplantation",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027312"
+ }
+]

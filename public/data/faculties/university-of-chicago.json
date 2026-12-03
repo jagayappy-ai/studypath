@@ -1,0 +1,89 @@
+[
+ {
+  "name": "Booth School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q2963304"
+ },
+ {
+  "name": "Harris School of Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q5665022"
+ },
+ {
+  "name": "Pritzker School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7245998"
+ },
+ {
+  "name": "Pritzker School of Molecular Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q60752351"
+ },
+ {
+  "name": "University of Chicago Crown Family School of Social Work, Policy and Practice",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q142353879"
+ },
+ {
+  "name": "University of Chicago Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q136085502"
+ },
+ {
+  "name": "University of Chicago Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q119847335"
+ },
+ {
+  "name": "University of Chicago Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q135921504"
+ },
+ {
+  "name": "University of Chicago Divinity School",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q7895255"
+ },
+ {
+  "name": "University of Chicago Institute of Politics",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q16935291"
+ },
+ {
+  "name": "University of Chicago Kenneth C. Griffin Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q127387205"
+ },
+ {
+  "name": "University of Chicago Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q1036763"
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "name": "Yonsei Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q16096526"
+ },
+ {
+  "name": "Yonsei University College of Dentistry Alumnus",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101013202"
+ },
+ {
+  "name": "Yonsei University College of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101013247"
+ },
+ {
+  "name": "Yonsei University College of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45134621"
+ },
+ {
+  "name": "Yonsei University College of Medicine Department of Gynecology and Obstetrics",
+  "fields": [
+   "medicine",
+   "environmental-science"
+  ],
+  "qid": "Q101013203"
+ },
+ {
+  "name": "Yonsei University College of Medicine Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101013204"
+ },
+ {
+  "name": "Yonsei University College of Medicine Department of Psychiatry",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101013208"
+ },
+ {
+  "name": "Yonsei University College of Medicine Division of Endocrinology",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101013211"
+ },
+ {
+  "name": "Yonsei University College of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101013212"
+ },
+ {
+  "name": "Yonsei University College of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101013213"
+ },
+ {
+  "name": "Yonsei University College of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101013215"
+ },
+ {
+  "name": "Yonsei University Department of Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101013216"
+ },
+ {
+  "name": "Yonsei University Department of Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101013224"
+ },
+ {
+  "name": "Yonsei University Graduate School of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q85982621"
+ }
+]

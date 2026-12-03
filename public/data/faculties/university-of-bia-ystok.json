@@ -1,0 +1,45 @@
+[
+ {
+  "name": "Faculty of Biology, University of Białystok",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q86680648"
+ },
+ {
+  "name": "Faculty of Chemistry, University of Białystok",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q86680705"
+ },
+ {
+  "name": "Faculty of Education, University of Białystok",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q9379638"
+ },
+ {
+  "name": "Faculty of History and International Relations, University of Białystok",
+  "fields": [
+   "international-relations",
+   "history"
+  ],
+  "qid": "Q86680775"
+ },
+ {
+  "name": "Faculty of Mathematics, University of Białystok",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q86680786"
+ },
+ {
+  "name": "Faculty of Physics, University of Białystok",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q9379442"
+ }
+]

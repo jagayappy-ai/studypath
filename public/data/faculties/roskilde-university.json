@@ -1,0 +1,33 @@
+[
+ {
+  "name": "Department of Communication and Arts",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q22086003"
+ },
+ {
+  "name": "Department of People and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q22086004"
+ },
+ {
+  "name": "Department of Science and Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q22086006"
+ },
+ {
+  "name": "Department of Social Sciences and Business",
+  "fields": [
+   "business",
+   "sociology"
+  ],
+  "qid": "Q22086007"
+ }
+]

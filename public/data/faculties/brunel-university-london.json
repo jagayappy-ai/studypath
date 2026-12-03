@@ -1,0 +1,103 @@
+[
+ {
+  "name": "Brunel Design School",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q130753695"
+ },
+ {
+  "name": "Brunel University College of Business Arts and Social Sciences",
+  "fields": [
+   "business",
+   "sociology"
+  ],
+  "qid": "Q86021299"
+ },
+ {
+  "name": "Brunel University College of Engineering Design and Physical Sciences",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "design"
+  ],
+  "qid": "Q86021380"
+ },
+ {
+  "name": "Brunel University College of Health and Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101012235"
+ },
+ {
+  "name": "Brunel University Department of Arts and Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q86021306"
+ },
+ {
+  "name": "Brunel University Department of Clinical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q86021384"
+ },
+ {
+  "name": "Brunel University Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101012236"
+ },
+ {
+  "name": "Brunel University Department of Design",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q102867625"
+ },
+ {
+  "name": "Brunel University Department of Economics and Finance",
+  "fields": [
+   "economics",
+   "finance"
+  ],
+  "qid": "Q86021302"
+ },
+ {
+  "name": "Brunel University Department of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101012237"
+ },
+ {
+  "name": "Brunel University Department of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101012238"
+ },
+ {
+  "name": "Brunel University Department of Politics History and the Brunel Law School",
+  "fields": [
+   "law",
+   "political-science",
+   "history"
+  ],
+  "qid": "Q101044933"
+ },
+ {
+  "name": "Brunel University Department of Social Sciences Media and Communications",
+  "fields": [
+   "journalism",
+   "sociology"
+  ],
+  "qid": "Q86021304"
+ }
+]

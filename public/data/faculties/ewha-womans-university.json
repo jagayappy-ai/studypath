@@ -1,0 +1,79 @@
+[
+ {
+  "name": "Ewha Institute of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q123038508"
+ },
+ {
+  "name": "Ewha Institute of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q133284007"
+ },
+ {
+  "name": "Ewha Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q16097183"
+ },
+ {
+  "name": "Ewha Womans University College of Law and Graduate School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q99298301"
+ },
+ {
+  "name": "Ewha Womans University College of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101013089"
+ },
+ {
+  "name": "Ewha Womans University College of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101013063"
+ },
+ {
+  "name": "Ewha Womans University Department of Business Administration",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q99287329"
+ },
+ {
+  "name": "Ewha Womans University Department of Chemistry and Nanoscience",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101013064"
+ },
+ {
+  "name": "Ewha Womans University Graduate School of Design",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q12613239"
+ },
+ {
+  "name": "Ewha Women's University College of Medicine and Graduate School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q99298794"
+ },
+ {
+  "name": "Ewha Women's University School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q99287330"
+ }
+]

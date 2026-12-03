@@ -1,0 +1,25 @@
+[
+ {
+  "name": "School of Humanities, Shenzhen University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q48897732"
+ },
+ {
+  "name": "Shenzhen University School of Architecture and Urban Planning",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q101010293"
+ },
+ {
+  "name": "Shenzhen University School of Foreign Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010294"
+ }
+]

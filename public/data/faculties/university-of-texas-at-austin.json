@@ -1,0 +1,277 @@
+[
+ {
+  "name": "Cockrell School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5139658"
+ },
+ {
+  "name": "Department of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q124858011"
+ },
+ {
+  "name": "Department of Mechanical Engineering, University of Texas at Austin",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q45132313"
+ },
+ {
+  "name": "McCombs School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q6800462"
+ },
+ {
+  "name": "University of Texas at Austin College of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q7896452"
+ },
+ {
+  "name": "University of Texas at Austin College of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101014851"
+ },
+ {
+  "name": "University of Texas at Austin Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014855"
+ },
+ {
+  "name": "University of Texas at Austin Department of Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101014856"
+ },
+ {
+  "name": "University of Texas at Austin Department of Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101014858"
+ },
+ {
+  "name": "University of Texas at Austin Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q101014859"
+ },
+ {
+  "name": "University of Texas at Austin Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101014861"
+ },
+ {
+  "name": "University of Texas at Austin Department of Communication Studies",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101014863"
+ },
+ {
+  "name": "University of Texas at Austin Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101014865"
+ },
+ {
+  "name": "University of Texas at Austin Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101014870"
+ },
+ {
+  "name": "University of Texas at Austin Department of Educational Administration",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101014871"
+ },
+ {
+  "name": "University of Texas at Austin Department of Educational Psychology",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q101014873"
+ },
+ {
+  "name": "University of Texas at Austin Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101014874"
+ },
+ {
+  "name": "University of Texas at Austin Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101014875"
+ },
+ {
+  "name": "University of Texas at Austin Department of Geological Sciences",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q101014877"
+ },
+ {
+  "name": "University of Texas at Austin Department of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101014879"
+ },
+ {
+  "name": "University of Texas at Austin Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101014880"
+ },
+ {
+  "name": "University of Texas at Austin Department of Information Risk and Operations Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101014882"
+ },
+ {
+  "name": "University of Texas at Austin Department of Kinesiology and Health Education",
+  "fields": [
+   "education",
+   "sports"
+  ],
+  "qid": "Q101014883"
+ },
+ {
+  "name": "University of Texas at Austin Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101014884"
+ },
+ {
+  "name": "University of Texas at Austin Department of Petroleum and Geosystems Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "geology-mining"
+  ],
+  "qid": "Q101014889"
+ },
+ {
+  "name": "University of Texas at Austin Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101014890"
+ },
+ {
+  "name": "University of Texas at Austin Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101014891"
+ },
+ {
+  "name": "University of Texas at Austin Department of Radio-Television-Film",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q7896453"
+ },
+ {
+  "name": "University of Texas at Austin Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014894"
+ },
+ {
+  "name": "University of Texas at Austin Department of Special Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101014895"
+ },
+ {
+  "name": "University of Texas at Austin School of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014897"
+ },
+ {
+  "name": "University of Texas at Austin School of Human Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101014900"
+ },
+ {
+  "name": "University of Texas at Austin School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101014904"
+ },
+ {
+  "name": "University of Texas School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7896441"
+ },
+ {
+  "name": "University of Texas School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7896446"
+ },
+ {
+  "name": "University of Texas School of Public Health - El Paso",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101019626"
+ },
+ {
+  "name": "University of Texas School of Public Health - San Antonio Regional Campus",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q100994018"
+ }
+]

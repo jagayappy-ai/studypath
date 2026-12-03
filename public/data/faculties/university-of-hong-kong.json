@@ -1,0 +1,485 @@
+[
+ {
+  "name": "Applied Oral Sciences and Community Dental Care of the Faculty of Dentistry, University of Hong Kong",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q136556060"
+ },
+ {
+  "name": "Asian Institute of International Financial Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q104834427"
+ },
+ {
+  "name": "Bau Institute of Medical and Health Sciences Education, University of Hong Kong",
+  "fields": [
+   "medicine",
+   "education"
+  ],
+  "qid": "Q136556106"
+ },
+ {
+  "name": "Clinical Trials Centre, LKS Faculty of Medicine, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q136721737"
+ },
+ {
+  "name": "Critical Care Medicine Unit, LKS Faculty of Medicine, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q136721702"
+ },
+ {
+  "name": "Department of Architecture, University of Hong Kong",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q135188695"
+ },
+ {
+  "name": "Department of Art History, University of Hong Kong",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q136522579"
+ },
+ {
+  "name": "Department of Chemistry, University of Hong Kong",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q135271016"
+ },
+ {
+  "name": "Department of Civil Engineering, University of Hong Kong",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q125552304"
+ },
+ {
+  "name": "Department of Clinical Oncology, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q135265678"
+ },
+ {
+  "name": "Department of Comparative Literature, University of Hong Kong",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q136461198"
+ },
+ {
+  "name": "Department of Computer Science, University of Hong Kong",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q136511491"
+ },
+ {
+  "name": "Department of Data and Systems Engineering, University of Hong Kong",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q136837962"
+ },
+ {
+  "name": "Department of Earth Sciences, University of Hong Kong",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q125498566"
+ },
+ {
+  "name": "Department of Ecology and Biodiversity, University of Hong Kong",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q114729669"
+ },
+ {
+  "name": "Department of Electrical and Electronic Engineering, University of Hong Kong",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q136851701"
+ },
+ {
+  "name": "Department of Emergency Medicine, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q136378465"
+ },
+ {
+  "name": "Department of Family Medicine and Primary Care, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q125502978"
+ },
+ {
+  "name": "Department of Geography, University of Hong Kong",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q135257357"
+ },
+ {
+  "name": "Department of History, University of Hong Kong",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q136430991"
+ },
+ {
+  "name": "Department of Linguistics, University of Hong Kong",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q136891236"
+ },
+ {
+  "name": "Department of Mathematics, University of Hong Kong",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q136891493"
+ },
+ {
+  "name": "Department of Mechanical Engineering, University of Hong Kong",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q136377925"
+ },
+ {
+  "name": "Department of Medicine, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q136378522"
+ },
+ {
+  "name": "Department of Microbiology, University of Hong Kong",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q135437143"
+ },
+ {
+  "name": "Department of Music, University of Hong Kong",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q137042949"
+ },
+ {
+  "name": "Department of Obstetrics and Gynaecology, University of Hong Kong",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q135492275"
+ },
+ {
+  "name": "Department of Paediatrics and Adolescent Medicine, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q136705903"
+ },
+ {
+  "name": "Department of Pharmacology and Pharmacy, University of Hong Kong",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q135265417"
+ },
+ {
+  "name": "Department of Philosophy, University of Hong Kong",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q135456937"
+ },
+ {
+  "name": "Department of Physics, University of Hong Kong",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q136461749"
+ },
+ {
+  "name": "Department of Politics and Public Administration, University of Hong Kong",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q136494742"
+ },
+ {
+  "name": "Department of Psychology, University of Hong Kong",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q125503043"
+ },
+ {
+  "name": "Department of Real Estate and Construction, University of Hong Kong",
+  "fields": [
+   "civil-engineering"
+  ],
+  "qid": "Q135188920"
+ },
+ {
+  "name": "Department of Social Works and Social Administration, University of Hong Kong",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q135236199"
+ },
+ {
+  "name": "Department of Sociology, University of Hong Kong",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q135236252"
+ },
+ {
+  "name": "Department of Statistics & Actuarial Science, University of Hong Kong",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q137044167"
+ },
+ {
+  "name": "Department of Urban Planning and Design, University of Hong Kong",
+  "fields": [
+   "architecture",
+   "design"
+  ],
+  "qid": "Q135188935"
+ },
+ {
+  "name": "Division of Computer Science, School of Computing and Data Science, University of Hong Kong",
+  "fields": [
+   "data-science",
+   "computer-science"
+  ],
+  "qid": "Q136834984"
+ },
+ {
+  "name": "Division of Landscape Architecture, University of Hong Kong",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q125502828"
+ },
+ {
+  "name": "Faculty of Architecture, University of Hong Kong",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q125498506"
+ },
+ {
+  "name": "Faculty of Dentistry, University of Hong Kong",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q18669320"
+ },
+ {
+  "name": "Faculty of Education, University of Hong Kong",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q48900551"
+ },
+ {
+  "name": "Faculty of Engineering, University of Hong Kong",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q131149991"
+ },
+ {
+  "name": "Faculty of Law, University of Hong Kong",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7895494"
+ },
+ {
+  "name": "Faculty of Science, University of Hong Kong",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q20735895"
+ },
+ {
+  "name": "Faculty of Social Sciences, University of Hong Kong",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q125498467"
+ },
+ {
+  "name": "HKU Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q135912206"
+ },
+ {
+  "name": "HKU-UCAS Joint Institute of Theoretical and Computational Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q130293671"
+ },
+ {
+  "name": "Hong Kong Institute of Economics and Business Strategy",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q135189022"
+ },
+ {
+  "name": "Institute of China Economy, University of Hong Kong",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q136522800"
+ },
+ {
+  "name": "Institute of Digital Economy and Innovation, University of Hong Kong",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q136851617"
+ },
+ {
+  "name": "Institute of Transport Studies, University of Hong Kong",
+  "fields": [
+   "logistics"
+  ],
+  "qid": "Q125502812"
+ },
+ {
+  "name": "Li Ka Shing Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q4164603"
+ },
+ {
+  "name": "Paediatric Dentistry and Orthodontics of the Faculty of Dentistry, University of Hong Kong",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q136556073"
+ },
+ {
+  "name": "Restorative Dental Sciences of the Faculty of Dentistry, University of Hong Kong",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q136556078"
+ },
+ {
+  "name": "School of Biological Sciences, University of Hong Kong",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q125503029"
+ },
+ {
+  "name": "School of Biomedical Sciences, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q135265512"
+ },
+ {
+  "name": "School of Chinese Medicine, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q135228079"
+ },
+ {
+  "name": "School of Clinical Medicine, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q136378375"
+ },
+ {
+  "name": "School of Computing and Data Science, University of Hong Kong",
+  "fields": [
+   "data-science",
+   "computer-science"
+  ],
+  "qid": "Q136511481"
+ },
+ {
+  "name": "School of English, University of Hong Kong",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q136373758"
+ },
+ {
+  "name": "School of Humanities, University of Hong Kong",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q136522593"
+ },
+ {
+  "name": "School of Modern Languages and Cultures, University of Hong Kong",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q135238089"
+ },
+ {
+  "name": "School of Nursing, University of Hong Kong",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q135265470"
+ },
+ {
+  "name": "School of Public Health, University of Hong Kong",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q135270450"
+ }
+]

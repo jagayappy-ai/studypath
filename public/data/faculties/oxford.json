@@ -1,0 +1,333 @@
+[
+ {
+  "name": "Department of Biochemistry, University of Oxford",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q5260160"
+ },
+ {
+  "name": "Department of Chemistry, University of Oxford",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q21008611"
+ },
+ {
+  "name": "Department of Computer Science, University of Oxford",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q5260200"
+ },
+ {
+  "name": "Department of Economics, University of Oxford",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q45133634"
+ },
+ {
+  "name": "Department of Engineering Science, University of Oxford",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q15213655"
+ },
+ {
+  "name": "Department of Physics, University of Oxford",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q21008607"
+ },
+ {
+  "name": "Department of Politics and International Relations, University of Oxford",
+  "fields": [
+   "international-relations",
+   "political-science"
+  ],
+  "qid": "Q110078464"
+ },
+ {
+  "name": "Divinity School",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q5284397"
+ },
+ {
+  "name": "Faculty of History, University of Oxford",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q5428981"
+ },
+ {
+  "name": "Faculty of History, University of Oxford",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q26299410"
+ },
+ {
+  "name": "Faculty of Law, University of Oxford",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q16992005"
+ },
+ {
+  "name": "Faculty of Medieval and Modern Languages, University of Oxford",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q5429036"
+ },
+ {
+  "name": "Faculty of Oriental Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q7102338"
+ },
+ {
+  "name": "Faculty of Philosophy, University of Oxford",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q5429049"
+ },
+ {
+  "name": "Faculty of Theology and Religion",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q5429084"
+ },
+ {
+  "name": "Institute of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q29625359"
+ },
+ {
+  "name": "Institute of Social and Cultural Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q50975812"
+ },
+ {
+  "name": "Nuffield Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q56612600"
+ },
+ {
+  "name": "Oxford University Clinical Academic Graduate School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q112085451"
+ },
+ {
+  "name": "Ruskin School of Drawing and Fine Art",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q7761877"
+ },
+ {
+  "name": "Saïd Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q4119233"
+ },
+ {
+  "name": "School of Archaeology, University of Oxford",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q55098884"
+ },
+ {
+  "name": "School of Geography and the Environment",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q16965988"
+ },
+ {
+  "name": "Smith School of Enterprise and the Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q7545317"
+ },
+ {
+  "name": "University of Oxford Blavatnik School of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q86020253"
+ },
+ {
+  "name": "University of Oxford Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q86020256"
+ },
+ {
+  "name": "University of Oxford Department of Cardiovascular Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101011833"
+ },
+ {
+  "name": "University of Oxford Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q86020258"
+ },
+ {
+  "name": "University of Oxford Department of Experimental Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q86020264"
+ },
+ {
+  "name": "University of Oxford Department of History of Art",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86020276"
+ },
+ {
+  "name": "University of Oxford Department of Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q86021268"
+ },
+ {
+  "name": "University of Oxford Department of Physiology Anatomy and Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q86020272"
+ },
+ {
+  "name": "University of Oxford Department of Politics and International Relations",
+  "fields": [
+   "international-relations",
+   "political-science"
+  ],
+  "qid": "Q86020903"
+ },
+ {
+  "name": "University of Oxford Department of Primary Care Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q86020274"
+ },
+ {
+  "name": "University of Oxford Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86019050"
+ },
+ {
+  "name": "University of Oxford Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q86018221"
+ },
+ {
+  "name": "University of Oxford Division of Clinical Neurology",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101047196"
+ },
+ {
+  "name": "University of Oxford Faculty of English Language and Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86005279"
+ },
+ {
+  "name": "University of Oxford Faculty of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q86005290"
+ },
+ {
+  "name": "University of Oxford Institute of Cognitive and Evolutionary Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q85985362"
+ },
+ {
+  "name": "University of Oxford Institute of Retail Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101047201"
+ },
+ {
+  "name": "University of Oxford Nuffield Department of Clinical Neurosciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q86020287"
+ },
+ {
+  "name": "University of Oxford Nuffield Department of Obstetrics and Gynaecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q86020291"
+ },
+ {
+  "name": "University of Oxford Radcliffe Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q86020298"
+ },
+ {
+  "name": "University of Oxford Said Business School - Egrove Park",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q86020992"
+ },
+ {
+  "name": "University of Oxford School of Philosophy, Politics, and Economics",
+  "fields": [
+   "economics",
+   "political-science",
+   "philosophy"
+  ],
+  "qid": "Q120015207"
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Alexandru Ioan Cuza University Faculty of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q55237118"
+ },
+ {
+  "name": "Alexandru Ioan Cuza University Faculty of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q55506347"
+ },
+ {
+  "name": "Alexandru Ioan Cuza University Faculty of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q12728069"
+ },
+ {
+  "name": "Faculty of Economics and Business Administration of Iasi",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q18540073"
+ },
+ {
+  "name": "Faculty of Law of \"Alexandru Ioan Cuza\" University of Iași",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q63869438"
+ },
+ {
+  "name": "Faculty of Mathematics of the \"Alexandru Ioan Cuza\" University of Iași",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q86996374"
+ },
+ {
+  "name": "Faculty of Orthodox Theology Iași",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q94090843"
+ },
+ {
+  "name": "Faculty of Physics of \"Alexandru Ioan Cuza\" University of Iași",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q85130253"
+ },
+ {
+  "name": "Faculty of Psychology and Educational Sciences of the \"Alexandru Ioan Cuza\" University of Iași",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q63869529"
+ },
+ {
+  "name": "The Faculty of Geography and Geology of \"Alexandru Ioan Cuza\" University of Iași",
+  "fields": [
+   "geography",
+   "geology-mining"
+  ],
+  "qid": "Q85285730"
+ },
+ {
+  "name": "The Faculty of History of \"Alexandru Ioan Cuza\" University of Iași",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q61086062"
+ },
+ {
+  "name": "The Faculty of Philosophy and Political and Social Sciences \"Alexandru Ioan Cuza\" from Iași",
+  "fields": [
+   "political-science",
+   "philosophy",
+   "sociology"
+  ],
+  "qid": "Q18540078"
+ },
+ {
+  "name": "The Faculty of Physical Education and Sport of \"Alexandru Ioan Cuza\" University of Iași",
+  "fields": [
+   "education",
+   "sports"
+  ],
+  "qid": "Q63871893"
+ },
+ {
+  "name": "The Faculty of Roman Catholic Theology of the \"Alexandru Ioan Cuza\" University of Iași",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q85214873"
+ }
+]

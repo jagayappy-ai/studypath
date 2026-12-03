@@ -1,0 +1,110 @@
+[
+ {
+  "name": "College of Natural Sciences, Kyungpook National University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q139378218"
+ },
+ {
+  "name": "Department of Mathematics College of Natural Sciences, Kyungpook National University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q137009751"
+ },
+ {
+  "name": "Kyungpook National University College of Agriculture and Life Sciences",
+  "fields": [
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q101012860"
+ },
+ {
+  "name": "Kyungpook National University College of Economics and Commerce",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101012862"
+ },
+ {
+  "name": "Kyungpook National University College of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012863"
+ },
+ {
+  "name": "Kyungpook National University College of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101012865"
+ },
+ {
+  "name": "Kyungpook National University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101012867"
+ },
+ {
+  "name": "Kyungpook National University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101012868"
+ },
+ {
+  "name": "Kyungpook National University Department of Preventive Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101012870"
+ },
+ {
+  "name": "Kyungpook National University School of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101012872"
+ },
+ {
+  "name": "Kyungpook National University School of Electronics Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101012873"
+ },
+ {
+  "name": "Kyungpook National University School of Life Sciences and Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q101012874"
+ },
+ {
+  "name": "Kyungpook National University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q6452753"
+ }
+]

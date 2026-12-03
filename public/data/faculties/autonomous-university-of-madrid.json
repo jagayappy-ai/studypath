@@ -1,0 +1,16 @@
+[
+ {
+  "name": "Biology Department",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q108335884"
+ },
+ {
+  "name": "Institute of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q14426107"
+ }
+]

@@ -1,0 +1,33 @@
+[
+ {
+  "name": "Umm Al-Qura University College of Applied Medical Science",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101004423"
+ },
+ {
+  "name": "Umm Al-Qura University College of Applied Sciences Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101004425"
+ },
+ {
+  "name": "Umm Al-Qura University College of Engineering and Islamic Architecture",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "architecture"
+  ],
+  "qid": "Q101004426"
+ },
+ {
+  "name": "Umm Al-Qura University College of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101004427"
+ }
+]

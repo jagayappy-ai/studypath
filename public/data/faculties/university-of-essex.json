@@ -1,0 +1,117 @@
+[
+ {
+  "name": "University of Essex Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q86019795"
+ },
+ {
+  "name": "University of Essex Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q86019816"
+ },
+ {
+  "name": "University of Essex Department of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q86019817"
+ },
+ {
+  "name": "University of Essex Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q55128872"
+ },
+ {
+  "name": "University of Essex Department of Language and Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010572"
+ },
+ {
+  "name": "University of Essex Department of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q86020914"
+ },
+ {
+  "name": "University of Essex Department of Literature Film and Theatre Studies",
+  "fields": [
+   "linguistics",
+   "arts"
+  ],
+  "qid": "Q86019777"
+ },
+ {
+  "name": "University of Essex Department of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q86019799"
+ },
+ {
+  "name": "University of Essex Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q86020908"
+ },
+ {
+  "name": "University of Essex Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q86019806"
+ },
+ {
+  "name": "University of Essex Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86019814"
+ },
+ {
+  "name": "University of Essex Faculty of Humanities and Comparative Studies",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010573"
+ },
+ {
+  "name": "University of Essex Faculty of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101010574"
+ },
+ {
+  "name": "University of Essex Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86005136"
+ },
+ {
+  "name": "University of Essex School of Philosophy and Art History",
+  "fields": [
+   "history",
+   "philosophy"
+  ],
+  "qid": "Q86020910"
+ }
+]

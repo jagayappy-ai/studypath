@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Fachbereich Veterinärmedizin der Justus-Liebig-Universität Gießen",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101372881"
+ },
+ {
+  "name": "Justus Liebig Universität - Fachbereich Rechtswissenschaft",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q101372749"
+ },
+ {
+  "name": "Justus Liebig Universität Giessen Fachbereich 02 für Wirtschaftswissenschaften",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101372814"
+ },
+ {
+  "name": "Justus Liebig Universität Giessen Fachbereich für Agrarwissenschaften Okotrophologie und Umweltmanagement",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101372847"
+ },
+ {
+  "name": "Justus Liebig Universität Giessen Fachbereich Medizin",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101372869"
+ },
+ {
+  "name": "Justus-Liebig-Universität Giessen Fachbereich 06 Psychologie und Sportwissenschaft",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101372832"
+ },
+ {
+  "name": "Justus-Liebig-Universität Giessen Fachbereich 08 Biologie und Chemie",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101372839"
+ }
+]

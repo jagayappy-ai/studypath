@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Bar-Ilan Institute of Nanotechnology and Advanced Materials",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q136545936"
+ },
+ {
+  "name": "Bar-Ilan University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101012582"
+ },
+ {
+  "name": "Bar-Ilan University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101012571"
+ },
+ {
+  "name": "Bar-Ilan University Department of English Literature and Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101012572"
+ },
+ {
+  "name": "Bar-Ilan University Department of Geography and Environment",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q101012573"
+ },
+ {
+  "name": "Bar-Ilan University Department of Political Studies",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101012588"
+ },
+ {
+  "name": "Bar-Ilan University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101012576"
+ },
+ {
+  "name": "Bar-Ilan University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q135994802"
+ },
+ {
+  "name": "Bar-Ilan University Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q99290174"
+ },
+ {
+  "name": "Bar-Ilan University Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101012578"
+ },
+ {
+  "name": "Bar-Ilan University Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101012581"
+ },
+ {
+  "name": "Bar-Ilan University, Department of Information Science and Applied Artificial Intelligence",
+  "fields": [
+   "artificial-intelligence",
+   "computer-science"
+  ],
+  "qid": "Q101012585"
+ },
+ {
+  "name": "Department of Mathematics, Bar-Ilan University",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q45132162"
+ },
+ {
+  "name": "Faculty of Law, Bar-Ilan University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q86006476"
+ },
+ {
+  "name": "The Azrieli Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q6919189"
+ },
+ {
+  "name": "The Mina & Everard Goodman Faculty of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q61124978"
+ }
+]

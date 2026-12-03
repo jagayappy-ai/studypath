@@ -1,0 +1,99 @@
+[
+ {
+  "name": "Evangelical Lutheran Theological Faculty, Comenius University in Bratislava",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q12765587"
+ },
+ {
+  "name": "Faculty of Education, Comenius University in Bratislava",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q12773599"
+ },
+ {
+  "name": "Faculty of Law at Comenius University in Bratislava",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q9379653"
+ },
+ {
+  "name": "Faculty of Management, Comenius University in Bratislava",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q12765701"
+ },
+ {
+  "name": "Faculty of Mathematics, Physics and Informatics, Comenius University in Bratislava",
+  "fields": [
+   "computer-science",
+   "mathematics",
+   "physics"
+  ],
+  "qid": "Q2368460"
+ },
+ {
+  "name": "Faculty of Natural Sciences, Comenius University in Bratislava",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q5151518"
+ },
+ {
+  "name": "Faculty of Pharmacy, Comenius University in Bratislava, Bratislava",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q12765733"
+ },
+ {
+  "name": "Faculty of Physical Education and Sport, Comenius University in Bratislava",
+  "fields": [
+   "education",
+   "sports"
+  ],
+  "qid": "Q13408801"
+ },
+ {
+  "name": "Faculty of Roman Catholic Theology of Cyril and Methodius, Comenius University in Bratislava",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q3497023"
+ },
+ {
+  "name": "Faculty of Social and Economic Sciences, Comenius University in Bratislava",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q12765706"
+ },
+ {
+  "name": "Former Faculty of Education, Comenius University in Bratislava (1946 - 1953)",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q12773590"
+ },
+ {
+  "name": "Jessenius Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q6187024"
+ },
+ {
+  "name": "Medical Faculty of Comenius University in Bratislava",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q12770249"
+ }
+]

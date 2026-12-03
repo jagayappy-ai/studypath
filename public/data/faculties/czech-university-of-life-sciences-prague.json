@@ -1,0 +1,34 @@
+[
+ {
+  "name": "Faculty of Agrobiology, Food and Natural Resources, Czech University of Life Sciences Prague",
+  "fields": [
+   "biology",
+   "food-technology"
+  ],
+  "qid": "Q45133514"
+ },
+ {
+  "name": "Faculty of Economics and Management, Czech University of Life Sciences Prague",
+  "fields": [
+   "business",
+   "economics",
+   "biology"
+  ],
+  "qid": "Q12047289"
+ },
+ {
+  "name": "Faculty of Forestry and Wood Sciences, Czech University of Life Sciences Prague",
+  "fields": [
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q11988549"
+ },
+ {
+  "name": "Fakulta agrobiologie, potravinových a přírodních zdrojů ČZU",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q11988164"
+ }
+]

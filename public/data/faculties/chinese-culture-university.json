@@ -1,0 +1,40 @@
+[
+ {
+  "name": "Chinese Culture University College of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101014100"
+ },
+ {
+  "name": "Chinese Culture University College of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101014102"
+ },
+ {
+  "name": "Chinese Culture University Department of Counseling Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101014103"
+ },
+ {
+  "name": "Chinese Culture UniversityCollege of Agriculture",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q22101004"
+ },
+ {
+  "name": "Department of Law, Chinese Culture University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q124512709"
+ }
+]

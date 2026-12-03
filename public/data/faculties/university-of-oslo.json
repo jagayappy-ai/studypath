@@ -1,0 +1,70 @@
+[
+ {
+  "name": "Department of Geosciences, University of Oslo",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q119823261"
+ },
+ {
+  "name": "Faculty of Humanities, University of Oslo",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q11965463"
+ },
+ {
+  "name": "Faculty of social sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q11965527"
+ },
+ {
+  "name": "The Faculty of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q11965547"
+ },
+ {
+  "name": "UiO Faculty of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q11965517"
+ },
+ {
+  "name": "UiO Faculty of Educational Sciences",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q11965552"
+ },
+ {
+  "name": "UiO Faculty of Mathematics and Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q11965481"
+ },
+ {
+  "name": "University of Oslo Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q1771806"
+ },
+ {
+  "name": "University of Oslo Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q11965485"
+ }
+]

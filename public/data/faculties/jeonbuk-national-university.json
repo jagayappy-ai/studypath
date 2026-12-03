@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Chonbuk National University College of Agriculture and Life Science",
+  "fields": [
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q101013011"
+ },
+ {
+  "name": "Chonbuk National University College of Natural Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101013012"
+ },
+ {
+  "name": "Chonbuk National University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101013013"
+ }
+]

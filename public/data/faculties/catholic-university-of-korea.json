@@ -1,0 +1,30 @@
+[
+ {
+  "name": "Catholic University of Korea College of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101013025"
+ },
+ {
+  "name": "Catholic University of Korea School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q99298792"
+ },
+ {
+  "name": "Catholic University of Korea School of Medicine Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101013082"
+ },
+ {
+  "name": "The Catolic University of Korea Graduate School of Church Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q55726954"
+ }
+]

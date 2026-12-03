@@ -1,0 +1,299 @@
+[
+ {
+  "name": "Sheffield School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7492741"
+ },
+ {
+  "name": "University of Sheffield Department of Aerospace Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q86021147"
+ },
+ {
+  "name": "University of Sheffield Department of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86019298"
+ },
+ {
+  "name": "University of Sheffield Department of Automatic Control and Systems Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86019296"
+ },
+ {
+  "name": "University of Sheffield Department of Biomedical Science",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q86020922"
+ },
+ {
+  "name": "University of Sheffield Department of Chemical and Biological Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q86019295"
+ },
+ {
+  "name": "University of Sheffield Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q86021278"
+ },
+ {
+  "name": "University of Sheffield Department of Civil and Structural Engineering",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q86019294"
+ },
+ {
+  "name": "University of Sheffield Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q86019290"
+ },
+ {
+  "name": "University of Sheffield Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q86019333"
+ },
+ {
+  "name": "University of Sheffield Department of Electronic and Electrical Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86019292"
+ },
+ {
+  "name": "University of Sheffield Department of Engineering Materials",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q100998793"
+ },
+ {
+  "name": "University of Sheffield Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q86019335"
+ },
+ {
+  "name": "University of Sheffield Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86019307"
+ },
+ {
+  "name": "University of Sheffield Department of Human Communication Sciences",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q86019346"
+ },
+ {
+  "name": "University of Sheffield Department of Materials Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86021440"
+ },
+ {
+  "name": "University of Sheffield Department of Molecular Biology and Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q86019316"
+ },
+ {
+  "name": "University of Sheffield Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q86019299"
+ },
+ {
+  "name": "University of Sheffield Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q86019297"
+ },
+ {
+  "name": "University of Sheffield Department of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q86019312"
+ },
+ {
+  "name": "University of Sheffield Department of Politics",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q86019320"
+ },
+ {
+  "name": "University of Sheffield Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q86019310"
+ },
+ {
+  "name": "University of Sheffield Department of Sociological Studies",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86019319"
+ },
+ {
+  "name": "University of Sheffield Faculty of Arts and Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q86005074"
+ },
+ {
+  "name": "University of Sheffield Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86005362"
+ },
+ {
+  "name": "University of Sheffield Faculty of Medicine Dentistry and Health",
+  "fields": [
+   "dentistry",
+   "medicine"
+  ],
+  "qid": "Q86005347"
+ },
+ {
+  "name": "University of Sheffield Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q86005076"
+ },
+ {
+  "name": "University of Sheffield Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86005079"
+ },
+ {
+  "name": "University of Sheffield Institute of Work Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q85985577"
+ },
+ {
+  "name": "University of Sheffield School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q86019331"
+ },
+ {
+  "name": "University of Sheffield School of Clinical Dentistry",
+  "fields": [
+   "dentistry",
+   "medicine"
+  ],
+  "qid": "Q86019500"
+ },
+ {
+  "name": "University of Sheffield School of East Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86019329"
+ },
+ {
+  "name": "University of Sheffield School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q86019327"
+ },
+ {
+  "name": "University of Sheffield School of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86020984"
+ },
+ {
+  "name": "University of Sheffield School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q86019318"
+ },
+ {
+  "name": "University of Sheffield School of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q86019314"
+ },
+ {
+  "name": "University of Sheffield School of Modern Languages and Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86021476"
+ },
+ {
+  "name": "University of Sheffield School of Nursing and Midwifery",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q86019337"
+ }
+]

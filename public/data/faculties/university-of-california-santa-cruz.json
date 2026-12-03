@@ -1,0 +1,124 @@
+[
+ {
+  "name": "Jack Baskin School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q6111189"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101029031"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Applied Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101029034"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Computer Engineering",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101029036"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101029039"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Ecology and Evolutionary Biology",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101029045"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101029050"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Electrical and Computer Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q126389886"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Environmental Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101029054"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101029058"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Molecular Cell and Developmental Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101029061"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101029062"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101029066"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Politics",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101029067"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101029069"
+ },
+ {
+  "name": "University of California Santa Cruz Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101029070"
+ }
+]

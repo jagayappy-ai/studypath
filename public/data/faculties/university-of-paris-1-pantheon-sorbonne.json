@@ -1,0 +1,30 @@
+[
+ {
+  "name": "IAE Paris-Sorbonne Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q3151899"
+ },
+ {
+  "name": "Institute of Modern and Contemporary History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q30264831"
+ },
+ {
+  "name": "Paris School of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q273536"
+ },
+ {
+  "name": "Sorbonne Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q3577848"
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "name": "Ben-Gurion University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101012498"
+ },
+ {
+  "name": "Ben-Gurion University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q6966266"
+ },
+ {
+  "name": "Ben-Gurion University Department of Virology and Developmental Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101012500"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Biotechnology Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101012503"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Business Administration",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101012504"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101012505"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of General History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101012506"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Geography and Environmental Development",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q101012492"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Jewish History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101012507"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101012510"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Politics and Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101012495"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Sociology and Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101012511"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Department of Sociology of Health",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101012512"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Faculty of Engineering Sciences",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101012566"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101012496"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101012497"
+ },
+ {
+  "name": "Ben-Gurion University of the Negev Faculty of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012515"
+ }
+]

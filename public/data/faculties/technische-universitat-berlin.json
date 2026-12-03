@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Technische Universität Berlin – Faculty II: Mathematics and Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101385099"
+ },
+ {
+  "name": "Technische Universität Berlin Fakultät IV Elektrotechnik und Informatik",
+  "fields": [
+   "computer-science",
+   "electrical-engineering"
+  ],
+  "qid": "Q101385112"
+ },
+ {
+  "name": "Technische Universität Berlin Fakultät Wirtschaft und Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q60439850"
+ }
+]

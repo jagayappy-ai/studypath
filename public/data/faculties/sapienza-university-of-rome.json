@@ -1,0 +1,185 @@
+[
+ {
+  "name": "Biblioteca del Dipartimento di Biologia ambientale. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q113169695"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Lettere e culture moderne. Sede Storia della musica. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q113169660"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Management Antonio Renzi. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q113169638"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Pianificazione, design, tecnologia dell'architettura Ludovico Quaroni. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q113169677"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Scienze sociali ed economiche. Sede Sociologia. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "economics",
+   "sociology"
+  ],
+  "qid": "Q113169685"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Scienze sociali ed economiche. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q113169663"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Scienze statistiche. Sede Studi sociali. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q113169665"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Scienze statistiche. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q113169635"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Storia antropologia religioni arte spettacolo. Sede Arte e antropologia. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q113169659"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Storia antropologia religioni arte spettacolo. Sede Giovanni Macchia. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q113169661"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Storia antropologia religioni arte spettacolo. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q113169722"
+ },
+ {
+  "name": "Biblioteca del Dipartimento Istituto italiano di Studi orientali. ISO. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q113169657"
+ },
+ {
+  "name": "Biblioteca del Dipartimento Materno infantile e scienze urologiche. Sede Ginecologia e Ostetricia. Università degli studi di Roma La Sapienza",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q113169625"
+ },
+ {
+  "name": "Faculty of Architecture, Sapienza University of Rome",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q60619702"
+ },
+ {
+  "name": "Faculty of Civil and Industrial Engineering, Sapienza University of Rome",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q60619709"
+ },
+ {
+  "name": "Faculty of Economics, Sapienza University of Rome",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q60619703"
+ },
+ {
+  "name": "Faculty of Information Engineering, Computer Science and Statistics, Sapienza University of Rome",
+  "fields": [
+   "data-science",
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q60619712"
+ },
+ {
+  "name": "Faculty of Law, Sapienza University of Rome",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q60619707"
+ },
+ {
+  "name": "Faculty of Mathematics, Physics and Natural Sciences, Sapienza University of Rome",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q60619716"
+ },
+ {
+  "name": "Faculty of Medicine and Dentistry, Sapienza University of Rome",
+  "fields": [
+   "dentistry",
+   "medicine"
+  ],
+  "qid": "Q60619715"
+ },
+ {
+  "name": "Faculty of Medicine and Psychology, Sapienza University of Rome",
+  "fields": [
+   "medicine",
+   "psychology"
+  ],
+  "qid": "Q45135477"
+ },
+ {
+  "name": "Faculty of Pharmacy and Medicine, Sapienza University of Rome",
+  "fields": [
+   "pharmacy",
+   "medicine"
+  ],
+  "qid": "Q60619706"
+ },
+ {
+  "name": "Faculty of Philosophy and Letters, Sapienza University of Rome",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q60619713"
+ },
+ {
+  "name": "Faculty of Political Science, Sociology and Communication, Sapienza University of Rome",
+  "fields": [
+   "political-science",
+   "journalism",
+   "sociology"
+  ],
+  "qid": "Q60619718"
+ }
+]

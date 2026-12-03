@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Albert-Ludwigs-Universität Freiburg Fakultät für Biologie",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101247792"
+ },
+ {
+  "name": "Albert-Ludwigs-Universitat Freiburg Fakultat fur Chemie und Pharmazie",
+  "fields": [
+   "pharmacy",
+   "chemistry"
+  ],
+  "qid": "Q101247793"
+ },
+ {
+  "name": "Albert-Ludwigs-Universität Freiburg Fakultät für Mathematik und Physik",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101247794"
+ },
+ {
+  "name": "Albert-Ludwigs-Universität Freiburg Fakultät Institut für Umweltsozialwissenschaften und Geographie",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101247796"
+ },
+ {
+  "name": "Albert-Ludwigs-Universität Freiburg Freiburg Institute for Advanced Studies School of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101247798"
+ },
+ {
+  "name": "Albert-Ludwigs-Universität Freiburg FRIAS School of Life Sciences-LifeNet",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101247799"
+ },
+ {
+  "name": "Albert-Ludwigs-Universität Freiburg Philologische Fakultät",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101247874"
+ },
+ {
+  "name": "Albert-Ludwigs-Universität Freiburg Philosophische Fakultät",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101247875"
+ },
+ {
+  "name": "Albert-Ludwigs-Universität Freiburg Rechtswissenschaftliche Fakultät",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q101247884"
+ },
+ {
+  "name": "University of Freiburg Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895440"
+ },
+ {
+  "name": "University of Freiburg Faculty of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q2418960"
+ }
+]

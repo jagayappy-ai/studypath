@@ -1,0 +1,101 @@
+[
+ {
+  "name": "Biblioteca del Dipartimento di Medicina del Lavoro. Sezione di Statistica medica e biometria. Università degli Studi di Milano",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q113298705"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di patologia animale, igiene e sanità pubblica veterinaria. Università degli studi di Milano",
+  "fields": [
+   "veterinary"
+  ],
+  "qid": "Q113298754"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di sanità pubblica, microbiologia, virologia. Università degli studi di Milano",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q113298717"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di scienze cliniche veterinarie. Università degli studi di Milano",
+  "fields": [
+   "veterinary"
+  ],
+  "qid": "Q113298759"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di scienze della terra Ardito Desio. Sezione di geologia e paleontologia. Università degli studi di Milano",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q113298720"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di scienze della terra Ardito Desio. Sezione di mineralogia, petrografia, geochimica e giacimenti minerari. Università degli studi di Milano",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q113298746"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di scienze economiche, aziendali e statistiche. Università degli Studi di Milano",
+  "fields": [
+   "data-science",
+   "economics"
+  ],
+  "qid": "Q113298748"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Scienze materno infantili. Sezione di clinica ostetrica e ginecologica 2. Università degli studi di Milano",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q113298695"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Scienze materno infantili. Sezione di clinica ostetrica e ginecologica. Università degli studi di Milano",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q113298684"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di storia delle arti, della musica e dello spettacolo. Sezione discipline musicologiche e dello spettacolo. Università degli studi di Milano",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q113298734"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di storia delle arti, della musica e dello spettacolo. Sezione storia dell'arte.. Università degli studi di Milano",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q113298731"
+ },
+ {
+  "name": "Department of Computer Science \"Giovanni Degli Antoni\"",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q116255203"
+ },
+ {
+  "name": "Department of Mathematics \"Federigo Enriques\"",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q67146961"
+ },
+ {
+  "name": "University of Milan, Department of Environmental Science and Policy",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q119819858"
+ }
+]

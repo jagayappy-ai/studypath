@@ -1,0 +1,321 @@
+[
+ {
+  "name": "Roy J. and Lucille A. Carver College of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7373000"
+ },
+ {
+  "name": "Tippie College of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7808923"
+ },
+ {
+  "name": "University of Iowa College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q100998813"
+ },
+ {
+  "name": "University of Iowa College of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7895557"
+ },
+ {
+  "name": "University of Iowa College of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101022363"
+ },
+ {
+  "name": "University of Iowa College of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895559"
+ },
+ {
+  "name": "University of Iowa Department of Anatomy and Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022365"
+ },
+ {
+  "name": "University of Iowa Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101022374"
+ },
+ {
+  "name": "University of Iowa Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022381"
+ },
+ {
+  "name": "University of Iowa Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q101022382"
+ },
+ {
+  "name": "University of Iowa Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101022383"
+ },
+ {
+  "name": "University of Iowa Department of Chemical and Biochemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101022389"
+ },
+ {
+  "name": "University of Iowa Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101022391"
+ },
+ {
+  "name": "University of Iowa Department of Civil and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101022393"
+ },
+ {
+  "name": "University of Iowa Department of Communication Sciences and Disorders",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101022398"
+ },
+ {
+  "name": "University of Iowa Department of Communication Studies",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101022401"
+ },
+ {
+  "name": "University of Iowa Department of Earth and Environmental Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101022410"
+ },
+ {
+  "name": "University of Iowa Department of Electrical and Computer Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101022411"
+ },
+ {
+  "name": "University of Iowa Department of Emergency Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101022418"
+ },
+ {
+  "name": "University of Iowa Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101022419"
+ },
+ {
+  "name": "University of Iowa Department of Family Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101022427"
+ },
+ {
+  "name": "University of Iowa Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101022431"
+ },
+ {
+  "name": "University of Iowa Department of Health and Sport Studies",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q101022490"
+ },
+ {
+  "name": "University of Iowa Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101022503"
+ },
+ {
+  "name": "University of Iowa Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101022522"
+ },
+ {
+  "name": "University of Iowa Department of Management Sciences",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101022530"
+ },
+ {
+  "name": "University of Iowa Department of Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022532"
+ },
+ {
+  "name": "University of Iowa Department of Molecular Physiology and Biophysics",
+  "fields": [
+   "physics",
+   "biology"
+  ],
+  "qid": "Q101022534"
+ },
+ {
+  "name": "University of Iowa Department of Obstetrics and Gynecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101022545"
+ },
+ {
+  "name": "University of Iowa Department of Occupational and Environmental Health",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101022552"
+ },
+ {
+  "name": "University of Iowa Department of Oral Pathology Radiology and Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101022561"
+ },
+ {
+  "name": "University of Iowa Department of Pharmaceutical Care",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101022572"
+ },
+ {
+  "name": "University of Iowa Department of Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101022574"
+ },
+ {
+  "name": "University of Iowa Department of Pharmacy Practice and Science",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101022575"
+ },
+ {
+  "name": "University of Iowa Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101022576"
+ },
+ {
+  "name": "University of Iowa Department of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q135476476"
+ },
+ {
+  "name": "University of Iowa Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101022583"
+ },
+ {
+  "name": "University of Iowa Department of Psychological and Quantitative Foundations",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101022587"
+ },
+ {
+  "name": "University of Iowa Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101022589"
+ },
+ {
+  "name": "University of Iowa Department of Rehabilitation and Counselor Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101022599"
+ },
+ {
+  "name": "University of Iowa Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101022604"
+ },
+ {
+  "name": "University of Iowa Department of Statistics and Actuarial Science",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101022610"
+ },
+ {
+  "name": "University of Iowa School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101022622"
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "name": "Faculty of Electrical Engineering and Computer Science, VŠB - Technical University of Ostrava",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11988388"
+ },
+ {
+  "name": "Faculty of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11988892"
+ },
+ {
+  "name": "Faculty of Mining and Geology VŠB-TUO",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q24192616"
+ }
+]

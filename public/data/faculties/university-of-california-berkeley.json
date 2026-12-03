@@ -1,0 +1,346 @@
+[
+ {
+  "name": "Goldman School of Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q5580240"
+ },
+ {
+  "name": "Haas School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q3125258"
+ },
+ {
+  "name": "Institute of International Studies",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q137204506"
+ },
+ {
+  "name": "Jesuit School of Theology of Santa Clara University",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q6188028"
+ },
+ {
+  "name": "University of California Berkeley College of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101015106"
+ },
+ {
+  "name": "University of California Berkeley Department of Agricultural and Resource Economics",
+  "fields": [
+   "economics",
+   "agriculture"
+  ],
+  "qid": "Q101015108"
+ },
+ {
+  "name": "University of California Berkeley Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101015110"
+ },
+ {
+  "name": "University of California Berkeley Department of Chemical and Biomolecular Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101015113"
+ },
+ {
+  "name": "University of California Berkeley Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101015114"
+ },
+ {
+  "name": "University of California Berkeley Department of Civil and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101015116"
+ },
+ {
+  "name": "University of California Berkeley Department of Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015119"
+ },
+ {
+  "name": "University of California Berkeley Department of East Asian Languages and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015124"
+ },
+ {
+  "name": "University of California Berkeley Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101015126"
+ },
+ {
+  "name": "University of California Berkeley Department of Electrical Engineering and Computer Sciences",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101015127"
+ },
+ {
+  "name": "University of California Berkeley Department of Electrical Engineering and Computer Sciences Computer Science Division",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101015128"
+ },
+ {
+  "name": "University of California Berkeley Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015130"
+ },
+ {
+  "name": "University of California Berkeley Department of Environmental Science Policy and Management",
+  "fields": [
+   "business",
+   "environmental-science"
+  ],
+  "qid": "Q101015132"
+ },
+ {
+  "name": "University of California Berkeley Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101015135"
+ },
+ {
+  "name": "University of California Berkeley Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101015137"
+ },
+ {
+  "name": "University of California Berkeley Department of Integrative Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101015140"
+ },
+ {
+  "name": "University of California Berkeley Department of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015142"
+ },
+ {
+  "name": "University of California Berkeley Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101015144"
+ },
+ {
+  "name": "University of California Berkeley Department of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101015145"
+ },
+ {
+  "name": "University of California Berkeley Department of Molecular and Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101015147"
+ },
+ {
+  "name": "University of California Berkeley Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101015149"
+ },
+ {
+  "name": "University of California Berkeley Department of Nutritional Science and Toxicology",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q101015151"
+ },
+ {
+  "name": "University of California Berkeley Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101015152"
+ },
+ {
+  "name": "University of California Berkeley Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101015153"
+ },
+ {
+  "name": "University of California Berkeley Department of Plant and Microbial Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101015154"
+ },
+ {
+  "name": "University of California Berkeley Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101015155"
+ },
+ {
+  "name": "University of California Berkeley Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101015160"
+ },
+ {
+  "name": "University of California Berkeley Department of South and Southeast Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101015162"
+ },
+ {
+  "name": "University of California Berkeley Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101015166"
+ },
+ {
+  "name": "University of California Berkeley, Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q75607025"
+ },
+ {
+  "name": "University of California Berkeley, Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q55642450"
+ },
+ {
+  "name": "University of California, Berkeley College of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q7864145"
+ },
+ {
+  "name": "University of California, Berkeley College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7864146"
+ },
+ {
+  "name": "University of California, Berkeley College of Environmental Design",
+  "fields": [
+   "environmental-science",
+   "design"
+  ],
+  "qid": "Q5146711"
+ },
+ {
+  "name": "University of California, Berkeley Department of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q101015111"
+ },
+ {
+  "name": "University of California, Berkeley Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q131302383"
+ },
+ {
+  "name": "University of California, Berkeley Department of Theater, Dance and Performance Studies",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q134959354"
+ },
+ {
+  "name": "University of California, Berkeley Division of Arts & Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q134959532"
+ },
+ {
+  "name": "University of California, Berkeley Graduate School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q7895159"
+ },
+ {
+  "name": "University of California, Berkeley School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q846183"
+ },
+ {
+  "name": "University of California, Berkeley School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895162"
+ },
+ {
+  "name": "University of California, Berkeley, Institute of Slavic, East European, and Eurasian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q137946230"
+ }
+]

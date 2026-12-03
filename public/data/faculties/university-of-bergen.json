@@ -1,0 +1,102 @@
+[
+ {
+  "name": "Category:Faculty of Mathematics and Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q10084044"
+ },
+ {
+  "name": "Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q105713692"
+ },
+ {
+  "name": "Department of Comparative Politics",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q124857690"
+ },
+ {
+  "name": "Department of Molecular Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q20112556"
+ },
+ {
+  "name": "Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q11965469"
+ },
+ {
+  "name": "Faculty of Mathematics and Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q11965484"
+ },
+ {
+  "name": "Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q11965483"
+ },
+ {
+  "name": "Faculty of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q11965523"
+ },
+ {
+  "name": "Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q17766314"
+ },
+ {
+  "name": "UiB Faculty of Fine Art, Music and Design",
+  "fields": [
+   "design",
+   "arts"
+  ],
+  "qid": "Q28719519"
+ },
+ {
+  "name": "University of Bergen Department of Linguistic, Literary and Aesthetic Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q123681271"
+ },
+ {
+  "name": "University of Bergen Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q116768581"
+ },
+ {
+  "name": "University of Bergen Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q11965465"
+ }
+]

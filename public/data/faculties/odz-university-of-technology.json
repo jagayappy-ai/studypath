@@ -1,0 +1,135 @@
+[
+ {
+  "name": "Department of Semiconductor and Optoelectronic Devices",
+  "fields": [
+   "electrical-engineering"
+  ],
+  "qid": "Q18907950"
+ },
+ {
+  "name": "Faculty of Biotechnology and Food Sciences of Lodz University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "food-technology"
+  ],
+  "qid": "Q18421861"
+ },
+ {
+  "name": "Faculty of Chemistry of Lodz University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q9379354"
+ },
+ {
+  "name": "Faculty of Civil Engineering, Architecture and Environmental Engineering of Lodz University of Technology",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "architecture",
+   "environmental-science"
+  ],
+  "qid": "Q19869152"
+ },
+ {
+  "name": "Faculty of Electrical, Electronic, Computer and Control Engineering of Lodz University of Technology",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q19838791"
+ },
+ {
+  "name": "Faculty of Management and Production Engineering of Lodz University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "business"
+  ],
+  "qid": "Q18330802"
+ },
+ {
+  "name": "Faculty of Material Technologies and Textile Design of Lodz University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "design"
+  ],
+  "qid": "Q19404636"
+ },
+ {
+  "name": "Faculty of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q19799163"
+ },
+ {
+  "name": "Faculty of Process and Environmental Engineering of Lodz University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q15649457"
+ },
+ {
+  "name": "Faculty of Technical Physics, Information Technology and Applied Mathematics of Lodz University of Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics"
+  ],
+  "qid": "Q19938035"
+ },
+ {
+  "name": "Institute of Electrical Engineering Systems (Lodz University of Technology)",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q19400728"
+ },
+ {
+  "name": "Institute of Electrical Power Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q18604487"
+ },
+ {
+  "name": "Institute of Mechatronics and Information Systems",
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "qid": "Q18759514"
+ },
+ {
+  "name": "International Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9186316"
+ }
+]

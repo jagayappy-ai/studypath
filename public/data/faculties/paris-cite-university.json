@@ -1,0 +1,45 @@
+[
+ {
+  "name": "Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q110179291"
+ },
+ {
+  "name": "Faculty of Law of the University Paris-Cité",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q3550813"
+ },
+ {
+  "name": "Faculty of Sciences University Paris-Cité",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q109024380"
+ },
+ {
+  "name": "Paris Institute of Earth Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q3152060"
+ },
+ {
+  "name": "Paris University Institute of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q3152723"
+ }
+]

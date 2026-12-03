@@ -1,0 +1,28 @@
+[
+ {
+  "name": "School of Mining Engineering of Madrid",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "geology-mining"
+  ],
+  "qid": "Q7432518"
+ },
+ {
+  "name": "School of Telecommunication Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5838964"
+ },
+ {
+  "name": "Superior Technical School of Architecture of Madrid",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q860076"
+ }
+]

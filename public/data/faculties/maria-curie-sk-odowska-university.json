@@ -1,0 +1,84 @@
+[
+ {
+  "name": "Department of Religious Studies and Ancient Philosophy of MSCU",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q51030673"
+ },
+ {
+  "name": "Faculty of Chemistry of MSCU",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q9379359"
+ },
+ {
+  "name": "Faculty of Earth Sciences and Spatial Management of MSCU",
+  "fields": [
+   "business",
+   "environmental-science"
+  ],
+  "qid": "Q16616876"
+ },
+ {
+  "name": "Faculty of Economics of MSCU",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q9379373"
+ },
+ {
+  "name": "Faculty of Humanities of MSCU",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q9379467"
+ },
+ {
+  "name": "Faculty of Law and Administration of MSCU",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q9379664"
+ },
+ {
+  "name": "Faculty of Pedagogy and Psychology of MSCU",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q9379639"
+ },
+ {
+  "name": "Faculty of Philosophy and Sociology of MSCU",
+  "fields": [
+   "philosophy",
+   "sociology"
+  ],
+  "qid": "Q16616811"
+ },
+ {
+  "name": "History Institute of MSCU",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q16560101"
+ },
+ {
+  "name": "Institute of Fine Arts of Maria Curie-Skłodowska University",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q88013163"
+ },
+ {
+  "name": "Institute of Music of Maria Curie-Skłodowska University",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q88013161"
+ }
+]

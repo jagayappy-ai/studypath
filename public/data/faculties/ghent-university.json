@@ -1,0 +1,91 @@
+[
+ {
+  "name": "Faculty of Arts and Philosophy Ghent",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q21771875"
+ },
+ {
+  "name": "Faculty of Bioscience Engineering Ghent",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q18665876"
+ },
+ {
+  "name": "Faculty of Economics and Business Administration Ghent",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q26974025"
+ },
+ {
+  "name": "Faculty of Engineering and Architecture Ghent",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "architecture"
+  ],
+  "qid": "Q26973860"
+ },
+ {
+  "name": "Faculty of Law Ghent",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q26979594"
+ },
+ {
+  "name": "Faculty of Medicine and Health Sciences Ghent",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q21771873"
+ },
+ {
+  "name": "Faculty of Pharmaceutical Sciences",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q21152641"
+ },
+ {
+  "name": "Faculty of Political and Social Sciences Ghent",
+  "fields": [
+   "political-science",
+   "sociology"
+  ],
+  "qid": "Q26979591"
+ },
+ {
+  "name": "Faculty of Psychology and Educational Sciences Ghent",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q27005775"
+ },
+ {
+  "name": "Faculty of Sciences Ghent",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q26973554"
+ },
+ {
+  "name": "Vlerick Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q1853320"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Faculty of Communications, Marmara University",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q6056428"
+ },
+ {
+  "name": "Marmara University Ataturk Faculty Of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q6046955"
+ },
+ {
+  "name": "Marmara University Faculty of Economics and Administrative Sciences",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q6772079"
+ },
+ {
+  "name": "Marmara University Faculty of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q109745079"
+ },
+ {
+  "name": "Marmara University Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q6086297"
+ }
+]

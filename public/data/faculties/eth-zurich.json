@@ -1,0 +1,53 @@
+[
+ {
+  "name": "Department of Computer Science, ETH Zürich",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q44691956"
+ },
+ {
+  "name": "Department of Mathematics, ETH Zurich",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q131700014"
+ },
+ {
+  "name": "ETH Department of Biosystems Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q22444273"
+ },
+ {
+  "name": "ETH Zurich Faculty of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q5324466"
+ },
+ {
+  "name": "Institute of Geophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q133812160"
+ },
+ {
+  "name": "Institute of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q133812286"
+ },
+ {
+  "name": "Institute of Molecular Systems Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q115117760"
+ }
+]

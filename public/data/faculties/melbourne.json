@@ -1,0 +1,254 @@
+[
+ {
+  "name": "Faculty of Fine Arts and Music, University of Melbourne",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q7895733"
+ },
+ {
+  "name": "Graduate School of Humanities and Social Sciences, University of Melbourne",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q5592034"
+ },
+ {
+  "name": "Melbourne Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q6811823"
+ },
+ {
+  "name": "Melbourne School of Continental Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q6811870"
+ },
+ {
+  "name": "Melbourne School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q17012431"
+ },
+ {
+  "name": "University of Melbourne - Melbourne School of Psychological Sciences",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101006152"
+ },
+ {
+  "name": "University of Melbourne - NorthWest Academic Centre - Western Clinical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006396"
+ },
+ {
+  "name": "University of Melbourne - Western Clinical School Footscray",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005876"
+ },
+ {
+  "name": "University of Melbourne Department of Accounting",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q101006145"
+ },
+ {
+  "name": "University of Melbourne Department of Biochemistry and Molecular Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101006262"
+ },
+ {
+  "name": "University of Melbourne Department of Computing and Information Systems",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101006147"
+ },
+ {
+  "name": "University of Melbourne Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101006263"
+ },
+ {
+  "name": "University of Melbourne Department of English and Theatre Studies",
+  "fields": [
+   "linguistics",
+   "arts"
+  ],
+  "qid": "Q101006264"
+ },
+ {
+  "name": "University of Melbourne Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101006149"
+ },
+ {
+  "name": "University of Melbourne Department of Forestry and Ecosystem Science",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101006266"
+ },
+ {
+  "name": "University of Melbourne Department of Management and Marketing",
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "qid": "Q101006148"
+ },
+ {
+  "name": "University of Melbourne Department of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101006265"
+ },
+ {
+  "name": "University of Melbourne Department of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101006268"
+ },
+ {
+  "name": "University of Melbourne Department of Medicine Austin Health and Northern Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005903"
+ },
+ {
+  "name": "University of Melbourne Department of Microbiology and Immunology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101006269"
+ },
+ {
+  "name": "University of Melbourne Department of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101005667"
+ },
+ {
+  "name": "University of Melbourne Department of Obstetrics and Gynaecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101006270"
+ },
+ {
+  "name": "University of Melbourne Department of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101005669"
+ },
+ {
+  "name": "University of Melbourne Faculty of Business and Economics",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101006274"
+ },
+ {
+  "name": "University of Melbourne Graduate School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101006150"
+ },
+ {
+  "name": "University of Melbourne Melbourne Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006153"
+ },
+ {
+  "name": "University of Melbourne Saint Vincent's Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005872"
+ },
+ {
+  "name": "University of Melbourne School of Culture and Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101006276"
+ },
+ {
+  "name": "University of Melbourne School of Dental Science",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101006155"
+ },
+ {
+  "name": "University of Melbourne School of Historical and Philosophical Studies - History",
+  "fields": [
+   "history",
+   "philosophy"
+  ],
+  "qid": "Q101006277"
+ },
+ {
+  "name": "University of Melbourne School of Historical and Philosophical Studies - Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101006156"
+ },
+ {
+  "name": "University of Melbourne School of Languages and Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101006278"
+ },
+ {
+  "name": "University of Melbourne School of Social and Political Sciences",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101006158"
+ },
+ {
+  "name": "University of Melbourne United Faculty of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101006280"
+ }
+]

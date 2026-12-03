@@ -1,0 +1,84 @@
+[
+ {
+  "name": "Faculty of Biology, University of Gdańsk",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q9379328"
+ },
+ {
+  "name": "Faculty of Chemistry, University of Gdańsk",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q9379358"
+ },
+ {
+  "name": "Faculty of Economics, University of Gdansk",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q9379374"
+ },
+ {
+  "name": "Faculty of History, University of Gdańsk",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q9379459"
+ },
+ {
+  "name": "Faculty of Languages, University of Gdansk",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q9379411"
+ },
+ {
+  "name": "Faculty of Law and Administration, University of Gdańsk",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q9379661"
+ },
+ {
+  "name": "Faculty of Management, University of Gdańsk",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q9379741"
+ },
+ {
+  "name": "Faculty of Mathematics, Physics and Informatics, University of Gdańsk",
+  "fields": [
+   "computer-science",
+   "mathematics",
+   "physics"
+  ],
+  "qid": "Q9379522"
+ },
+ {
+  "name": "Faculty of Oceanography and Geography, University of Gdańsk",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q9379625"
+ },
+ {
+  "name": "Faculty of Social Sciences, University of Gdańsk",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q9379591"
+ },
+ {
+  "name": "Intercollegiate Faculty of Biotechnology of University of Gdańsk and Medical University of Gdańsk",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q11783944"
+ }
+]

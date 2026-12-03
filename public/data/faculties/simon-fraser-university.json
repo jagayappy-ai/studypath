@@ -1,0 +1,134 @@
+[
+ {
+  "name": "Simon Fraser University Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101008845"
+ },
+ {
+  "name": "Simon Fraser University Department of Biomedical Physiology and Kinesiology",
+  "fields": [
+   "medicine",
+   "sports"
+  ],
+  "qid": "Q101008846"
+ },
+ {
+  "name": "Simon Fraser University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101008847"
+ },
+ {
+  "name": "Simon Fraser University Department of Earth Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101008848"
+ },
+ {
+  "name": "Simon Fraser University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101008849"
+ },
+ {
+  "name": "Simon Fraser University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101008885"
+ },
+ {
+  "name": "Simon Fraser University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101008886"
+ },
+ {
+  "name": "Simon Fraser University Department of Molecular Biology and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101008887"
+ },
+ {
+  "name": "Simon Fraser University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q117477861"
+ },
+ {
+  "name": "Simon Fraser University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101008889"
+ },
+ {
+  "name": "Simon Fraser University Department of Sociology and Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101008890"
+ },
+ {
+  "name": "Simon Fraser University Faculty of Arts and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101008891"
+ },
+ {
+  "name": "Simon Fraser University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101008892"
+ },
+ {
+  "name": "Simon Fraser University Faculty of Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101008893"
+ },
+ {
+  "name": "Simon Fraser University Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101008895"
+ },
+ {
+  "name": "Simon Fraser University Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101008894"
+ },
+ {
+  "name": "Simon Fraser University School of Computing Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q135933148"
+ },
+ {
+  "name": "Simon Fraser University School of Resource and Environmental Management",
+  "fields": [
+   "business",
+   "environmental-science"
+  ],
+  "qid": "Q101008896"
+ }
+]

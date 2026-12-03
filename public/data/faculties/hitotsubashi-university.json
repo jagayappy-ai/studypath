@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Faculty of Commerce and Management, Hitotsubashi University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q125102309"
+ },
+ {
+  "name": "Faculty of Economics, Hitotsubashi University",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q125102307"
+ },
+ {
+  "name": "Faculty of Law, Hitotsubashi University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102302"
+ },
+ {
+  "name": "Graduate School of Business Administration, Hitotsubashi University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q125102310"
+ },
+ {
+  "name": "Graduate School of Economics, Hitotsubashi University",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q125102308"
+ },
+ {
+  "name": "Graduate School of Law, Hitotsubashi University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102304"
+ },
+ {
+  "name": "Graduate School of Social Sciences, Hitotsubashi University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q125102306"
+ },
+ {
+  "name": "Hitotsubashi University Graduate School of Law & Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q48762027"
+ },
+ {
+  "name": "School of Business Administration, Hitotsubashi University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q48762166"
+ },
+ {
+  "name": "School of International and Public Policy, Hitotsubashi University",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q134595085"
+ }
+]

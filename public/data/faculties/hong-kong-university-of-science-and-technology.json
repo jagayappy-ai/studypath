@@ -1,0 +1,16 @@
+[
+ {
+  "name": "HKUST Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q5630006"
+ },
+ {
+  "name": "HKUST School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q138664997"
+ }
+]

@@ -1,0 +1,241 @@
+[
+ {
+  "name": "Dalla Lana School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q17009784"
+ },
+ {
+  "name": "Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009593"
+ },
+ {
+  "name": "Department of Chemical Engineering and Applied Chemistry, University of Toronto",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q113677046"
+ },
+ {
+  "name": "Department of Chemistry, University of Toronto",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q96412755"
+ },
+ {
+  "name": "Department of Civil and Mineral Engineering, University of Toronto",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "geology-mining"
+  ],
+  "qid": "Q99289895"
+ },
+ {
+  "name": "Department of Family and Community Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45135544"
+ },
+ {
+  "name": "Department of Human Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q118279375"
+ },
+ {
+  "name": "Department of Materials Science and Engineering, University of Toronto",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q99289896"
+ },
+ {
+  "name": "Department of Mechanical and Industrial Engineering, University of Toronto",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q99289897"
+ },
+ {
+  "name": "Department of Medical Biophysics",
+  "fields": [
+   "medicine",
+   "physics"
+  ],
+  "qid": "Q45132406"
+ },
+ {
+  "name": "Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009712"
+ },
+ {
+  "name": "Department of Physics, University of Toronto",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101009722"
+ },
+ {
+  "name": "Department of Slavic Languages & Literatures, University of Toronto",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q111286048"
+ },
+ {
+  "name": "Edward S. Rogers Sr. Department of Electrical and Computer Engineering, University of Toronto",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q99289899"
+ },
+ {
+  "name": "Factor-Inwentash Faculty of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q141018708"
+ },
+ {
+  "name": "Factor-Inwentash Faculty of Social Work building",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q111512885"
+ },
+ {
+  "name": "Henry N.R. Jackman Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7896483"
+ },
+ {
+  "name": "Institute of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q6039942"
+ },
+ {
+  "name": "John H. Daniels Faculty of Architecture, Landscape, and Design",
+  "fields": [
+   "architecture",
+   "design"
+  ],
+  "qid": "Q6236769"
+ },
+ {
+  "name": "Lawrence Bloomberg Faculty of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q136544488"
+ },
+ {
+  "name": "Leslie Dan Faculty of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q6530755"
+ },
+ {
+  "name": "Munk School of Global Affairs and Public Policy (at Trinity College)",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q111193270"
+ },
+ {
+  "name": "Rotman School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7370553"
+ },
+ {
+  "name": "Temerty Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7896486"
+ },
+ {
+  "name": "University of Toronto Department of Nutritional Sciences",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q101009719"
+ },
+ {
+  "name": "University of Toronto Faculty of Applied Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7896479"
+ },
+ {
+  "name": "University of Toronto Faculty of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q7896480"
+ },
+ {
+  "name": "University of Toronto Faculty of Forestry",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101009731"
+ },
+ {
+  "name": "University of Toronto Faculty of Kinesiology and Physical Education",
+  "fields": [
+   "education",
+   "sports"
+  ],
+  "qid": "Q101009732"
+ },
+ {
+  "name": "University of Toronto Faculty of Medicine Department of Otolaryngology - Head and Neck Surgery",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009733"
+ },
+ {
+  "name": "University of Toronto Faculty of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q7896473"
+ }
+]

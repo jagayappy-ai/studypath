@@ -1,0 +1,90 @@
+[
+ {
+  "name": "Assam University Abanindranath Tagore School of Creative Arts and Communication Studies",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101004229"
+ },
+ {
+  "name": "Assam University Aryabhatta School of Earth Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101004231"
+ },
+ {
+  "name": "Assam University Ashutosh Mukhopadhyay School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101004232"
+ },
+ {
+  "name": "Assam University Department of Life Sciences and Bio-informatics",
+  "fields": [
+   "computer-science",
+   "biology"
+  ],
+  "qid": "Q101004235"
+ },
+ {
+  "name": "Assam University E P Odam School of Environmental Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101004236"
+ },
+ {
+  "name": "Assam University Hargobind Khurana School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101004237"
+ },
+ {
+  "name": "Assam University Jadunath Sarkar School of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101004238"
+ },
+ {
+  "name": "Assam University Mahatma Gandhi School of Economics and Commerce",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101004239"
+ },
+ {
+  "name": "Assam University Rabindranath Tagore School of Indian Languages and Cultural Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101004240"
+ },
+ {
+  "name": "Assam University Sarvepalli Radhakrishnan School of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101004241"
+ },
+ {
+  "name": "Assam University Suniti Kumar Chattopadhyay School of English and Foreign Language Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101004243"
+ },
+ {
+  "name": "Assam University Triguna Sen School of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101004245"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "name": "College of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q72044120"
+ },
+ {
+  "name": "College of Social Sciences and International Studies",
+  "fields": [
+   "international-relations",
+   "sociology"
+  ],
+  "qid": "Q73216854"
+ },
+ {
+  "name": "Faculty of Environment, Science and Economy",
+  "fields": [
+   "economics",
+   "environmental-science"
+  ],
+  "qid": "Q114708592"
+ },
+ {
+  "name": "Faculty of Health and Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q114709436"
+ },
+ {
+  "name": "Faculty of Humanities, Arts and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q114710669"
+ }
+]

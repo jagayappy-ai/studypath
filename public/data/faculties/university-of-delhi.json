@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Department of Business Economics, University of Delhi-South Campus",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q5260166"
+ },
+ {
+  "name": "Department of East Asian Studies, University of Delhi",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q19891294"
+ },
+ {
+  "name": "Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q5429002"
+ },
+ {
+  "name": "Faculty of Management Studies",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q5429013"
+ },
+ {
+  "name": "Shri Ram College of Commerce",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q4788786"
+ },
+ {
+  "name": "University of Delhi Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101004067"
+ },
+ {
+  "name": "University of Delhi Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101004068"
+ },
+ {
+  "name": "University of Delhi Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101004070"
+ },
+ {
+  "name": "University of Delhi Department of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101004071"
+ },
+ {
+  "name": "University of Delhi Department of Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101004072"
+ },
+ {
+  "name": "University of Delhi Department of Physics and Astrophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101004073"
+ },
+ {
+  "name": "University of Delhi Department of Plant Molecular Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101004074"
+ },
+ {
+  "name": "University of Delhi Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101004075"
+ },
+ {
+  "name": "University of Delhi Department of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101004076"
+ },
+ {
+  "name": "University of Delhi Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101004077"
+ },
+ {
+  "name": "University of Delhi Faculty of Applied Social Sciences and Humanities",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101004078"
+ },
+ {
+  "name": "University of Delhi Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101004081"
+ },
+ {
+  "name": "University of Delhi Faculty of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101004083"
+ },
+ {
+  "name": "University of Delhi Faculty of Music and Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101004084"
+ },
+ {
+  "name": "University of Delhi Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101004086"
+ },
+ {
+  "name": "University of Delhi School of Environmental Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101004092"
+ }
+]

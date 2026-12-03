@@ -1,0 +1,130 @@
+[
+ {
+  "name": "University of New Brunswick Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101009036"
+ },
+ {
+  "name": "University of New Brunswick Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7895900"
+ },
+ {
+  "name": "University of New Brunswick Faculty of Nursing in Bathurst",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101008837"
+ },
+ {
+  "name": "University of New Brunswick Faculty of Nursing in Fredericton",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101009037"
+ },
+ {
+  "name": "University of New Brunswick Faculty of Nursing in Moncton",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101009315"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101009038"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Department of Earth Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009039"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009040"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101009041"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Department of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101009042"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101009043"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101009044"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009045"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Faculty of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101009048"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Faculty of Forestry and Environmental Management",
+  "fields": [
+   "business",
+   "agriculture",
+   "environmental-science"
+  ],
+  "qid": "Q101009049"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Faculty of Kinesiology",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q101009050"
+ },
+ {
+  "name": "University of New Brunswick Fredericton Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009051"
+ }
+]

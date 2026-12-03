@@ -1,0 +1,75 @@
+[
+ {
+  "name": "Department of Slavic Philology, University of Lodz",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q108651075"
+ },
+ {
+  "name": "Faculty of Biology and Envirormental Protection, University of Łódź",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q9379340"
+ },
+ {
+  "name": "Faculty of Chemistry, University of Łódź",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q9379367"
+ },
+ {
+  "name": "Faculty of Educational Sciences, University of Łódź",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q19401653"
+ },
+ {
+  "name": "Faculty of International and Political Studies University of Lodz",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q5428998"
+ },
+ {
+  "name": "Faculty of Management University of Lodz",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q5429015"
+ },
+ {
+  "name": "Faculty of Philosophy and History, University of Łódź",
+  "fields": [
+   "history",
+   "philosophy"
+  ],
+  "qid": "Q9379424"
+ },
+ {
+  "name": "Faculty of Physics and Applied Informatics, University of Łódź",
+  "fields": [
+   "computer-science",
+   "physics"
+  ],
+  "qid": "Q9379444"
+ },
+ {
+  "name": "University of Łódź – Faculty of Mathematics and Computer Science",
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "qid": "Q9379540"
+ },
+ {
+  "name": "University of Lodz Faculty of Philology",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q9379420"
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Department of Medicine, University of California, San Francisco",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45132549"
+ },
+ {
+  "name": "Department of Radiology and Biomedical Imaging, University of California, San Francisco",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45133840"
+ },
+ {
+  "name": "University of California San Francisco Department of Anthropology History and Social Medicine",
+  "fields": [
+   "medicine",
+   "history",
+   "sociology"
+  ],
+  "qid": "Q101028853"
+ },
+ {
+  "name": "University of California San Francisco Department of Cellular and Molecular Pharmacology",
+  "fields": [
+   "pharmacy",
+   "biology"
+  ],
+  "qid": "Q101028855"
+ },
+ {
+  "name": "University of California San Francisco Department of Epidemiology and Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101028863"
+ },
+ {
+  "name": "University of California San Francisco Department of Family and Community Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101028865"
+ },
+ {
+  "name": "University of California San Francisco Department of Family Health Care Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101028866"
+ },
+ {
+  "name": "University of California San Francisco Department of Microbiology and Immunology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101028869"
+ },
+ {
+  "name": "University of California San Francisco Department of Obstetrics Gynecology and Reproductive Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101028875"
+ },
+ {
+  "name": "University of California San Francisco Department of Physiological Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101028887"
+ },
+ {
+  "name": "University of California San Francisco Department of Radiology and Biomedical Imagery",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101028894"
+ },
+ {
+  "name": "University of California San Francisco School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101028901"
+ },
+ {
+  "name": "University of California, San Francisco School of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q7895180"
+ },
+ {
+  "name": "University of California, San Francisco School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q30265991"
+ }
+]

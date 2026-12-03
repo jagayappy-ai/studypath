@@ -1,0 +1,205 @@
+[
+ {
+  "name": "Telfer School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q3577862"
+ },
+ {
+  "name": "University of Ottawa Department of Biochemistry Microbiology and Immunology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009421"
+ },
+ {
+  "name": "University of Ottawa Department of Cellular and Molecular Medicine",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101009424"
+ },
+ {
+  "name": "University of Ottawa Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101009425"
+ },
+ {
+  "name": "University of Ottawa Department of Civil Engineering",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q99289884"
+ },
+ {
+  "name": "University of Ottawa Department of Classics and Religious Studies",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101009427"
+ },
+ {
+  "name": "University of Ottawa Department of Department of Obstetrics Gynecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009428"
+ },
+ {
+  "name": "University of Ottawa Department of Earth Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009429"
+ },
+ {
+  "name": "University of Ottawa Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101009430"
+ },
+ {
+  "name": "University of Ottawa Department of Epidemiology and Community Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009431"
+ },
+ {
+  "name": "University of Ottawa Department of Family Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009432"
+ },
+ {
+  "name": "University of Ottawa Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101010973"
+ },
+ {
+  "name": "University of Ottawa Department of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101009434"
+ },
+ {
+  "name": "University of Ottawa Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101009437"
+ },
+ {
+  "name": "University of Ottawa Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101009440"
+ },
+ {
+  "name": "University of Ottawa Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q114393385"
+ },
+ {
+  "name": "University of Ottawa Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009442"
+ },
+ {
+  "name": "University of Ottawa Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7896043"
+ },
+ {
+  "name": "University of Ottawa Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q5429035"
+ },
+ {
+  "name": "University of Ottawa Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q100998771"
+ },
+ {
+  "name": "University of Ottawa Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q28163399"
+ },
+ {
+  "name": "University of Ottawa School of Engineering Design and Teaching Innovation",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "design"
+  ],
+  "qid": "Q114393312"
+ },
+ {
+  "name": "University of Ottawa School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101009446"
+ },
+ {
+  "name": "University of Ottawa School of Political Studies",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101009448"
+ },
+ {
+  "name": "University of Ottawa School of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101009449"
+ },
+ {
+  "name": "University of Ottawa School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009451"
+ },
+ {
+  "name": "University of Ottawa School of Translation and Interpretation",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009452"
+ }
+]

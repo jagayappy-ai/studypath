@@ -1,0 +1,59 @@
+[
+ {
+  "name": "Faculté d’aménagement, d’architecture, d’art et de design de l'Université Laval",
+  "fields": [
+   "architecture",
+   "design"
+  ],
+  "qid": "Q16635547"
+ },
+ {
+  "name": "Faculté de pharmacie de l’Université de Montréal",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q111916307"
+ },
+ {
+  "name": "Faculté de philosophie de l'Université Laval",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q3064297"
+ },
+ {
+  "name": "Faculty of music at Laval University",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q104660863"
+ },
+ {
+  "name": "Graduate School of International Studies",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q17100606"
+ },
+ {
+  "name": "Laval University Faculty of Agriculture and Food Sciences",
+  "fields": [
+   "agriculture",
+   "food-technology"
+  ],
+  "qid": "Q104661336"
+ },
+ {
+  "name": "Laval University Faculty of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q104663649"
+ }
+]

@@ -1,0 +1,201 @@
+[
+ {
+  "name": "University College Cork College of Arts Celtic Studies and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101071035"
+ },
+ {
+  "name": "University College Cork College of Business and Law",
+  "fields": [
+   "business",
+   "law"
+  ],
+  "qid": "Q101071036"
+ },
+ {
+  "name": "University College Cork College of Medicine and Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q99298692"
+ },
+ {
+  "name": "University College Cork College of Science Engineering and Food Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology",
+   "food-technology"
+  ],
+  "qid": "Q101071037"
+ },
+ {
+  "name": "University College Cork Department of Biochemistry and Cell Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101071039"
+ },
+ {
+  "name": "University College Cork Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101071040"
+ },
+ {
+  "name": "University College Cork Department of Epidemiology and Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101071041"
+ },
+ {
+  "name": "University College Cork Department of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101071046"
+ },
+ {
+  "name": "University College Cork Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101071047"
+ },
+ {
+  "name": "University College Cork Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101071048"
+ },
+ {
+  "name": "University College Cork Department of Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101071049"
+ },
+ {
+  "name": "University College Cork Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101071051"
+ },
+ {
+  "name": "University College Cork Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101071054"
+ },
+ {
+  "name": "University College Cork School of Applied Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101071056"
+ },
+ {
+  "name": "University College Cork School of Biological, Earth and Environmental Sciences",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101071057"
+ },
+ {
+  "name": "University College Cork School of Engineering and Architecture",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "architecture"
+  ],
+  "qid": "Q99290158"
+ },
+ {
+  "name": "University College Cork School of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101071058"
+ },
+ {
+  "name": "University College Cork School of Film, Music and Theatre",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q140588615"
+ },
+ {
+  "name": "University College Cork School of Food and Nutritional Sciences",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q101071059"
+ },
+ {
+  "name": "University College Cork School of Geography and Archaelogy",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101071060"
+ },
+ {
+  "name": "University College Cork School of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q141259916"
+ },
+ {
+  "name": "University College Cork School of Languages, Literatures and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101071071"
+ },
+ {
+  "name": "University College Cork School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101071072"
+ },
+ {
+  "name": "University College Cork School of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101071073"
+ },
+ {
+  "name": "University College Cork School of Music and Theatre",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101071075"
+ },
+ {
+  "name": "University College Cork School of Philosophy and Sociology",
+  "fields": [
+   "philosophy",
+   "sociology"
+  ],
+  "qid": "Q101071076"
+ }
+]

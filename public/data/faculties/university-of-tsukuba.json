@@ -1,0 +1,39 @@
+[
+ {
+  "name": "School of Art and Design, University of Tsukuba",
+  "fields": [
+   "design",
+   "arts"
+  ],
+  "qid": "Q65277906"
+ },
+ {
+  "name": "School of Humanities and Culture, University of Tsukuba",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q56346641"
+ },
+ {
+  "name": "School of Life and Environmental Sciences, University of Tsukuba",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q85883135"
+ },
+ {
+  "name": "School of Science and Engineering, University of Tsukuba",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q85883134"
+ }
+]

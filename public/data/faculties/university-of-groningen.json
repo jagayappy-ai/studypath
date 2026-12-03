@@ -1,0 +1,65 @@
+[
+ {
+  "name": "University of Groningen Faculty of Behavioural and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q61659641"
+ },
+ {
+  "name": "University of Groningen Faculty of Economics and Business",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q61655624"
+ },
+ {
+  "name": "University of Groningen Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q61659683"
+ },
+ {
+  "name": "University of Groningen Faculty of Medical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q131381373"
+ },
+ {
+  "name": "University of Groningen Faculty of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q61659746"
+ },
+ {
+  "name": "University of Groningen Faculty of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q61659727"
+ },
+ {
+  "name": "University of Groningen Faculty of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q61659659"
+ },
+ {
+  "name": "University of Groningen, Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q119820279"
+ }
+]

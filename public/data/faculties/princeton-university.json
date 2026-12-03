@@ -1,0 +1,151 @@
+[
+ {
+  "name": "Department of Sociology, Princeton University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101028219"
+ },
+ {
+  "name": "Princeton School of Public and International Affairs",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q2349578"
+ },
+ {
+  "name": "Princeton University Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101028200"
+ },
+ {
+  "name": "Princeton University Department of Art and Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101028201"
+ },
+ {
+  "name": "Princeton University Department of Chemical and Biological Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101028204"
+ },
+ {
+  "name": "Princeton University Department of Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101028206"
+ },
+ {
+  "name": "Princeton University Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101028207"
+ },
+ {
+  "name": "Princeton University Department of East Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q7245026"
+ },
+ {
+  "name": "Princeton University Department of Ecology and Evolutionary Biology",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101028209"
+ },
+ {
+  "name": "Princeton University Department of Electrical Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101028210"
+ },
+ {
+  "name": "Princeton University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101028211"
+ },
+ {
+  "name": "Princeton University Department of Geosciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101028213"
+ },
+ {
+  "name": "Princeton University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q54954534"
+ },
+ {
+  "name": "Princeton University Department of Molecular Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101028215"
+ },
+ {
+  "name": "Princeton University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101028217"
+ },
+ {
+  "name": "Princeton University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q85794547"
+ },
+ {
+  "name": "Princeton University Department of Politics",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101028218"
+ },
+ {
+  "name": "Princeton University Department of Spanish and Portuguese Languages and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101028220"
+ },
+ {
+  "name": "Princeton University School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q48741567"
+ },
+ {
+  "name": "Princeton University School of Engineering and Applied Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7245028"
+ }
+]

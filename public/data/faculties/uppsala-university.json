@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Faculty of Law, Uppsala University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q10541494"
+ },
+ {
+  "name": "Faculty of Pharmacy, Uppsala University",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q10494108"
+ },
+ {
+  "name": "Uppsala University Department of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q16442342"
+ },
+ {
+  "name": "Uppsala University Department of Archaeology & Ancient History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q126365371"
+ },
+ {
+  "name": "Uppsala University Department of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q125153112"
+ },
+ {
+  "name": "Uppsala University Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7899174"
+ }
+]

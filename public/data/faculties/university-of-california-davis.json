@@ -1,0 +1,524 @@
+[
+ {
+  "name": "Betty Irene Moore School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q4898845"
+ },
+ {
+  "name": "Institute for Social Sciences, UC Davis College of Letters and Science",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q57083764"
+ },
+ {
+  "name": "University of California Davis Department of Anatomy Physiology and Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018340"
+ },
+ {
+  "name": "University of California Davis Department of Anesthesiology and Pain Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101028478"
+ },
+ {
+  "name": "University of California Davis Department of Biochemistry and Molecular Medicine",
+  "fields": [
+   "medicine",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101018364"
+ },
+ {
+  "name": "University of California Davis Department of Cell Biology and Human Anatomy",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018371"
+ },
+ {
+  "name": "University of California Davis Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101028486"
+ },
+ {
+  "name": "University of California Davis Department of Medical Microbiology and Immunology",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101018453"
+ },
+ {
+  "name": "University of California Davis Department of Medicine and Epidemiology",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101018456"
+ },
+ {
+  "name": "University of California Davis Department of Molecular Biosciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018465"
+ },
+ {
+  "name": "University of California Davis Department of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101028489"
+ },
+ {
+  "name": "University of California Davis Department of Obstetrics and Gynecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101028491"
+ },
+ {
+  "name": "University of California Davis Department of Pathology Microbiology and Immunology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018480"
+ },
+ {
+  "name": "University of California Davis Department of Physical Medicine and Rehabilitation",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101028494"
+ },
+ {
+  "name": "University of California Davis Department of Physiology and Membrane Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018485"
+ },
+ {
+  "name": "University of California Davis Department of Public Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101018506"
+ },
+ {
+  "name": "University of California Davis School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101018538"
+ },
+ {
+  "name": "University of California Davis School of Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q101018539"
+ },
+ {
+  "name": "University of California, Davis Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101018402"
+ },
+ {
+  "name": "University of California, Davis Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101018410"
+ },
+ {
+  "name": "University of California, Davis, College of Agricultural and Environmental Sciences",
+  "fields": [
+   "agriculture",
+   "environmental-science"
+  ],
+  "qid": "Q7864153"
+ },
+ {
+  "name": "University of California, Davis, College of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q7864155"
+ },
+ {
+  "name": "University of California, Davis, College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7864156"
+ },
+ {
+  "name": "University of California, Davis, Department of Agricultural and Resource Economics",
+  "fields": [
+   "economics",
+   "agriculture"
+  ],
+  "qid": "Q101018336"
+ },
+ {
+  "name": "University of California, Davis, Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101018348"
+ },
+ {
+  "name": "University of California, Davis, Department of Art and Art History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101018351"
+ },
+ {
+  "name": "University of California, Davis, Department of Biological and Agricultural Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q101018367"
+ },
+ {
+  "name": "University of California, Davis, Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q104836486"
+ },
+ {
+  "name": "University of California, Davis, Department of Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q104889358"
+ },
+ {
+  "name": "University of California, Davis, Department of Chemical Engineering and Materials Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101018374"
+ },
+ {
+  "name": "University of California, Davis, Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101018379"
+ },
+ {
+  "name": "University of California, Davis, Department of Cinema and Digital Media",
+  "fields": [
+   "journalism",
+   "arts"
+  ],
+  "qid": "Q104836685"
+ },
+ {
+  "name": "University of California, Davis, Department of Civil and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101018387"
+ },
+ {
+  "name": "University of California, Davis, Department of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101018389"
+ },
+ {
+  "name": "University of California, Davis, Department of Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101018394"
+ },
+ {
+  "name": "University of California, Davis, Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q104889160"
+ },
+ {
+  "name": "University of California, Davis, Department of Design",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q104836688"
+ },
+ {
+  "name": "University of California, Davis, Department of East Asian Languages and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101018399"
+ },
+ {
+  "name": "University of California, Davis, Department of Electrical and Computer Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101018406"
+ },
+ {
+  "name": "University of California, Davis, Department of Environmental Science and Policy",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101018417"
+ },
+ {
+  "name": "University of California, Davis, Department of Environmental Toxicology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101018420"
+ },
+ {
+  "name": "University of California, Davis, Department of Evolution and Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101018423"
+ },
+ {
+  "name": "University of California, Davis, Department of Food Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "food-technology"
+  ],
+  "qid": "Q45135656"
+ },
+ {
+  "name": "University of California, Davis, Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101018434"
+ },
+ {
+  "name": "University of California, Davis, Department of Human Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101018436"
+ },
+ {
+  "name": "University of California, Davis, Department of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101018440"
+ },
+ {
+  "name": "University of California, Davis, Department of Materials Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q104889395"
+ },
+ {
+  "name": "University of California, Davis, Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101018443"
+ },
+ {
+  "name": "University of California, Davis, Department of Mechanical and Aerospace Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q101018448"
+ },
+ {
+  "name": "University of California, Davis, Department of Microbiology and Molecular Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018458"
+ },
+ {
+  "name": "University of California, Davis, Department of Molecular and Cellular Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018463"
+ },
+ {
+  "name": "University of California, Davis, Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101018468"
+ },
+ {
+  "name": "University of California, Davis, Department of Neurobiology, Physiology and Behavior",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018475"
+ },
+ {
+  "name": "University of California, Davis, Department of Nutrition",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q101018477"
+ },
+ {
+  "name": "University of California, Davis, Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101018481"
+ },
+ {
+  "name": "University of California, Davis, Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101018483"
+ },
+ {
+  "name": "University of California, Davis, Department of Plant Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018488"
+ },
+ {
+  "name": "University of California, Davis, Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101018496"
+ },
+ {
+  "name": "University of California, Davis, Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101018504"
+ },
+ {
+  "name": "University of California, Davis, Department of Religious Studies",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q104836691"
+ },
+ {
+  "name": "University of California, Davis, Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101018510"
+ },
+ {
+  "name": "University of California, Davis, Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101018520"
+ },
+ {
+  "name": "University of California, Davis, Department of Theatre and Dance",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101018528"
+ },
+ {
+  "name": "University of California, Davis, Department of Wildlife, Fish and Conservation Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101018536"
+ },
+ {
+  "name": "University of California, Davis, Graduate School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7864159"
+ },
+ {
+  "name": "University of California, Davis, School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q7864161"
+ },
+ {
+  "name": "University of California, Davis, School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7864163"
+ },
+ {
+  "name": "University of California, Davis, School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7864165"
+ },
+ {
+  "name": "University of California, Davis, School of Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q7864166"
+ }
+]

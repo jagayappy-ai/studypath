@@ -1,0 +1,97 @@
+[
+ {
+  "name": "Barcelona East School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q56401362"
+ },
+ {
+  "name": "Barcelona school of agricultural engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "agriculture"
+  ],
+  "qid": "Q11919758"
+ },
+ {
+  "name": "Barcelona School of Building Construction",
+  "fields": [
+   "civil-engineering"
+  ],
+  "qid": "Q11919755"
+ },
+ {
+  "name": "Barcelona School of Informatics",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q4859867"
+ },
+ {
+  "name": "Barcelona School of Telecommunications Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q2749152"
+ },
+ {
+  "name": "Castelldefels School of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q4893579"
+ },
+ {
+  "name": "Department of Physics and Nuclear Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "physics"
+  ],
+  "qid": "Q71166836"
+ },
+ {
+  "name": "Institute of Education Sciences of the UPC",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q105808383"
+ },
+ {
+  "name": "School of Engineering of Terrassa",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q1393835"
+ },
+ {
+  "name": "School of Industrial and Aeronautic Engineering of Terrassa",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q8778223"
+ },
+ {
+  "name": "School of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q8960733"
+ }
+]

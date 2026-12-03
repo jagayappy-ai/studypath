@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Istanbul Technical University Faculty of Chemistry and Metallurgy",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q6033594"
+ },
+ {
+  "name": "Istanbul Technical University Faculty of Computer and Informatics Engineering",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q6040665"
+ },
+ {
+  "name": "Istanbul Technical University Faculty of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q6053338"
+ },
+ {
+  "name": "Istanbul Technical University School of Foreign Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q21528412"
+ },
+ {
+  "name": "ITU Faculty of Civil Engineering",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q5974977"
+ },
+ {
+  "name": "ITU Faculty of Electrical and Electronics Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5974984"
+ },
+ {
+  "name": "ITU Faculty of Maritime",
+  "fields": [
+   "logistics"
+  ],
+  "qid": "Q5974987"
+ }
+]

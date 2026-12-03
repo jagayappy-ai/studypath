@@ -1,0 +1,272 @@
+[
+ {
+  "name": "Department of Geoscience",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q12313659"
+ },
+ {
+  "name": "Department of Geosciences and Natural Resource Management",
+  "fields": [
+   "business",
+   "environmental-science"
+  ],
+  "qid": "Q12318440"
+ },
+ {
+  "name": "Nordic Institute of Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q11991824"
+ },
+ {
+  "name": "University of Copenhagen Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q113472540"
+ },
+ {
+  "name": "University of Copenhagen Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q114774317"
+ },
+ {
+  "name": "University of Copenhagen Department of Biomedical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q124216464"
+ },
+ {
+  "name": "University of Copenhagen Department of Cellular and Molecular Medicine",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q125463918"
+ },
+ {
+  "name": "University of Copenhagen Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q116878122"
+ },
+ {
+  "name": "University of Copenhagen Department of Clinical Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q42103576"
+ },
+ {
+  "name": "University of Copenhagen Department of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q104866012"
+ },
+ {
+  "name": "University of Copenhagen Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q5260205"
+ },
+ {
+  "name": "University of Copenhagen Department of Drug Design and Pharmacology",
+  "fields": [
+   "pharmacy",
+   "design"
+  ],
+  "qid": "Q125463945"
+ },
+ {
+  "name": "University of Copenhagen Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q22086078"
+ },
+ {
+  "name": "University of Copenhagen Department of English, Germanic and Romance Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q12318436"
+ },
+ {
+  "name": "University of Copenhagen Department of Food and Resource Economics",
+  "fields": [
+   "economics",
+   "food-technology"
+  ],
+  "qid": "Q113432242"
+ },
+ {
+  "name": "University of Copenhagen Department of Food Science",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q125463840"
+ },
+ {
+  "name": "University of Copenhagen Department of Forensic Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q125463973"
+ },
+ {
+  "name": "University of Copenhagen Department of Geosciences and Natural Resource Management",
+  "fields": [
+   "business",
+   "environmental-science"
+  ],
+  "qid": "Q25056916"
+ },
+ {
+  "name": "University of Copenhagen Department of Immunology and Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q56604986"
+ },
+ {
+  "name": "University of Copenhagen Department of Nordic Studies and Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q66771580"
+ },
+ {
+  "name": "University of Copenhagen Department of Odontology",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q125463964"
+ },
+ {
+  "name": "University of Copenhagen Department of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q115141117"
+ },
+ {
+  "name": "University of Copenhagen Department of Plant and Environmental Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q125463870"
+ },
+ {
+  "name": "University of Copenhagen Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q12318467"
+ },
+ {
+  "name": "University of Copenhagen Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q35230931"
+ },
+ {
+  "name": "University of Copenhagen Department of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q42157586"
+ },
+ {
+  "name": "University of Copenhagen Department of Science Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q125463865"
+ },
+ {
+  "name": "University of Copenhagen Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q12336281"
+ },
+ {
+  "name": "University of Copenhagen Department of Veterinary and Animal Sciences",
+  "fields": [
+   "veterinary"
+  ],
+  "qid": "Q125463954"
+ },
+ {
+  "name": "University of Copenhagen Department of Veterinary Clinical Sciences",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q125463937"
+ },
+ {
+  "name": "University of Copenhagen Faculty of Health and Medical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q12308403"
+ },
+ {
+  "name": "University of Copenhagen Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q5428989"
+ },
+ {
+  "name": "University of Copenhagen Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7895304"
+ },
+ {
+  "name": "University of Copenhagen Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q12308387"
+ },
+ {
+  "name": "University of Copenhagen Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q7895308"
+ },
+ {
+  "name": "University of Copenhagen Faculty of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q7895309"
+ },
+ {
+  "name": "University of Copenhagen Institute of Exercise and Sport Sciences",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q7895306"
+ }
+]

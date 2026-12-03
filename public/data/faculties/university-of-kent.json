@@ -1,0 +1,137 @@
+[
+ {
+  "name": "University of Kent Department of Film",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q102873932"
+ },
+ {
+  "name": "University of Kent Department of Fine Art",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q86021011"
+ },
+ {
+  "name": "University of Kent Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q86020059"
+ },
+ {
+  "name": "University of Kent Durrell Institute of Conservation and Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q85985345"
+ },
+ {
+  "name": "University of Kent Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q86005272"
+ },
+ {
+  "name": "University of Kent Faculty of Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q86005276"
+ },
+ {
+  "name": "University of Kent Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86005264"
+ },
+ {
+  "name": "University of Kent School of Anthropology and Conservation",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86020066"
+ },
+ {
+  "name": "University of Kent School of Biosciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q86020198"
+ },
+ {
+  "name": "University of Kent School of Computing",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q86021013"
+ },
+ {
+  "name": "University of Kent School of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q86021150"
+ },
+ {
+  "name": "University of Kent School of Engineering and Digital Arts",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86021015"
+ },
+ {
+  "name": "University of Kent School of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86020204"
+ },
+ {
+  "name": "University of Kent School of European Culture and Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86020211"
+ },
+ {
+  "name": "University of Kent School of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86020205"
+ },
+ {
+  "name": "University of Kent School of Mathematics Statistics and Actuarial Science",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q86020200"
+ },
+ {
+  "name": "University of Kent School of Music and Fine Art",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q86021007"
+ },
+ {
+  "name": "University of Kent School of Politics and International Relations",
+  "fields": [
+   "international-relations",
+   "political-science"
+  ],
+  "qid": "Q86020063"
+ }
+]

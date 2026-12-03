@@ -1,0 +1,51 @@
+[
+ {
+  "name": "Sungkyunkwan University College of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101013028"
+ },
+ {
+  "name": "Sungkyunkwan University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101013243"
+ },
+ {
+  "name": "Sungkyunkwan University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101013187"
+ },
+ {
+  "name": "Sungkyunkwan University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q99298801"
+ },
+ {
+  "name": "Sungkyunkwan University School of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101013190"
+ },
+ {
+  "name": "The Academy of East Asian Studies, Sungkyunkwan University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q132190433"
+ },
+ {
+  "name": "The Institute of Legal Studies, Sungkyunkwan University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q133458433"
+ }
+]

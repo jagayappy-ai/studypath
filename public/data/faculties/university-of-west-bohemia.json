@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Faculty of Education, University of West Bohemia in Pilsen",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q11988633"
+ },
+ {
+  "name": "Faculty of Electrical Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11988337"
+ },
+ {
+  "name": "Faculty of Law, University of West Bohemia",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q11988692"
+ },
+ {
+  "name": "Faculty of Mechanical Engineering, University of West Bohemia",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11988905"
+ },
+ {
+  "name": "Ladislav Sutnar Faculty of Design and Art",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q15041725"
+ },
+ {
+  "name": "The Institute of Applied Language Studies, University of West Bohemia",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q100982653"
+ },
+ {
+  "name": "University of West Bohemia Department of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q138341479"
+ },
+ {
+  "name": "University of West Bohemia Faculty of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q11988321"
+ }
+]

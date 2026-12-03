@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Andhra University College of Arts and Commerce",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q16961513"
+ },
+ {
+  "name": "Andhra University College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q4754407"
+ },
+ {
+  "name": "Andhra University College of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q4754404"
+ },
+ {
+  "name": "Andhra University College of Pharmaceutical Sciences",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q4754405"
+ },
+ {
+  "name": "Andhra University College of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q4754406"
+ },
+ {
+  "name": "Andhra University School of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101004323"
+ }
+]

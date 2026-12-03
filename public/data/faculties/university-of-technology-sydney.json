@@ -1,0 +1,73 @@
+[
+ {
+  "name": "University of Technology Sydney Faculty of Arts and Social Sciences",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "sociology"
+  ],
+  "qid": "Q101006594"
+ },
+ {
+  "name": "University of Technology Sydney Faculty of Design Architecture and Building",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "architecture",
+   "design"
+  ],
+  "qid": "Q101005465"
+ },
+ {
+  "name": "University of Technology Sydney Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q100998767"
+ },
+ {
+  "name": "University of Technology Sydney Faculty of Nursing Midwifery and Health",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101005466"
+ },
+ {
+  "name": "University of Technology Sydney Faculty of Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101006595"
+ },
+ {
+  "name": "University of Technology Sydney School of Physics and Advanced Materials",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "physics"
+  ],
+  "qid": "Q101006596"
+ },
+ {
+  "name": "UTS Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q85811703"
+ }
+]

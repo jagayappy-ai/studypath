@@ -1,0 +1,181 @@
+[
+ {
+  "name": "Imperial College Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q15228570"
+ },
+ {
+  "name": "Imperial College Division of Molecular Biosciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q102868596"
+ },
+ {
+  "name": "Imperial College Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q6006474"
+ },
+ {
+  "name": "Imperial College Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q6006478"
+ },
+ {
+  "name": "Imperial College Faculty of Medicine - Charing Cross Campus",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102868605"
+ },
+ {
+  "name": "Imperial College Faculty of Medicine - Chelsea and Westminster Campus",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102868609"
+ },
+ {
+  "name": "Imperial College Faculty of Medicine - Hammersmith Campus",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102868612"
+ },
+ {
+  "name": "Imperial College Faculty of Medicine - Northwick Park and Saint Marks Campus",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102868624"
+ },
+ {
+  "name": "Imperial College Faculty of Medicine - Saint Mary's Campus",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102868627"
+ },
+ {
+  "name": "Imperial College Faculty of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q16937419"
+ },
+ {
+  "name": "Imperial College London Department of Biomolecular Medicine",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q102868665"
+ },
+ {
+  "name": "Imperial College London Department of Biosurgery and Surgical Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q102868668"
+ },
+ {
+  "name": "Imperial College London Department of Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q102868676"
+ },
+ {
+  "name": "Imperial College London Department of Chemical Engineering and Chemical Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q102868681"
+ },
+ {
+  "name": "Imperial College London Department of Epidemiology and Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q102868683"
+ },
+ {
+  "name": "Imperial College London Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q102869386"
+ },
+ {
+  "name": "Imperial College London Department of Investigative Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102869324"
+ },
+ {
+  "name": "Imperial College London Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q102869329"
+ },
+ {
+  "name": "Imperial College London Department of Primary Care and Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102869332"
+ },
+ {
+  "name": "Imperial College London Division of Biology - Silwood Park Campus",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q102869340"
+ },
+ {
+  "name": "Imperial College London Division of Cell and Molecular Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q102869354"
+ },
+ {
+  "name": "Imperial College London Division of Experimental Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102869367"
+ },
+ {
+  "name": "Imperial College London Institute of Clinical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102869392"
+ },
+ {
+  "name": "Imperial College London School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102869409"
+ }
+]

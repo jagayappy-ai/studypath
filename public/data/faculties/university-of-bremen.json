@@ -1,0 +1,53 @@
+[
+ {
+  "name": "Hanse Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q1583692"
+ },
+ {
+  "name": "Universität Bremen Fachbereich 01 Physik/Elektrotechnik",
+  "fields": [
+   "electrical-engineering"
+  ],
+  "qid": "Q101426637"
+ },
+ {
+  "name": "Universität Bremen Fachbereich 03 Mathematik Informatik",
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "qid": "Q101426638"
+ },
+ {
+  "name": "Universität Bremen Fachbereich 04 Produktionstechnik Maschinenbau und Verfahrenstechnik",
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "qid": "Q101426639"
+ },
+ {
+  "name": "Universität Bremen Fachbereich 06 Rechtswissenschaft",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q101426642"
+ },
+ {
+  "name": "Universität Bremen Fachbereich 07 Wirtschaftswissenschaft",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101426643"
+ },
+ {
+  "name": "Universitat Bremen Fachbereich Biologie Chemie",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101426649"
+ }
+]

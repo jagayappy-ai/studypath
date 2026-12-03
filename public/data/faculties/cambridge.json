@@ -1,0 +1,371 @@
+[
+ {
+  "name": "Cambridge Judge Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q2934696"
+ },
+ {
+  "name": "Cambridge University Department of Chemical Engineering and Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q5025585"
+ },
+ {
+  "name": "Cambridge University Engineering Department",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5025593"
+ },
+ {
+  "name": "Department of Biochemistry, University of Cambridge",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q45131702"
+ },
+ {
+  "name": "Department of Clinical Veterinary Medicine, University of Cambridge",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q45132872"
+ },
+ {
+  "name": "Department of Genetics, Cambridge University",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q57981176"
+ },
+ {
+  "name": "Department of Materials Science and Metallurgy, University of Cambridge",
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "qid": "Q5260390"
+ },
+ {
+  "name": "Department of Psychology, University of Cambridge",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q50842564"
+ },
+ {
+  "name": "Department of Veterinary Medicine, Cambridge Veterinary School",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q45135697"
+ },
+ {
+  "name": "Faculty of Economics, University of Cambridge",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q85760301"
+ },
+ {
+  "name": "Faculty of Education, Trumpington House",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q26616717"
+ },
+ {
+  "name": "Faculty of History, University of Cambridge",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q42851432"
+ },
+ {
+  "name": "Faculty of Human, Social, and Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q5428982"
+ },
+ {
+  "name": "Faculty of Mathematics, University of Cambridge",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q5429016"
+ },
+ {
+  "name": "Faculty of Music, Cambridge",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q5429039"
+ },
+ {
+  "name": "Faculty of Philosophy, Cambridge",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q5429044"
+ },
+ {
+  "name": "Institute of Astronomy, Cambridge",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q6039897"
+ },
+ {
+  "name": "Institute of Theoretical Geophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q20707758"
+ },
+ {
+  "name": "School of Clinical Medicine, University of Cambridge",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7432402"
+ },
+ {
+  "name": "School of the Biological Sciences, University of Cambridge",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q45133764"
+ },
+ {
+  "name": "University of Cambridge Department of Archaeology and Anthropology",
+  "fields": [
+   "history",
+   "sociology"
+  ],
+  "qid": "Q86027070"
+ },
+ {
+  "name": "University of Cambridge Department of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7895214"
+ },
+ {
+  "name": "University of Cambridge Department of Computer Science and Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7895212"
+ },
+ {
+  "name": "University of Cambridge Department of East Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86020318"
+ },
+ {
+  "name": "University of Cambridge Department of History and Philosophy of Science",
+  "fields": [
+   "history",
+   "philosophy"
+  ],
+  "qid": "Q5260336"
+ },
+ {
+  "name": "University of Cambridge Department of History of Art",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86020327"
+ },
+ {
+  "name": "University of Cambridge Department of Land Economy",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q86021491"
+ },
+ {
+  "name": "University of Cambridge Department of Medical Genetics",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101010476"
+ },
+ {
+  "name": "University of Cambridge Department of Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q86020335"
+ },
+ {
+  "name": "University of Cambridge Department of Public Health and Primary Care",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q86020878"
+ },
+ {
+  "name": "University of Cambridge Department of Social Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86020339"
+ },
+ {
+  "name": "University of Cambridge Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86020341"
+ },
+ {
+  "name": "University of Cambridge Department of Theoretical and Applied Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86020601"
+ },
+ {
+  "name": "University of Cambridge Division of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86020349"
+ },
+ {
+  "name": "University of Cambridge Division of Biological Anthropology",
+  "fields": [
+   "sociology",
+   "biology"
+  ],
+  "qid": "Q86020818"
+ },
+ {
+  "name": "University of Cambridge Faculty of Architecture and History of Art",
+  "fields": [
+   "architecture",
+   "history"
+  ],
+  "qid": "Q86005293"
+ },
+ {
+  "name": "University of Cambridge Faculty of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q86005297"
+ },
+ {
+  "name": "University of Cambridge Faculty of Earth Sciences and Geography",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q86005301"
+ },
+ {
+  "name": "University of Cambridge Faculty of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q86015345"
+ },
+ {
+  "name": "University of Cambridge Faculty of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86005302"
+ },
+ {
+  "name": "University of Cambridge Faculty of Modern and Medieval Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86005308"
+ },
+ {
+  "name": "University of Cambridge Faculty of Physics and Chemistry",
+  "fields": [
+   "physics",
+   "chemistry"
+  ],
+  "qid": "Q86005313"
+ },
+ {
+  "name": "University of Cambridge Faculty of Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q86005316"
+ },
+ {
+  "name": "University of Cambridge Institute of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q85985381"
+ },
+ {
+  "name": "University of Cambridge School of Arts and Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q86020363"
+ },
+ {
+  "name": "University of Cambridge School of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86020366"
+ },
+ {
+  "name": "University of Cambridge School of the Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q86020759"
+ },
+ {
+  "name": "University of Dhaka Department of History of Art",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q110372591"
+ },
+ {
+  "name": "Yusuf Hamied Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q19945990"
+ }
+]

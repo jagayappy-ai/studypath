@@ -1,0 +1,148 @@
+[
+ {
+  "name": "Cummings School of Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q5194125"
+ },
+ {
+  "name": "Gerald J. and Dorothy R. Friedman School of Nutrition Science and Policy",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q5549275"
+ },
+ {
+  "name": "The Fletcher School of Law and Diplomacy",
+  "fields": [
+   "law",
+   "international-relations"
+  ],
+  "qid": "Q1073441"
+ },
+ {
+  "name": "Tufts Graduate School of Biomedical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7396838"
+ },
+ {
+  "name": "Tufts University Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101015552"
+ },
+ {
+  "name": "Tufts University Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101025840"
+ },
+ {
+  "name": "Tufts University Department of Chemical and Biological Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101025848"
+ },
+ {
+  "name": "Tufts University Department of Civil and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101025849"
+ },
+ {
+  "name": "Tufts University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101025850"
+ },
+ {
+  "name": "Tufts University Department of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101025858"
+ },
+ {
+  "name": "Tufts University Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101015554"
+ },
+ {
+  "name": "Tufts University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101025860"
+ },
+ {
+  "name": "Tufts University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101025861"
+ },
+ {
+  "name": "Tufts University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101025863"
+ },
+ {
+  "name": "Tufts University Department of Public Health and Community Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101015560"
+ },
+ {
+  "name": "Tufts University Department of Urban and Environmental Policy and Planning",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101025870"
+ },
+ {
+  "name": "Tufts University School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7851548"
+ },
+ {
+  "name": "Tufts University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7851551"
+ },
+ {
+  "name": "Tufts University School of Medicine Department of Molecular Biology and Microbiology",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101015562"
+ }
+]

@@ -1,0 +1,297 @@
+[
+ {
+  "name": "Department of Chemical Engineering, Monash University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q45132401"
+ },
+ {
+  "name": "Monash University Central Clinical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006081"
+ },
+ {
+  "name": "Monash University Central Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005731"
+ },
+ {
+  "name": "Monash University Department of Accounting",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q101005734"
+ },
+ {
+  "name": "Monash University Department of Anatomy and Developmental Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005735"
+ },
+ {
+  "name": "Monash University Department of Biochemistry and Molecular Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101005736"
+ },
+ {
+  "name": "Monash University Department of Business Law and Taxation",
+  "fields": [
+   "business",
+   "law"
+  ],
+  "qid": "Q101005737"
+ },
+ {
+  "name": "Monash University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101005738"
+ },
+ {
+  "name": "Monash University Department of Epidemiology and Preventive Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006085"
+ },
+ {
+  "name": "Monash University Department of Epidemiology and Preventive Medicine Clinical Trials Centre",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005723"
+ },
+ {
+  "name": "Monash University Department of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101005739"
+ },
+ {
+  "name": "Monash University Department of Mechanical and Aerospace Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q101005740"
+ },
+ {
+  "name": "Monash University Department of Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005741"
+ },
+ {
+  "name": "Monash University Eastern Health Clinical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005353"
+ },
+ {
+  "name": "Monash University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101005743"
+ },
+ {
+  "name": "Monash University Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q6898253"
+ },
+ {
+  "name": "Monash University Faculty of Information Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101005744"
+ },
+ {
+  "name": "Monash University Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q6898254"
+ },
+ {
+  "name": "Monash University Faculty of Pharmacy and Pharmaceutical Sciences",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q17014193"
+ },
+ {
+  "name": "Monash University Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q6898258"
+ },
+ {
+  "name": "Monash University Gippsland Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005728"
+ },
+ {
+  "name": "Monash University Institute of Railway Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101005746"
+ },
+ {
+  "name": "Monash University Philosophy Department",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101005748"
+ },
+ {
+  "name": "Monash University School of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005751"
+ },
+ {
+  "name": "Monash University School of Biomedical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005752"
+ },
+ {
+  "name": "Monash University School of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101005753"
+ },
+ {
+  "name": "Monash University School of Geography and Environmental Science",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q101005754"
+ },
+ {
+  "name": "Monash University School of Geosciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101005755"
+ },
+ {
+  "name": "Monash University School of Languages Literatures Cultures and Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101006619"
+ },
+ {
+  "name": "Monash University School of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101005756"
+ },
+ {
+  "name": "Monash University School of Nursing and Midwifery - Berwick Campus",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q100992895"
+ },
+ {
+  "name": "Monash University School of Nursing and Midwifery - Peninsula Campus",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q100992866"
+ },
+ {
+  "name": "Monash University School of Philosophical Historical and International Studies",
+  "fields": [
+   "international-relations",
+   "philosophy"
+  ],
+  "qid": "Q101005757"
+ },
+ {
+  "name": "Monash University School of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101005758"
+ },
+ {
+  "name": "Monash University School of Psychological Sciences",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101006165"
+ },
+ {
+  "name": "Monash University School of Public Health and Preventive Medicine - Clayton Campus",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q100992061"
+ },
+ {
+  "name": "Monash University School of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101005761"
+ },
+ {
+  "name": "Monash University Southern Clinical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101005762"
+ },
+ {
+  "name": "School of Earth, Atmosphere and Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q119737207"
+ }
+]

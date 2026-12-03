@@ -1,0 +1,19 @@
+[
+ {
+  "name": "Faculty of Sciences of the University of Salamanca",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q133537862"
+ },
+ {
+  "name": "University of Salamanca Department of English Philology",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q130469340"
+ }
+]

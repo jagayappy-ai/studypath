@@ -1,0 +1,355 @@
+[
+ {
+  "name": "Edinburgh College of Medicine and Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q5338171"
+ },
+ {
+  "name": "Natural Philosophy Department, University of Edinburgh, Drummond Street, Edinburgh",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q17791731"
+ },
+ {
+  "name": "New Building, Medical School, University of Edinburgh, Teviot Place, Edinburgh",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q17570915"
+ },
+ {
+  "name": "Psychology Department, University of Edinburgh, 7 George Square, Edinburgh",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q17791740"
+ },
+ {
+  "name": "Royal (Dick) School of Veterinary Studies",
+  "fields": [
+   "veterinary"
+  ],
+  "qid": "Q7373565"
+ },
+ {
+  "name": "University of Edinburgh Academy of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q7895358"
+ },
+ {
+  "name": "University of Edinburgh Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q624403"
+ },
+ {
+  "name": "University of Edinburgh College of Humanities and Social Science",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010674"
+ },
+ {
+  "name": "University of Edinburgh College of Medicine and Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q86021488"
+ },
+ {
+  "name": "University of Edinburgh College of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q7895359"
+ },
+ {
+  "name": "University of Edinburgh Department of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q101010664"
+ },
+ {
+  "name": "University of Edinburgh Department of Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010665"
+ },
+ {
+  "name": "University of Edinburgh Department of English Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010672"
+ },
+ {
+  "name": "University of Edinburgh Division of European Languages and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101046328"
+ },
+ {
+  "name": "University of Edinburgh Division of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101046329"
+ },
+ {
+  "name": "University of Edinburgh Division of Pathway Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101046332"
+ },
+ {
+  "name": "University of Edinburgh Graduate School of Social and Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q86026498"
+ },
+ {
+  "name": "University of Edinburgh Institute of Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101046342"
+ },
+ {
+  "name": "University of Edinburgh Institute of Earth Science",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q85985224"
+ },
+ {
+  "name": "University of Edinburgh Institute of Evolutionary Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101046344"
+ },
+ {
+  "name": "University of Edinburgh Institute of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q85985153"
+ },
+ {
+  "name": "University of Edinburgh Institute of Molecular Plant Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101046348"
+ },
+ {
+  "name": "University of Edinburgh Institute of Structural and Molecular Biology",
+  "fields": [
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q101046350"
+ },
+ {
+  "name": "University of Edinburgh Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q2635089"
+ },
+ {
+  "name": "University of Edinburgh Moray House School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q86021465"
+ },
+ {
+  "name": "University of Edinburgh Philosophy Department",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101046428"
+ },
+ {
+  "name": "University of Edinburgh Psychology Department",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q86019271"
+ },
+ {
+  "name": "University of Edinburgh Royal Dick School of Veterinary Studies",
+  "fields": [
+   "veterinary"
+  ],
+  "qid": "Q86018219"
+ },
+ {
+  "name": "University of Edinburgh School of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101010673"
+ },
+ {
+  "name": "University of Edinburgh School of Biomedical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895360"
+ },
+ {
+  "name": "University of Edinburgh School of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q7895362"
+ },
+ {
+  "name": "University of Edinburgh School of Clinical Sciences and Community Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895364"
+ },
+ {
+  "name": "University of Edinburgh School of Divinity",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101010675"
+ },
+ {
+  "name": "University of Edinburgh School of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q7895363"
+ },
+ {
+  "name": "University of Edinburgh School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86018155"
+ },
+ {
+  "name": "University of Edinburgh School of GeoSciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q7895367"
+ },
+ {
+  "name": "University of Edinburgh School of GeoSciences Crew Building",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101010676"
+ },
+ {
+  "name": "University of Edinburgh School of Health in Social Science",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q7895366"
+ },
+ {
+  "name": "University of Edinburgh School of History, Classics and Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q17985041"
+ },
+ {
+  "name": "University of Edinburgh School of Informatics",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q843016"
+ },
+ {
+  "name": "University of Edinburgh School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7895368"
+ },
+ {
+  "name": "University of Edinburgh School of Literatures, Languages and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q7895369"
+ },
+ {
+  "name": "University of Edinburgh School of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q86019152"
+ },
+ {
+  "name": "University of Edinburgh School of Molecular Genetic and Population Health Sciences",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101010677"
+ },
+ {
+  "name": "University of Edinburgh School of Philosophy, Psychology and Language Sciences",
+  "fields": [
+   "psychology",
+   "linguistics",
+   "philosophy"
+  ],
+  "qid": "Q7895370"
+ },
+ {
+  "name": "University of Edinburgh School of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q7895372"
+ },
+ {
+  "name": "University of Edinburgh School of Social and Political Sciences",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q7895373"
+ },
+ {
+  "name": "University Of Edinburgh, Reid School of Music, 14 Bristo Square, Edinburgh",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q17570919"
+ }
+]

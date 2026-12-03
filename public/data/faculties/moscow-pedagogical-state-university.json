@@ -1,0 +1,33 @@
+[
+ {
+  "name": "Biology and Chemistry Department of Moscow State Pedagogical University",
+  "fields": [
+   "education",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q21639921"
+ },
+ {
+  "name": "Geographical faculty MPSU",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q4135587"
+ },
+ {
+  "name": "Institute of Arts of Moscow State Pedagogical University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q4502124"
+ },
+ {
+  "name": "Institute of History and Politics MPGU",
+  "fields": [
+   "political-science",
+   "history"
+  ],
+  "qid": "Q4204525"
+ }
+]

@@ -1,0 +1,153 @@
+[
+ {
+  "name": "A. James Clark School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q4647997"
+ },
+ {
+  "name": "College of business and management, University of Maryland",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q104699122"
+ },
+ {
+  "name": "Robert H. Smith School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7345110"
+ },
+ {
+  "name": "University of Maryland at College Park Department of Radio, Television, and Film",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q132824792"
+ },
+ {
+  "name": "University of Maryland College of Agriculture and Natural Resources",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q7895681"
+ },
+ {
+  "name": "University of Maryland College of Arts and Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q53489176"
+ },
+ {
+  "name": "University of Maryland College of Behavioral and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q7895682"
+ },
+ {
+  "name": "University of Maryland College of Computer, Mathematical, and Natural Sciences",
+  "fields": [
+   "computer-science",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q22096072"
+ },
+ {
+  "name": "University of Maryland College of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q110637699"
+ },
+ {
+  "name": "University of Maryland College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q111432858"
+ },
+ {
+  "name": "University of Maryland Department of Art History and Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q139971081"
+ },
+ {
+  "name": "University of Maryland Department of Geographical Sciences",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q130409509"
+ },
+ {
+  "name": "University of Maryland Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q116379805"
+ },
+ {
+  "name": "University of Maryland Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q138961283"
+ },
+ {
+  "name": "University of Maryland School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7895693"
+ },
+ {
+  "name": "University of Maryland School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q7895696"
+ },
+ {
+  "name": "University of Maryland School of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q109698733"
+ },
+ {
+  "name": "University of Maryland School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q58111120"
+ },
+ {
+  "name": "University of Maryland School of Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q7895699"
+ },
+ {
+  "name": "Virginia–Maryland Regional College of Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q7934736"
+ }
+]

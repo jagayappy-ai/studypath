@@ -1,0 +1,224 @@
+[
+ {
+  "name": "Corcoran School of the Arts & Design",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q1132041"
+ },
+ {
+  "name": "Elliott School of International Affairs",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q5365722"
+ },
+ {
+  "name": "George Washington University Department of Accountancy",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q101030442"
+ },
+ {
+  "name": "George Washington University Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101030444"
+ },
+ {
+  "name": "George Washington University Department of Biochemistry and Molecular Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101030445"
+ },
+ {
+  "name": "George Washington University Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101030446"
+ },
+ {
+  "name": "George Washington University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101030447"
+ },
+ {
+  "name": "George Washington University Department of Epidemiology and Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101030448"
+ },
+ {
+  "name": "George Washington University Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101030449"
+ },
+ {
+  "name": "George Washington University Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101030450"
+ },
+ {
+  "name": "George Washington University Department of Health Policy and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101030451"
+ },
+ {
+  "name": "George Washington University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101030452"
+ },
+ {
+  "name": "George Washington University Department of International Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101030453"
+ },
+ {
+  "name": "George Washington University Department of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101030454"
+ },
+ {
+  "name": "George Washington University Department of Organizational Sciences and Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101030456"
+ },
+ {
+  "name": "George Washington University Department of Pharmacology and Physiology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101030458"
+ },
+ {
+  "name": "George Washington University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101030459"
+ },
+ {
+  "name": "George Washington University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101030461"
+ },
+ {
+  "name": "George Washington University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101030462"
+ },
+ {
+  "name": "George Washington University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101030463"
+ },
+ {
+  "name": "George Washington University Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101030464"
+ },
+ {
+  "name": "George Washington University Graduate School of Education and Human Development",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q123014029"
+ },
+ {
+  "name": "George Washington University Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q5546035"
+ },
+ {
+  "name": "George Washington University Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q5546041"
+ },
+ {
+  "name": "George Washington University School of Engineering and Applied Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5546037"
+ },
+ {
+  "name": "George Washington University School of Media and Public Affairs",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q5546039"
+ },
+ {
+  "name": "George Washington University School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q18344115"
+ },
+ {
+  "name": "Milken Institute School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q5546038"
+ },
+ {
+  "name": "The George Washington University School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7736192"
+ },
+ {
+  "name": "The Graduate School of Political Management",
+  "fields": [
+   "business",
+   "political-science"
+  ],
+  "qid": "Q16980283"
+ },
+ {
+  "name": "Trachtenberg School of Public Policy and Public Administration",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q7831346"
+ }
+]

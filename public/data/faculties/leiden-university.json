@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q61662985"
+ },
+ {
+  "name": "Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q61666665"
+ },
+ {
+  "name": "Leiden Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q55616739"
+ },
+ {
+  "name": "Leiden University School of Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101013448"
+ },
+ {
+  "name": "The Institute of Public Administration",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q124857628"
+ }
+]

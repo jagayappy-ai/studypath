@@ -1,0 +1,58 @@
+[
+ {
+  "name": "College of Business, National Taipei University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q48911189"
+ },
+ {
+  "name": "Department of Economics, National Taipei University",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q139621510"
+ },
+ {
+  "name": "Graduate Institute of Information Management, NTPU",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q138829478"
+ },
+ {
+  "name": "Institute of Natural Resource Management, National Taipei University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q133289062"
+ },
+ {
+  "name": "National Taipei University College of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q113883225"
+ },
+ {
+  "name": "National Taipei University College of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014121"
+ },
+ {
+  "name": "National Taipei University Department of Business Administration",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101014122"
+ },
+ {
+  "name": "National Taipei University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014124"
+ }
+]

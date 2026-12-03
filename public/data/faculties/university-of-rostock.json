@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Faculty of Agricultural and Environmental Sciences, University of Rostock",
+  "fields": [
+   "agriculture",
+   "environmental-science"
+  ],
+  "qid": "Q101155648"
+ },
+ {
+  "name": "Faculty of Computer Science and Electronic Engineering, University of Rostock",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101155654"
+ },
+ {
+  "name": "Faculty of Economics and Social Sciences, University of Rostock",
+  "fields": [
+   "economics",
+   "sociology"
+  ],
+  "qid": "Q101155672"
+ },
+ {
+  "name": "Faculty of Law, University of Rostock",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q101155656"
+ },
+ {
+  "name": "Faculty of Mathematics and Natural Sciences, University of Rostock",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101155662"
+ },
+ {
+  "name": "Faculty of Mechanical and Marine Engineering, University of Rostock",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101155658"
+ },
+ {
+  "name": "Faculty of Philosophy, University of Rostock",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101155666"
+ },
+ {
+  "name": "Faculty of Theology, University of Rostock",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101155669"
+ },
+ {
+  "name": "Institute of Economics, University of Rostock",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101835997"
+ },
+ {
+  "name": "Rostock Medical Faculty",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q1524967"
+ }
+]

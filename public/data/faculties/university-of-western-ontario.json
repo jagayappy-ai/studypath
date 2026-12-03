@@ -1,0 +1,270 @@
+[
+ {
+  "name": "Don Wright Faculty of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q5293757"
+ },
+ {
+  "name": "Faculty of Engineering, Western University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q39070811"
+ },
+ {
+  "name": "Ivey Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7326695"
+ },
+ {
+  "name": "Rotman Institute of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q130293385"
+ },
+ {
+  "name": "Schulich School of Medicine & Dentistry",
+  "fields": [
+   "dentistry",
+   "medicine"
+  ],
+  "qid": "Q14875419"
+ },
+ {
+  "name": "University of Western Ontario Department of Anatomy and Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009275"
+ },
+ {
+  "name": "University of Western Ontario Department of Anesthesia and Perioperative Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009277"
+ },
+ {
+  "name": "University of Western Ontario Department of Applied Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101009278"
+ },
+ {
+  "name": "University of Western Ontario Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009279"
+ },
+ {
+  "name": "University of Western Ontario Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009280"
+ },
+ {
+  "name": "University of Western Ontario Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101009281"
+ },
+ {
+  "name": "University of Western Ontario Department of Clinical Neurological Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009282"
+ },
+ {
+  "name": "University Of Western Ontario Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101009283"
+ },
+ {
+  "name": "University of Western Ontario Department of Earth Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q121657834"
+ },
+ {
+  "name": "University of Western Ontario Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101009284"
+ },
+ {
+  "name": "University of Western Ontario Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009285"
+ },
+ {
+  "name": "University of Western Ontario Department of Epidemiology and Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101009286"
+ },
+ {
+  "name": "University of Western Ontario Department of Geophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q121657825"
+ },
+ {
+  "name": "University of Western Ontario Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101009288"
+ },
+ {
+  "name": "University of Western Ontario Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009290"
+ },
+ {
+  "name": "University of Western Ontario Department of Obstetrics and Gynaecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009291"
+ },
+ {
+  "name": "University of Western Ontario Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101009294"
+ },
+ {
+  "name": "University of Western Ontario Department of Physiology and Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101009295"
+ },
+ {
+  "name": "University of Western Ontario Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101009296"
+ },
+ {
+  "name": "University of Western Ontario Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009297"
+ },
+ {
+  "name": "University of Western Ontario Department of Statistical and Actuarial Sciences",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101009299"
+ },
+ {
+  "name": "University of Western Ontario Department of Visual Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101009300"
+ },
+ {
+  "name": "University of Western Ontario Faculty of Arts and Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101009301"
+ },
+ {
+  "name": "University of Western Ontario Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009303"
+ },
+ {
+  "name": "University of Western Ontario Faculty of Information & Media Studies",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q17101805"
+ },
+ {
+  "name": "University of Western Ontario Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009304"
+ },
+ {
+  "name": "University of Western Ontario Faculty of Social Science",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009305"
+ },
+ {
+  "name": "University of Western Ontario School of Communication Sciences and Disorders",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101009306"
+ },
+ {
+  "name": "Western Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q14875476"
+ },
+ {
+  "name": "Western University Department of Family Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009307"
+ },
+ {
+  "name": "Western University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101009308"
+ },
+ {
+  "name": "Western University School of Kinesiology",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q101009309"
+ }
+]

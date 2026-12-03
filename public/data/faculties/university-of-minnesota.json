@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Carlson School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q5042920"
+ },
+ {
+  "name": "Humphrey School of Public Affairs Center for Science, Technology, and Environmental Policy",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q97786965"
+ },
+ {
+  "name": "Humphrey School of Public Affairs Center for the Study of Politics and Governance",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q97786966"
+ },
+ {
+  "name": "Humphrey School of Public Affairs Center on Women, Gender, and Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q97786968"
+ },
+ {
+  "name": "Humphrey School of Public Affairs Institute for Urban and Regional Infrastructure Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q97786987"
+ },
+ {
+  "name": "Humphrey School of Public Affairs Leadership & Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q97786972"
+ },
+ {
+  "name": "Humphrey School of Public Affairs Politics & Governance",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q97786974"
+ },
+ {
+  "name": "Humphrey School of Public Affairs Science, Technology & Environmental Policy",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q97786980"
+ },
+ {
+  "name": "University of Minnesota College of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q7895791"
+ },
+ {
+  "name": "University of Minnesota College of Education and Human Development",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q7895792"
+ },
+ {
+  "name": "University of Minnesota College of Food, Agricultural and Natural Resource Sciences",
+  "fields": [
+   "agriculture",
+   "food-technology"
+  ],
+  "qid": "Q7895794"
+ },
+ {
+  "name": "University of Minnesota College of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q7895796"
+ },
+ {
+  "name": "University of Minnesota College of Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q83967502"
+ },
+ {
+  "name": "University of Minnesota Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q83381211"
+ },
+ {
+  "name": "University of Minnesota Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q127851228"
+ },
+ {
+  "name": "University of Minnesota Department of Geography, Environment & Society",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q130287530"
+ },
+ {
+  "name": "University of Minnesota Department of Health Policy and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q83381203"
+ },
+ {
+  "name": "University of Minnesota Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q130719363"
+ },
+ {
+  "name": "University of Minnesota Department of Public Health Practice",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q83381208"
+ },
+ {
+  "name": "University of Minnesota Division of Environmental Health Sciences",
+  "fields": [
+   "medicine",
+   "environmental-science"
+  ],
+  "qid": "Q83381182"
+ },
+ {
+  "name": "University of Minnesota Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7895798"
+ },
+ {
+  "name": "University of Minnesota Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895802"
+ },
+ {
+  "name": "University of Minnesota School of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q7895807"
+ },
+ {
+  "name": "University of Minnesota School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q19877016"
+ },
+ {
+  "name": "University of Minnesota School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895808"
+ },
+ {
+  "name": "University of Minnesota-Twin Cities College of Design",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q16982614"
+ },
+ {
+  "name": "University of Minnesota, Department of Bioproducts and Biosystems Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q119849722"
+ }
+]

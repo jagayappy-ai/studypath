@@ -1,0 +1,136 @@
+[
+ {
+  "name": "Faculty of Agriculture, Kyoto University",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q125102286"
+ },
+ {
+  "name": "Faculty of Integrated Human Studies/Graduate School of Human and Environmental Studies, Kyoto University",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q108738589"
+ },
+ {
+  "name": "Faculty of Law, Kyoto University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102271"
+ },
+ {
+  "name": "Faculty of Medicine, Kyoto University",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q125102278"
+ },
+ {
+  "name": "Faculty of Science, Kyoto University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125102282"
+ },
+ {
+  "name": "Faculty/Graduate School of Agriculture, Kyoto University",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q65248513"
+ },
+ {
+  "name": "Graduate School and Faculty of Pharmaceutical Sciences, Kyoto University",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q65248511"
+ },
+ {
+  "name": "Graduate School of Agriculture, Kyoto University",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q125102287"
+ },
+ {
+  "name": "Graduate School of Education and Faculty of Education, Kyoto University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q65248508"
+ },
+ {
+  "name": "Graduate School of Engineering and Faculty of Engineering, Kyoto University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q30926156"
+ },
+ {
+  "name": "Graduate School of Global Environmental Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q11424593"
+ },
+ {
+  "name": "Graduate School of Government, Kyōto University",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q11374915"
+ },
+ {
+  "name": "Graduate School of Human and Environmental Studies, Kyoto University",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q108738615"
+ },
+ {
+  "name": "Graduate School of Law, Kyoto University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102272"
+ },
+ {
+  "name": "Graduate School of Medicine and Faculty of Medicine, Kyoto University",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q65248506"
+ },
+ {
+  "name": "Graduate School of Medicine, Kyoto University",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q125102279"
+ },
+ {
+  "name": "Graduate School of Science and Faculty of Science, Kyoto University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q65248510"
+ },
+ {
+  "name": "Kyoto University Graduate School of Law & Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q11374917"
+ }
+]

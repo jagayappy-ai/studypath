@@ -1,0 +1,136 @@
+[
+ {
+  "name": "Arizona State University College of Nursing and Health Innovation",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101027886"
+ },
+ {
+  "name": "Arizona State University Department of Chemistry and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101029763"
+ },
+ {
+  "name": "Arizona State University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101029765"
+ },
+ {
+  "name": "Arizona State University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101029768"
+ },
+ {
+  "name": "Arizona State University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101029775"
+ },
+ {
+  "name": "Arizona State University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101029777"
+ },
+ {
+  "name": "Arizona State University School of Geographical Sciences and Urban Planning",
+  "fields": [
+   "architecture",
+   "geography"
+  ],
+  "qid": "Q101029783"
+ },
+ {
+  "name": "Arizona State University School of Historical Philosophical and Religious Studies",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101029785"
+ },
+ {
+  "name": "Arizona State University School of Humanities Arts and Cultural Studies",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101027888"
+ },
+ {
+  "name": "Arizona State University School of Mathematical and Statistical Sciences",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101029791"
+ },
+ {
+  "name": "Arizona State University School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101029794"
+ },
+ {
+  "name": "Arizona State University School of Politics and Global Studies",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101029797"
+ },
+ {
+  "name": "Arizona State University School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027891"
+ },
+ {
+  "name": "Ira A. Fulton Schools of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q16973289"
+ },
+ {
+  "name": "Mary Lou Fulton Institute and Graduate School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q6780132"
+ },
+ {
+  "name": "Sandra Day O'Connor College of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7416583"
+ },
+ {
+  "name": "School of Life Sciences, Arizona State University",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q45137561"
+ },
+ {
+  "name": "Thunderbird School of Global Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q5955303"
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "name": "Carl Gustav Carus Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q140956341"
+ },
+ {
+  "name": "Computer Science Faculty of Technical University of Dresden",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q16706600"
+ },
+ {
+  "name": "Faculty of Mechanical Science and Engineering of Technical University of Dresden",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q50572447"
+ },
+ {
+  "name": "Institute of Nuclear and Particle Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q55395082"
+ },
+ {
+  "name": "Royal Saxon Academy of Forestry Tharandt",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q772334"
+ },
+ {
+  "name": "School of International Studies of the Dresden University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "international-relations"
+  ],
+  "qid": "Q191214"
+ },
+ {
+  "name": "Technische Universität Dresden Fakultät Bauingenieurwesen",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q101406252"
+ },
+ {
+  "name": "Technische Universität Dresden Fakultät Elektrotechnik und Informationstechnik",
+  "fields": [
+   "electrical-engineering"
+  ],
+  "qid": "Q101406253"
+ },
+ {
+  "name": "Technische Universität Dresden Fakultät Mathematik und Naturwissenschaften",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101406259"
+ },
+ {
+  "name": "Technische Universität Dresden Fakultät Wirtschaftswissenschaften",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101406263"
+ },
+ {
+  "name": "Technische Universität Dresden Philosophische Fakultät",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101406303"
+ },
+ {
+  "name": "TUD Dresden University of Technology Department of Geosciences",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101406243"
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "name": "ANU College of Engineering, Computing and Cybernetics",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q4653074"
+ },
+ {
+  "name": "ANU Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q4653075"
+ },
+ {
+  "name": "ANU School of Art and Design",
+  "fields": [
+   "design",
+   "arts"
+  ],
+  "qid": "Q108671294"
+ },
+ {
+  "name": "Australian National University Arndt-Corden Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101005541"
+ },
+ {
+  "name": "Australian National University Asia-Pacific College of Diplomacy",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q101005542"
+ },
+ {
+  "name": "Australian National University College of Arts and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101005606"
+ },
+ {
+  "name": "Australian National University College of Business and Economics",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101005602"
+ },
+ {
+  "name": "Australian National University College of Medicine Biology and Environment",
+  "fields": [
+   "medicine",
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101005603"
+ },
+ {
+  "name": "Australian National University College of Physical and Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101005605"
+ },
+ {
+  "name": "Australian National University Department of Commerce",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101005608"
+ },
+ {
+  "name": "Australian National University Department of Genome Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005610"
+ },
+ {
+  "name": "Australian National University Department of International Relations",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q101005609"
+ },
+ {
+  "name": "Australian National University Department of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101005612"
+ },
+ {
+  "name": "Australian National University Department of Political and Social Change",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101005613"
+ },
+ {
+  "name": "Australian National University Division of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101005615"
+ },
+ {
+  "name": "Australian National University Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q14935649"
+ },
+ {
+  "name": "Australian National University School of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101005636"
+ },
+ {
+  "name": "Australian National University School of Culture History and Language",
+  "fields": [
+   "linguistics",
+   "history"
+  ],
+  "qid": "Q101005637"
+ },
+ {
+  "name": "Australian National University School of International Political and Strategic Studies",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101005639"
+ },
+ {
+  "name": "Australian National University School of Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101005642"
+ },
+ {
+  "name": "Australian National University School of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101005641"
+ },
+ {
+  "name": "Australian National University School of Politics and International Relations",
+  "fields": [
+   "international-relations",
+   "political-science"
+  ],
+  "qid": "Q101005644"
+ },
+ {
+  "name": "Australian National University School of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101005645"
+ },
+ {
+  "name": "Canberra School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q38146532"
+ },
+ {
+  "name": "Crawford School of Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q5182904"
+ },
+ {
+  "name": "Fenner School of Environment and Society, Australian National University",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q45137140"
+ }
+]

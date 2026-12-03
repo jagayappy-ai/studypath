@@ -1,0 +1,101 @@
+[
+ {
+  "name": "Chung Ang University College of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101013085"
+ },
+ {
+  "name": "Chung Ang University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101012912"
+ },
+ {
+  "name": "Chung-Ang University College of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101013083"
+ },
+ {
+  "name": "Chung-Ang University College of Medicine and Graduate School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101012911"
+ },
+ {
+  "name": "Chung-Ang University Department of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101013088"
+ },
+ {
+  "name": "Chung-Ang University Department of Urban Planning and Real Estate",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q101012793"
+ },
+ {
+  "name": "Chung-Ang University Faculty of Arts and Sports Sciences",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q101012915"
+ },
+ {
+  "name": "Chung-Ang University Faculty of Business and Economics",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101012920"
+ },
+ {
+  "name": "Chung-Ang University Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101012922"
+ },
+ {
+  "name": "Chung-Ang University Faculty of Medicine and Pharmacy",
+  "fields": [
+   "pharmacy",
+   "medicine"
+  ],
+  "qid": "Q101012924"
+ },
+ {
+  "name": "Chung-Ang University Faculty of Natural Sciences and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012925"
+ },
+ {
+  "name": "Chungang University Department of English Education",
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "qid": "Q101013087"
+ }
+]

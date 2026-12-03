@@ -1,0 +1,199 @@
+[
+ {
+  "name": "University of Glasgow Adam Smith Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q86019217"
+ },
+ {
+  "name": "University of Glasgow College of Medical Veterinary and Life Sciences",
+  "fields": [
+   "veterinary",
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q86019226"
+ },
+ {
+  "name": "University of Glasgow College of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q86019247"
+ },
+ {
+  "name": "University of Glasgow College of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86019219"
+ },
+ {
+  "name": "University of Glasgow Dental School",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q86019221"
+ },
+ {
+  "name": "University of Glasgow Dental School Department of Orthodontics",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q86021265"
+ },
+ {
+  "name": "University of Glasgow Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q86021325"
+ },
+ {
+  "name": "University of Glasgow Department of Scottish Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86021251"
+ },
+ {
+  "name": "University of Glasgow Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q86020668"
+ },
+ {
+  "name": "University of Glasgow Division of Nursing and Health Care",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q86019273"
+ },
+ {
+  "name": "University of Glasgow Institute of Biodiversity Animal Health and Comparative Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q85985209"
+ },
+ {
+  "name": "University of Glasgow Institute of Molecular Cell and Systems Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q85985205"
+ },
+ {
+  "name": "University of Glasgow Institute of Neuroscience and Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101046445"
+ },
+ {
+  "name": "University of Glasgow Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895468"
+ },
+ {
+  "name": "University of Glasgow School of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q86019243"
+ },
+ {
+  "name": "University of Glasgow School of Computing Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q86019232"
+ },
+ {
+  "name": "University of Glasgow School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q86019215"
+ },
+ {
+  "name": "University of Glasgow School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86019246"
+ },
+ {
+  "name": "University of Glasgow School of Geographical and Earth Sciences",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q86019239"
+ },
+ {
+  "name": "University of Glasgow School of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q86019193"
+ },
+ {
+  "name": "University of Glasgow School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q86019224"
+ },
+ {
+  "name": "University of Glasgow School of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q86019236"
+ },
+ {
+  "name": "University of Glasgow School of Medicine Department of Anaesthetics",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101010696"
+ },
+ {
+  "name": "University of Glasgow School of Modern Languages and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86019189"
+ },
+ {
+  "name": "University of Glasgow School of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q86019237"
+ },
+ {
+  "name": "University of Glasgow School of Social and Political Sciences",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q86019212"
+ }
+]

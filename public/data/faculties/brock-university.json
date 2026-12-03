@@ -1,0 +1,97 @@
+[
+ {
+  "name": "Brock University Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009474"
+ },
+ {
+  "name": "Brock University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101009475"
+ },
+ {
+  "name": "Brock University Department of Communication Popular Culture and Film",
+  "fields": [
+   "journalism",
+   "arts"
+  ],
+  "qid": "Q101009528"
+ },
+ {
+  "name": "Brock University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101009476"
+ },
+ {
+  "name": "Brock University Department of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009477"
+ },
+ {
+  "name": "Brock University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101009478"
+ },
+ {
+  "name": "Brock University Department of Marketing International Business and Strategy",
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "qid": "Q101009529"
+ },
+ {
+  "name": "Brock University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101009479"
+ },
+ {
+  "name": "Brock University Faculty of Applied Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009530"
+ },
+ {
+  "name": "Brock University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101009532"
+ },
+ {
+  "name": "Brock University Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101009480"
+ },
+ {
+  "name": "Brock University Faculty of Mathematics and Science",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101009481"
+ },
+ {
+  "name": "Brock University Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009483"
+ }
+]

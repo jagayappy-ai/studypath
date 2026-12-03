@@ -1,0 +1,204 @@
+[
+ {
+  "name": "Blair School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q4924165"
+ },
+ {
+  "name": "Owen Graduate School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q14710143"
+ },
+ {
+  "name": "Vanderbilt Department of Biomedical Informatics",
+  "fields": [
+   "computer-science",
+   "medicine"
+  ],
+  "qid": "Q89953900"
+ },
+ {
+  "name": "Vanderbilt University Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101027013"
+ },
+ {
+  "name": "Vanderbilt University Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027018"
+ },
+ {
+  "name": "Vanderbilt University Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101027022"
+ },
+ {
+  "name": "Vanderbilt University Department of Cancer Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027025"
+ },
+ {
+  "name": "Vanderbilt University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101027027"
+ },
+ {
+  "name": "Vanderbilt University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027028"
+ },
+ {
+  "name": "Vanderbilt University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101027035"
+ },
+ {
+  "name": "Vanderbilt University Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027037"
+ },
+ {
+  "name": "Vanderbilt University Department of Molecular Physiology and Biophysics",
+  "fields": [
+   "physics",
+   "biology"
+  ],
+  "qid": "Q101027041"
+ },
+ {
+  "name": "Vanderbilt University Department of Obstetrics and Gynecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101027049"
+ },
+ {
+  "name": "Vanderbilt University Department of Pathology Microbiology and Immunology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027050"
+ },
+ {
+  "name": "Vanderbilt University Department of Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101027054"
+ },
+ {
+  "name": "Vanderbilt University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101027056"
+ },
+ {
+  "name": "Vanderbilt University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101027058"
+ },
+ {
+  "name": "Vanderbilt University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101027061"
+ },
+ {
+  "name": "Vanderbilt University Department of Psychology and Human Development",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101027064"
+ },
+ {
+  "name": "Vanderbilt University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027066"
+ },
+ {
+  "name": "Vanderbilt University Department of Special Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101027068"
+ },
+ {
+  "name": "Vanderbilt University Department of Theatre",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101027072"
+ },
+ {
+  "name": "Vanderbilt University Department of Veterans Affairs Internship in Professional Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101027075"
+ },
+ {
+  "name": "Vanderbilt University Divinity School",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q7914452"
+ },
+ {
+  "name": "Vanderbilt University Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7914456"
+ },
+ {
+  "name": "Vanderbilt University School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7914459"
+ },
+ {
+  "name": "Vanderbilt University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7914466"
+ },
+ {
+  "name": "Vanderbilt University School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q7914461"
+ }
+]

@@ -138,3 +138,116 @@ export function classifyUniversityName(name) {
     if (re.test(n)) for (const id of ids) if (!fields.includes(id)) fields.push(id);
   return fields;
 }
+
+/**
+ * Faculties, schools and departments as named on Wikidata (English labels,
+ * with a few Russian and German words). Only academic units count: museums,
+ * presses, libraries and laboratories are ignored.
+ */
+const UNIT =
+  /faculty|school|department|college of|institute of|division of|academy of|fakult|fachbereich|facult[éeaà]|dipartimento|departamento|факультет|институт|кафедр|высшая школа/;
+const NOT_UNIT =
+  /research|continuing education|extension school|museum|press\b|library|librar|hospital|laboratory|lab\b|archive|garden|observatory|herbarium|prize|journal|club|stadium|choir|orchestra|bookstore|publishing|music hall|laboratory schools|high school|secondary school|preparatory/;
+
+const FACULTY_RULES = [
+  [
+    /artificial intelligence|machine learning|искусственн/,
+    ['artificial-intelligence', 'computer-science'],
+  ],
+  [/cyber ?security|information security|информационной безопасности/, ['cybersecurity']],
+  [/data science|statistic|статистик/, ['data-science']],
+  [
+    /computer|computing|informatics|informatik|informatique|software|information technolog|information science|вычислительн|информатик|информационн/,
+    ['computer-science'],
+  ],
+  [
+    /electrical|electronic|electrotechn|elektrotechnik|telecommunication|радиотехн|электро|электрон/,
+    ['electrical-engineering'],
+  ],
+  [
+    /mechanical|mechatronic|maschinenbau|materials science|машиностро|механик/,
+    ['mechanical-engineering'],
+  ],
+  [/civil engineering|construction|structural|bauingenieur|строител/, ['civil-engineering']],
+  [
+    /\bengineering|technolog|polytechn|ingenieur|инженер|технич/,
+    ['mechanical-engineering', 'electrical-engineering', 'civil-engineering'],
+  ],
+  [/aerospace|aeronaut|aviation|авиац|аэрокосм/, ['aviation']],
+  [/architect|urban planning|urbanism|архитектур/, ['architecture']],
+  [/dentist|dental|odontolog|стоматолог/, ['dentistry']],
+  [/pharmac|pharmazie|фармац/, ['pharmacy']],
+  [/nursing|midwifery/, ['nursing', 'medicine']],
+  [/veterinar|ветеринар/, ['veterinary']],
+  [
+    /medicine|medical|medizin|health science|public health|clinical|biomedical|лечебн|медицин/,
+    ['medicine'],
+  ],
+  [
+    /business|management|commerce|wirtschaftswissenschaft|менеджмент|бизнес|управлени/,
+    ['business'],
+  ],
+  [/economic|economy|volkswirtschaft|эконом/, ['economics']],
+  [/finance|banking|финанс/, ['finance']],
+  [/accounting|accountancy|бухгалтер/, ['accounting']],
+  [/marketing|маркетинг/, ['marketing']],
+  [/\blaw\b|legal|jurisprudence|rechtswissenschaft|juridic|юрид|прав[оа]/, ['law']],
+  [
+    /international relations|international affairs|international studies|diplomacy|международн/,
+    ['international-relations'],
+  ],
+  [
+    /political|politics|government|public policy|public administration|politikwissenschaft|политолог|государственного управления/,
+    ['political-science'],
+  ],
+  [/psycholog|психолог/, ['psychology']],
+  [/education|pedagog|teacher|педагог|образовани/, ['education']],
+  [
+    /language|linguist|philolog|translation|interpret|literature|english|anglistik|romance|slavic|oriental|asian studies|филолог|лингвист|иностранных языков|перевод/,
+    ['linguistics'],
+  ],
+  [/journalism|(?<!tele)communication|\bmedia\b|журналист/, ['journalism']],
+  [/history|archaeolog|истори/, ['history']],
+  [/philosoph|theolog|religio|divinity|философ|теолог/, ['philosophy']],
+  [/sociolog|social work|anthropolog|social science|социолог/, ['sociology']],
+  [/humanities|гуманитарн/, ['history', 'philosophy', 'linguistics']],
+  [/mathemat|математ/, ['mathematics']],
+  [/physics|astronom|физик|астроном/, ['physics']],
+  [/chemi|химi|хими/, ['chemistry']],
+  [/biolog|life science|bioscience|biochem|molecular|genetic|биолог/, ['biology']],
+  [
+    /natural science|faculty of science|school of science|college of science|naturwissenschaft|естественн/,
+    ['mathematics', 'physics', 'chemistry', 'biology'],
+  ],
+  [/agricultur|agronom|forestry|horticultur|сельскохозяйствен|агроном/, ['agriculture']],
+  [/food|nutrition|пищев/, ['food-technology']],
+  [/environment|earth science|geoscience|climate|ecolog|экологи/, ['environmental-science']],
+  [/geograph|география|географ/, ['geography']],
+  [/geolog|mining|petroleum|mineral|геолог|горн|нефт/, ['geology-mining']],
+  [/design|дизайн/, ['design']],
+  [
+    /music|fine art|performing art|theatre|theater|film|cinema|conservator|dance|art and design|visual art|искусств|музык/,
+    ['arts'],
+  ],
+  [/\bsports?\b|kinesiolog|physical education|спорт|физической культуры/, ['sports']],
+  [/tourism|hospitality|hotel|туризм/, ['tourism']],
+  [/logistic|transport|maritime|логист|транспорт/, ['logistics']],
+];
+
+export function classifyFaculty(name) {
+  const n = normalize(name);
+  if (!UNIT.test(n) || NOT_UNIT.test(n)) return [];
+  const fields = [];
+  for (const [re, ids] of FACULTY_RULES)
+    if (re.test(n)) for (const id of ids) if (!fields.includes(id)) fields.push(id);
+  return fields;
+}
+
+/** Wikidata "field of work" labels (P101) of the university itself. */
+export function classifyDiscipline(name) {
+  const n = normalize(name);
+  const fields = [];
+  for (const [re, ids] of FACULTY_RULES)
+    if (re.test(n)) for (const id of ids) if (!fields.includes(id)) fields.push(id);
+  return fields;
+}

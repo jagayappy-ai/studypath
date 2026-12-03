@@ -1,0 +1,28 @@
+[
+ {
+  "name": "School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q10274617"
+ },
+ {
+  "name": "School of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q10274587"
+ },
+ {
+  "name": "School of Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q10274588"
+ }
+]

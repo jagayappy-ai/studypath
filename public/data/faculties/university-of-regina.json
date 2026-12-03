@@ -1,0 +1,55 @@
+[
+ {
+  "name": "University of Regina Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009458"
+ },
+ {
+  "name": "University Of Regina Department of Chemistry and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009459"
+ },
+ {
+  "name": "University of Regina Department of Philosophy and Classics",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101009461"
+ },
+ {
+  "name": "University of Regina Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101009462"
+ },
+ {
+  "name": "University of Regina Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101009464"
+ },
+ {
+  "name": "University of Regina Faculty of Kinesiology and Health Studies",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q101009465"
+ },
+ {
+  "name": "University of Regina Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009466"
+ }
+]

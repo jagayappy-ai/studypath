@@ -1,0 +1,109 @@
+[
+ {
+  "name": "Fakultät für Rechtswissenschaft der Universität Hamburg",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q141248923"
+ },
+ {
+  "name": "Institute of German Sign Language and Communication of the Deaf",
+  "fields": [
+   "linguistics",
+   "journalism"
+  ],
+  "qid": "Q101248232"
+ },
+ {
+  "name": "Universität Hamburg Department Biologie",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101248188"
+ },
+ {
+  "name": "Universität Hamburg Department Chemie",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101248189"
+ },
+ {
+  "name": "Universität Hamburg Department Mathematik",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101248191"
+ },
+ {
+  "name": "Universität Hamburg Department Mathematik Schwerpunkt Geschichte der Naturwissenschaften Mathematik und Technik",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101248192"
+ },
+ {
+  "name": "Universität Hamburg Fachbereich Evangelische Theologie",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101248213"
+ },
+ {
+  "name": "Universität Hamburg Fachbereich Informatik",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101248215"
+ },
+ {
+  "name": "Universität Hamburg Fachbereich Psychologie",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101248217"
+ },
+ {
+  "name": "Universität Hamburg Fachbereich Volkswirtschaftslehre",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101248220"
+ },
+ {
+  "name": "Universität Hamburg Fakultät für Mathematik Informatik und Naturwissenschaften",
+  "fields": [
+   "computer-science",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101248222"
+ },
+ {
+  "name": "Universität Hamburg Fakultät für Psychologie und Bewegungswissenschaft",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101248223"
+ },
+ {
+  "name": "Universität Hamburg Medizinische Fakultät",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101248254"
+ },
+ {
+  "name": "Universität Hamburg MIN-Fakultät Department Chemie Institut für Pharmazie Gesundheitswissenschaften",
+  "fields": [
+   "pharmacy",
+   "chemistry"
+  ],
+  "qid": "Q101248256"
+ }
+]

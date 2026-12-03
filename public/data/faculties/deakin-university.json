@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Deakin University Faculty of Arts and Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101005504"
+ },
+ {
+  "name": "Deakin University Faculty of Business and Law",
+  "fields": [
+   "business",
+   "law"
+  ],
+  "qid": "Q101005506"
+ },
+ {
+  "name": "Deakin University Faculty of Science Engineering and Built Environment",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101005889"
+ },
+ {
+  "name": "Deakin University School of Accounting Economics and Finance",
+  "fields": [
+   "economics",
+   "finance",
+   "accounting"
+  ],
+  "qid": "Q101005509"
+ },
+ {
+  "name": "Deakin University School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101005510"
+ },
+ {
+  "name": "Deakin University School of International and Political Studies",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101005512"
+ },
+ {
+  "name": "Deakin University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q5245824"
+ },
+ {
+  "name": "Deakin University School of Life and Environmental Sciences - Geelong Campus at Waurn Ponds",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101005892"
+ },
+ {
+  "name": "Deakin University School of Life and Environmental Sciences - Warrnambool Campus",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q100992930"
+ },
+ {
+  "name": "Deakin University School of Management and Marketing",
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "qid": "Q101005514"
+ },
+ {
+  "name": "Deakin University School of Nursing and Midwifery",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101005515"
+ },
+ {
+  "name": "Deakin University School of Psychology - Geelong Waterfront Campus",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q100992869"
+ }
+]

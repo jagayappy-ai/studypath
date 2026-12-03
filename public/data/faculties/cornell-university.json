@@ -1,0 +1,386 @@
+[
+ {
+  "name": "Charles H. Dyson School of Applied Economics and Management",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q5078557"
+ },
+ {
+  "name": "Cornell Ann S. Bowers College of Computing and Information Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101023070"
+ },
+ {
+  "name": "Cornell Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q845768"
+ },
+ {
+  "name": "Cornell University College of Agriculture and Life Sciences",
+  "fields": [
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q5171560"
+ },
+ {
+  "name": "Cornell University College of Architecture, Art, and Planning",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q5171562"
+ },
+ {
+  "name": "Cornell University College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5171564"
+ },
+ {
+  "name": "Cornell University College of Human Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q5171563"
+ },
+ {
+  "name": "Cornell University College of Veterinary Medicine",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q5171565"
+ },
+ {
+  "name": "Cornell University Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101022820"
+ },
+ {
+  "name": "Cornell University Department of Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101022827"
+ },
+ {
+  "name": "Cornell University Department of Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101022838"
+ },
+ {
+  "name": "Cornell University Department of Biological and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101022847"
+ },
+ {
+  "name": "Cornell University Department of Biological Statistics and Computational Biology",
+  "fields": [
+   "data-science",
+   "biology"
+  ],
+  "qid": "Q101022861"
+ },
+ {
+  "name": "Cornell University Department of Biomedical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101022865"
+ },
+ {
+  "name": "Cornell University Department of Chemistry and Chemical Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101022876"
+ },
+ {
+  "name": "Cornell University Department of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101022909"
+ },
+ {
+  "name": "Cornell University Department of Design and Environmental Analysis",
+  "fields": [
+   "environmental-science",
+   "design"
+  ],
+  "qid": "Q101022916"
+ },
+ {
+  "name": "Cornell University Department of Development Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101022917"
+ },
+ {
+  "name": "Cornell University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101022922"
+ },
+ {
+  "name": "Cornell University Department of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101022927"
+ },
+ {
+  "name": "Cornell University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101022928"
+ },
+ {
+  "name": "Cornell University Department of Food Science",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q101022937"
+ },
+ {
+  "name": "Cornell University Department of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101022938"
+ },
+ {
+  "name": "Cornell University Department of Horticulture",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101022939"
+ },
+ {
+  "name": "Cornell University Department of Labor Relations Law and History",
+  "fields": [
+   "law",
+   "history"
+  ],
+  "qid": "Q101022949"
+ },
+ {
+  "name": "Cornell University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101022950"
+ },
+ {
+  "name": "Cornell University Department of Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022954"
+ },
+ {
+  "name": "Cornell University Department of Molecular Biology and Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022958"
+ },
+ {
+  "name": "Cornell University Department of Molecular Medicine",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101022959"
+ },
+ {
+  "name": "Cornell University Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101022965"
+ },
+ {
+  "name": "Cornell University Department of Neurobiology and Behavior",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022969"
+ },
+ {
+  "name": "Cornell University Department of Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101027473"
+ },
+ {
+  "name": "Cornell University Department of Physiology and Biophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101027474"
+ },
+ {
+  "name": "Cornell University Department of Plant Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022975"
+ },
+ {
+  "name": "Cornell University Department of Plant Breeding and Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022983"
+ },
+ {
+  "name": "Cornell University Department of Plant Pathology and Plant-Microbe Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101022986"
+ },
+ {
+  "name": "Cornell University Department of Policy Analysis and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101022995"
+ },
+ {
+  "name": "Cornell University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101022999"
+ },
+ {
+  "name": "Cornell University Department of Romance Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101023006"
+ },
+ {
+  "name": "Cornell University Department of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101023020"
+ },
+ {
+  "name": "Cornell University Department of Social Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101023025"
+ },
+ {
+  "name": "Cornell University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101023034"
+ },
+ {
+  "name": "Cornell University Department of Statistical Science",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101023045"
+ },
+ {
+  "name": "Cornell University Department of Theatre Film and Dance",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101023065"
+ },
+ {
+  "name": "Cornell University School of Applied and Engineering Physics",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "physics"
+  ],
+  "qid": "Q101023076"
+ },
+ {
+  "name": "Cornell University School of Chemical and Biomolecular Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101023085"
+ },
+ {
+  "name": "Cornell University School of Civil and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101023092"
+ },
+ {
+  "name": "Cornell University School of Hotel Administration",
+  "fields": [
+   "tourism"
+  ],
+  "qid": "Q5171573"
+ },
+ {
+  "name": "Department of Computer Science, Cornell University",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q51711148"
+ },
+ {
+  "name": "Department of Ecology and Evolutionary Biology, Cornell University",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q20745571"
+ },
+ {
+  "name": "Weill Cornell Graduate School of Medical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7980201"
+ }
+]

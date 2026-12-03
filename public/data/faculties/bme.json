@@ -1,0 +1,66 @@
+[
+ {
+  "name": "BUTE Faculty of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q787375"
+ },
+ {
+  "name": "BUTE Faculty of Chemical Technology and Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q131443698"
+ },
+ {
+  "name": "BUTE Faculty of Economic and Social Sciences",
+  "fields": [
+   "economics",
+   "sociology"
+  ],
+  "qid": "Q131443726"
+ },
+ {
+  "name": "BUTE Faculty of Electrical Engineering and Informatics",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q97201968"
+ },
+ {
+  "name": "BUTE Faculty of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q131443684"
+ },
+ {
+  "name": "BUTE Faculty of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q131443711"
+ },
+ {
+  "name": "BUTE Faculty of Transportation Engineering and Vehicle Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "logistics"
+  ],
+  "qid": "Q65217824"
+ }
+]

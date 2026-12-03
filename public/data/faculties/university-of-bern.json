@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Department of Mathematics and Statistics, University of Bern",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q131700204"
+ },
+ {
+  "name": "Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q106785319"
+ },
+ {
+  "name": "Institute of Social and Preventive Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q98635443"
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Faculty of Chemical Technology, University of Pardubice",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q11988252"
+ },
+ {
+  "name": "Faculty of Electricat Engineering and Informatics",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11988377"
+ }
+]

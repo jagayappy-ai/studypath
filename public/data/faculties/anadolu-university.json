@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Anadolu University Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q19610512"
+ },
+ {
+  "name": "Anadolu University Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q6082961"
+ },
+ {
+  "name": "Anadolu University Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q106256988"
+ },
+ {
+  "name": "Anadolu University Faculty of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q109383867"
+ }
+]

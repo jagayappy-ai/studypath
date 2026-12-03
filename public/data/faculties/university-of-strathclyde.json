@@ -1,0 +1,166 @@
+[
+ {
+  "name": "University of Strathclyde Department of Applied Social Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101010697"
+ },
+ {
+  "name": "University of Strathclyde Department of Computer and Information Sciences",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q86019584"
+ },
+ {
+  "name": "University of Strathclyde Department of Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q86019587"
+ },
+ {
+  "name": "University of Strathclyde Department of Design Manufacture and Engineering Management",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "business",
+   "design"
+  ],
+  "qid": "Q86020131"
+ },
+ {
+  "name": "University of Strathclyde Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q86020140"
+ },
+ {
+  "name": "University of Strathclyde Department of Electronic and Electrical Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86020129"
+ },
+ {
+  "name": "University of Strathclyde Department of English Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010699"
+ },
+ {
+  "name": "University of Strathclyde Department of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q7896359"
+ },
+ {
+  "name": "University of Strathclyde Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101010700"
+ },
+ {
+  "name": "University of Strathclyde Department of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101010701"
+ },
+ {
+  "name": "University of Strathclyde Department of Modern Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010702"
+ },
+ {
+  "name": "University of Strathclyde Department of Pure and Applied Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101010703"
+ },
+ {
+  "name": "University of Strathclyde Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q7896360"
+ },
+ {
+  "name": "University of Strathclyde Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q16258750"
+ },
+ {
+  "name": "University of Strathclyde Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q18619550"
+ },
+ {
+  "name": "University of Strathclyde Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q7896362"
+ },
+ {
+  "name": "University of Strathclyde School of Applied Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101010704"
+ },
+ {
+  "name": "University of Strathclyde School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101010705"
+ },
+ {
+  "name": "University of Strathclyde School of Government and Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101010706"
+ },
+ {
+  "name": "University of Strathclyde School of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010707"
+ },
+ {
+  "name": "University of Strathclyde School of Psychological Sciences and Health",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101010708"
+ }
+]

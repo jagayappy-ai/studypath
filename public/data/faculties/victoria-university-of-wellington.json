@@ -1,0 +1,89 @@
+[
+ {
+  "name": "Faculty of Science, Victoria University of Wellington",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q45132419"
+ },
+ {
+  "name": "New Zealand School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q17027364"
+ },
+ {
+  "name": "Victoria University of Wellington Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101013648"
+ },
+ {
+  "name": "Victoria University of Wellington School of Biological Science",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101013650"
+ },
+ {
+  "name": "Victoria University of Wellington School of Chemical and Physical Sciences",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101013651"
+ },
+ {
+  "name": "Victoria University of Wellington School of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101013653"
+ },
+ {
+  "name": "Victoria University of Wellington School of History Philosophy Political Science and International Relations",
+  "fields": [
+   "international-relations",
+   "political-science",
+   "history",
+   "philosophy"
+  ],
+  "qid": "Q101013654"
+ },
+ {
+  "name": "Victoria University of Wellington School of Information Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101013655"
+ },
+ {
+  "name": "Victoria University of Wellington School of Linguistics and Applied Language Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101013656"
+ },
+ {
+  "name": "Victoria University of Wellington, Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7927117"
+ },
+ {
+  "name": "Wellington School of Business and Government",
+  "fields": [
+   "business",
+   "political-science"
+  ],
+  "qid": "Q113102121"
+ }
+]

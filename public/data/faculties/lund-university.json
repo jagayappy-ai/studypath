@@ -1,0 +1,53 @@
+[
+ {
+  "name": "Lund School of Economics and Management",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q4269442"
+ },
+ {
+  "name": "Lund University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q56300602"
+ },
+ {
+  "name": "Lund University Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q10541486"
+ },
+ {
+  "name": "Lund University Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45132252"
+ },
+ {
+  "name": "Lund University Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q133269870"
+ },
+ {
+  "name": "Lund University Medical Faculty Foundation",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45136415"
+ },
+ {
+  "name": "Lund University Sociology of Law Department",
+  "fields": [
+   "law",
+   "sociology"
+  ],
+  "qid": "Q133269138"
+ }
+]

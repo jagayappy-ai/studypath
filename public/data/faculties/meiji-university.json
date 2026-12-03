@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Graduate School of Global Business, Meiji University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q55533469"
+ },
+ {
+  "name": "School of Commerce, Meiji University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q55540401"
+ },
+ {
+  "name": "School of Law, Meiji University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q97161853"
+ },
+ {
+  "name": "School of Political Science and Economics, Meiji University",
+  "fields": [
+   "economics",
+   "political-science"
+  ],
+  "qid": "Q125102218"
+ },
+ {
+  "name": "School of Science and Technology, Meiji University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q110485948"
+ }
+]

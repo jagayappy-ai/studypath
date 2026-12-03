@@ -1,0 +1,29 @@
+[
+ {
+  "name": "University of Seoul College of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101013199"
+ },
+ {
+  "name": "University of Seoul Department of Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101012910"
+ },
+ {
+  "name": "University of Seoul Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101013201"
+ }
+]

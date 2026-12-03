@@ -1,0 +1,445 @@
+[
+ {
+  "name": "Biomedical Engineering Department, University of Michigan",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q45135144"
+ },
+ {
+  "name": "Gerald R. Ford School of Public Policy",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q3103916"
+ },
+ {
+  "name": "Penny W. Stamps School of Art & Design",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q16975397"
+ },
+ {
+  "name": "Ross School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q3029157"
+ },
+ {
+  "name": "Taubman College of Architecture and Urban Planning",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7688651"
+ },
+ {
+  "name": "University of Michigan College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q3304503"
+ },
+ {
+  "name": "University of Michigan College of Literature, Science, and the Arts",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q7895753"
+ },
+ {
+  "name": "University of Michigan College of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q7895755"
+ },
+ {
+  "name": "University of Michigan Department of Accounting",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q101014435"
+ },
+ {
+  "name": "University of Michigan Department of Aerospace Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q101014437"
+ },
+ {
+  "name": "University of Michigan Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014441"
+ },
+ {
+  "name": "University of Michigan Department of Biologic and Materials Sciences and Division of Prosthodontics",
+  "fields": [
+   "mechanical-engineering",
+   "biology"
+  ],
+  "qid": "Q101014445"
+ },
+ {
+  "name": "University of Michigan Department of Biological Chemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101014443"
+ },
+ {
+  "name": "University of Michigan Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101014447"
+ },
+ {
+  "name": "University of Michigan Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101014448"
+ },
+ {
+  "name": "University of Michigan Department of Clinical Social and Administrative Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101014452"
+ },
+ {
+  "name": "University of Michigan Department of Communication Studies",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101014453"
+ },
+ {
+  "name": "University of Michigan Department of Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101014454"
+ },
+ {
+  "name": "University of Michigan Department of Computational Medicine and Bioinformatics",
+  "fields": [
+   "computer-science",
+   "medicine"
+  ],
+  "qid": "Q101014455"
+ },
+ {
+  "name": "University of Michigan Department of Ecology and Evolutionary Biology",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101014457"
+ },
+ {
+  "name": "University of Michigan Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101014458"
+ },
+ {
+  "name": "University of Michigan Department of Electrical Engineering and Computer Science",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101014459"
+ },
+ {
+  "name": "University of Michigan Department of English Language and Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101014461"
+ },
+ {
+  "name": "University of Michigan Department of Environmental Health Sciences",
+  "fields": [
+   "medicine",
+   "environmental-science"
+  ],
+  "qid": "Q101014462"
+ },
+ {
+  "name": "University of Michigan Department of Family Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101014464"
+ },
+ {
+  "name": "University of Michigan Department of Germanic Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101014466"
+ },
+ {
+  "name": "University of Michigan Department of Health Management and Policy",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101014467"
+ },
+ {
+  "name": "University of Michigan Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101014468"
+ },
+ {
+  "name": "University of Michigan Department of History of Art",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101014469"
+ },
+ {
+  "name": "University of Michigan Department of Human Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014471"
+ },
+ {
+  "name": "University of Michigan Department of Industrial and Operations Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101014473"
+ },
+ {
+  "name": "University of Michigan Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101014475"
+ },
+ {
+  "name": "University of Michigan Department of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101014479"
+ },
+ {
+  "name": "University of Michigan Department of Materials Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101014481"
+ },
+ {
+  "name": "University of Michigan Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101014482"
+ },
+ {
+  "name": "University of Michigan Department of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101014484"
+ },
+ {
+  "name": "University of Michigan Department of Microbiology and Immunology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014488"
+ },
+ {
+  "name": "University of Michigan Department of Molecular and Integrative Physiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014489"
+ },
+ {
+  "name": "University of Michigan Department of Molecular Cellular and Developmental Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014491"
+ },
+ {
+  "name": "University of Michigan Department of Musicology",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101014493"
+ },
+ {
+  "name": "University of Michigan Department of Operations and Management Sciences",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101014502"
+ },
+ {
+  "name": "University of Michigan Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101014508"
+ },
+ {
+  "name": "University of Michigan Department of Physical Medicine and Rehabilitation",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101014510"
+ },
+ {
+  "name": "University of Michigan Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101014512"
+ },
+ {
+  "name": "University of Michigan Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101014514"
+ },
+ {
+  "name": "University of Michigan Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101014517"
+ },
+ {
+  "name": "University of Michigan Department of Romance Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101014521"
+ },
+ {
+  "name": "University of Michigan Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014523"
+ },
+ {
+  "name": "University of Michigan Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101014524"
+ },
+ {
+  "name": "University of Michigan Department of Technical Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101014527"
+ },
+ {
+  "name": "University of Michigan Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q911830"
+ },
+ {
+  "name": "University of Michigan Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q20725458"
+ },
+ {
+  "name": "University of Michigan School for Environment and Sustainability",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q7895776"
+ },
+ {
+  "name": "University of Michigan School of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q7895772"
+ },
+ {
+  "name": "University of Michigan School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q7895771"
+ },
+ {
+  "name": "University of Michigan School of Kinesiology",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q7895774"
+ },
+ {
+  "name": "University of Michigan School of Music, Theatre & Dance",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q7895775"
+ },
+ {
+  "name": "University of Michigan School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101014531"
+ },
+ {
+  "name": "University of Michigan School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7895778"
+ },
+ {
+  "name": "University of Michigan School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q16902376"
+ }
+]

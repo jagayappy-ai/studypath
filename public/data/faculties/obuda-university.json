@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Kandó Kálmán Electrical Engineering Faculty",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q110935042"
+ },
+ {
+  "name": "Keleti Károly Faculty of Business and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q111650108"
+ },
+ {
+  "name": "Óbuda University John von Neumann Faculty of Informatics",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q111651047"
+ },
+ {
+  "name": "Óbuda University Ybl Miklós Faculty of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q1296430"
+ }
+]

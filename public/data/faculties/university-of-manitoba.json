@@ -1,0 +1,183 @@
+[
+ {
+  "name": "Asper School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q4807871"
+ },
+ {
+  "name": "University of Manitoba College of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101009850"
+ },
+ {
+  "name": "University of Manitoba College of Medical Rehabilitation",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009851"
+ },
+ {
+  "name": "University of Manitoba College of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101009852"
+ },
+ {
+  "name": "University of Manitoba Department of Agribusiness and Agricultural Economics",
+  "fields": [
+   "business",
+   "economics",
+   "agriculture"
+  ],
+  "qid": "Q101009853"
+ },
+ {
+  "name": "University of Manitoba Department of Anesthesia and Perioperative Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009854"
+ },
+ {
+  "name": "University of Manitoba Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009855"
+ },
+ {
+  "name": "University Of Manitoba Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101009856"
+ },
+ {
+  "name": "University of Manitoba Department of Clinical Psychology",
+  "fields": [
+   "medicine",
+   "psychology"
+  ],
+  "qid": "Q101009857"
+ },
+ {
+  "name": "University of Manitoba Department of Community Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009858"
+ },
+ {
+  "name": "University of Manitoba Department of Family Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009859"
+ },
+ {
+  "name": "University of Manitoba Department of Geological Sciences",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q101009862"
+ },
+ {
+  "name": "University of Manitoba Department of German and Slavic Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009863"
+ },
+ {
+  "name": "University of Manitoba Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101009864"
+ },
+ {
+  "name": "University of Manitoba Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009865"
+ },
+ {
+  "name": "University of Manitoba Department of Preventive Dental Science",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101009869"
+ },
+ {
+  "name": "University of Manitoba Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101009870"
+ },
+ {
+  "name": "University of Manitoba Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009871"
+ },
+ {
+  "name": "University of Manitoba Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101009872"
+ },
+ {
+  "name": "University of Manitoba Faculty of Agricultural and Food Sciences",
+  "fields": [
+   "agriculture",
+   "food-technology"
+  ],
+  "qid": "Q101009874"
+ },
+ {
+  "name": "University of Manitoba Faculty of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q101009875"
+ },
+ {
+  "name": "University of Manitoba Faculty of Human Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009878"
+ },
+ {
+  "name": "University of Manitoba Faculty of Kinesiology and Recreation Management",
+  "fields": [
+   "business",
+   "sports"
+  ],
+  "qid": "Q101009880"
+ },
+ {
+  "name": "University of Manitoba Faculty of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009879"
+ },
+ {
+  "name": "University of Manitoba School of Dental Hygiene",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101009881"
+ }
+]

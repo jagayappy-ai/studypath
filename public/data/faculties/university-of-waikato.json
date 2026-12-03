@@ -1,0 +1,112 @@
+[
+ {
+  "name": "University of Waikato Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101013603"
+ },
+ {
+  "name": "University of Waikato Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101013604"
+ },
+ {
+  "name": "University of Waikato Department of Computer Graphic Design",
+  "fields": [
+   "computer-science",
+   "design"
+  ],
+  "qid": "Q101013605"
+ },
+ {
+  "name": "University of Waikato Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101013607"
+ },
+ {
+  "name": "University of Waikato Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101013611"
+ },
+ {
+  "name": "University of Waikato Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101013613"
+ },
+ {
+  "name": "University of Waikato Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101013616"
+ },
+ {
+  "name": "University of Waikato Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101013617"
+ },
+ {
+  "name": "University of Waikato Faculty of Arts and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101013618"
+ },
+ {
+  "name": "University of Waikato Faculty of Computing and Mathematical Sciences",
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "qid": "Q101013619"
+ },
+ {
+  "name": "University of Waikato Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101013621"
+ },
+ {
+  "name": "University of Waikato Faculty of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101013622"
+ },
+ {
+  "name": "University of Waikato School of Computing and Mathematical Sciences",
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "qid": "Q113102119"
+ },
+ {
+  "name": "University of Waikato School of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101013626"
+ }
+]

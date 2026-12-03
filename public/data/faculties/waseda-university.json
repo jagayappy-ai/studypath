@@ -1,0 +1,303 @@
+[
+ {
+  "name": "Faculty of Commerce, Waseda University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q85880818"
+ },
+ {
+  "name": "Faculty of Education and Integrated Arts and Sciences, Waseda University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q125400772"
+ },
+ {
+  "name": "Faculty of Law, Waseda University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q85880823"
+ },
+ {
+  "name": "Faculty of Political Science and Economics, Waseda University",
+  "fields": [
+   "economics",
+   "political-science"
+  ],
+  "qid": "Q18055025"
+ },
+ {
+  "name": "Faculty of Science and Engineering, Waseda University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q11511508"
+ },
+ {
+  "name": "Faculty of Social Sciences, Waseda University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q125400773"
+ },
+ {
+  "name": "Faculty of Social Sciences, Waseda University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q125120915"
+ },
+ {
+  "name": "Faculty of Sport Sciences, Waseda University",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q125406198"
+ },
+ {
+  "name": "Graduate School of Accountancy, Waseda University",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q125405132"
+ },
+ {
+  "name": "Graduate School of Advanced Science and Engineering, Waseda University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102296"
+ },
+ {
+  "name": "Graduate School of Business and Finance, Waseda University",
+  "fields": [
+   "business",
+   "finance"
+  ],
+  "qid": "Q11511486"
+ },
+ {
+  "name": "Graduate School of Commerce, Waseda University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q125102294"
+ },
+ {
+  "name": "Graduate School of Creative Science and Engineering, Waseda University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102299"
+ },
+ {
+  "name": "Graduate School of Economics, Waseda University",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q125256050"
+ },
+ {
+  "name": "Graduate School of Education, Waseda University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q125102292"
+ },
+ {
+  "name": "Graduate School of Environment and Energy Engineering, Waseda University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q125405131"
+ },
+ {
+  "name": "Graduate School of Fundamental Science and Engineering, Waseda University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102301"
+ },
+ {
+  "name": "Graduate School of International Culture and Communication Studies, Waseda University",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q125405133"
+ },
+ {
+  "name": "Graduate School of Japanese Applied Linguistics, Waseda University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q125405134"
+ },
+ {
+  "name": "Graduate School of Law, Waseda University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102293"
+ },
+ {
+  "name": "Graduate School of Political Science, Waseda University",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q110541203"
+ },
+ {
+  "name": "Graduate School of Social Sciences, Waseda University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q125120916"
+ },
+ {
+  "name": "Graduate School of Sport Sciences, Waseda University",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q125120935"
+ },
+ {
+  "name": "School of Advanced Science and Engineering, Waseda University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102295"
+ },
+ {
+  "name": "School of Commerce, Waseda University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q30929866"
+ },
+ {
+  "name": "School of Creative Science and Engineering, Waseda University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102298"
+ },
+ {
+  "name": "School of Culture, Media and Society, Waseda University",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q11511501"
+ },
+ {
+  "name": "School of Education, Waseda University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q125102291"
+ },
+ {
+  "name": "School of Fundamental Science and Engineering, Waseda University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102300"
+ },
+ {
+  "name": "School of Humanities and Social sciences, Waseda University",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q17216918"
+ },
+ {
+  "name": "School of Law, Waseda University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q17216922"
+ },
+ {
+  "name": "School of Political Science and Economics, Waseda University",
+  "fields": [
+   "economics",
+   "political-science"
+  ],
+  "qid": "Q11511499"
+ },
+ {
+  "name": "School of Social Sciences, Waseda University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q11511511"
+ },
+ {
+  "name": "School of Sport Sciences, Waseda University",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q125120934"
+ },
+ {
+  "name": "Waseda Institute of Political Economy",
+  "fields": [
+   "economics",
+   "political-science"
+  ],
+  "qid": "Q113160114"
+ },
+ {
+  "name": "Waseda Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q30935914"
+ },
+ {
+  "name": "Waseda University Graduate School of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q11511493"
+ },
+ {
+  "name": "Waseda University Graduate School of Law & Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125101538"
+ },
+ {
+  "name": "Высшая школа образования и педагогический факультет Университета Васэда",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q11511500"
+ }
+]

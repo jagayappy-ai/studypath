@@ -1,0 +1,537 @@
+[
+ {
+  "name": "Center for Technology and School Change",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q117353482"
+ },
+ {
+  "name": "Columbia Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q907481"
+ },
+ {
+  "name": "Columbia Climate School",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q106879923"
+ },
+ {
+  "name": "Columbia Graduate School of Architecture, Planning and Preservation",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q5149701"
+ },
+ {
+  "name": "Columbia Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q1149089"
+ },
+ {
+  "name": "Columbia University College of Dental Medicine",
+  "fields": [
+   "dentistry",
+   "medicine"
+  ],
+  "qid": "Q5149893"
+ },
+ {
+  "name": "Columbia University Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027388"
+ },
+ {
+  "name": "Columbia University Department of Applied Physics and Applied Mathematics",
+  "fields": [
+   "mathematics",
+   "physics"
+  ],
+  "qid": "Q101027391"
+ },
+ {
+  "name": "Columbia University Department of Art History and Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101027392"
+ },
+ {
+  "name": "Columbia University Department of Astronomy and Astrophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101027395"
+ },
+ {
+  "name": "Columbia University Department of Biochemistry and Molecular Biophysics",
+  "fields": [
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101027396"
+ },
+ {
+  "name": "Columbia University Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027398"
+ },
+ {
+  "name": "Columbia University Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q101076699"
+ },
+ {
+  "name": "Columbia University Department of Biomedical Informatics",
+  "fields": [
+   "computer-science",
+   "medicine"
+  ],
+  "qid": "Q101027400"
+ },
+ {
+  "name": "Columbia University Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101027402"
+ },
+ {
+  "name": "Columbia University Department of Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101027404"
+ },
+ {
+  "name": "Columbia University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101027406"
+ },
+ {
+  "name": "Columbia University Department of Civil Engineering and Engineering Mechanics",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q117353151"
+ },
+ {
+  "name": "Columbia University Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101076701"
+ },
+ {
+  "name": "Columbia University Department of Earth and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q117353152"
+ },
+ {
+  "name": "Columbia University Department of Earth and Environmental Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101027749"
+ },
+ {
+  "name": "Columbia University Department of East Asian Languages and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027412"
+ },
+ {
+  "name": "Columbia University Department of Ecology Evolution and Environmental Biology",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101027414"
+ },
+ {
+  "name": "Columbia University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101076703"
+ },
+ {
+  "name": "Columbia University Department of Electrical Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101027417"
+ },
+ {
+  "name": "Columbia University Department of English and Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027419"
+ },
+ {
+  "name": "Columbia University Department of Environmental Health Sciences",
+  "fields": [
+   "medicine",
+   "environmental-science"
+  ],
+  "qid": "Q101027420"
+ },
+ {
+  "name": "Columbia University Department of French and Romance Philology",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q117353153"
+ },
+ {
+  "name": "Columbia University Department of Genetics and Development",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027423"
+ },
+ {
+  "name": "Columbia University Department of Germanic Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q117353154"
+ },
+ {
+  "name": "Columbia University Department of Health Policy and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101027425"
+ },
+ {
+  "name": "Columbia University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101027427"
+ },
+ {
+  "name": "Columbia University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101027434"
+ },
+ {
+  "name": "Columbia University Department of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q117353156"
+ },
+ {
+  "name": "Columbia University Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027436"
+ },
+ {
+  "name": "Columbia University Department of Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027438"
+ },
+ {
+  "name": "Columbia University Department of Microbiology, Immunology, and Infection",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q117353157"
+ },
+ {
+  "name": "Columbia University Department of Molecular Pharmacology and Therapeutics",
+  "fields": [
+   "pharmacy",
+   "biology"
+  ],
+  "qid": "Q101027457"
+ },
+ {
+  "name": "Columbia University Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101027440"
+ },
+ {
+  "name": "Columbia University Department of Obstetrics and Gynecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101027449"
+ },
+ {
+  "name": "Columbia University Department of Pathology and Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027453"
+ },
+ {
+  "name": "Columbia University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q5149894"
+ },
+ {
+  "name": "Columbia University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q5149900"
+ },
+ {
+  "name": "Columbia University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q21013212"
+ },
+ {
+  "name": "Columbia University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101027461"
+ },
+ {
+  "name": "Columbia University Department of Religion",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q117353160"
+ },
+ {
+  "name": "Columbia University Department of Slavic Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q117353162"
+ },
+ {
+  "name": "Columbia University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027463"
+ },
+ {
+  "name": "Columbia University Department of Sociomedical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q117353163"
+ },
+ {
+  "name": "Columbia University Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101027464"
+ },
+ {
+  "name": "Columbia University Division of Pulmonary Allergy and Critical Care Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101076711"
+ },
+ {
+  "name": "Columbia University Division of Urology at Mount Sinai Medical Center",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101076714"
+ },
+ {
+  "name": "Columbia University Institute of Comparative Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101076732"
+ },
+ {
+  "name": "Columbia University Mailman School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q5149896"
+ },
+ {
+  "name": "Columbia University School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q5149902"
+ },
+ {
+  "name": "Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q108336081"
+ },
+ {
+  "name": "Fu Foundation School of Engineering and Applied Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5149833"
+ },
+ {
+  "name": "National Center for Restructuring Education, Schools and Teaching",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q117353381"
+ },
+ {
+  "name": "Public School Building Leadership (Summer Principals Academy - NOLA) Program, Teachers College",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q115270823"
+ },
+ {
+  "name": "School Psychology Program, Teachers College",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q115271071"
+ },
+ {
+  "name": "Teachers College Department of Arts & Humanities",
+  "fields": [
+   "education",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q114668229"
+ },
+ {
+  "name": "Teachers College Department of Biobehavioral Sciences",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q114743633"
+ },
+ {
+  "name": "Teachers College Department of Counseling & Clinical Psychology",
+  "fields": [
+   "medicine",
+   "psychology",
+   "education"
+  ],
+  "qid": "Q114840115"
+ },
+ {
+  "name": "Teachers College Department of Education Policy & Social Analysis",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q114840117"
+ },
+ {
+  "name": "Teachers College Department of Health & Behavior Studies",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q114840118"
+ },
+ {
+  "name": "Teachers College Department of Human Development",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q114840141"
+ },
+ {
+  "name": "Teachers College Department of International & Transcultural Studies",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q114840119"
+ },
+ {
+  "name": "Teachers College Department of Mathematics, Science & Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "education",
+   "mathematics"
+  ],
+  "qid": "Q114840120"
+ },
+ {
+  "name": "Teachers College Department of Organization & Leadership",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q114796679"
+ },
+ {
+  "name": "Teachers College Department of Other Areas of Interest",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q114840121"
+ },
+ {
+  "name": "Teachers College, Columbia University Curriculum & Teaching Department",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q114840116"
+ }
+]

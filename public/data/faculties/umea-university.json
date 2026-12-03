@@ -1,0 +1,30 @@
+[
+ {
+  "name": "Academy of Fine Arts, Umeå",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q4671458"
+ },
+ {
+  "name": "Medical Faculty at Umeå University",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q124409298"
+ },
+ {
+  "name": "Umeå School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7881530"
+ },
+ {
+  "name": "Umeå School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q1228854"
+ }
+]

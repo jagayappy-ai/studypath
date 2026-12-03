@@ -1,0 +1,35 @@
+[
+ {
+  "name": "Graduate School of Advanced Science and Engineering, Hiroshima University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q97199465"
+ },
+ {
+  "name": "Hiroshima University Institute of History of Medicine",
+  "fields": [
+   "medicine",
+   "history"
+  ],
+  "qid": "Q127452807"
+ },
+ {
+  "name": "School of Applied Biological Science, Hiroshima University",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q11574718"
+ },
+ {
+  "name": "School of Engineering, Hiroshima University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q97199474"
+ }
+]

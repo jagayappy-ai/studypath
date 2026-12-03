@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Annamalai University Faculty of Agriculture",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101003269"
+ },
+ {
+  "name": "Annamalai University Faculty of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101003271"
+ },
+ {
+  "name": "Annamalai University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101003273"
+ },
+ {
+  "name": "Annamalai University Faculty of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101003274"
+ },
+ {
+  "name": "Annamalai University Faculty of Indian Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101003276"
+ },
+ {
+  "name": "Annamalai University Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003278"
+ }
+]

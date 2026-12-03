@@ -1,0 +1,72 @@
+[
+ {
+  "name": "College of Medicine, Hanyang University",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45136136"
+ },
+ {
+  "name": "Hanyang University College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5651455"
+ },
+ {
+  "name": "Hanyang University College of Natural Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101013106"
+ },
+ {
+  "name": "Hanyang University College of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012788"
+ },
+ {
+  "name": "Hanyang University Department of Applied Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101012791"
+ },
+ {
+  "name": "Hanyang University Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q101013109"
+ },
+ {
+  "name": "Hanyang University Department of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101013113"
+ },
+ {
+  "name": "Hanyang University Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101013115"
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "name": "faculty of Architecture and Arts at the Lusíada University of Porto",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q5428909"
+ },
+ {
+  "name": "Faculty of Arts and Humanities of the University of Porto",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q10279509"
+ },
+ {
+  "name": "Faculty of Dental Medicine of the University of Porto",
+  "fields": [
+   "dentistry",
+   "medicine"
+  ],
+  "qid": "Q10279512"
+ },
+ {
+  "name": "Faculty of Engineering of the University of Porto",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5428834"
+ },
+ {
+  "name": "Faculty of Fine Arts of the University of Porto",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q66814784"
+ },
+ {
+  "name": "Faculty of Law of the University of Porto",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q10279417"
+ },
+ {
+  "name": "Faculty of Medicine of the University of Porto",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q10279533"
+ },
+ {
+  "name": "Faculty of Nutrition and Food Science of the University of Porto",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q10279386"
+ },
+ {
+  "name": "Faculty of Pharmacy of the University of Porto",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q10279483"
+ },
+ {
+  "name": "Faculty of Psychology and Education Sciences of the University of Porto",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q10279565"
+ },
+ {
+  "name": "Faculty of Sciences of the University of Porto",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q10279390"
+ },
+ {
+  "name": "Faculty of Sports of University of Porto",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q5428828"
+ },
+ {
+  "name": "Institute of Mechanical Engineering and Industrial Mangement",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q10302826"
+ },
+ {
+  "name": "Porto Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q10269456"
+ },
+ {
+  "name": "Porto School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7232168"
+ },
+ {
+  "name": "School of Economics and Management of the University of Porto",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q10279431"
+ }
+]

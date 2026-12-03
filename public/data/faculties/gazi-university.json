@@ -1,0 +1,70 @@
+[
+ {
+  "name": "Ankara Haci Bayram Veli University Faculty of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q6086699"
+ },
+ {
+  "name": "Ankara Hacı Bayram Veli University Faculty of Economics and Administrative Sciences",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q6090286"
+ },
+ {
+  "name": "Gazi University Faculty of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q6063989"
+ },
+ {
+  "name": "Gazi University Faculty of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q6054157"
+ },
+ {
+  "name": "Gazi University Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q6087894"
+ },
+ {
+  "name": "Gazi University Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q6058030"
+ },
+ {
+  "name": "Gazi University Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q6096032"
+ },
+ {
+  "name": "Gazi University Faculty of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q6071550"
+ },
+ {
+  "name": "Gazi University Faculty of Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q6070528"
+ }
+]

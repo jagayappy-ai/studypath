@@ -2,6 +2,7 @@
 // A failing source never deletes data: its previous file stays in place.
 // The process exits with code 1 if anything failed, so CI shows a red run.
 import { run as buildData } from './build-data.mjs';
+import { run as fetchFaculties } from './fetch-faculties.mjs';
 import { run as fetchHipolabs } from './fetch-hipolabs.mjs';
 import { run as fetchMedia } from './fetch-media.mjs';
 import { run as fetchRates } from './fetch-rates.mjs';
@@ -12,6 +13,7 @@ const only = process.argv.slice(2);
 const steps = [
   ['uzbekistan', fetchUzbekistan],
   ['wikidata', fetchWikidata],
+  ['faculties', fetchFaculties],
   ['hipolabs', fetchHipolabs],
   ['rates', fetchRates],
   ['build', buildData],

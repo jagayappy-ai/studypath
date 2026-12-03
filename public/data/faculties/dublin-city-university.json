@@ -1,0 +1,88 @@
+[
+ {
+  "name": "Dublin City University Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q99286976"
+ },
+ {
+  "name": "Dublin City University Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101012434"
+ },
+ {
+  "name": "Dublin City University Faculty of Science and Health",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012435"
+ },
+ {
+  "name": "Dublin City University Mater Dei Institute of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101071015"
+ },
+ {
+  "name": "Dublin City University School of Applied Language and Intercultural Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101012442"
+ },
+ {
+  "name": "Dublin City University School of Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101012436"
+ },
+ {
+  "name": "Dublin City University School of Chemical Sciences",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101012437"
+ },
+ {
+  "name": "Dublin City University School of Communications",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101012438"
+ },
+ {
+  "name": "Dublin City University School of Computing",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101012439"
+ },
+ {
+  "name": "Dublin City University School of Education Studies",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101012440"
+ },
+ {
+  "name": "Dublin City University School of Nursing and human Science",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101012441"
+ }
+]

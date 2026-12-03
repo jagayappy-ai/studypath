@@ -1,0 +1,166 @@
+[
+ {
+  "name": "Alfred Lerner College of Business and Economics, The University of Delaware",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q4723064"
+ },
+ {
+  "name": "University of Delaware College of Agriculture and Natural Resources",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101027086"
+ },
+ {
+  "name": "University of Delaware College of Education and Human Development",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101027088"
+ },
+ {
+  "name": "University of Delaware College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101027089"
+ },
+ {
+  "name": "University of Delaware College of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101027090"
+ },
+ {
+  "name": "University of Delaware College of Health Sciences School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101027091"
+ },
+ {
+  "name": "University of Delaware Department of Art History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q139714388"
+ },
+ {
+  "name": "University of Delaware Department of Business Administration",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101027092"
+ },
+ {
+  "name": "University of Delaware Department of Chemical and Biomolecular Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101027093"
+ },
+ {
+  "name": "University of Delaware Department of Chemistry and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101027094"
+ },
+ {
+  "name": "University of Delaware Department of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101027095"
+ },
+ {
+  "name": "University of Delaware Department of Computer and Information Sciences",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101027096"
+ },
+ {
+  "name": "University of Delaware Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027097"
+ },
+ {
+  "name": "University of Delaware Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101027098"
+ },
+ {
+  "name": "University of Delaware Department of Foreign Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027099"
+ },
+ {
+  "name": "University of Delaware Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101027100"
+ },
+ {
+  "name": "University of Delaware Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101027101"
+ },
+ {
+  "name": "University of Delaware Department of Political Science and International Relations",
+  "fields": [
+   "international-relations",
+   "political-science"
+  ],
+  "qid": "Q101027102"
+ },
+ {
+  "name": "University of Delaware Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101027103"
+ },
+ {
+  "name": "University of Delaware Department of Sociology and Criminal Justice",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027104"
+ },
+ {
+  "name": "University of Delaware School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101027105"
+ },
+ {
+  "name": "University of Delaware School of Public Policy and Administration",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101027106"
+ }
+]

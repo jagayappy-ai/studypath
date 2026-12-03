@@ -1,0 +1,228 @@
+[
+ {
+  "name": "Newcastle Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125017396"
+ },
+ {
+  "name": "Newcastle University Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q102522948"
+ },
+ {
+  "name": "Newcastle University Department of Clinical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101011742"
+ },
+ {
+  "name": "Newcastle University Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101011743"
+ },
+ {
+  "name": "Newcastle University Department of Politics",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101011744"
+ },
+ {
+  "name": "Newcastle University Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q7017503"
+ },
+ {
+  "name": "Newcastle University Faculty of Medical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101011745"
+ },
+ {
+  "name": "Newcastle University Institute of Cellular Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101045401"
+ },
+ {
+  "name": "Newcastle University Institute of Genetic Medicine",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101045402"
+ },
+ {
+  "name": "Newcastle University School of Agriculture Food and Rural Development",
+  "fields": [
+   "agriculture",
+   "food-technology"
+  ],
+  "qid": "Q101011746"
+ },
+ {
+  "name": "Newcastle University School of Architecture Planning and Landscape",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q101011747"
+ },
+ {
+  "name": "Newcastle University School of Architecture, Planning and Landscape",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q107365997"
+ },
+ {
+  "name": "Newcastle University School of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101011750"
+ },
+ {
+  "name": "Newcastle University School of Biomedical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q102522959"
+ },
+ {
+  "name": "Newcastle University School of Chemical Engineering and Advanced Materials",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101011751"
+ },
+ {
+  "name": "Newcastle University School of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101011752"
+ },
+ {
+  "name": "Newcastle University School of Civil Engineering and Geosciences",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q86026873"
+ },
+ {
+  "name": "Newcastle University School of Computing Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101011753"
+ },
+ {
+  "name": "Newcastle University School of Education Communication and Language Sciences",
+  "fields": [
+   "education",
+   "linguistics",
+   "journalism"
+  ],
+  "qid": "Q101011754"
+ },
+ {
+  "name": "Newcastle University School of Electrical and Electronic Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101011755"
+ },
+ {
+  "name": "Newcastle University School of English Literature Language and Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101011756"
+ },
+ {
+  "name": "Newcastle University School of Geography Politics and Sociology",
+  "fields": [
+   "political-science",
+   "sociology",
+   "geography"
+  ],
+  "qid": "Q101011757"
+ },
+ {
+  "name": "Newcastle University School of History Classics and Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101011758"
+ },
+ {
+  "name": "Newcastle University School of Marine Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101011759"
+ },
+ {
+  "name": "Newcastle University School of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q86020025"
+ },
+ {
+  "name": "Newcastle University School of Mechanical and Systems Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101011760"
+ },
+ {
+  "name": "Newcastle University School of Medical Sciences Education Development",
+  "fields": [
+   "medicine",
+   "education"
+  ],
+  "qid": "Q101011761"
+ },
+ {
+  "name": "Newcastle University School of Modern Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101011762"
+ },
+ {
+  "name": "Newcastle University School of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101011763"
+ }
+]

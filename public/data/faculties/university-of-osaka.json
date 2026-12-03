@@ -1,0 +1,64 @@
+[
+ {
+  "name": "Graduate School of Engineering, Osaka University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102258"
+ },
+ {
+  "name": "Graduate School of Humanities, Osaka University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q115903477"
+ },
+ {
+  "name": "Graduate School of Law & Faculty of Law, Osaka University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q55535678"
+ },
+ {
+  "name": "Graduate School of Medicine Faculty of Medicine, Osaka University",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q85879033"
+ },
+ {
+  "name": "Graduate School of Science, Osaka University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125102252"
+ },
+ {
+  "name": "Osaka University, Graduate School of Science, Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q55541995"
+ },
+ {
+  "name": "School of Science, Osaka University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125102251"
+ }
+]

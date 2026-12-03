@@ -1,0 +1,72 @@
+[
+ {
+  "name": "University of Macau Department of Accounting and Information Management",
+  "fields": [
+   "business",
+   "accounting"
+  ],
+  "qid": "Q103021114"
+ },
+ {
+  "name": "University of Macau Department of Government and Public Administration",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q103021117"
+ },
+ {
+  "name": "University of Macau Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q103021120"
+ },
+ {
+  "name": "University of Macau Faculty of Business Administration",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q103021124"
+ },
+ {
+  "name": "University of Macau Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q103021128"
+ },
+ {
+  "name": "University of Macau Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q103021133"
+ },
+ {
+  "name": "University of Macau Faculty of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q103021138"
+ },
+ {
+  "name": "University of Macau Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q103021145"
+ },
+ {
+  "name": "University of Macau Institute of Chinese Medical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q103021157"
+ }
+]

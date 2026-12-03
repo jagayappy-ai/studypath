@@ -1,0 +1,96 @@
+[
+ {
+  "name": "Shandong University College of Life Science",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101010125"
+ },
+ {
+  "name": "Shandong University Department of Epidemiology and Health Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101010126"
+ },
+ {
+  "name": "Shandong University Department of Medical Ethics",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101010127"
+ },
+ {
+  "name": "Shandong University School of Chemistry and Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101010128"
+ },
+ {
+  "name": "Shandong University School of Computer Science and Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101010129"
+ },
+ {
+  "name": "Shandong University School of Environmental Science and Engineering Sciences",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101010130"
+ },
+ {
+  "name": "Shandong University School of Foreign Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010131"
+ },
+ {
+  "name": "Shandong University School of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101010133"
+ },
+ {
+  "name": "Shandong University School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101010134"
+ },
+ {
+  "name": "Shandong University School of Philosophy and Social Development",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101010135"
+ },
+ {
+  "name": "Shandong University School of Political Science and Public Administration",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101010136"
+ },
+ {
+  "name": "Shandong University School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101010137"
+ }
+]

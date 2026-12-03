@@ -1,0 +1,220 @@
+[
+ {
+  "name": "University of Waterloo Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009769"
+ },
+ {
+  "name": "University of Waterloo Department of Applied Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101009770"
+ },
+ {
+  "name": "University of Waterloo Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009771"
+ },
+ {
+  "name": "University of Waterloo Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101009772"
+ },
+ {
+  "name": "University of Waterloo Department of Drama and Speech Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101009776"
+ },
+ {
+  "name": "University of Waterloo Department of Earth and Environmental Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101011001"
+ },
+ {
+  "name": "University of Waterloo Department of East Asian Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009778"
+ },
+ {
+  "name": "University of Waterloo Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101009779"
+ },
+ {
+  "name": "University of Waterloo Department of English Language and Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101011003"
+ },
+ {
+  "name": "University of Waterloo Department of Environment and Resource Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009781"
+ },
+ {
+  "name": "University of Waterloo Department of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101009782"
+ },
+ {
+  "name": "University of Waterloo Department of Geography and Environmental Management",
+  "fields": [
+   "business",
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q101009784"
+ },
+ {
+  "name": "University of Waterloo Department of Germanic and Slavic Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101011004"
+ },
+ {
+  "name": "University of Waterloo Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101009786"
+ },
+ {
+  "name": "University of Waterloo Department of Kinesiology",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q101009787"
+ },
+ {
+  "name": "University of Waterloo Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101009788"
+ },
+ {
+  "name": "University of Waterloo Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101009791"
+ },
+ {
+  "name": "University of Waterloo Department of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101009792"
+ },
+ {
+  "name": "University of Waterloo Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101009793"
+ },
+ {
+  "name": "University of Waterloo Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101009794"
+ },
+ {
+  "name": "University of Waterloo Department of Pure Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101009795"
+ },
+ {
+  "name": "University of Waterloo Department of Religious Studies",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101009798"
+ },
+ {
+  "name": "University of Waterloo Department of Sociology and Legal Studies",
+  "fields": [
+   "law",
+   "sociology"
+  ],
+  "qid": "Q101009801"
+ },
+ {
+  "name": "University of Waterloo Department of Statistics and Actuarial Science",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101009819"
+ },
+ {
+  "name": "University of Waterloo Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7896589"
+ },
+ {
+  "name": "University of Waterloo Faculty of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q7896591"
+ },
+ {
+  "name": "University of Waterloo Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q17144199"
+ },
+ {
+  "name": "University of Waterloo School of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7896595"
+ },
+ {
+  "name": "University of Waterloo School of Public Health and Health Systems",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009823"
+ },
+ {
+  "name": "University of Waterloo School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009824"
+ }
+]

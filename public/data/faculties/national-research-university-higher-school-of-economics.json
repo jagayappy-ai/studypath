@@ -1,0 +1,34 @@
+[
+ {
+  "name": "Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q25393892"
+ },
+ {
+  "name": "HSE Faculty of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q5635952"
+ },
+ {
+  "name": "International College of Economics and Finance",
+  "fields": [
+   "economics",
+   "finance"
+  ],
+  "qid": "Q4288452"
+ },
+ {
+  "name": "Moscow State Institute of Electronics and Mathematics",
+  "fields": [
+   "electrical-engineering",
+   "mathematics"
+  ],
+  "qid": "Q4304157"
+ }
+]

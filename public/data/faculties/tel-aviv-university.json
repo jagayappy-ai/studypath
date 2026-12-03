@@ -1,0 +1,239 @@
+[
+ {
+  "name": "Coller School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q120670371"
+ },
+ {
+  "name": "Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q108101269"
+ },
+ {
+  "name": "Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7396835"
+ },
+ {
+  "name": "George S. Wise Faculty of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q109948156"
+ },
+ {
+  "name": "Porter School of Environmental Studies, Tel Aviv University",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q45133710"
+ },
+ {
+  "name": "School of Mathematical Sciences, Tel Aviv University",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q55649158"
+ },
+ {
+  "name": "Steve Tisch School of Film and Television",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q6968183"
+ },
+ {
+  "name": "Tel Aviv University - Leon Recanati Graduate School of Business Administration",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q99286984"
+ },
+ {
+  "name": "Tel Aviv University Department of Cell and Developmental Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101012589"
+ },
+ {
+  "name": "Tel Aviv University Department of Epidemiology and Preventive Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101012610"
+ },
+ {
+  "name": "Tel Aviv University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101012590"
+ },
+ {
+  "name": "Tel Aviv University Department of History Moshe Dayan Center for Middle Eastern and African Studies",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101012591"
+ },
+ {
+  "name": "Tel Aviv University Department of Human Molecular Genetics and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012616"
+ },
+ {
+  "name": "Tel Aviv University Department of Jewish History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101012569"
+ },
+ {
+  "name": "Tel Aviv University Department of Molecular Microbiology and Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q101012617"
+ },
+ {
+  "name": "Tel Aviv University Department of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101012592"
+ },
+ {
+  "name": "Tel Aviv University Department Of Organic Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101012593"
+ },
+ {
+  "name": "Tel Aviv University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101012594"
+ },
+ {
+  "name": "Tel Aviv University Department of Physical Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101012595"
+ },
+ {
+  "name": "Tel Aviv University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101012599"
+ },
+ {
+  "name": "Tel Aviv University Department of Sociology and Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101012600"
+ },
+ {
+  "name": "Tel Aviv University Department of Theatre Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101012601"
+ },
+ {
+  "name": "Tel Aviv University Iby and Aladar Fleischman Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q99290176"
+ },
+ {
+  "name": "Tel Aviv University School of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101012606"
+ },
+ {
+  "name": "Tel Aviv University School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q138851804"
+ },
+ {
+  "name": "Tel Aviv University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q100998795"
+ },
+ {
+  "name": "Tel-Aviv University Department of Biochemistry and Molecular Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012608"
+ },
+ {
+  "name": "Tel-Aviv University Department of Geography and Human Environment",
+  "fields": [
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q101012614"
+ },
+ {
+  "name": "Tel-Aviv University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101012618"
+ },
+ {
+  "name": "The Faculty of Social Sciences at Tel Aviv University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q15660337"
+ },
+ {
+  "name": "The International Engineering School",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7742294"
+ },
+ {
+  "name": "The Sonia and Marco Nadler Institute of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q6847055"
+ }
+]

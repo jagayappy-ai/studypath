@@ -1,0 +1,125 @@
+[
+ {
+  "name": "University of Alabama College of Communication and Information Sciences",
+  "fields": [
+   "computer-science",
+   "journalism"
+  ],
+  "qid": "Q7895028"
+ },
+ {
+  "name": "University of Alabama College of Human Environmental Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101030054"
+ },
+ {
+  "name": "University of Alabama Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101030059"
+ },
+ {
+  "name": "University of Alabama Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101030064"
+ },
+ {
+  "name": "University of Alabama Department of Economics Finance and Legal Studies",
+  "fields": [
+   "economics",
+   "finance",
+   "law"
+  ],
+  "qid": "Q101030066"
+ },
+ {
+  "name": "University of Alabama Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101030069"
+ },
+ {
+  "name": "University of Alabama Department of Obstetrics and Gynecology Women's Health",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101015278"
+ },
+ {
+  "name": "University of Alabama Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101030073"
+ },
+ {
+  "name": "University of Alabama Department of Psychiatry and Behavioral Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101030081"
+ },
+ {
+  "name": "University of Alabama Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101030083"
+ },
+ {
+  "name": "University of Alabama Department of Telecommunication and Film",
+  "fields": [
+   "electrical-engineering",
+   "arts"
+  ],
+  "qid": "Q101030085"
+ },
+ {
+  "name": "University of Alabama School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7895034"
+ },
+ {
+  "name": "University of Alabama School of Medicine Department of Internal Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101030089"
+ },
+ {
+  "name": "University of Alabama School of Medicine Department of Pediatrics",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101030090"
+ },
+ {
+  "name": "University of Alabama School of Medicine Huntsville",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101022034"
+ },
+ {
+  "name": "University of Alabama School of Medicine Montgomery",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101026881"
+ },
+ {
+  "name": "University of Alabama School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101030092"
+ }
+]

@@ -1,0 +1,55 @@
+[
+ {
+  "name": "Konkuk University College of Commerce and Economics",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101013117"
+ },
+ {
+  "name": "Konkuk University College of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101013119"
+ },
+ {
+  "name": "Konkuk University Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101012938"
+ },
+ {
+  "name": "Konkuk University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101013121"
+ },
+ {
+  "name": "Konkuk University Department of English Linguistics and Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101013124"
+ },
+ {
+  "name": "Konkuk University Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q624143"
+ },
+ {
+  "name": "Konkuk University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101012940"
+ }
+]

@@ -1,0 +1,118 @@
+[
+ {
+  "name": "Faculty of Health and Medical Sciences, University of Western Australia",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45137852"
+ },
+ {
+  "name": "University of Western Australia Department of Anthropology and Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101005771"
+ },
+ {
+  "name": "University of Western Australia Faculty of Architecture Landscape and Visual Arts",
+  "fields": [
+   "architecture",
+   "arts"
+  ],
+  "qid": "Q101005773"
+ },
+ {
+  "name": "University of Western Australia Faculty of Engineering Computing and Mathematics",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics"
+  ],
+  "qid": "Q101006326"
+ },
+ {
+  "name": "University of Western Australia School of Agricultural and Resource Economics",
+  "fields": [
+   "economics",
+   "agriculture"
+  ],
+  "qid": "Q101005779"
+ },
+ {
+  "name": "University of Western Australia School of Anatomy Physiology and Human Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005780"
+ },
+ {
+  "name": "University of Western Australia School of Animal Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005781"
+ },
+ {
+  "name": "University of Western Australia School of Chemistry and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101005782"
+ },
+ {
+  "name": "University of Western Australia School of Computer Science and Software Engineering",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101005783"
+ },
+ {
+  "name": "University of Western Australia School of Earth and Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101005784"
+ },
+ {
+  "name": "University of Western Australia School of Medicine and Pharmacology",
+  "fields": [
+   "pharmacy",
+   "medicine"
+  ],
+  "qid": "Q101005785"
+ },
+ {
+  "name": "University of Western Australia School of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101005786"
+ },
+ {
+  "name": "University of Western Australia School of Plant Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005787"
+ },
+ {
+  "name": "University of Western Australian School of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101005776"
+ },
+ {
+  "name": "UWA Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q98075386"
+ }
+]

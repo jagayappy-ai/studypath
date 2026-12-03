@@ -1,0 +1,174 @@
+[
+ {
+  "name": "Faculty of Applied Mathematics, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics"
+  ],
+  "qid": "Q9379531"
+ },
+ {
+  "name": "Faculty of Civil Engineering and Resource Management, AGH University of Science and Technology",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "business"
+  ],
+  "qid": "Q9379455"
+ },
+ {
+  "name": "Faculty of Computer Science, Electronics and Telecommunications of AGH University of Science and Technology",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379476"
+ },
+ {
+  "name": "Faculty of Drilling, Oil and Gas, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379725"
+ },
+ {
+  "name": "Faculty of Electrical Engineering, Automatics, Computer Science and Biomedical Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q139848822"
+ },
+ {
+  "name": "Faculty of Electrical Engineering, Automatics, Computer Science and Biomedical Engineering, AGH University of Science and Technology",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q16616803"
+ },
+ {
+  "name": "Faculty of Energy and Fuels, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379403"
+ },
+ {
+  "name": "Faculty of Foundry Engineering, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q25403365"
+ },
+ {
+  "name": "Faculty of Geology, Geophysics and Environmental Protection, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "physics",
+   "environmental-science",
+   "geology-mining"
+  ],
+  "qid": "Q9379451"
+ },
+ {
+  "name": "Faculty of Humanities, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q9379465"
+ },
+ {
+  "name": "Faculty of Management, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "business"
+  ],
+  "qid": "Q9379737"
+ },
+ {
+  "name": "Faculty of Materials Science and Ceramics, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q16616839"
+ },
+ {
+  "name": "Faculty of Mechanical Engineering and Robotics, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379491"
+ },
+ {
+  "name": "Faculty of Metals Engineering and Industrial Computer Science, AGH University of Science and Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q25403361"
+ },
+ {
+  "name": "Faculty of Mining Surveying and Environmental Engineering, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science",
+   "geology-mining"
+  ],
+  "qid": "Q9379449"
+ },
+ {
+  "name": "Faculty of Non-Ferrous Metals, AGH University of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379563"
+ },
+ {
+  "name": "Faculty of Physics and Applied Computer Science, AGH University of Science and Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "physics"
+  ],
+  "qid": "Q19366310"
+ }
+]

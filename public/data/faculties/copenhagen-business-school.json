@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Copenhagen Business School Center for Civil Society Studies",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q116180227"
+ },
+ {
+  "name": "Copenhagen Business School Department of Business Humanities and Law",
+  "fields": [
+   "business",
+   "law",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q136309169"
+ },
+ {
+  "name": "Copenhagen Business School Department of Organization",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q136992509"
+ },
+ {
+  "name": "Department of Management, Politics and Philosophy",
+  "fields": [
+   "business",
+   "political-science",
+   "philosophy"
+  ],
+  "qid": "Q112896895"
+ },
+ {
+  "name": "Department of Marketing, Copenhagen Business School",
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "qid": "Q110664162"
+ }
+]

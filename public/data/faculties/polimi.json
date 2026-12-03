@@ -1,0 +1,41 @@
+[
+ {
+  "name": "dABC - Department of Architecture, Built Environment, and Construction Engineering",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "architecture",
+   "environmental-science"
+  ],
+  "qid": "Q141561566"
+ },
+ {
+  "name": "Department of Design, Politecnico di Milano",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q33121382"
+ },
+ {
+  "name": "Department of Mathematics, Politecnico di Milano",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q96912184"
+ },
+ {
+  "name": "Department of Physics, Politecnico di Milano",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q97451645"
+ },
+ {
+  "name": "POLIMI Graduate School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q3841336"
+ }
+]

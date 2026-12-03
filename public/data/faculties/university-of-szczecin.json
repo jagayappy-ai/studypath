@@ -1,0 +1,73 @@
+[
+ {
+  "name": "Faculty of Biology of University of Szczecin",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q9379330"
+ },
+ {
+  "name": "Faculty of Economics, Finance and Management of University of Szczecin",
+  "fields": [
+   "business",
+   "economics",
+   "finance"
+  ],
+  "qid": "Q88659170"
+ },
+ {
+  "name": "Faculty of Health and Physical Education, University of Szczecin",
+  "fields": [
+   "education",
+   "sports"
+  ],
+  "qid": "Q9379509"
+ },
+ {
+  "name": "Faculty of Humanities of University of Szczecin",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q9379471"
+ },
+ {
+  "name": "Faculty of Law and Administration of University of Szczecin",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q9379667"
+ },
+ {
+  "name": "Faculty of Philology of University of Szczecin",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q9379416"
+ },
+ {
+  "name": "Faculty of Physical, Mathematics and Natural Sciences of University of Szczecin",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q88659166"
+ },
+ {
+  "name": "Faculty of Social Sciences of University of Szczecin",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q88659175"
+ },
+ {
+  "name": "Faculty of Theology of University of Szczecin",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q9379716"
+ }
+]

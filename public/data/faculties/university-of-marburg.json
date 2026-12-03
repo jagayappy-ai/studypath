@@ -1,0 +1,94 @@
+[
+ {
+  "name": "Institute of Art History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q111967933"
+ },
+ {
+  "name": "Philipps Universität Fachbereich 10 Fremdsprachliche Philologien",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101380909"
+ },
+ {
+  "name": "Philipps Universität Fachbereich Pharmazie",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101380918"
+ },
+ {
+  "name": "Philipps Universität Marburg Fachbereich Evangelische Theologie",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101381063"
+ },
+ {
+  "name": "Philipps-Universität Marburg Fachbereich 02 Wirtschaftswissenschaften",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101380982"
+ },
+ {
+  "name": "Philipps-Universität Marburg Fachbereich 12 Mathematik und Informatik",
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "qid": "Q101381005"
+ },
+ {
+  "name": "Philipps-Universität Marburg Fachbereich 19 Geographie",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101381027"
+ },
+ {
+  "name": "Philipps-Universität Marburg Fachbereich Biologie",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101381042"
+ },
+ {
+  "name": "Philipps-Universität Marburg Fachbereich Gesellschaftswissenschaften und Philosophie",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101381069"
+ },
+ {
+  "name": "Philipps-Universitat Marburg Fachbereich Medizin",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101381074"
+ },
+ {
+  "name": "Philipps-Universität Marburg Fachbereich Psychologie",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101381080"
+ },
+ {
+  "name": "Philipps-Universität Marburg Fachbereich Rechtswissenschaften",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q101381092"
+ },
+ {
+  "name": "Philipps-University Marburg department chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101381050"
+ }
+]

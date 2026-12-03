@@ -1,0 +1,231 @@
+[
+ {
+  "name": "Osmania University College for Women Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101003804"
+ },
+ {
+  "name": "Osmania University Department of Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101003607"
+ },
+ {
+  "name": "Osmania University Department of Geophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101003608"
+ },
+ {
+  "name": "Osmania University Faculty of Commerce",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101003610"
+ },
+ {
+  "name": "Osmania University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101003611"
+ },
+ {
+  "name": "Osmania University Faculty of Informatics",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101003612"
+ },
+ {
+  "name": "Osmania University Faculty of Oriental Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101003613"
+ },
+ {
+  "name": "Osmania University Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003614"
+ },
+ {
+  "name": "Osmania University Faculty of Social Science",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101003615"
+ },
+ {
+  "name": "Osmania University Faculty of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101003616"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003617"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003618"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Botany",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003620"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Chemistry",
+  "fields": [
+   "chemistry",
+   "mathematics",
+   "physics",
+   "biology"
+  ],
+  "qid": "Q101003621"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Computer Science",
+  "fields": [
+   "computer-science",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003622"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Geology",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology",
+   "geology-mining"
+  ],
+  "qid": "Q101003623"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Languages",
+  "fields": [
+   "linguistics",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003625"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Mathematics",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003626"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Physical Education",
+  "fields": [
+   "education",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology",
+   "sports"
+  ],
+  "qid": "Q101003627"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Physics",
+  "fields": [
+   "physics",
+   "mathematics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003628"
+ },
+ {
+  "name": "Osmania University Post Graduate College of Science Department of Zoology",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003629"
+ },
+ {
+  "name": "Osmania University University College of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003630"
+ },
+ {
+  "name": "University College of Engineering, Osmania University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7894649"
+ },
+ {
+  "name": "University College of Law, Osmania University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q131354258"
+ },
+ {
+  "name": "University College of Science, Osmania University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q131344490"
+ }
+]

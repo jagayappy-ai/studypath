@@ -1,0 +1,91 @@
+[
+ {
+  "name": "Faculty of Agriculture and Forestry, University of Helsinki",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q11862184"
+ },
+ {
+  "name": "Faculty of Biological and Environmental Sciences of the University of Helsinki",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q18658961"
+ },
+ {
+  "name": "Faculty of Law of the University of Helsinki",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q11862188"
+ },
+ {
+  "name": "Faculty of Medicine of the University of Helsinki",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q5490571"
+ },
+ {
+  "name": "Faculty of Pharmacy, University of Helsinki",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q11862178"
+ },
+ {
+  "name": "Faculty of Science, University of Helsinki",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q11862183"
+ },
+ {
+  "name": "Faculty of Social Sciences of the University of Helsinki",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q11862186"
+ },
+ {
+  "name": "Faculty of Theology of the University of Helsinki",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q11862187"
+ },
+ {
+  "name": "Faculty of Veterinary Medicine, University of Helsinki",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q11862180"
+ },
+ {
+  "name": "Helsinki Institute of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q11860196"
+ },
+ {
+  "name": "Swedish School of Social Science",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q10685597"
+ },
+ {
+  "name": "The Faculty of Educational Sciences of the University of Helsinki",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q56399880"
+ }
+]

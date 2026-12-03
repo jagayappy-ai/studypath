@@ -1,0 +1,39 @@
+[
+ {
+  "name": "Tianjin University School of Chemical Engineering And Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101010314"
+ },
+ {
+  "name": "Tianjin University School of Environmental Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101010315"
+ },
+ {
+  "name": "Tianjin University School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101010316"
+ },
+ {
+  "name": "Tianjin University School of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101010317"
+ }
+]

@@ -1,0 +1,344 @@
+[
+ {
+  "name": "New Jersey Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7009262"
+ },
+ {
+  "name": "Robert Wood Johnson Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7351231"
+ },
+ {
+  "name": "Rutgers Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q16882407"
+ },
+ {
+  "name": "Rutgers School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7432439"
+ },
+ {
+  "name": "Rutgers School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q7865095"
+ },
+ {
+  "name": "Rutgers University Department of Accounting and Information Systems",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q101027903"
+ },
+ {
+  "name": "Rutgers University Department of Agricultural Food and Resource Economics",
+  "fields": [
+   "economics",
+   "agriculture",
+   "food-technology"
+  ],
+  "qid": "Q101027119"
+ },
+ {
+  "name": "Rutgers University Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027121"
+ },
+ {
+  "name": "Rutgers University Department of Cell Biology and Neuroscience",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027905"
+ },
+ {
+  "name": "Rutgers University Department of Chemical Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101027907"
+ },
+ {
+  "name": "Rutgers University Department of Chemistry and Chemical Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101027909"
+ },
+ {
+  "name": "Rutgers University Department of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101027123"
+ },
+ {
+  "name": "Rutgers University Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101027911"
+ },
+ {
+  "name": "Rutgers University Department of Ecology Evolution and Natural Resources",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101027124"
+ },
+ {
+  "name": "Rutgers University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101027125"
+ },
+ {
+  "name": "Rutgers University Department of Educational Psychology",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q101027126"
+ },
+ {
+  "name": "Rutgers University Department of Electrical and Computer Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101027915"
+ },
+ {
+  "name": "Rutgers University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027127"
+ },
+ {
+  "name": "Rutgers University Department of Finance and Economics",
+  "fields": [
+   "economics",
+   "finance"
+  ],
+  "qid": "Q101027917"
+ },
+ {
+  "name": "Rutgers University Department of Food Science",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q101027129"
+ },
+ {
+  "name": "Rutgers University Department of Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027921"
+ },
+ {
+  "name": "Rutgers University Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q136305316"
+ },
+ {
+  "name": "Rutgers University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101027130"
+ },
+ {
+  "name": "Rutgers University Department of Human Resource Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101027131"
+ },
+ {
+  "name": "Rutgers University Department of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101027136"
+ },
+ {
+  "name": "Rutgers University Department of Management and Global Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101027085"
+ },
+ {
+  "name": "Rutgers University Department of Management Science and Information Systems",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101027925"
+ },
+ {
+  "name": "Rutgers University Department of Marketing",
+  "fields": [
+   "marketing"
+  ],
+  "qid": "Q101027927"
+ },
+ {
+  "name": "Rutgers University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q125274566"
+ },
+ {
+  "name": "Rutgers University Department of Mechanical and Aerospace Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q101027930"
+ },
+ {
+  "name": "Rutgers University Department of Molecular Biology and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101027932"
+ },
+ {
+  "name": "Rutgers University Department of Pharmaceutics",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101027934"
+ },
+ {
+  "name": "Rutgers University Department of Pharmacology and Toxicology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101027936"
+ },
+ {
+  "name": "Rutgers University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101027137"
+ },
+ {
+  "name": "Rutgers University Department of Plant Biology and Pathology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027139"
+ },
+ {
+  "name": "Rutgers University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101027140"
+ },
+ {
+  "name": "Rutgers University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101027939"
+ },
+ {
+  "name": "Rutgers University Department of Religion",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101027141"
+ },
+ {
+  "name": "Rutgers University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027142"
+ },
+ {
+  "name": "Rutgers University Department of Supply Chain Management and Marketing Sciences",
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "qid": "Q101027941"
+ },
+ {
+  "name": "Rutgers University School of Communication and Information",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q7432405"
+ },
+ {
+  "name": "Rutgers University School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101027943"
+ },
+ {
+  "name": "Rutgers University School of Environmental and Biological Sciences",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101027145"
+ },
+ {
+  "name": "Rutgers University School of Management and Labor Relations",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101027146"
+ },
+ {
+  "name": "Rutgers University School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027147"
+ },
+ {
+  "name": "Waksman Institute of Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q7961213"
+ }
+]

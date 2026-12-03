@@ -1,0 +1,56 @@
+[
+ {
+  "name": "Lincoln University Department of Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101013628"
+ },
+ {
+  "name": "Lincoln University Department of Social Science Parks Recreation Tourism and Sport",
+  "fields": [
+   "sociology",
+   "sports",
+   "tourism"
+  ],
+  "qid": "Q101013629"
+ },
+ {
+  "name": "Lincoln University Department of Wine Food and Molecular Biosciences",
+  "fields": [
+   "biology",
+   "food-technology"
+  ],
+  "qid": "Q101013630"
+ },
+ {
+  "name": "Lincoln University Faculty of Agriculture and Life Sciences",
+  "fields": [
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q101013631"
+ },
+ {
+  "name": "Lincoln University Faculty of Commerce",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101013633"
+ },
+ {
+  "name": "Lincoln University Faculty of Environment Society and Design",
+  "fields": [
+   "environmental-science",
+   "design"
+  ],
+  "qid": "Q101013635"
+ },
+ {
+  "name": "School of Landscape Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q77978661"
+ }
+]

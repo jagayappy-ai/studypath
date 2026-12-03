@@ -1,0 +1,41 @@
+[
+ {
+  "name": "School of Management, Xi'an Jiaotong University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q15925879"
+ },
+ {
+  "name": "Xi'an Jiaotong University Department of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101010344"
+ },
+ {
+  "name": "Xi'an Jiaotong University School of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010345"
+ },
+ {
+  "name": "Xi'an Jiaotong University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q15914622"
+ },
+ {
+  "name": "Xi'an Jiaotong University School of Public Policy and Administration",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101011009"
+ }
+]

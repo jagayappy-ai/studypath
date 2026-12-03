@@ -1,0 +1,169 @@
+[
+ {
+  "name": "Munich Institute of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q142360024"
+ },
+ {
+  "name": "Technische Universität München Department Anorganische und Analytische Chemie",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101386865"
+ },
+ {
+  "name": "Technische Universität München Fakultät für Elektrotechnik und Informationstechnik",
+  "fields": [
+   "electrical-engineering"
+  ],
+  "qid": "Q101386895"
+ },
+ {
+  "name": "Technische Universität München Forschungsdepartment Ingenieurwissenschaften für Lebensmittel und biogene Rohstoffe",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101386924"
+ },
+ {
+  "name": "Technische Universität München Forschungsdepartment Ökologie und Ökosystemmanagement",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101386934"
+ },
+ {
+  "name": "Technische Universität München School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101388210"
+ },
+ {
+  "name": "TUM Department of Aerospace and Geodesy",
+  "fields": [
+   "aviation"
+  ],
+  "qid": "Q104834601"
+ },
+ {
+  "name": "TUM Department of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q1393818"
+ },
+ {
+  "name": "TUM Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q104834665"
+ },
+ {
+  "name": "TUM Department of Civil, Geo and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q104834651"
+ },
+ {
+  "name": "TUM Department of Electrical and Computer Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q55520528"
+ },
+ {
+  "name": "TUM Department of Informatics",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q1393824"
+ },
+ {
+  "name": "TUM Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q104660819"
+ },
+ {
+  "name": "TUM Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q104834763"
+ },
+ {
+  "name": "TUM Department of Sport and Health Sciences",
+  "fields": [
+   "medicine",
+   "sports"
+  ],
+  "qid": "Q104834568"
+ },
+ {
+  "name": "TUM School of Computation, Information and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q115824082"
+ },
+ {
+  "name": "TUM School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q104834554"
+ },
+ {
+  "name": "TUM School of Engineering and Design",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "design"
+  ],
+  "qid": "Q1393829"
+ },
+ {
+  "name": "TUM School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q1431993"
+ },
+ {
+  "name": "TUM School of Medicine and Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q104834586"
+ },
+ {
+  "name": "TUM School of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q115215574"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "name": "College of Polymer Science and Engineering, Sichuan University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q24833720"
+ },
+ {
+  "name": "Sichuan University College of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101009991"
+ },
+ {
+  "name": "Sichuan University Department of International Economics and Trade",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101009992"
+ },
+ {
+  "name": "Sichuan University School of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101009993"
+ },
+ {
+  "name": "Sichuan University School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009995"
+ },
+ {
+  "name": "West China School of Pharmacy, Sichuan University",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q28415813"
+ }
+]

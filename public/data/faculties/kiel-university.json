@@ -1,0 +1,40 @@
+[
+ {
+  "name": "Christian-Albrechts Universität zu Kiel Rechtswissenschaftliche Fakultat",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q101256563"
+ },
+ {
+  "name": "Christian-Albrechts-Universität zu Kiel Mathematisch-Naturwissenschaftliche Fakultät",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101256542"
+ },
+ {
+  "name": "Christian-Albrechts-Universitat zu Kiel Medizinische Fakultät",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101256545"
+ },
+ {
+  "name": "Christian-Albrechts-Universität zu Kiel Philosophische Fakultät",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101256559"
+ },
+ {
+  "name": "Faculty of Theology Kiel University",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101256601"
+ }
+]

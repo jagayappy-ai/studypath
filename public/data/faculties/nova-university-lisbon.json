@@ -1,0 +1,68 @@
+[
+ {
+  "name": "National School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q29168906"
+ },
+ {
+  "name": "National School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q10274368"
+ },
+ {
+  "name": "NOVA Information Management School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q20059134"
+ },
+ {
+  "name": "NOVA Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q10279370"
+ },
+ {
+  "name": "Nova School of Business and Economics",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q392754"
+ },
+ {
+  "name": "NOVA School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q10279411"
+ },
+ {
+  "name": "NOVA School of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q13428010"
+ },
+ {
+  "name": "NOVA School of Social Sciences and Humanities",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q5429075"
+ }
+]

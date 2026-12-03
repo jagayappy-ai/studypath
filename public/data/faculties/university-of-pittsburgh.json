@@ -1,0 +1,259 @@
+[
+ {
+  "name": "Joseph M. Katz Graduate School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q6285126"
+ },
+ {
+  "name": "Swanson School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7653743"
+ },
+ {
+  "name": "University of Pittsburgh Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101027995"
+ },
+ {
+  "name": "University of Pittsburgh Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101027996"
+ },
+ {
+  "name": "University of Pittsburgh Department of Biomedical Informatics",
+  "fields": [
+   "computer-science",
+   "medicine"
+  ],
+  "qid": "Q101027998"
+ },
+ {
+  "name": "University of Pittsburgh Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101028000"
+ },
+ {
+  "name": "University of Pittsburgh Department of Cell Biology and Physiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101028001"
+ },
+ {
+  "name": "University of Pittsburgh Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101028004"
+ },
+ {
+  "name": "University of Pittsburgh Department of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101028007"
+ },
+ {
+  "name": "University of Pittsburgh Department of Computational and Systems Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101028009"
+ },
+ {
+  "name": "University of Pittsburgh Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101028010"
+ },
+ {
+  "name": "University of Pittsburgh Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101028011"
+ },
+ {
+  "name": "University of Pittsburgh Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101028012"
+ },
+ {
+  "name": "University of Pittsburgh Department of Environmental and Occupational Health",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101028013"
+ },
+ {
+  "name": "University of Pittsburgh Department of Health Policy and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101028015"
+ },
+ {
+  "name": "University of Pittsburgh Department of Hispanic Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101028016"
+ },
+ {
+  "name": "University of Pittsburgh Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101028018"
+ },
+ {
+  "name": "University of Pittsburgh Department of History and Philosophy of Science",
+  "fields": [
+   "history",
+   "philosophy"
+  ],
+  "qid": "Q101028019"
+ },
+ {
+  "name": "University of Pittsburgh Department of Human Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101028020"
+ },
+ {
+  "name": "University of Pittsburgh Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101028022"
+ },
+ {
+  "name": "University of Pittsburgh Department of Neurobiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101028023"
+ },
+ {
+  "name": "University of Pittsburgh Department of Obstetrics Gynecology and Reproductive Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101028026"
+ },
+ {
+  "name": "University of Pittsburgh Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101028031"
+ },
+ {
+  "name": "University of Pittsburgh Department of Physical Medicine and Rehabilitation",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101028032"
+ },
+ {
+  "name": "University of Pittsburgh Department of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101028033"
+ },
+ {
+  "name": "University of Pittsburgh Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101028034"
+ },
+ {
+  "name": "University of Pittsburgh Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101028036"
+ },
+ {
+  "name": "University of Pittsburgh Department of Religious Studies",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101028037"
+ },
+ {
+  "name": "University of Pittsburgh Department of Slavic Languages and Literatures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101028038"
+ },
+ {
+  "name": "University of Pittsburgh Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101028039"
+ },
+ {
+  "name": "University of Pittsburgh Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101028040"
+ },
+ {
+  "name": "University of Pittsburgh Graduate School of Public and International Affairs",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q16902358"
+ },
+ {
+  "name": "University of Pittsburgh Graduate School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7896126"
+ },
+ {
+  "name": "University of Pittsburgh School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7896136"
+ },
+ {
+  "name": "University of Pittsburgh School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7896139"
+ },
+ {
+  "name": "University of Pittsburgh School of Nursing Department of Acute and Tertiary Care",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101028043"
+ }
+]

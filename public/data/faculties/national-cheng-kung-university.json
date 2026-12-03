@@ -1,0 +1,129 @@
+[
+ {
+  "name": "Department of Architecture, National Cheng Kung University",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q20892813"
+ },
+ {
+  "name": "Department of Chinese Literature, National Cheng Kung University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q20962490"
+ },
+ {
+  "name": "Department of Law, National Cheng Kung University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q124512706"
+ },
+ {
+  "name": "Institute of Creative Industries Design",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q136912531"
+ },
+ {
+  "name": "National Cheng Kung University College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101014079"
+ },
+ {
+  "name": "National Cheng Kung University College of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101014081"
+ },
+ {
+  "name": "National Cheng Kung University College of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101014082"
+ },
+ {
+  "name": "National Cheng Kung University College of Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101014095"
+ },
+ {
+  "name": "National Cheng Kung University Department of Accountancy",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q101014084"
+ },
+ {
+  "name": "National Cheng Kung University Department of Aeronautics and Astronautics",
+  "fields": [
+   "aviation"
+  ],
+  "qid": "Q101014085"
+ },
+ {
+  "name": "National Cheng Kung University Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q101014086"
+ },
+ {
+  "name": "National Cheng Kung University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101014096"
+ },
+ {
+  "name": "National Cheng Kung University Department of Earth Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101014097"
+ },
+ {
+  "name": "National Cheng Kung University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q107027553"
+ },
+ {
+  "name": "National Cheng Kung University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101014087"
+ },
+ {
+  "name": "National Cheng Kung University Department of Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101014089"
+ },
+ {
+  "name": "National Cheng Kung University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101014099"
+ }
+]

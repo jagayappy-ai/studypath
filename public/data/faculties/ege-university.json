@@ -1,0 +1,173 @@
+[
+ {
+  "name": "Dokuz Eylül University Faculty of Economics and Administrative Sciences",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q74541280"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q124611170"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q124610221"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q6037015"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q124610219"
+ },
+ {
+  "name": "Ege University Birgivi Faculty of Divinity",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q141810232"
+ },
+ {
+  "name": "Ege University Çeşme Faculty of Tourism",
+  "fields": [
+   "tourism"
+  ],
+  "qid": "Q141810223"
+ },
+ {
+  "name": "Ege University Faculty of Agriculture",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q6038643"
+ },
+ {
+  "name": "Ege University Faculty of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q141810207"
+ },
+ {
+  "name": "Ege University Faculty of Computer and Information Sciences",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q141810037"
+ },
+ {
+  "name": "Ege University Faculty of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q74558052"
+ },
+ {
+  "name": "Ege University Faculty of Economics and Administrative Sciences",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q141810191"
+ },
+ {
+  "name": "Ege University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q141810199"
+ },
+ {
+  "name": "Ege University Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q141810136"
+ },
+ {
+  "name": "Ege University Faculty of Fine Arts, Design and Architecture",
+  "fields": [
+   "architecture",
+   "design",
+   "arts"
+  ],
+  "qid": "Q141810156"
+ },
+ {
+  "name": "Ege University Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q141810105"
+ },
+ {
+  "name": "Ege University Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q141810241"
+ },
+ {
+  "name": "Ege University Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q74527127"
+ },
+ {
+  "name": "Ege University Faculty of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q141810149"
+ },
+ {
+  "name": "Ege University Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q141805960"
+ },
+ {
+  "name": "Ege University Faculty of Sport Sciences",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q141810083"
+ },
+ {
+  "name": "Ege University Nursing Faculty",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q141810214"
+ },
+ {
+  "name": "Ege University Ödemiş Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q141810237"
+ }
+]

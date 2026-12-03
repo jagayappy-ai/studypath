@@ -1,0 +1,35 @@
+[
+ {
+  "name": "Lee Kong Chian School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q16259388"
+ },
+ {
+  "name": "Singapore Management University School of Economics",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101013910"
+ },
+ {
+  "name": "Singapore Management University School of Information Systems",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101013912"
+ },
+ {
+  "name": "Singapore Management University School of Social Sciences and Humanities",
+  "fields": [
+   "business",
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101013914"
+ }
+]

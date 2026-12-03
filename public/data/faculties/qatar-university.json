@@ -1,0 +1,49 @@
+[
+ {
+  "name": "Qatar University College of Business and Economics",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101000539"
+ },
+ {
+  "name": "Qatar University College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q65074331"
+ },
+ {
+  "name": "Qatar University College of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q101000541"
+ },
+ {
+  "name": "Qatar University College of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101000546"
+ },
+ {
+  "name": "Qatar University Department of Biological and Environmental Sciences",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101000552"
+ },
+ {
+  "name": "Qatar University Department of Chemistry and Earth Sciences",
+  "fields": [
+   "chemistry",
+   "environmental-science"
+  ],
+  "qid": "Q101000554"
+ }
+]

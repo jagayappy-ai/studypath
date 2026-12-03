@@ -1,0 +1,160 @@
+[
+ {
+  "name": "Biblioteca del Dipartimento dei diritti dell'uomo e della libertà di religione. Università degli studi di Napoli Federico II",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q113169546"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di analisi dei processi economico sociali linguistici produttivi e territoriali. Sezione di scienze geografiche. Università degli studi di Napoli Federico II",
+  "fields": [
+   "economics",
+   "linguistics"
+  ],
+  "qid": "Q113169552"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di analisi dei processi economico sociali linguistici produttivi e territoriali. Sezione lingue straniere. Università degli studi di Napoli Federico II",
+  "fields": [
+   "economics",
+   "linguistics"
+  ],
+  "qid": "Q113169551"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di analisi dei processi economico sociali linguistici produttivi e territoriali. Sezione scienze merceologiche. Università degli studi di Napoli Federico II",
+  "fields": [
+   "economics",
+   "linguistics"
+  ],
+  "qid": "Q113169526"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di biologia evolutiva e comparata. Università degli studi di Napoli Federico II",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q113169497"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di diritto dei rapporti civili ed economico-sociali. Università degli studi di Napoli Federico II",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q113169510"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di genetica, biologia generale e molecolare. Università degli studi di Napoli Federico II",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q113169503"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di ingegneria agraria e agronomia del territorio. Sezione di meccanica. Università degli studi di Napoli Federico II",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q113169480"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di ingegneria geotecnica. Sezione di geologia applicata. Università degli studi di Napoli Federico II",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q113169475"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di ostetricia e ginecologia. Università degli studi di Napoli Federico II",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q113169521"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di progettazione aeronautica di Piazzale Tecchio. Università degli studi di Napoli Federico II",
+  "fields": [
+   "aviation"
+  ],
+  "qid": "Q113169509"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di progettazione aeronautica di Via Claudio. Università degli studi di Napoli Federico II",
+  "fields": [
+   "aviation"
+  ],
+  "qid": "Q113169508"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di scienze cliniche veterinarie. Sezione di clinica chirurgica. Università degli studi di Napoli Federico II",
+  "fields": [
+   "veterinary"
+  ],
+  "qid": "Q113169481"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di scienze cliniche veterinarie. Sezione di clinica medica. Università degli studi di Napoli Federico II",
+  "fields": [
+   "veterinary"
+  ],
+  "qid": "Q113169473"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di Scienze Economiche e Statistiche. DISES. Università degli studi di Napoli Federico II",
+  "fields": [
+   "data-science",
+   "economics"
+  ],
+  "qid": "Q113169512"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di strutture, funzioni e tecnologie biologiche. Università degli studi di Napoli Federico II",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q113169514"
+ },
+ {
+  "name": "Biblioteca del Dipartimento di teoria economica e applicazioni. Università degli studi di Napoli Federico II",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q113169580"
+ },
+ {
+  "name": "Biblioteca di Biologia Vegetale del Dipartimento di Biologia dell’Università degli Studi di Napoli Federico 2°",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q113169498"
+ },
+ {
+  "name": "Biblioteca Enzo Leone del Dipartimento di chimica organica e biologica. Università degli studi di Napoli Federico II",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q113169499"
+ },
+ {
+  "name": "Department of Mathematics and Applications \"Renato Caccioppoli\"",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q28033664"
+ },
+ {
+  "name": "Department of Physics \"Ettore Pancini\"",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q28656053"
+ },
+ {
+  "name": "University of Naples Federico II Department of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107658365"
+ }
+]

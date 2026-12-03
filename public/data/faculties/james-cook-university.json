@@ -1,0 +1,76 @@
+[
+ {
+  "name": "James Cook University Australian Institute of Tropical Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006602"
+ },
+ {
+  "name": "James Cook University College of Public Health Medical and Veterinary Sciences",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q101006603"
+ },
+ {
+  "name": "James Cook University Department of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101006605"
+ },
+ {
+  "name": "James Cook University Department of Molecular and Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101006606"
+ },
+ {
+  "name": "James Cook University Division of Tropical Health and Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006610"
+ },
+ {
+  "name": "James Cook University Faculty of Arts Education and Social Sciences",
+  "fields": [
+   "education",
+   "sociology"
+  ],
+  "qid": "Q101006611"
+ },
+ {
+  "name": "James Cook University School of Arts and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101006614"
+ },
+ {
+  "name": "James Cook University School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101006615"
+ },
+ {
+  "name": "James Cook University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q6131688"
+ },
+ {
+  "name": "James Cook University School of Marine and Tropical Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005856"
+ }
+]

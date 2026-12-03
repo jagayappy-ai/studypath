@@ -1,0 +1,73 @@
+[
+ {
+  "name": "University of Limerick Department of Chemical and Environmental Science",
+  "fields": [
+   "chemistry",
+   "environmental-science"
+  ],
+  "qid": "Q101012462"
+ },
+ {
+  "name": "University of Limerick Department of Computer Science and information Systems",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q126503118"
+ },
+ {
+  "name": "University of Limerick Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101012463"
+ },
+ {
+  "name": "University of Limerick Department of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101012464"
+ },
+ {
+  "name": "University of Limerick Department of Nursing and Midwifery",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101012465"
+ },
+ {
+  "name": "University of Limerick Department of Politics and Public Administration",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101012467"
+ },
+ {
+  "name": "University of Limerick Faculty of Arts Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101012468"
+ },
+ {
+  "name": "University of Limerick Faculty of Education and Health Sciences",
+  "fields": [
+   "medicine",
+   "education"
+  ],
+  "qid": "Q101012469"
+ },
+ {
+  "name": "University of Limerick School of Languages Literature Culture and Communication",
+  "fields": [
+   "linguistics",
+   "journalism"
+  ],
+  "qid": "Q101012470"
+ }
+]

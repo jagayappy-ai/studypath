@@ -1,0 +1,75 @@
+[
+ {
+  "name": "Alexandre Janelidze Institute of Geology",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q118262830"
+ },
+ {
+  "name": "Arnold Chikobava Institute of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q12864143"
+ },
+ {
+  "name": "Caucasian Institute of Mineral Resources",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q115756250"
+ },
+ {
+  "name": "Elephter Andronikashvili Institute of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q20073496"
+ },
+ {
+  "name": "Ilia Vekua Institute of Applied Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q118255821"
+ },
+ {
+  "name": "Ivane Javakhishvili Institute of History and Ethnology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q16370763"
+ },
+ {
+  "name": "Mikheil Nodia Institute of Geophysics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q30004952"
+ },
+ {
+  "name": "Shota Rustaveli Institute of Georgian Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q12870115"
+ },
+ {
+  "name": "Tbilisi State University Faculty of Exact and Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012281"
+ },
+ {
+  "name": "Vakhushti Bagrationi Institute of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q16369106"
+ }
+]

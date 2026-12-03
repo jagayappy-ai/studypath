@@ -1,0 +1,255 @@
+[
+ {
+  "name": "Candler School of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q5031983"
+ },
+ {
+  "name": "Emory Alcohol and Lung Biology Center, Emory University School of Medicine",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q45135722"
+ },
+ {
+  "name": "Emory University Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014682"
+ },
+ {
+  "name": "Emory University Department of Art History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101014685"
+ },
+ {
+  "name": "Emory University Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101014689"
+ },
+ {
+  "name": "Emory University Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014692"
+ },
+ {
+  "name": "Emory University Department of Biostatistics and Bioinformatics",
+  "fields": [
+   "data-science",
+   "computer-science"
+  ],
+  "qid": "Q101014695"
+ },
+ {
+  "name": "Emory University Department of Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014696"
+ },
+ {
+  "name": "Emory University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101014697"
+ },
+ {
+  "name": "Emory University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101014699"
+ },
+ {
+  "name": "Emory University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101014701"
+ },
+ {
+  "name": "Emory University Department of Environmental Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101014704"
+ },
+ {
+  "name": "Emory University Department of Film and Media Studies",
+  "fields": [
+   "journalism",
+   "arts"
+  ],
+  "qid": "Q101014707"
+ },
+ {
+  "name": "Emory University Department of Gynecology and Obstetrics",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101014708"
+ },
+ {
+  "name": "Emory University Department of Health Policy and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101014709"
+ },
+ {
+  "name": "Emory University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101014711"
+ },
+ {
+  "name": "Emory University Department of Human Genetics",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014713"
+ },
+ {
+  "name": "Emory University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q116272471"
+ },
+ {
+  "name": "Emory University Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101014715"
+ },
+ {
+  "name": "Emory University Department of Microbiology and Immunology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101014716"
+ },
+ {
+  "name": "Emory University Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101014718"
+ },
+ {
+  "name": "Emory University Department of Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101014727"
+ },
+ {
+  "name": "Emory University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101014731"
+ },
+ {
+  "name": "Emory University Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101014732"
+ },
+ {
+  "name": "Emory University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101014736"
+ },
+ {
+  "name": "Emory University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101014739"
+ },
+ {
+  "name": "Emory University Department of Rehabilitation Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101014743"
+ },
+ {
+  "name": "Emory University Department of Religion",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101014744"
+ },
+ {
+  "name": "Emory University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101014746"
+ },
+ {
+  "name": "Emory University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q3064269"
+ },
+ {
+  "name": "Emory University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q12241650"
+ },
+ {
+  "name": "Goizueta Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q5577931"
+ },
+ {
+  "name": "Graduate Division of Biological and Biomedical Sciences, Emory University",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q45132741"
+ },
+ {
+  "name": "Rollins School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7361277"
+ },
+ {
+  "name": "Wallace H. Coulter Department of Biomedical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "medicine"
+  ],
+  "qid": "Q7962809"
+ }
+]

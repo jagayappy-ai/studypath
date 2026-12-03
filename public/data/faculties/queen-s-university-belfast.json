@@ -1,0 +1,203 @@
+[
+ {
+  "name": "Queen's University Belfast Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q102522991"
+ },
+ {
+  "name": "Queen's University Belfast Faculty of Arts Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010406"
+ },
+ {
+  "name": "Queen's University Belfast Faculty of Engineering and Physical Sciences",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101010407"
+ },
+ {
+  "name": "Queen's University Belfast Faculty of Medicine Health and Life Sciences",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101010408"
+ },
+ {
+  "name": "Queen's University Belfast Institute of Professional Legal Studies",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q86003218"
+ },
+ {
+  "name": "Queen's University Belfast Institute of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q86003238"
+ },
+ {
+  "name": "Queen's University Belfast Queen's University Management School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q86026697"
+ },
+ {
+  "name": "Queen's University Belfast School of Chemistry and Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q86026598"
+ },
+ {
+  "name": "Queen's University Belfast School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101010410"
+ },
+ {
+  "name": "Queen's University Belfast School of Electronics Electrical Engineering and Computer Science",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86026585"
+ },
+ {
+  "name": "Queen's University Belfast School of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010411"
+ },
+ {
+  "name": "Queen's University Belfast School of Geography Archaeology and Palaeoecology",
+  "fields": [
+   "history",
+   "environmental-science",
+   "geography"
+  ],
+  "qid": "Q86026593"
+ },
+ {
+  "name": "Queen's University Belfast School of History and Anthropology",
+  "fields": [
+   "history",
+   "sociology"
+  ],
+  "qid": "Q101010412"
+ },
+ {
+  "name": "Queen's University Belfast School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q86018164"
+ },
+ {
+  "name": "Queen's University Belfast School of Mathematics and Physics",
+  "fields": [
+   "mathematics",
+   "physics"
+  ],
+  "qid": "Q86019591"
+ },
+ {
+  "name": "Queen's University Belfast School of Mechanical and Aerospace Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q86026596"
+ },
+ {
+  "name": "Queen's University Belfast School of Medicine Dentistry and Biomedical Sciences",
+  "fields": [
+   "dentistry",
+   "medicine"
+  ],
+  "qid": "Q86026741"
+ },
+ {
+  "name": "Queen's University Belfast School of Planning Architecture and Civil Engineering",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "architecture"
+  ],
+  "qid": "Q86026595"
+ },
+ {
+  "name": "Queen's University Belfast School of Politics International Studies and Philosophy",
+  "fields": [
+   "international-relations",
+   "political-science",
+   "philosophy"
+  ],
+  "qid": "Q101010413"
+ },
+ {
+  "name": "Queen's University Belfast School of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q86026589"
+ },
+ {
+  "name": "Queen's University Belfast School of Sociology Social Policy and Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101010414"
+ },
+ {
+  "name": "Queen's University of Belfast School of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q86026566"
+ },
+ {
+  "name": "Queen's University School of Modern Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010419"
+ },
+ {
+  "name": "Queens University Belfast School of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q86026578"
+ },
+ {
+  "name": "Queens University Belfast School of Nursing and Midwifery",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q86026568"
+ }
+]

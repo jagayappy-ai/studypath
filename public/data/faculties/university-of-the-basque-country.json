@@ -1,0 +1,45 @@
+[
+ {
+  "name": "Faculty of Engineering, Gipuzkoa",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q131480576"
+ },
+ {
+  "name": "Faculty of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q31188890"
+ },
+ {
+  "name": "Faculty of Informatics of San Sebastian",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q5390431"
+ },
+ {
+  "name": "Faculty of Law (University of the Basque Country)",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q39081620"
+ },
+ {
+  "name": "Faculty of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q99529153"
+ }
+]

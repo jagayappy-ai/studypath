@@ -1,0 +1,323 @@
+[
+ {
+  "name": "Fredric G. Levin College of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q5499390"
+ },
+ {
+  "name": "Hamilton School for Classical and Civic Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q118147090"
+ },
+ {
+  "name": "University of Florida College of Nursing - Jacksonville",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101023242"
+ },
+ {
+  "name": "University of Florida Department of Agricultural and Biological Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q101020309"
+ },
+ {
+  "name": "University of Florida Department of Agronomy",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101020310"
+ },
+ {
+  "name": "University of Florida Department of Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101020312"
+ },
+ {
+  "name": "University of Florida Department of Biochemistry and Molecular Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101020315"
+ },
+ {
+  "name": "University of Florida Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101020316"
+ },
+ {
+  "name": "University of Florida Department of Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101020317"
+ },
+ {
+  "name": "University of Florida Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101020320"
+ },
+ {
+  "name": "University of Florida Department of Clinical and Health Psychology",
+  "fields": [
+   "medicine",
+   "psychology"
+  ],
+  "qid": "Q101020321"
+ },
+ {
+  "name": "University of Florida Department of Community Dentistry and Behavioral Science",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101020322"
+ },
+ {
+  "name": "University of Florida Department of Community Health and Family Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101023246"
+ },
+ {
+  "name": "University of Florida Department of Computer and Information Science and Engineering",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101020324"
+ },
+ {
+  "name": "University of Florida Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101020325"
+ },
+ {
+  "name": "University of Florida Department of Educational Psychology",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q101020326"
+ },
+ {
+  "name": "University of Florida Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101020327"
+ },
+ {
+  "name": "University of Florida Department of Environmental and Global Health",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101020330"
+ },
+ {
+  "name": "University of Florida Department of Environmental Horticulture",
+  "fields": [
+   "agriculture",
+   "environmental-science"
+  ],
+  "qid": "Q101020331"
+ },
+ {
+  "name": "University of Florida Department of Finance Insurance and Real Estate",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101020334"
+ },
+ {
+  "name": "University of Florida Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101020337"
+ },
+ {
+  "name": "University of Florida Department of Health Education and Behavior",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101020338"
+ },
+ {
+  "name": "University of Florida Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101020343"
+ },
+ {
+  "name": "University of Florida Department of Horticultural Sciences",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101020350"
+ },
+ {
+  "name": "University of Florida Department of Industrial and Systems Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101020354"
+ },
+ {
+  "name": "University of Florida Department of Information Systems and Operations Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101020366"
+ },
+ {
+  "name": "University of Florida Department of Large Animal Clinical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101020371"
+ },
+ {
+  "name": "University of Florida Department of Materials Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101020382"
+ },
+ {
+  "name": "University of Florida Department of Mechanical and Aerospace Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q101020388"
+ },
+ {
+  "name": "University of Florida Department of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101020397"
+ },
+ {
+  "name": "University of Florida Department of Microbiology and Cell Science",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101020415"
+ },
+ {
+  "name": "University of Florida Department of Molecular Genetics and Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101020429"
+ },
+ {
+  "name": "University of Florida Department of Obstetrics and Gynecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101020473"
+ },
+ {
+  "name": "University of Florida Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101020493"
+ },
+ {
+  "name": "University of Florida Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101020508"
+ },
+ {
+  "name": "University of Florida Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101020511"
+ },
+ {
+  "name": "University of Florida Department of Religion",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101020519"
+ },
+ {
+  "name": "University of Florida Department of Sociology Criminology and Law",
+  "fields": [
+   "law",
+   "sociology"
+  ],
+  "qid": "Q101020520"
+ },
+ {
+  "name": "University of Florida Department of Speech Language and Hearing Sciences",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101020521"
+ },
+ {
+  "name": "University of Florida Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101020527"
+ },
+ {
+  "name": "University of Florida School of Art and Art History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101020533"
+ },
+ {
+  "name": "University of Florida School of Human Development and Organizational Studies in Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101020539"
+ },
+ {
+  "name": "University of Florida School of Theatre and Dance",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101020541"
+ }
+]

@@ -1,0 +1,83 @@
+[
+ {
+  "name": "Faculty of Theology, Halle",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q63967564"
+ },
+ {
+  "name": "Martin Luther Universität Halle-Wittenberg Naturwissenschaftliche Fakultät I Biowissenschaften",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101379514"
+ },
+ {
+  "name": "Martin-Luther-Universität Halle Wittenberg Juristische und Wirtschaftswissenschaftliche Fakultät",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101379500"
+ },
+ {
+  "name": "Martin-Luther-Universität Halle-Wittenberg Institute of Biology Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101378248"
+ },
+ {
+  "name": "Martin-Luther-Universität Halle-Wittenberg Naturwissenschaftliche Fakultät II Chemie Physik und Mathematik",
+  "fields": [
+   "mathematics",
+   "chemistry",
+   "physics",
+   "biology"
+  ],
+  "qid": "Q101379522"
+ },
+ {
+  "name": "Martin-Luther-Universität Halle-Wittenberg Naturwissenschaftliche Fakultät III Agrar- und Geowissenschaften Mathematik und Informatik",
+  "fields": [
+   "computer-science",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101379531"
+ },
+ {
+  "name": "Martin-Luther-Universität Halle-Wittenberg Philosophische Fakultät I",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101379560"
+ },
+ {
+  "name": "Martin-Luther-Universität Halle-Wittenberg Philosophische Fakultät II Philologien Kommunikations- und Musikwissenschaften",
+  "fields": [
+   "linguistics",
+   "philosophy"
+  ],
+  "qid": "Q101379580"
+ },
+ {
+  "name": "Martin-Luther-Universität Halle-Wittenberg Philosophische Fakultät III Erziehungswissenschaften",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101379572"
+ },
+ {
+  "name": "Medizinische Fakultät der Martin-Luther-Universität Halle-Wittenberg",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101379508"
+ }
+]

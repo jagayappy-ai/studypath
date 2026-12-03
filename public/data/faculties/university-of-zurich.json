@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Department of Romance Languages at the University of Zurich",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q2164889"
+ },
+ {
+  "name": "Faculty of Theology and the Study of Religion of the University of Zurich",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q15850649"
+ },
+ {
+  "name": "Institute of Asian and Oriental Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q116907731"
+ },
+ {
+  "name": "Institute of Biomedical Ethics and Medical History",
+  "fields": [
+   "medicine",
+   "history"
+  ],
+  "qid": "Q130438482"
+ },
+ {
+  "name": "Institute of Mathematics, University of Zurich",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q131700614"
+ }
+]

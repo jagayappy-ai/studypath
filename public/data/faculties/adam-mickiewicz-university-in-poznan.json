@@ -1,0 +1,68 @@
+[
+ {
+  "name": "Faculty of English of Adam Mickiewicz University in Poznań",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q9379314"
+ },
+ {
+  "name": "Faculty of Human Geography and Planning",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q89690524"
+ },
+ {
+  "name": "Faculty of Humanities, Adam Mickiewicz University in Poznań",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q9379470"
+ },
+ {
+  "name": "Faculty of Modern Languages and Literature, Adam Mickiewicz University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q9379622"
+ },
+ {
+  "name": "Faculty of Philosophy and History, Adam Mickiewicz University in Poznań",
+  "fields": [
+   "history",
+   "philosophy"
+  ],
+  "qid": "Q9379423"
+ },
+ {
+  "name": "Faculty of Polish and Classical Philology, Adam Mickiewicz University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q9379422"
+ },
+ {
+  "name": "Faculty of Theology, Adam Mickiewicz University",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q9379717"
+ },
+ {
+  "name": "Institute of Ethnology and Cultural Anthropology, Adam Mickiewicz University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q11712998"
+ },
+ {
+  "name": "Poznań University Institute of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q11713067"
+ }
+]

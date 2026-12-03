@@ -1,0 +1,86 @@
+[
+ {
+  "name": "Department of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q105047425"
+ },
+ {
+  "name": "Humboldt Universität Berlin Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q137215980"
+ },
+ {
+  "name": "Humboldt Universität zu Berlin Institute of Corporate Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101264880"
+ },
+ {
+  "name": "Humboldt Universitat zu Berlin Philosophische Fakultat II",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101265555"
+ },
+ {
+  "name": "Humboldt University Berlin Faculty of Economics and Business Administration",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q101265437"
+ },
+ {
+  "name": "Humboldt University of Berlin Theological Faculty",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101265587"
+ },
+ {
+  "name": "Humboldt University of Berlin, Institute of Art and Visual History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q75251125"
+ },
+ {
+  "name": "Humboldt-Universität zu Berlin Mathematisch-Naturwissenschaftliche Fakultät I",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101265542"
+ },
+ {
+  "name": "Humboldt-Universität zu Berlin Mathematisch-Naturwissenschaftliche Fakultät II",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101265546"
+ },
+ {
+  "name": "Humboldt-Universität zu Berlin Philosophische Fakultät I",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101265550"
+ },
+ {
+  "name": "Humboldt-Universität zu Berlin Philosophische Fakultät IV",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101265560"
+ }
+]

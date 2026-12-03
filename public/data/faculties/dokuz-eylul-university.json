@@ -1,0 +1,91 @@
+[
+ {
+  "name": "Buca Faculty of Education Campus, Dokuz Eylül University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q123327594"
+ },
+ {
+  "name": "Dokuz Eylül University Buca Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q5288807"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q6027061"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q52637089"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Economics and Administrative Sciences",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q74541280"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q124611170"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q124610221"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q6037015"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q124610219"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q124622855"
+ },
+ {
+  "name": "Dokuz Eylül University Faculty of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q117351771"
+ },
+ {
+  "name": "Dokuz Eylül University Maritime Faculty",
+  "fields": [
+   "logistics"
+  ],
+  "qid": "Q124610010"
+ }
+]

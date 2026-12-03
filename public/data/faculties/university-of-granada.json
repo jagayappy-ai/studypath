@@ -1,0 +1,55 @@
+[
+ {
+  "name": "Facultad de Ciencias Políticas y Sociología",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q5854724"
+ },
+ {
+  "name": "Facultad de Traducción e Interpretación",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q5428859"
+ },
+ {
+  "name": "Faculty of dentistry (University of Granada)",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q16566069"
+ },
+ {
+  "name": "Faculty of Education and Sport Sciences of Melilla",
+  "fields": [
+   "education",
+   "sports"
+  ],
+  "qid": "Q137763979"
+ },
+ {
+  "name": "Faculty of Health Sciences of Melilla",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q137766817"
+ },
+ {
+  "name": "Faculty of Social and Legal Sciences of Melilla",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q137766980"
+ },
+ {
+  "name": "University of Granada Faculty of Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q5478540"
+ }
+]

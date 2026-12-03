@@ -1,0 +1,233 @@
+[
+ {
+  "name": "Department of Chemistry, Zhejiang University",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q11148589"
+ },
+ {
+  "name": "Faculty of Agriculture, Life and Environment, Zhejiang University",
+  "fields": [
+   "agriculture",
+   "environmental-science"
+  ],
+  "qid": "Q11148581"
+ },
+ {
+  "name": "Faculty of Arts and Humanities, Zhejiang University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q11148558"
+ },
+ {
+  "name": "Guanghua Law School, Zhejiang University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q5613667"
+ },
+ {
+  "name": "School of Earth Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q119819303"
+ },
+ {
+  "name": "School of Mathematics Sciences, Zhejiang University",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q11148635"
+ },
+ {
+  "name": "Zhejiang University College of Agriculture and Biotechnology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "agriculture"
+  ],
+  "qid": "Q101010082"
+ },
+ {
+  "name": "Zhejiang University College of Computer Science and Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101010084"
+ },
+ {
+  "name": "Zhejiang University College of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101010085"
+ },
+ {
+  "name": "Zhejiang University College of Environment and Resources Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101010086"
+ },
+ {
+  "name": "Zhejiang University College of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101010087"
+ },
+ {
+  "name": "Zhejiang University College of Media and International Culture",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101010088"
+ },
+ {
+  "name": "Zhejiang University College of Software Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101010089"
+ },
+ {
+  "name": "Zhejiang University Department of Bioinformatics",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101010090"
+ },
+ {
+  "name": "Zhejiang University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101010091"
+ },
+ {
+  "name": "Zhejiang University Department of Control Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101010092"
+ },
+ {
+  "name": "Zhejiang University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101010093"
+ },
+ {
+  "name": "Zhejiang University Department of Horticulture",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101010094"
+ },
+ {
+  "name": "Zhejiang University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101010095"
+ },
+ {
+  "name": "Zhejiang University Department of Psychology and Behavioural Sciences",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101010097"
+ },
+ {
+  "name": "Zhejiang University Department of Social Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101010098"
+ },
+ {
+  "name": "Zhejiang University Faculty of Agriculture Life and Environment Sciences",
+  "fields": [
+   "agriculture",
+   "environmental-science"
+  ],
+  "qid": "Q101010099"
+ },
+ {
+  "name": "Zhejiang University Faculty of Arts and Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010100"
+ },
+ {
+  "name": "Zhejiang University Faculty of Information Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101010101"
+ },
+ {
+  "name": "Zhejiang University Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101010102"
+ },
+ {
+  "name": "Zhejiang University Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101010103"
+ },
+ {
+  "name": "Zhejiang University School of Biosystems Engineering and Food Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "food-technology"
+  ],
+  "qid": "Q101010104"
+ },
+ {
+  "name": "Zhejiang University School of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010105"
+ },
+ {
+  "name": "Zhejiang University School of International Studies",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q101010106"
+ }
+]

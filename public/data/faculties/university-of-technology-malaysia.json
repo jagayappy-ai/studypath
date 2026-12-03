@@ -1,0 +1,28 @@
+[
+ {
+  "name": "Department of Architecture, Universiti Teknologi Malaysia",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q5260154"
+ },
+ {
+  "name": "Faculty of Chemical and Energy Engineering, Universiti Teknologi Malaysia",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q122330890"
+ },
+ {
+  "name": "Malaysia Japan International Institute of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q45137730"
+ }
+]

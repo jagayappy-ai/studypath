@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Carleton University Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009398"
+ },
+ {
+  "name": "Carleton University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101009399"
+ },
+ {
+  "name": "Carleton University Department of English Language and Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009401"
+ },
+ {
+  "name": "Carleton University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101009396"
+ },
+ {
+  "name": "Carleton University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101009400"
+ },
+ {
+  "name": "Carleton University Department of Sociology and Anthropology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009403"
+ },
+ {
+  "name": "Carleton University School of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101009409"
+ },
+ {
+  "name": "Carleton University School of Linguistics and Language Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009412"
+ },
+ {
+  "name": "Carleton University School of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101009413"
+ },
+ {
+  "name": "Carleton University School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009415"
+ },
+ {
+  "name": "Faculty of Arts and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009402"
+ },
+ {
+  "name": "Faculty of Engineering and Design",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "design"
+  ],
+  "qid": "Q99289880"
+ },
+ {
+  "name": "Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009406"
+ },
+ {
+  "name": "Norman Paterson School of International Affairs",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q7052681"
+ },
+ {
+  "name": "Sprott School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7581348"
+ }
+]

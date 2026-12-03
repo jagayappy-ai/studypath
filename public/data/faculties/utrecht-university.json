@@ -1,0 +1,100 @@
+[
+ {
+  "name": "Faculty of Arts and Philosophy of Utrecht University",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q62416126"
+ },
+ {
+  "name": "Faculty of Law, Economics and Governance",
+  "fields": [
+   "economics",
+   "law"
+  ],
+  "qid": "Q61667892"
+ },
+ {
+  "name": "Faculty of Medical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q61667212"
+ },
+ {
+  "name": "Faculty of Philosophy at Utrecht University",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q62416143"
+ },
+ {
+  "name": "Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q61666981"
+ },
+ {
+  "name": "Faculty of Social Sciences at Utrecht University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q61667896"
+ },
+ {
+  "name": "Faculty of Theology at Utrecht University",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q62416118"
+ },
+ {
+  "name": "Utrecht University Department of History and Art History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q130751409"
+ },
+ {
+  "name": "Utrecht University Department of Languages, Literature and Communication",
+  "fields": [
+   "linguistics",
+   "journalism"
+  ],
+  "qid": "Q130751356"
+ },
+ {
+  "name": "Utrecht University Department of Media and Culture Studies",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q130751452"
+ },
+ {
+  "name": "Utrecht University Department of Philosophy and Religious Studies",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q130751460"
+ },
+ {
+  "name": "Utrecht University Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q62421048"
+ },
+ {
+  "name": "теологический факультет Утрехтского университета",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q62416137"
+ }
+]

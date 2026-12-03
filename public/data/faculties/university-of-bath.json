@@ -1,0 +1,134 @@
+[
+ {
+  "name": "University of Bath - Department of Pharmacy and Pharmacology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q86019970"
+ },
+ {
+  "name": "University of Bath Department of Architecture and Civil Engineering",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "architecture"
+  ],
+  "qid": "Q86020716"
+ },
+ {
+  "name": "University of Bath Department of Biology and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q86020019"
+ },
+ {
+  "name": "University of Bath Department of Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q86021358"
+ },
+ {
+  "name": "University of Bath Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q86020110"
+ },
+ {
+  "name": "University of Bath Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q86020016"
+ },
+ {
+  "name": "University of Bath Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q86020719"
+ },
+ {
+  "name": "University of Bath Department of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q86020723"
+ },
+ {
+  "name": "University of Bath Department of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q86020018"
+ },
+ {
+  "name": "University of Bath Department of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86019972"
+ },
+ {
+  "name": "University of Bath Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q86020111"
+ },
+ {
+  "name": "University of Bath Department of Politics Languages and International Studies",
+  "fields": [
+   "international-relations",
+   "political-science",
+   "linguistics"
+  ],
+  "qid": "Q86020108"
+ },
+ {
+  "name": "University of Bath Faculty of Engineering and Design",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "design"
+  ],
+  "qid": "Q86005214"
+ },
+ {
+  "name": "University of Bath Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q86005207"
+ },
+ {
+  "name": "University of Bath Faculty of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q86005217"
+ },
+ {
+  "name": "University of Bath Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q86005210"
+ }
+]

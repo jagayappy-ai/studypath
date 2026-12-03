@@ -1,0 +1,46 @@
+[
+ {
+  "name": "Department of Evolutionary Biology, Ecology and Environmental Sciences",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q119797066"
+ },
+ {
+  "name": "Department of Social Anthropology (University of Barcelona)",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q138644501"
+ },
+ {
+  "name": "Facultad de Biología (Universidad de Barcelona)",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q116753499"
+ },
+ {
+  "name": "Facultat de Biologia",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q11921484"
+ },
+ {
+  "name": "Faculty of Fine Arts of Barcelona",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q138794348"
+ },
+ {
+  "name": "Faculty of Geography and History",
+  "fields": [
+   "history",
+   "geography"
+  ],
+  "qid": "Q17603467"
+ }
+]

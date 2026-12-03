@@ -1,0 +1,115 @@
+[
+ {
+  "name": "College of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q110991988"
+ },
+ {
+  "name": "School of Foreign Languages, Sun Yat-sen University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q109749037"
+ },
+ {
+  "name": "School of Nursing, Sun Yat-sen University",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q113584660"
+ },
+ {
+  "name": "School of Physics and Astronomy, Sun Yat-sen University",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q65057353"
+ },
+ {
+  "name": "Sun Yat-Sen University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101010059"
+ },
+ {
+  "name": "Sun Yat-Sen University Department of Social Sciences Education",
+  "fields": [
+   "education",
+   "sociology"
+  ],
+  "qid": "Q101010060"
+ },
+ {
+  "name": "Sun Yat-sen University School of Chemistry and Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101010061"
+ },
+ {
+  "name": "Sun Yat-Sen University School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101010062"
+ },
+ {
+  "name": "Sun Yat-Sen University School of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010063"
+ },
+ {
+  "name": "Sun Yat-sen University School of Information Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q113103523"
+ },
+ {
+  "name": "Sun Yat-sen University School of Life Science",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101010064"
+ },
+ {
+  "name": "Sun Yat-Sen University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q65045584"
+ },
+ {
+  "name": "Sun Yat-sen University School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101010065"
+ },
+ {
+  "name": "Sun Yat-sen University School of Software",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101010066"
+ },
+ {
+  "name": "Zhongshan University School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101010067"
+ }
+]

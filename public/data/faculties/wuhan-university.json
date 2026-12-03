@@ -1,0 +1,149 @@
+[
+ {
+  "name": "Electronic Information School, Wuhan University",
+  "fields": [
+   "electrical-engineering"
+  ],
+  "qid": "Q11124628"
+ },
+ {
+  "name": "Faculty of Information Sciences, Wuhan University",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q11124550"
+ },
+ {
+  "name": "Faculty of Social Sciences, Wuhan University",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q16078434"
+ },
+ {
+  "name": "School of Foreign Languages and Literature, Wuhan University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q5146722"
+ },
+ {
+  "name": "School of Political Science and Public Administration, Wuhan University",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q11124584"
+ },
+ {
+  "name": "School of Remote Sensing and Information Engineering, Wuhan University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11124632"
+ },
+ {
+  "name": "Wuhan University College of Chemistry and Molecular Sciences",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q11124554"
+ },
+ {
+  "name": "Wuhan University College of Chinese Language and Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q11124588"
+ },
+ {
+  "name": "Wuhan University College of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q11124626"
+ },
+ {
+  "name": "Wuhan University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101011006"
+ },
+ {
+  "name": "Wuhan University Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101010329"
+ },
+ {
+  "name": "Wuhan University Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101010330"
+ },
+ {
+  "name": "Wuhan University School of Basic Medical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q11124579"
+ },
+ {
+  "name": "Wuhan University School of Economics and Management",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q11124622"
+ },
+ {
+  "name": "Wuhan University School of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q11124564"
+ },
+ {
+  "name": "Wuhan University School of Information Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q8039088"
+ },
+ {
+  "name": "Wuhan University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q8039090"
+ },
+ {
+  "name": "Wuhan University School of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q11124587"
+ },
+ {
+  "name": "Wuhan University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q8039091"
+ },
+ {
+  "name": "Wuhan University School of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q11124568"
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "name": "Angelusz Róbert College of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q134797026"
+ },
+ {
+  "name": "ELTE Bárczi Gusztáv Faculty of Special Needs Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q853345"
+ },
+ {
+  "name": "ELTE Faculty of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q131620277"
+ },
+ {
+  "name": "ELTE Faculty of Education and Psychology",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q52110712"
+ },
+ {
+  "name": "ELTE Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q52109860"
+ },
+ {
+  "name": "ELTE Faculty of Informatics",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q1097059"
+ },
+ {
+  "name": "ELTE Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q52110041"
+ },
+ {
+  "name": "ELTE Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q52110191"
+ },
+ {
+  "name": "ELTE Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q25466772"
+ },
+ {
+  "name": "Eötvös Loránd University Faculty of Primary and Pre-School Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q47459908"
+ }
+]

@@ -1,0 +1,279 @@
+[
+ {
+  "name": "College of General Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q119478754"
+ },
+ {
+  "name": "faculty of agriculture",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q11637943"
+ },
+ {
+  "name": "Faculty of Agriculture, Kyushu University",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q125102382"
+ },
+ {
+  "name": "Faculty of Arts and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11615977"
+ },
+ {
+  "name": "Faculty of Dental Science, Kyushu University",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q125102388"
+ },
+ {
+  "name": "Faculty of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q8193007"
+ },
+ {
+  "name": "Faculty of Design, Kyushu University",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q125120336"
+ },
+ {
+  "name": "faculty of economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q5350543"
+ },
+ {
+  "name": "Faculty of Economics, Kyushu University",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q125102373"
+ },
+ {
+  "name": "Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q17221895"
+ },
+ {
+  "name": "Faculty of Engineering, Kyushu University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102375"
+ },
+ {
+  "name": "Faculty of Humanities, Kyushu University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q125102385"
+ },
+ {
+  "name": "faculty of law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q3488547"
+ },
+ {
+  "name": "Faculty of Law, Kyushu University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102368"
+ },
+ {
+  "name": "Faculty of Law, Kyushu University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102369"
+ },
+ {
+  "name": "Faculty of Mathematics・Graduate School for Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q56346516"
+ },
+ {
+  "name": "faculty of pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q10514115"
+ },
+ {
+  "name": "faculty of science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q11573537"
+ },
+ {
+  "name": "Faculty of Science, Kyushu University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125102379"
+ },
+ {
+  "name": "Graduate School of Bioresource and Bioenvironmental Sciences, Kyushu University",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q125102383"
+ },
+ {
+  "name": "Graduate School of Dental Science, Kyushu University",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q125102389"
+ },
+ {
+  "name": "Graduate School of Design, Kyushu University",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q125120337"
+ },
+ {
+  "name": "Graduate School of Economics, Kyushu University",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q125102374"
+ },
+ {
+  "name": "Graduate School of Engineering & Faculty of Engineering, Kyushu University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q56346267"
+ },
+ {
+  "name": "Graduate School of Engineering, Kyushu University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102377"
+ },
+ {
+  "name": "Graduate School of Human-Environment Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q11376246"
+ },
+ {
+  "name": "Graduate School of Humanities, Kyushu University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q125102386"
+ },
+ {
+  "name": "Graduate School of Law, Kyushu University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102370"
+ },
+ {
+  "name": "Graduate School of Science,  Kyushu University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125102380"
+ },
+ {
+  "name": "Kyūshū University Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q137610669"
+ },
+ {
+  "name": "Kyushu University Graduate School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102376"
+ },
+ {
+  "name": "medical school",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q494230"
+ },
+ {
+  "name": "School of Agriculture, Kyushu University",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q125102381"
+ },
+ {
+  "name": "School of Economics, Kyushu University",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q125102371"
+ },
+ {
+  "name": "school of education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q2120173"
+ },
+ {
+  "name": "School of Education, Kyushu University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q56346619"
+ }
+]

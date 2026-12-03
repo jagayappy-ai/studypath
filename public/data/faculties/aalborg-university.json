@@ -1,0 +1,112 @@
+[
+ {
+  "name": "Aalborg University Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q12318431"
+ },
+ {
+  "name": "Aalborg University Department of the Build Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q12318430"
+ },
+ {
+  "name": "Aalborg University Faculty of Engineering and Science",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5428959"
+ },
+ {
+  "name": "Aalborg University Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q12308395"
+ },
+ {
+  "name": "AAU Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q5428976"
+ },
+ {
+  "name": "Department of Chemistry and Bioscience",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q12318447"
+ },
+ {
+  "name": "Department of Communication and Psychology",
+  "fields": [
+   "psychology",
+   "journalism"
+  ],
+  "qid": "Q124850052"
+ },
+ {
+  "name": "Department of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q12320599"
+ },
+ {
+  "name": "Department of Mathematical Sciences, Aalborg University",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q108936697"
+ },
+ {
+  "name": "Department of Politics and Society",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q12318466"
+ },
+ {
+  "name": "Department of Society and Politics",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q12318462"
+ },
+ {
+  "name": "Faculty of Engineering and Natural Sciences (Aalborg University)",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q12308405"
+ },
+ {
+  "name": "Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q12308355"
+ },
+ {
+  "name": "Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q12308401"
+ }
+]

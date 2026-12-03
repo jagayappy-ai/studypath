@@ -1,0 +1,141 @@
+[
+ {
+  "name": "College of Commerce, Nihon University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q11507843"
+ },
+ {
+  "name": "College of Engineering, Nihon University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11507846"
+ },
+ {
+  "name": "College of Humanities and Sciences, Nihon University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q11507848"
+ },
+ {
+  "name": "College of Industrial Technology, Nihon University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q11574739"
+ },
+ {
+  "name": "College of Risk Management, Nihon University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q21019324"
+ },
+ {
+  "name": "College of Science and Technology, Nihon University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q11507857"
+ },
+ {
+  "name": "College of Science and Technology, Nihon University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125101543"
+ },
+ {
+  "name": "College of Sports Science, Nihon University",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q21019325"
+ },
+ {
+  "name": "Faculty of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q125101544"
+ },
+ {
+  "name": "Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125120917"
+ },
+ {
+  "name": "Nihon University College of Humanities and Sciences",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q125120920"
+ },
+ {
+  "name": "Nihon University College of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q11507858"
+ },
+ {
+  "name": "Nihon University School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q111735841"
+ },
+ {
+  "name": "Nihon University, School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q20043062"
+ },
+ {
+  "name": "School of Dentistry at Matsudo, Nihon University",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q22119899"
+ },
+ {
+  "name": "School of Dentistry, Nihon University",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q20044689"
+ },
+ {
+  "name": "School of Pharmacy, Nihon University",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q125102322"
+ }
+]

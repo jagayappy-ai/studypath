@@ -1,0 +1,34 @@
+[
+ {
+  "name": "Faculty of Chemical Engineering, University of Chemistry and  Technology Prague",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q22978095"
+ },
+ {
+  "name": "Faculty of Chemical Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q5428927"
+ },
+ {
+  "name": "Faculty of Food and Biochemical Technology, University of Chemistry and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology",
+   "food-technology"
+  ],
+  "qid": "Q24282759"
+ }
+]

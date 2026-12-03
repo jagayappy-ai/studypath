@@ -1,0 +1,134 @@
+[
+ {
+  "name": "Department of Data Science and Knowledge Engineering",
+  "fields": [
+   "data-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q85181603"
+ },
+ {
+  "name": "Department of Pharmacology & Toxicology",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q85181797"
+ },
+ {
+  "name": "Department of Translational Genomics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q131790020"
+ },
+ {
+  "name": "Faculty of Arts and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q55155676"
+ },
+ {
+  "name": "Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q141061286"
+ },
+ {
+  "name": "Faculty of Health, Medicine and Life Sciences",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q48888910"
+ },
+ {
+  "name": "Faculty of Humanities and Sciences",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q61565879"
+ },
+ {
+  "name": "Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q55155670"
+ },
+ {
+  "name": "Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q141061373"
+ },
+ {
+  "name": "Faculty of Psychology and Neuroscience",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q55155683"
+ },
+ {
+  "name": "Faculty of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q55155687"
+ },
+ {
+  "name": "Maastricht University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101013449"
+ },
+ {
+  "name": "Maastricht University Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101013451"
+ },
+ {
+  "name": "Maastricht University Department of Genetics and Cell Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101013453"
+ },
+ {
+  "name": "Maastricht University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101013456"
+ },
+ {
+  "name": "Maastricht University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101013458"
+ },
+ {
+  "name": "School of Business and Economics",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q55155693"
+ }
+]

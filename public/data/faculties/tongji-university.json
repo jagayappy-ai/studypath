@@ -1,0 +1,40 @@
+[
+ {
+  "name": "College of Architecture and Urban Planning, Tongji University",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q15912437"
+ },
+ {
+  "name": "Tongji University College of Environmental Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q101010277"
+ },
+ {
+  "name": "Tongji University College of Ocean and Earth Science",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101010278"
+ },
+ {
+  "name": "Tongji University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101010281"
+ },
+ {
+  "name": "Tongji University School of Foreign Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101010282"
+ }
+]

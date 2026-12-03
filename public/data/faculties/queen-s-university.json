@@ -1,0 +1,154 @@
+[
+ {
+  "name": "DAN School of Drama and Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q7270111"
+ },
+ {
+  "name": "Faculty of Health Sciences, Queen's University",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45137294"
+ },
+ {
+  "name": "Institute of Intergovernmental Relations",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q126724418"
+ },
+ {
+  "name": "Queen's University Department of Anesthesiology and Perioperative Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009201"
+ },
+ {
+  "name": "Queen's University Department of Biomedical and Molecular Sciences",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101009202"
+ },
+ {
+  "name": "Queen's University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009203"
+ },
+ {
+  "name": "Queen's University Department of Family Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009204"
+ },
+ {
+  "name": "Queen's University Department of Film and Media Studies",
+  "fields": [
+   "journalism",
+   "arts"
+  ],
+  "qid": "Q101009206"
+ },
+ {
+  "name": "Queen's University Department of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101009208"
+ },
+ {
+  "name": "Queen's University Department of Pathology and Molecular Medicine",
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "qid": "Q101009210"
+ },
+ {
+  "name": "Queen's University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101009211"
+ },
+ {
+  "name": "Queen's University Department of Political Studies",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101009213"
+ },
+ {
+  "name": "Queen's University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009215"
+ },
+ {
+  "name": "Queen's University Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101009216"
+ },
+ {
+  "name": "Queen's University Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7270134"
+ },
+ {
+  "name": "Queen's University School of Computing",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101009394"
+ },
+ {
+  "name": "Queen's University School of Kinesiology and Health Studies",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q101009218"
+ },
+ {
+  "name": "Queen's University School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101009219"
+ },
+ {
+  "name": "Queen's University School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101009220"
+ },
+ {
+  "name": "Queens University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101009223"
+ },
+ {
+  "name": "Smith School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q105424537"
+ }
+]

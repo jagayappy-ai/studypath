@@ -1,0 +1,41 @@
+[
+ {
+  "name": "Heinrich Heine Universität Düsseldorf Mathematisch-Naturwissenschaftliche Fakultät",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101264809"
+ },
+ {
+  "name": "Heinrich Heine University Düsseldorf Institute of Biochemical Plant Physiology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q138357155"
+ },
+ {
+  "name": "Heinrich-Heine-Universität Düsseldorf Medizinische Fakultät",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101264813"
+ },
+ {
+  "name": "Heinrich-Heine-Universität Düsseldorf Philosophische Fakultät",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101264819"
+ },
+ {
+  "name": "Heinrich-Heine-Universitat Düsseldorf Wirtschaftswissenschaftliche Fakultät",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101264823"
+ }
+]

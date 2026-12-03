@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Faculty of Theology, University of Göttingen",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101248031"
+ },
+ {
+  "name": "Georg August Universität Göttingen Wirtschaftswissenschaftliche Fakultät",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101248033"
+ },
+ {
+  "name": "Georg-August-Universität Göttingen Department für Volkswirtschaftslehre",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101247967"
+ },
+ {
+  "name": "Georg-August-Universitat Gottingen Fakultat fur Biologie und Psychologie",
+  "fields": [
+   "psychology",
+   "biology"
+  ],
+  "qid": "Q101247971"
+ },
+ {
+  "name": "Georg-August-Universität Göttingen Fakultät für Geowissenschaften und Geographie",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q28100767"
+ },
+ {
+  "name": "Georg-August-Universität Göttingen Philosophische Fakultät",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101248007"
+ },
+ {
+  "name": "Göttingen Faculty of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q28099698"
+ },
+ {
+  "name": "Göttingen University Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q5626736"
+ },
+ {
+  "name": "University of Göttingen Faculty of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q133808394"
+ },
+ {
+  "name": "University of Göttingen Faculty of Mathematics and Computer Science",
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "qid": "Q101247974"
+ },
+ {
+  "name": "University of Göttingen Faculty of Mathematics and Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q133808362"
+ },
+ {
+  "name": "University of Göttingen Faculty of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q28100956"
+ },
+ {
+  "name": "University of Göttingen, Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q119820450"
+ }
+]

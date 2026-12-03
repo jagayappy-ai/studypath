@@ -1,0 +1,113 @@
+[
+ {
+  "name": "Faculty of Computer Science at Ruhr University Bochum",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q135010858"
+ },
+ {
+  "name": "Faculty of Medicine at Ruhr-Universität Bochum",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q45132662"
+ },
+ {
+  "name": "Ruhr Universität Bochum Fakultät für Chemie und Biochemie",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101382320"
+ },
+ {
+  "name": "Ruhr Universität Bochum Fakultät für Mathematik",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101382356"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Evangelisch-Theologische Fakultät",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101382287"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Bau- und Umweltingenieurwissenschaften",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101382299"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Biologie und Biotechnologie",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q101382311"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Elektrotechnik und Informationstechnik",
+  "fields": [
+   "electrical-engineering"
+  ],
+  "qid": "Q101382325"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Maschinenbau",
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "qid": "Q101382350"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Philologie",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101382380"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Philosophie und Erziehungswissenschaft",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101383424"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Physik und Astronomie",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101383438"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Psychologie",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101383445"
+ },
+ {
+  "name": "Ruhr-Universität Bochum Fakultät für Wirtschaftswissenschaft",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101383486"
+ },
+ {
+  "name": "Ruhr-Universitat Bochum Katholisch-Theologische Fakultät",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101383726"
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "name": "Department of particle physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q109587416"
+ },
+ {
+  "name": "Faculté de pharmacie de l'université Paris-Saclay",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q107167255"
+ },
+ {
+  "name": "Institute of Integrative Biology of the Cell",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q30261453"
+ },
+ {
+  "name": "Institute of Space and Telecommunications Law",
+  "fields": [
+   "electrical-engineering",
+   "law"
+  ],
+  "qid": "Q3133097"
+ },
+ {
+  "name": "Institute of Theoretical Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q19945099"
+ },
+ {
+  "name": "Paris-Saclay Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q23932129"
+ },
+ {
+  "name": "Paris-Saclay Faculty of Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q98112081"
+ },
+ {
+  "name": "Paris-Saclay Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q90272039"
+ },
+ {
+  "name": "Physical instrumentation environment space department",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q52605461"
+ },
+ {
+  "name": "University Institute of Technology Cachan",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q3152682"
+ },
+ {
+  "name": "University Institute of Technology Orsay",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q61983066"
+ },
+ {
+  "name": "University Institute of Technology Sceaux",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q61983067"
+ }
+]

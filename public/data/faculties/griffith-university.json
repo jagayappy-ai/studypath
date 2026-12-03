@@ -1,0 +1,96 @@
+[
+ {
+  "name": "Griffith University School of Applied Psychology Mount Gravatt Campus",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q100992893"
+ },
+ {
+  "name": "Griffith University School of Biomolecular Science",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101006176"
+ },
+ {
+  "name": "Griffith University School of Dentistry and Oral Health",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101005894"
+ },
+ {
+  "name": "Griffith University School of Education and Professional Studies",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101006167"
+ },
+ {
+  "name": "Griffith University School of Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101006177"
+ },
+ {
+  "name": "Griffith University School of Human Services and Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101006072"
+ },
+ {
+  "name": "Griffith University School of Humanities Gold Coast Campus",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q100992919"
+ },
+ {
+  "name": "Griffith University School of Information and Communication Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "journalism"
+  ],
+  "qid": "Q101006179"
+ },
+ {
+  "name": "Griffith University School of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101006436"
+ },
+ {
+  "name": "Griffith University School of Nursing and Midwifery",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101006438"
+ },
+ {
+  "name": "Griffith University School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006439"
+ },
+ {
+  "name": "Queensland College of Art and Design",
+  "fields": [
+   "design",
+   "arts"
+  ],
+  "qid": "Q7270919"
+ }
+]

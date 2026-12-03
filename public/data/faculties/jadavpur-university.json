@@ -1,0 +1,54 @@
+[
+ {
+  "name": "Jadavpur University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101003776"
+ },
+ {
+  "name": "Jadavpur University Department of Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101003777"
+ },
+ {
+  "name": "Jadavpur University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101003778"
+ },
+ {
+  "name": "Jadavpur University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101003779"
+ },
+ {
+  "name": "Jadavpur University Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101003782"
+ },
+ {
+  "name": "Jadavpur University Physics Department",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q23091335"
+ },
+ {
+  "name": "School of Language and Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q128242759"
+ }
+]

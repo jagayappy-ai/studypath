@@ -1,0 +1,247 @@
+[
+ {
+  "name": "Australian Graduate School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q4824219"
+ },
+ {
+  "name": "South Western Sydney Clinical School, UNSW",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q116976617"
+ },
+ {
+  "name": "University of New South Wales - Saint Vincent's Clinical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006456"
+ },
+ {
+  "name": "University of New South Wales ADFA School of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101005660"
+ },
+ {
+  "name": "University of New South Wales ADFA School of Physical Environmental and Mathematical Sciences",
+  "fields": [
+   "mathematics",
+   "environmental-science"
+  ],
+  "qid": "Q101005661"
+ },
+ {
+  "name": "University of New South Wales Faculty of Arts and Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101006453"
+ },
+ {
+  "name": "University of New South Wales Institute of Environmental Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101006454"
+ },
+ {
+  "name": "University of New South Wales Institute of Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101006042"
+ },
+ {
+  "name": "University of New South Wales Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q18545951"
+ },
+ {
+  "name": "University of New South Wales Saint George Clinical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006044"
+ },
+ {
+  "name": "University of New South Wales School of Biotechnology and Biomolecular Sciences",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q101006458"
+ },
+ {
+  "name": "University of New South Wales School of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101006460"
+ },
+ {
+  "name": "University of New South Wales School of Computer Science and Engineering",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101006461"
+ },
+ {
+  "name": "University of New South Wales School of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101006462"
+ },
+ {
+  "name": "University of New South Wales School of Humanities and Languages",
+  "fields": [
+   "linguistics",
+   "history",
+   "philosophy"
+  ],
+  "qid": "Q101006463"
+ },
+ {
+  "name": "University of New South Wales School of Information Systems Technology and Management",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "business"
+  ],
+  "qid": "Q101006464"
+ },
+ {
+  "name": "University of New South Wales School of Medical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006466"
+ },
+ {
+  "name": "University of New South Wales School of Mining Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "geology-mining"
+  ],
+  "qid": "Q99289830"
+ },
+ {
+  "name": "University of New South Wales School of Public Health and Community Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006467"
+ },
+ {
+  "name": "University of New South Wales School of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101006468"
+ },
+ {
+  "name": "University of New South Wales School of the Arts and Media",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101006469"
+ },
+ {
+  "name": "University of New South Wales South Western Sydney Clinical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006064"
+ },
+ {
+  "name": "UNSW Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q4824644"
+ },
+ {
+  "name": "UNSW Faculty of Built Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q7865386"
+ },
+ {
+  "name": "UNSW Faculty of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q17003716"
+ },
+ {
+  "name": "UNSW Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7865388"
+ },
+ {
+  "name": "UNSW Faculty of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7865389"
+ },
+ {
+  "name": "UNSW Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q7865390"
+ },
+ {
+  "name": "UNSW School of Biological, Earth & Environmental Sciences",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101006457"
+ },
+ {
+  "name": "UNSW School of Electrical Engineering and Telecommunications",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q119737682"
+ },
+ {
+  "name": "UNSW School of Surveying and Geospatial Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7865402"
+ }
+]

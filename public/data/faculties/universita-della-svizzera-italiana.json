@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Faculty of Biomedical Sciences, USI",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q136108537"
+ },
+ {
+  "name": "Faculty of Communication, Culture and Society, USI",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q136108576"
+ },
+ {
+  "name": "Faculty of Communication, Culture and Society, USI",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q136172937"
+ },
+ {
+  "name": "Faculty of Economics , USI",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q136172936"
+ },
+ {
+  "name": "Faculty of Informatics , USI",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q136172954"
+ },
+ {
+  "name": "Institute of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q115270637"
+ },
+ {
+  "name": "Lugano Faculty of Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q136192573"
+ },
+ {
+  "name": "USI Academy of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q3604019"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "name": "Department of Geodesy, Gdańsk University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q21293268"
+ },
+ {
+  "name": "Faculty of Applied Physics and Mathematics, Gdańsk University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics"
+  ],
+  "qid": "Q9379438"
+ },
+ {
+  "name": "Faculty of Architecture, Gdańsk University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "architecture"
+  ],
+  "qid": "Q9379315"
+ },
+ {
+  "name": "Faculty of Chemistry, Gdańsk University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q11838083"
+ },
+ {
+  "name": "Faculty of Civil and Environmental Engineering, Gdańsk University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q9379486"
+ },
+ {
+  "name": "Faculty of Electrical and Control Engineering, Gdańsk University of Technology",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379396"
+ },
+ {
+  "name": "Faculty of Electronics, Telecommunications and Informatics, Gdańsk University of Technology",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379387"
+ },
+ {
+  "name": "Faculty of Management and Economics, Gdańsk University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "business",
+   "economics"
+  ],
+  "qid": "Q9379742"
+ },
+ {
+  "name": "Faculty of Mechanical Engineering, Gdańsk University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379545"
+ },
+ {
+  "name": "Faculty of Ocean Engineering and Ship Technology, Gdańsk University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q9379624"
+ }
+]

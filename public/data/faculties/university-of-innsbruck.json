@@ -1,0 +1,741 @@
+[
+ {
+  "name": "University of Innnsbruck. Department of Romance Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107549096"
+ },
+ {
+  "name": "University of Innsbruck, Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q107548593"
+ },
+ {
+  "name": "University of Innsbruck. Department of Accounting, Auditing and Taxation",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q107549114"
+ },
+ {
+  "name": "University of Innsbruck. Department of Analytical Chemistry and Radiochemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q107548680"
+ },
+ {
+  "name": "University of Innsbruck. Department of Ancient History and Ancient Oriental Studies",
+  "fields": [
+   "linguistics",
+   "history"
+  ],
+  "qid": "Q107548625"
+ },
+ {
+  "name": "University of Innsbruck. Department of Applied Sociology of Law and Criminology",
+  "fields": [
+   "law",
+   "sociology"
+  ],
+  "qid": "Q107548736"
+ },
+ {
+  "name": "University of Innsbruck. Department of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q107548865"
+ },
+ {
+  "name": "University of Innsbruck. Department of Art History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q107549536"
+ },
+ {
+  "name": "University of Innsbruck. Department of Astro- and Particle Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q107548917"
+ },
+ {
+  "name": "University of Innsbruck. Department of Banking and Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q107548997"
+ },
+ {
+  "name": "University of Innsbruck. Department of Basic Sciences in Engineering Sciences",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q107550012"
+ },
+ {
+  "name": "University of Innsbruck. Department of Basic Sciences in Engineering Sciences, Applied Mechanics Unit",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q107550251"
+ },
+ {
+  "name": "University of Innsbruck. Department of Basic Sciences in Engineering Sciences, Geometry and Surveying Section",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q107550339"
+ },
+ {
+  "name": "University of Innsbruck. Department of Basic Sciences in Engineering Sciences, Unit of Engineering Mathematics",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics"
+  ],
+  "qid": "Q107550399"
+ },
+ {
+  "name": "University of Innsbruck. Department of Basic Sciences in Engineering Sciences, Unit of Strength of Materials and Structural Analysis",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q107550287"
+ },
+ {
+  "name": "University of Innsbruck. Department of Biblical Studies and Historical Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q107549029"
+ },
+ {
+  "name": "University of Innsbruck. Department of Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q107549037"
+ },
+ {
+  "name": "University of Innsbruck. Department of Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q107548885"
+ },
+ {
+  "name": "University of Innsbruck. Department of Christian Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q107549046"
+ },
+ {
+  "name": "University of Innsbruck. Department of Civil Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107548562"
+ },
+ {
+  "name": "University of Innsbruck. Department of Civil Procedure Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107548621"
+ },
+ {
+  "name": "University of Innsbruck. Department of Classical Philology and Neo-Latin Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107549524"
+ },
+ {
+  "name": "University of Innsbruck. Department of Comparative Literature",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107548732"
+ },
+ {
+  "name": "University of Innsbruck. Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q107549103"
+ },
+ {
+  "name": "University of Innsbruck. Department of Contemporary History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q107548652"
+ },
+ {
+  "name": "University of Innsbruck. Department of Corporate and Tax Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107548784"
+ },
+ {
+  "name": "University of Innsbruck. Department of Criminal Law, Criminal Procedural Law and Criminology",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107548959"
+ },
+ {
+  "name": "University of Innsbruck. Department of Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q107549643"
+ },
+ {
+  "name": "University of Innsbruck. Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q107548693"
+ },
+ {
+  "name": "University of Innsbruck. Department of Educational Science",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q107549064"
+ },
+ {
+  "name": "University of Innsbruck. Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107548791"
+ },
+ {
+  "name": "University of Innsbruck. Department of European Law and Public International Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107548929"
+ },
+ {
+  "name": "University of Innsbruck. Department of Experimental Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q107548948"
+ },
+ {
+  "name": "University of Innsbruck. Department of Experimental Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q107549078"
+ },
+ {
+  "name": "University of Innsbruck. Department of General, Inorganic and Theoretical Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q107549845"
+ },
+ {
+  "name": "University of Innsbruck. Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q107549006"
+ },
+ {
+  "name": "University of Innsbruck. Department of Geology",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q107549023"
+ },
+ {
+  "name": "University of Innsbruck. Department of Information Systems, Production and Logistics Management",
+  "fields": [
+   "business",
+   "logistics"
+  ],
+  "qid": "Q107550000"
+ },
+ {
+  "name": "University of Innsbruck. Department of Information Systems, Production and Logistics Management, Subdivision Business Informatics III",
+  "fields": [
+   "computer-science",
+   "business",
+   "logistics"
+  ],
+  "qid": "Q107550015"
+ },
+ {
+  "name": "University of Innsbruck. Department of Infrastructure, Unit of Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q107549520"
+ },
+ {
+  "name": "University of Innsbruck. Department of Infrastructure, Unit of Geotechnical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q107549464"
+ },
+ {
+  "name": "University of Innsbruck. Department of Infrastructure, Unit of Hydraulic Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q107549547"
+ },
+ {
+  "name": "University of Innsbruck. Department of Infrastructure, Unit of Intelligent Transport Systems",
+  "fields": [
+   "logistics"
+  ],
+  "qid": "Q107549490"
+ },
+ {
+  "name": "University of Innsbruck. Department of Ion Physics and Applied Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q107549782"
+ },
+ {
+  "name": "University of Innsbruck. Department of Islamic Theology and Religious Education",
+  "fields": [
+   "education",
+   "philosophy"
+  ],
+  "qid": "Q107549482"
+ },
+ {
+  "name": "University of Innsbruck. Department of Italian Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107549507"
+ },
+ {
+  "name": "University of Innsbruck. Department of Labour Law, Social Law and Legal Informatics",
+  "fields": [
+   "computer-science",
+   "law"
+  ],
+  "qid": "Q107548849"
+ },
+ {
+  "name": "University of Innsbruck. Department of Legal Theory and Future of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107548850"
+ },
+ {
+  "name": "University of Innsbruck. Department of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107549034"
+ },
+ {
+  "name": "University of Innsbruck. Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q107549569"
+ },
+ {
+  "name": "University of Innsbruck. Department of Mechatronics",
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "qid": "Q107549649"
+ },
+ {
+  "name": "University of Innsbruck. Department of Media, Society and Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q107549673"
+ },
+ {
+  "name": "University of Innsbruck. Department of Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q107549559"
+ },
+ {
+  "name": "University of Innsbruck. Department of Mineralogy and Petrography",
+  "fields": [
+   "geology-mining"
+  ],
+  "qid": "Q107549573"
+ },
+ {
+  "name": "University of Innsbruck. Department of Molecular Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q107549584"
+ },
+ {
+  "name": "University of Innsbruck. Department of Music Studies",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q107549638"
+ },
+ {
+  "name": "University of Innsbruck. Department of Organic Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q107549562"
+ },
+ {
+  "name": "University of Innsbruck. Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q107549532"
+ },
+ {
+  "name": "University of Innsbruck. Department of Physical Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q107549506"
+ },
+ {
+  "name": "University of Innsbruck. Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q107549477"
+ },
+ {
+  "name": "University of Innsbruck. Department of Practical Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q107549458"
+ },
+ {
+  "name": "University of Innsbruck. Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q107549432"
+ },
+ {
+  "name": "University of Innsbruck. Department of Public Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q107548976"
+ },
+ {
+  "name": "University of Innsbruck. Department of Public Law, State and Administrative Theory",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107549671"
+ },
+ {
+  "name": "University of Innsbruck. Department of Roman Law and Law History",
+  "fields": [
+   "law",
+   "history"
+  ],
+  "qid": "Q107549081"
+ },
+ {
+  "name": "University of Innsbruck. Department of Slavic Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107549070"
+ },
+ {
+  "name": "University of Innsbruck. Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q107549054"
+ },
+ {
+  "name": "University of Innsbruck. Department of Sport Science",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q107549040"
+ },
+ {
+  "name": "University of Innsbruck. Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q107548981"
+ },
+ {
+  "name": "University of Innsbruck. Department of Strategic Management, Marketing and Tourism",
+  "fields": [
+   "business",
+   "marketing",
+   "tourism"
+  ],
+  "qid": "Q107548921"
+ },
+ {
+  "name": "University of Innsbruck. Department of Structural Engineering and Material Sciences",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q107550023"
+ },
+ {
+  "name": "University of Innsbruck. Department of Structural Engineering and Material Sciences, Subdivision for Solid Construction and Bridge Construction",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q107550512"
+ },
+ {
+  "name": "University of Innsbruck. Department of Structural Engineering and Material Sciences, Unit for Construction Management, Construction Operations and Tunneling",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "business"
+  ],
+  "qid": "Q107550650"
+ },
+ {
+  "name": "University of Innsbruck. Department of Structural Engineering and Material Sciences, Unit for Material Technology",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q107550475"
+ },
+ {
+  "name": "University of Innsbruck. Department of Structural Engineering and Material Sciences, Unit for Steel construction and mixed construction technology",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q107550425"
+ },
+ {
+  "name": "University of Innsbruck. Department of Structural Engineering and Material Sciences, Unit for Timber Engineering",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q107550562"
+ },
+ {
+  "name": "University of Innsbruck. Department of Structural Engineering and Material Sciences,Unit for Energy Efficient Building",
+  "fields": [
+   "civil-engineering",
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "qid": "Q107550620"
+ },
+ {
+  "name": "University of Innsbruck. Department of Systematic Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q107548901"
+ },
+ {
+  "name": "University of Innsbruck. Department of Theoretical Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q107548870"
+ },
+ {
+  "name": "University of Innsbruck. Department of Theory and History of Architecture",
+  "fields": [
+   "architecture",
+   "history"
+  ],
+  "qid": "Q107548888"
+ },
+ {
+  "name": "University of Innsbruck. Department of Translation Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107548810"
+ },
+ {
+  "name": "University of Innsbruck. Department of Urban Design and Spatial Planning",
+  "fields": [
+   "design"
+  ],
+  "qid": "Q107549011"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q107548197"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q107548281"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Business and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q107548656"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Catholic Theology",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q107548477"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Chemistry and Pharmacy",
+  "fields": [
+   "pharmacy",
+   "chemistry"
+  ],
+  "qid": "Q107548453"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Economics and Statistics",
+  "fields": [
+   "data-science",
+   "economics"
+  ],
+  "qid": "Q107548751"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Language, Literature and Culture",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q107548432"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q107548384"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Mathematics, Computer Science and Physics",
+  "fields": [
+   "computer-science",
+   "mathematics",
+   "physics"
+  ],
+  "qid": "Q107548494"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Psychology and Sports Science",
+  "fields": [
+   "psychology",
+   "sports"
+  ],
+  "qid": "Q107548518"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Social and Political Sciences",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q107548725"
+ },
+ {
+  "name": "University of Innsbruck. Faculty of Teacher Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q107548388"
+ },
+ {
+  "name": "University of Innsbruck. Institute of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q107549676"
+ },
+ {
+  "name": "University of Innsbruck. Institute of Pharmacy, Department of Pharmacognosy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q107550249"
+ },
+ {
+  "name": "University of Innsbruck. Institute of Psychosocial Intervention and Communication Studies",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q107549408"
+ },
+ {
+  "name": "University of Innsbruck. Philosophical-Historical Faculty",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q107548290"
+ }
+]

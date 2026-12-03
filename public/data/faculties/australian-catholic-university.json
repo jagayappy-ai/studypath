@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Australian Catholic University Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006204"
+ },
+ {
+  "name": "Australian Catholic University Faculty of Theology and Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101006073"
+ },
+ {
+  "name": "Australian Catholic University School of Nursing Midwifery and Paramedicine Ballarat Campus",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q100992019"
+ },
+ {
+  "name": "Australian Catholic University School of Nursing Midwifery and Paramedicine Brisbane Campus",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q100992926"
+ },
+ {
+  "name": "Australian Catholic University School of Nursing Midwifery and Paramedicine North Sydney Campus",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q100992897"
+ },
+ {
+  "name": "Australian Catholic University School of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101005868"
+ }
+]

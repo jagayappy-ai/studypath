@@ -1,0 +1,83 @@
+[
+ {
+  "name": "Department of Cybernetics at the Tallinn University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q18625938"
+ },
+ {
+  "name": "Department of Geology at the Tallinn University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "geology-mining"
+  ],
+  "qid": "Q18626500"
+ },
+ {
+  "name": "Estonian Maritime Academy of the Tallinn University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "logistics"
+  ],
+  "qid": "Q1362100"
+ },
+ {
+  "name": "IT College of the Tallinn University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q5401562"
+ },
+ {
+  "name": "Kuressaare College of the Tallinn University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q18624586"
+ },
+ {
+  "name": "Oil Shale Institute of the Tallinn University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q12373159"
+ },
+ {
+  "name": "Tallinn School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q4450516"
+ },
+ {
+  "name": "Tartu College of the Tallinn University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q18625948"
+ },
+ {
+  "name": "Virumaa College of the Tallinn University of Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q4112117"
+ }
+]

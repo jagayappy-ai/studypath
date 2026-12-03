@@ -1,0 +1,168 @@
+[
+ {
+  "name": "UC Santa Barbara Bren School of Environmental Science and Management",
+  "fields": [
+   "business",
+   "environmental-science"
+  ],
+  "qid": "Q4960610"
+ },
+ {
+  "name": "UC Santa Barbara College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7864111"
+ },
+ {
+  "name": "UCSB Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q7864112"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Biological Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101028962"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Biomolecular Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology"
+  ],
+  "qid": "Q101028965"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Chemistry and Biochemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101028969"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101028974"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Earth Science",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101028976"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Ecology, Evolution and Marine Biology",
+  "fields": [
+   "biology",
+   "environmental-science"
+  ],
+  "qid": "Q101028979"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101028983"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Electrical and Computer Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q7864113"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101028989"
+ },
+ {
+  "name": "University of California Santa Barbara Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101028992"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Linguistics",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101028996"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q100983910"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101028999"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q16982455"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101029004"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Psychological and Brain Sciences",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101029007"
+ },
+ {
+  "name": "University of California Santa Barbara Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101029009"
+ },
+ {
+  "name": "University of California Santa Barbara Department of the History of Art and Architecture",
+  "fields": [
+   "architecture",
+   "history"
+  ],
+  "qid": "Q101028995"
+ },
+ {
+  "name": "University of California, Santa Barbara Department of Statistics and Applied Probability",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q134609075"
+ }
+]

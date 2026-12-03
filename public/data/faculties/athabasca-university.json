@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Athabasca University Faculty of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101008832"
+ },
+ {
+  "name": "Athabasca University Faculty of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101008834"
+ },
+ {
+  "name": "Athabasca University Faculty of Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q108514426"
+ }
+]

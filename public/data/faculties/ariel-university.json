@@ -1,0 +1,41 @@
+[
+ {
+  "name": "Ariel University Department of Biological Chemistry",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012488"
+ },
+ {
+  "name": "Ariel University Department of Land of Israel Studies and Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q141270063"
+ },
+ {
+  "name": "Ariel University Faculty of Natural Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101012489"
+ },
+ {
+  "name": "Ariel University Institute of Archaeology",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q140299665"
+ },
+ {
+  "name": "Ariel University School of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101012491"
+ }
+]

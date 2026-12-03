@@ -1,0 +1,554 @@
+[
+ {
+  "name": "Artie McFerrin Department of Chemical Engineering, Texas A and M University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q45133390"
+ },
+ {
+  "name": "Bush School of Government and Public Service",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q7720722"
+ },
+ {
+  "name": "Center for Nonprofits and Philanthropy, Bush School of Government & Public Service",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q117662001"
+ },
+ {
+  "name": "Mays Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q6797951"
+ },
+ {
+  "name": "Texas A and M University Department of Landscape Architecture and Urban Planning",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q101017542"
+ },
+ {
+  "name": "Texas A&M College of Agriculture and Life Sciences",
+  "fields": [
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q7707448"
+ },
+ {
+  "name": "Texas A&M College of Architecture",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q7707449"
+ },
+ {
+  "name": "Texas A&M College of Education and Human Development",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q7707451"
+ },
+ {
+  "name": "Texas A&M College of Geosciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q7707452"
+ },
+ {
+  "name": "Texas A&M College of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q7707455"
+ },
+ {
+  "name": "Texas A&M University College of Agriculture and Life Sciences",
+  "fields": [
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q101077437"
+ },
+ {
+  "name": "Texas A&M University College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q108875436"
+ },
+ {
+  "name": "Texas A&M University College of Geosciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101077441"
+ },
+ {
+  "name": "Texas A&M University College of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q100998805"
+ },
+ {
+  "name": "Texas A&M University College of Veterinary Medicine and Biomedical Sciences",
+  "fields": [
+   "veterinary",
+   "medicine"
+  ],
+  "qid": "Q101077450"
+ },
+ {
+  "name": "Texas A&M University Commerce Graduate School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101077453"
+ },
+ {
+  "name": "Texas A&M University Department of Aerospace Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q108229399"
+ },
+ {
+  "name": "Texas A&M University Department of Agricultural Economics",
+  "fields": [
+   "economics",
+   "agriculture"
+  ],
+  "qid": "Q101077460"
+ },
+ {
+  "name": "Texas A&M University Department of Agricultural Leadership Education and Communications",
+  "fields": [
+   "education",
+   "journalism",
+   "agriculture"
+  ],
+  "qid": "Q101077463"
+ },
+ {
+  "name": "Texas A&M University Department of Biochemistry and Biophysics",
+  "fields": [
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101077469"
+ },
+ {
+  "name": "Texas A&M University Department of Biological and Agricultural Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "biology",
+   "agriculture"
+  ],
+  "qid": "Q101077470"
+ },
+ {
+  "name": "Texas A&M University Department of Biology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101077473"
+ },
+ {
+  "name": "Texas A&M University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101077475"
+ },
+ {
+  "name": "Texas A&M University Department of Civil and Environmental Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "environmental-science"
+  ],
+  "qid": "Q105642127"
+ },
+ {
+  "name": "Texas A&M University Department of Communication",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101077667"
+ },
+ {
+  "name": "Texas A&M University Department of Computer Science and Engineering",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101077670"
+ },
+ {
+  "name": "Texas A&M University Department of Construction Science",
+  "fields": [
+   "civil-engineering"
+  ],
+  "qid": "Q101077672"
+ },
+ {
+  "name": "Texas A&M University Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101077674"
+ },
+ {
+  "name": "Texas A&M University Department of Ecosystem Science and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101077676"
+ },
+ {
+  "name": "Texas A&M University Department of Educational Administration and Human Resource Development",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101077680"
+ },
+ {
+  "name": "Texas A&M University Department of Educational Leadership",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101077683"
+ },
+ {
+  "name": "Texas A&M University Department of Educational Psychology",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q101077686"
+ },
+ {
+  "name": "Texas A&M University Department of Electrical and Computing Engineering",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101077688"
+ },
+ {
+  "name": "Texas A&M University Department of Engineering Technology and Industrial Distribution",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q107360517"
+ },
+ {
+  "name": "Texas A&M University Department of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101077690"
+ },
+ {
+  "name": "Texas A&M University Department of Epidemiology and Biostatistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101077700"
+ },
+ {
+  "name": "Texas A&M University Department of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q101077702"
+ },
+ {
+  "name": "Texas A&M University Department of Geography",
+  "fields": [
+   "geography"
+  ],
+  "qid": "Q101077704"
+ },
+ {
+  "name": "Texas A&M University Department of Geology and Geophysics",
+  "fields": [
+   "physics",
+   "geology-mining"
+  ],
+  "qid": "Q101077707"
+ },
+ {
+  "name": "Texas A&M University Department of Health and Kinesiology",
+  "fields": [
+   "sports"
+  ],
+  "qid": "Q101077709"
+ },
+ {
+  "name": "Texas A&M University Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101077710"
+ },
+ {
+  "name": "Texas A&M University Department of Horticultural Sciences",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q101077712"
+ },
+ {
+  "name": "Texas A&M University Department of Information and Operations Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q107531177"
+ },
+ {
+  "name": "Texas A&M University Department of International Studies",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q101077714"
+ },
+ {
+  "name": "Texas A&M University Department of Large Animal Clinical Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101077716"
+ },
+ {
+  "name": "Texas A&M University Department of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101077718"
+ },
+ {
+  "name": "Texas A&M University Department of Marketing",
+  "fields": [
+   "marketing"
+  ],
+  "qid": "Q101077720"
+ },
+ {
+  "name": "Texas A&M University Department of Materials Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q107976356"
+ },
+ {
+  "name": "Texas A&M University Department of Mathematics",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101077721"
+ },
+ {
+  "name": "Texas A&M University Department of Mechanical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101077725"
+ },
+ {
+  "name": "Texas A&M University Department of Nuclear Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101077726"
+ },
+ {
+  "name": "Texas A&M University Department of Nuclear Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q107531176"
+ },
+ {
+  "name": "Texas A&M University Department of Nutrition and Food Science",
+  "fields": [
+   "food-technology"
+  ],
+  "qid": "Q101077727"
+ },
+ {
+  "name": "Texas A&M University Department of Ocean Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q105642428"
+ },
+ {
+  "name": "Texas A&M University Department of Petroleum Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "geology-mining"
+  ],
+  "qid": "Q101077738"
+ },
+ {
+  "name": "Texas A&M University Department of Philosophy",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101077741"
+ },
+ {
+  "name": "Texas A&M University Department of Physics and Astronomy",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101077744"
+ },
+ {
+  "name": "Texas A&M University Department of Plant Pathology and Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101077746"
+ },
+ {
+  "name": "Texas A&M University Department of Political Science",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101077748"
+ },
+ {
+  "name": "Texas A&M University Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101077752"
+ },
+ {
+  "name": "Texas A&M University Department of Recreation Park and Tourism Sciences",
+  "fields": [
+   "tourism"
+  ],
+  "qid": "Q101077753"
+ },
+ {
+  "name": "Texas A&M University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101077758"
+ },
+ {
+  "name": "Texas A&M University Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q101077762"
+ },
+ {
+  "name": "Texas A&M University Department of Veterinary Integrative Biosciences",
+  "fields": [
+   "veterinary",
+   "biology"
+  ],
+  "qid": "Q101077768"
+ },
+ {
+  "name": "Texas A&M University Department of Veterinary Pathobiology",
+  "fields": [
+   "veterinary",
+   "biology"
+  ],
+  "qid": "Q101077770"
+ },
+ {
+  "name": "Texas A&M University Department of Veterinary Physiology and Pharmacology",
+  "fields": [
+   "pharmacy",
+   "veterinary"
+  ],
+  "qid": "Q101077773"
+ },
+ {
+  "name": "Texas A&M University Health Science Center Department of Neuroscience and Experimental Therapeutics",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101077786"
+ },
+ {
+  "name": "Texas A&M University Health Sciences Center School of Graduate Studies",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101077789"
+ },
+ {
+  "name": "Texas A&M University Mays Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101077794"
+ },
+ {
+  "name": "Texas A&M University Naresh K. Vashisht College of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7707460"
+ },
+ {
+  "name": "Texas A&M University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7708206"
+ }
+]

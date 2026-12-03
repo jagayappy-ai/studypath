@@ -1,0 +1,293 @@
+[
+ {
+  "name": "College of Architecture and Landscape of Peking University",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q129589392"
+ },
+ {
+  "name": "College of Chemistry and Molecular Engineering, Peking University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q10902164"
+ },
+ {
+  "name": "College of Engineering, Peking University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q10902176"
+ },
+ {
+  "name": "College of Urban and Environmental Sciences of Peking University",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q122929158"
+ },
+ {
+  "name": "Department of Chinese Language and Literature, Peking University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q10902158"
+ },
+ {
+  "name": "Department of History, Peking University",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q109412454"
+ },
+ {
+  "name": "Department of Information Management, Peking University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q10902195"
+ },
+ {
+  "name": "Department of Philosophy and Religious Studies, Peking University",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q109412456"
+ },
+ {
+  "name": "Guanghua School of Management, Peking University",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q3118747"
+ },
+ {
+  "name": "Peking University College of Chemistry and Molecular Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009936"
+ },
+ {
+  "name": "Peking University College of Urban and Environmental Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009937"
+ },
+ {
+  "name": "Peking University Department of Biochemistry and Molecular Biology",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009938"
+ },
+ {
+  "name": "Peking University Department of Ecology",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009943"
+ },
+ {
+  "name": "Peking University Department of Medical Humanities",
+  "fields": [
+   "medicine",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101009947"
+ },
+ {
+  "name": "Peking University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q24831779"
+ },
+ {
+  "name": "Peking University Faculty of Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009950"
+ },
+ {
+  "name": "Peking University Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009951"
+ },
+ {
+  "name": "Peking University HSBC Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7161059"
+ },
+ {
+  "name": "Peking University Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q10902182"
+ },
+ {
+  "name": "Peking University School of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q101009953"
+ },
+ {
+  "name": "Peking University School of Foreign Languages",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101009954"
+ },
+ {
+  "name": "Peking University School of Government",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101009955"
+ },
+ {
+  "name": "Peking University School of International Studies",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q101009956"
+ },
+ {
+  "name": "Peking University School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009958"
+ },
+ {
+  "name": "Peking University School of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101009959"
+ },
+ {
+  "name": "Peking University School of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q101009960"
+ },
+ {
+  "name": "Peking University School of Software and Microelectronics",
+  "fields": [
+   "computer-science",
+   "electrical-engineering"
+  ],
+  "qid": "Q101009961"
+ },
+ {
+  "name": "School of Archaeology and Museology, Peking University",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q109346656"
+ },
+ {
+  "name": "School of Economics of Peking University",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q10902189"
+ },
+ {
+  "name": "School of Electronics Engineering and Computer Science, Peking University",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q10902161"
+ },
+ {
+  "name": "School of Foreign Languages, Peking University",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q10902173"
+ },
+ {
+  "name": "School of International Studies, Peking University",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q10902169"
+ },
+ {
+  "name": "School of Life Sciences, Peking University",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q10902183"
+ },
+ {
+  "name": "School of Mathematical Sciences, Peking University",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q10902180"
+ },
+ {
+  "name": "School of Physics, Peking University",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q10902196"
+ },
+ {
+  "name": "School of Psychological and Cognitive Sciences of Peking University",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q10902178"
+ },
+ {
+  "name": "School of Software & Microelectronics, Peking University",
+  "fields": [
+   "computer-science",
+   "electrical-engineering"
+  ],
+  "qid": "Q10902193"
+ },
+ {
+  "name": "Wangxuan Institute of Computer Technology, Peking University",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q129175782"
+ }
+]

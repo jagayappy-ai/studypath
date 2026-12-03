@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Curtin Medical School Building 410",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q115656643"
+ },
+ {
+  "name": "Curtin University Department of Chemical Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry"
+  ],
+  "qid": "Q101006300"
+ },
+ {
+  "name": "Curtin University Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q101006301"
+ },
+ {
+  "name": "Curtin University Department of Social Sciences and International Studies",
+  "fields": [
+   "international-relations",
+   "sociology"
+  ],
+  "qid": "Q101006302"
+ },
+ {
+  "name": "Curtin University Faculty of Health Sciences",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006305"
+ },
+ {
+  "name": "Curtin University Faculty of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101006306"
+ },
+ {
+  "name": "Curtin University Faculty of Science and Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101006307"
+ },
+ {
+  "name": "Curtin University Graduate School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101006308"
+ },
+ {
+  "name": "Curtin University School of Accounting",
+  "fields": [
+   "accounting"
+  ],
+  "qid": "Q101006312"
+ },
+ {
+  "name": "Curtin University School of Built Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101006313"
+ },
+ {
+  "name": "Curtin University School of Business Law and Taxation",
+  "fields": [
+   "business",
+   "law"
+  ],
+  "qid": "Q101006314"
+ },
+ {
+  "name": "Curtin University School of Chemical and Petroleum Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "chemistry",
+   "geology-mining"
+  ],
+  "qid": "Q101006315"
+ },
+ {
+  "name": "Curtin University School of Economics and Finance",
+  "fields": [
+   "economics",
+   "finance"
+  ],
+  "qid": "Q101006316"
+ },
+ {
+  "name": "Curtin University School of Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101006319"
+ },
+ {
+  "name": "Curtin University School of Marketing",
+  "fields": [
+   "marketing"
+  ],
+  "qid": "Q101006320"
+ },
+ {
+  "name": "Curtin University School of Media Culture and Creative Arts",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101006321"
+ },
+ {
+  "name": "Curtin University School of Nursing and Midwifery",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101005351"
+ },
+ {
+  "name": "Curtin University School of Psychology and Speech Pathology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q101006322"
+ },
+ {
+  "name": "Curtin University School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006323"
+ },
+ {
+  "name": "Curtin University School of Social Sciences and Asian Languages",
+  "fields": [
+   "linguistics",
+   "sociology"
+  ],
+  "qid": "Q101006324"
+ }
+]

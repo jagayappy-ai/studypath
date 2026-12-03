@@ -1,0 +1,170 @@
+[
+ {
+  "name": "University of Warwick Department of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q86019951"
+ },
+ {
+  "name": "University of Warwick Department of Classics and Ancient History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86021141"
+ },
+ {
+  "name": "University of Warwick Department of Computer Science",
+  "fields": [
+   "computer-science"
+  ],
+  "qid": "Q101010616"
+ },
+ {
+  "name": "University of Warwick Department of Economics",
+  "fields": [
+   "economics"
+  ],
+  "qid": "Q86019623"
+ },
+ {
+  "name": "University of Warwick Department of English and Comparative Literary Studies",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86019862"
+ },
+ {
+  "name": "University of Warwick Department of Film and Television Studies",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q86019941"
+ },
+ {
+  "name": "University of Warwick Department of History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86020860"
+ },
+ {
+  "name": "University of Warwick Department of History of Art",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q86019867"
+ },
+ {
+  "name": "University of Warwick Department of Physics",
+  "fields": [
+   "physics"
+  ],
+  "qid": "Q86021145"
+ },
+ {
+  "name": "University of Warwick Department of Politics and International Studies",
+  "fields": [
+   "international-relations",
+   "political-science"
+  ],
+  "qid": "Q86019661"
+ },
+ {
+  "name": "University of Warwick Department of Psychology",
+  "fields": [
+   "psychology"
+  ],
+  "qid": "Q86019949"
+ },
+ {
+  "name": "University of Warwick Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101010617"
+ },
+ {
+  "name": "University of Warwick Department of Statistics",
+  "fields": [
+   "data-science"
+  ],
+  "qid": "Q86019935"
+ },
+ {
+  "name": "University of Warwick Faculty of Arts School of Modern Languages and Cultures",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q86005373"
+ },
+ {
+  "name": "University of Warwick Faculty of Science",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q86005172"
+ },
+ {
+  "name": "University of Warwick Faculty of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q86005375"
+ },
+ {
+  "name": "University of Warwick Institute of Clinical Education",
+  "fields": [
+   "medicine",
+   "education"
+  ],
+  "qid": "Q85985335"
+ },
+ {
+  "name": "University of Warwick Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q86019939"
+ },
+ {
+  "name": "University of Warwick School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q86019937"
+ },
+ {
+  "name": "University of Warwick School of Theatre Performance and Cultural Policy Studies",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101010618"
+ },
+ {
+  "name": "University of Warwick Warwick Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q86019621"
+ },
+ {
+  "name": "Warwick Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q6122154"
+ },
+ {
+  "name": "Warwick Medical School",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7971158"
+ }
+]

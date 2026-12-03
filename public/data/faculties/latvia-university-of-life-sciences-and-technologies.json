@@ -1,0 +1,41 @@
+[
+ {
+  "name": "Faculty of Food Technology, Latvia University of Agriculture",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "agriculture",
+   "food-technology"
+  ],
+  "qid": "Q21899398"
+ },
+ {
+  "name": "Faculty of Information Technologies of the Latvian University of Agriculture",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "agriculture"
+  ],
+  "qid": "Q24175217"
+ },
+ {
+  "name": "Faculty of Technology of the Latvian University of Agriculture",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "agriculture"
+  ],
+  "qid": "Q24175218"
+ },
+ {
+  "name": "Forestry Faculty of Latvia University of Agriculture",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q23059149"
+ }
+]

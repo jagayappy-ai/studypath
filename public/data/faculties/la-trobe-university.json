@@ -1,0 +1,181 @@
+[
+ {
+  "name": "La Trobe University College of Arts Social Sciences and Commerce",
+  "fields": [
+   "business",
+   "sociology"
+  ],
+  "qid": "Q101005475"
+ },
+ {
+  "name": "La Trobe University College of Science Health and Engineering - Bendingo Campus",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q100992028"
+ },
+ {
+  "name": "La Trobe University Department of Archaeology and History",
+  "fields": [
+   "history"
+  ],
+  "qid": "Q101005476"
+ },
+ {
+  "name": "La Trobe University Department of Biochemistry and Genetics",
+  "fields": [
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101005477"
+ },
+ {
+  "name": "La Trobe University Department of Chemistry and Physics",
+  "fields": [
+   "physics",
+   "chemistry"
+  ],
+  "qid": "Q101005478"
+ },
+ {
+  "name": "La Trobe University Department of Communications and Media",
+  "fields": [
+   "journalism"
+  ],
+  "qid": "Q101005479"
+ },
+ {
+  "name": "La Trobe University Department of Creative Arts and English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101005480"
+ },
+ {
+  "name": "La Trobe University Department of Ecology Environment and Evolution",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101005481"
+ },
+ {
+  "name": "La Trobe University Department of Economics and Finance",
+  "fields": [
+   "economics",
+   "finance"
+  ],
+  "qid": "Q101005483"
+ },
+ {
+  "name": "La Trobe University Department of Management and Marketing",
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "qid": "Q101006077"
+ },
+ {
+  "name": "La Trobe University Department of Physiology Anatomy and Microbiology",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005484"
+ },
+ {
+  "name": "La Trobe University Department of Politics and Philosophy",
+  "fields": [
+   "political-science",
+   "philosophy"
+  ],
+  "qid": "Q101005486"
+ },
+ {
+  "name": "La Trobe University Department of Rehabilitation Nutrition and Sport",
+  "fields": [
+   "food-technology",
+   "sports"
+  ],
+  "qid": "Q101005485"
+ },
+ {
+  "name": "La Trobe University School of Business - Bendigo Campus",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q100992030"
+ },
+ {
+  "name": "La Trobe University School of Dentistry and Oral Health",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q101005348"
+ },
+ {
+  "name": "La Trobe University School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101005488"
+ },
+ {
+  "name": "La Trobe University School of Humanities and Social Sciences",
+  "fields": [
+   "sociology",
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101005489"
+ },
+ {
+  "name": "La Trobe University School of Law - Bendigo Campus",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q100992032"
+ },
+ {
+  "name": "La Trobe University School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005491"
+ },
+ {
+  "name": "La Trobe University School of Molecular Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101005492"
+ },
+ {
+  "name": "La Trobe University School of Nursing and Midwifery",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101005493"
+ },
+ {
+  "name": "La Trobe University School of Psychology and Public Health",
+  "fields": [
+   "medicine",
+   "psychology"
+  ],
+  "qid": "Q101005494"
+ },
+ {
+  "name": "La Trobe University School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101006080"
+ }
+]

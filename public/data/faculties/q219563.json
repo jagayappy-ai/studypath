@@ -1,0 +1,168 @@
+[
+ {
+  "name": "University of Washington College of Built Environments",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q7896567"
+ },
+ {
+  "name": "University of Washington College of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q85852376"
+ },
+ {
+  "name": "University of Washington College of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q47093015"
+ },
+ {
+  "name": "University of Washington College of the Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q98067376"
+ },
+ {
+  "name": "University of Washington College of the Environment",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q100998825"
+ },
+ {
+  "name": "University of Washington Department of Biobehavioral Nursing and Health Systems",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101029172"
+ },
+ {
+  "name": "University of Washington Department of Computer Science and Engineering",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101029175"
+ },
+ {
+  "name": "University of Washington Department of Family and Child Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101029178"
+ },
+ {
+  "name": "University of Washington Department of Neurobiology & Biophysics",
+  "fields": [
+   "physics",
+   "biology"
+  ],
+  "qid": "Q136672906"
+ },
+ {
+  "name": "University of Washington Evans School of Public Policy and Governance",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q5217615"
+ },
+ {
+  "name": "University of Washington Henry M. Jackson School of International Studies",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q7896571"
+ },
+ {
+  "name": "University of Washington Michael G. Foster School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q5473751"
+ },
+ {
+  "name": "University of Washington Paul G. Allen School of Computer Science & Engineering",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q98186807"
+ },
+ {
+  "name": "University of Washington School of Dentistry",
+  "fields": [
+   "dentistry"
+  ],
+  "qid": "Q7896578"
+ },
+ {
+  "name": "University of Washington School of Environmental and Forest Sciences",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q98100861"
+ },
+ {
+  "name": "University of Washington School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7348679"
+ },
+ {
+  "name": "University of Washington School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7896584"
+ },
+ {
+  "name": "University of Washington School of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q98035717"
+ },
+ {
+  "name": "University of Washington School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q7896581"
+ },
+ {
+  "name": "University of Washington School of Pharmacy",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q19600103"
+ },
+ {
+  "name": "University of Washington School of Public Health",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7896582"
+ },
+ {
+  "name": "University of Washington School of Social Work",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q17028141"
+ }
+]

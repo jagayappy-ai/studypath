@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Lassonde School of Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q16201445"
+ },
+ {
+  "name": "Osgoode Hall Law School",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q3016196"
+ },
+ {
+  "name": "Schulich School of Business",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q3475561"
+ },
+ {
+  "name": "York University Department of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101009736"
+ },
+ {
+  "name": "York University Department of Mathematics and Statistics",
+  "fields": [
+   "data-science",
+   "mathematics"
+  ],
+  "qid": "Q101009737"
+ },
+ {
+  "name": "York University Department of Political Studies",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101009738"
+ },
+ {
+  "name": "York University Department of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009739"
+ },
+ {
+  "name": "York University Faculty of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101009740"
+ },
+ {
+  "name": "York University Faculty of Environmental Studies",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q101009742"
+ },
+ {
+  "name": "York University Faculty of Fine Arts",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101009743"
+ },
+ {
+  "name": "York University School of Health Policy and Management",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q101008947"
+ },
+ {
+  "name": "York University School of Kinesiology and Health Science",
+  "fields": [
+   "medicine",
+   "sports"
+  ],
+  "qid": "Q101009746"
+ },
+ {
+  "name": "York University School of Nursing",
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "qid": "Q101009747"
+ },
+ {
+  "name": "York University School of Public Policy and Administration",
+  "fields": [
+   "political-science"
+  ],
+  "qid": "Q101009311"
+ }
+]

@@ -1,0 +1,216 @@
+[
+ {
+  "name": "Department of Chemistry, Tsinghua University",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q15909461"
+ },
+ {
+  "name": "Department of Electronic Engineering",
+  "fields": [
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q15915586"
+ },
+ {
+  "name": "Department of Hydraulic Engineering, Tsinghua University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q15920856"
+ },
+ {
+  "name": "Department of Philosophy, Tsinghua University",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q15921410"
+ },
+ {
+  "name": "School of Aerospace Engineering, Tsinghua University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "aviation"
+  ],
+  "qid": "Q15912014"
+ },
+ {
+  "name": "School of Architecture, Tsinghua University",
+  "fields": [
+   "architecture"
+  ],
+  "qid": "Q15911145"
+ },
+ {
+  "name": "School of Environment, Tsinghua University",
+  "fields": [
+   "environmental-science"
+  ],
+  "qid": "Q15912937"
+ },
+ {
+  "name": "School of Humanities, Tsinghua University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q15908281"
+ },
+ {
+  "name": "School of Materials Science and Engineering, Tsinghua University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q15924660"
+ },
+ {
+  "name": "School of Mechanical Engineering, Tsinghua University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q15921214"
+ },
+ {
+  "name": "Tsinghua University Department of Building Science and Technology",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101009969"
+ },
+ {
+  "name": "Tsinghua University Department of Computer Science and Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q15903005"
+ },
+ {
+  "name": "Tsinghua University Department of Engineering Physics",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "physics"
+  ],
+  "qid": "Q101009971"
+ },
+ {
+  "name": "Tsinghua University Department of Industrial Engineering",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q112951077"
+ },
+ {
+  "name": "Tsinghua University Department of International Relations",
+  "fields": [
+   "international-relations"
+  ],
+  "qid": "Q101009972"
+ },
+ {
+  "name": "Tsinghua University Department of Mathematical Sciences",
+  "fields": [
+   "mathematics"
+  ],
+  "qid": "Q101009973"
+ },
+ {
+  "name": "Tsinghua University Department of Sociology",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009974"
+ },
+ {
+  "name": "Tsinghua University PBC School of Finance",
+  "fields": [
+   "finance"
+  ],
+  "qid": "Q15922956"
+ },
+ {
+  "name": "Tsinghua University School of Economics and Management",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q7849734"
+ },
+ {
+  "name": "Tsinghua University School of Humanities",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q101009977"
+ },
+ {
+  "name": "Tsinghua University School of Information Science and Technology",
+  "fields": [
+   "computer-science",
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q101009978"
+ },
+ {
+  "name": "Tsinghua University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q14477790"
+ },
+ {
+  "name": "Tsinghua University School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q15932103"
+ },
+ {
+  "name": "Tsinghua University School of Life Sciences",
+  "fields": [
+   "biology"
+  ],
+  "qid": "Q101009980"
+ },
+ {
+  "name": "Tsinghua University School of Sciences",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101009981"
+ },
+ {
+  "name": "Tsinghua University School of Social Sciences",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101009982"
+ }
+]

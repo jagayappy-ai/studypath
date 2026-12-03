@@ -1,0 +1,180 @@
+[
+ {
+  "name": "Experimental Station for Medicinal Plant Studies, Faculty of Pharmaceutical Sciences, Hokkaido University",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q2893067"
+ },
+ {
+  "name": "Faculty of Economics and Business, Hokkaido University",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q125102822"
+ },
+ {
+  "name": "Faculty of Education, Hokkaido University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q125102476"
+ },
+ {
+  "name": "Faculty of Engineering, Hokkaido University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102465"
+ },
+ {
+  "name": "Faculty of Humanities and Human Sciences, Hokkaido University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q125102824"
+ },
+ {
+  "name": "Faculty of Science, Hokkaido University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125102468"
+ },
+ {
+  "name": "Graduate School of Agriculture, Hokkaido University",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q125102463"
+ },
+ {
+  "name": "Graduate School of Economics and Business, Hokkaido University",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q125102823"
+ },
+ {
+  "name": "Graduate School of Education, Hokkaido University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q125102477"
+ },
+ {
+  "name": "Graduate School of Engineering, Hokkaido University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102466"
+ },
+ {
+  "name": "Graduate School of Humanities and Human Sciences, Hokkaido University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q125102825"
+ },
+ {
+  "name": "Graduate School of Law, Hokkaido University",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102459"
+ },
+ {
+  "name": "Graduate School of Science, Hokkaido University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125102469"
+ },
+ {
+  "name": "Hokkaido University Graduate School of Law & Faculty of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q55535936"
+ },
+ {
+  "name": "Hokkaido University Graduate School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q55589891"
+ },
+ {
+  "name": "Hokkaido University School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q125102458"
+ },
+ {
+  "name": "School of Agriculture, Hokkaido University",
+  "fields": [
+   "agriculture"
+  ],
+  "qid": "Q125102460"
+ },
+ {
+  "name": "School of Economics and Business, Hokkaido University",
+  "fields": [
+   "business",
+   "economics"
+  ],
+  "qid": "Q125102456"
+ },
+ {
+  "name": "School of Education, Hokkaido University",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q125102475"
+ },
+ {
+  "name": "School of Engineering, Hokkaido University",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q125102464"
+ },
+ {
+  "name": "School of Humanities and Human Sciences, Hokkaido University",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q125102470"
+ },
+ {
+  "name": "School of Science, Hokkaido University",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q125102467"
+ }
+]

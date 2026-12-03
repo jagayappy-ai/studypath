@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Moyne Institute of Preventive Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q105792934"
+ },
+ {
+  "name": "School of Business, Trinity College Dublin",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q7432394"
+ },
+ {
+  "name": "School of Engineering (Trinity College Dublin)",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q105360272"
+ },
+ {
+  "name": "School of Law",
+  "fields": [
+   "law"
+  ],
+  "qid": "Q7432490"
+ },
+ {
+  "name": "School of Medicine, Trinity College Dublin",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q7432510"
+ },
+ {
+  "name": "The Faculty of Engineering, Mathematics and Science, Trinity College Dublin",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering",
+   "mathematics"
+  ],
+  "qid": "Q95641547"
+ },
+ {
+  "name": "University of Dublin Trinity College - School of Education",
+  "fields": [
+   "education"
+  ],
+  "qid": "Q101071155"
+ },
+ {
+  "name": "University of Dublin Trinity College Department of Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101071151"
+ },
+ {
+  "name": "University of Dublin Trinity College Department of Pharmacology and Therapeutics",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q101071152"
+ },
+ {
+  "name": "University of Dublin Trinity College School of Drama Film and Music",
+  "fields": [
+   "arts"
+  ],
+  "qid": "Q101071154"
+ },
+ {
+  "name": "University of Dublin Trinity College School of English",
+  "fields": [
+   "linguistics"
+  ],
+  "qid": "Q101071156"
+ },
+ {
+  "name": "University of Dublin Trinity College School of Medicine",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q101071158"
+ },
+ {
+  "name": "University of Dublin Trinity College School of Social Work and Social Policy",
+  "fields": [
+   "sociology"
+  ],
+  "qid": "Q101071160"
+ }
+]

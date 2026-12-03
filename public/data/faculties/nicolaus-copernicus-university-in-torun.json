@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Faculty of Chemistry",
+  "fields": [
+   "chemistry"
+  ],
+  "qid": "Q9379361"
+ },
+ {
+  "name": "Faculty of Earth Sciences and Spatial Management",
+  "fields": [
+   "business",
+   "environmental-science"
+  ],
+  "qid": "Q9379608"
+ },
+ {
+  "name": "Faculty of Health Sciences, Nicolaus Copernicus University",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q9379607"
+ },
+ {
+  "name": "Faculty of Humanities of Nicolaus Copernicus University in Toruń",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q71540957"
+ },
+ {
+  "name": "Faculty of Pharmacy of Nicolaus Copernicus University in Toruń",
+  "fields": [
+   "pharmacy"
+  ],
+  "qid": "Q9379408"
+ },
+ {
+  "name": "Faculty of Philosophy and Social Sciences, Nicolaus Copernicus University in Toruń",
+  "fields": [
+   "philosophy",
+   "sociology"
+  ],
+  "qid": "Q9379469"
+ },
+ {
+  "name": "Faculty of Physics, Astronomy and Informatics of Nicolaus Copernicus University",
+  "fields": [
+   "computer-science",
+   "physics"
+  ],
+  "qid": "Q9379434"
+ },
+ {
+  "name": "Faculty of Political Science and International Relations of Nicolaus Copernicus University",
+  "fields": [
+   "international-relations",
+   "political-science"
+  ],
+  "qid": "Q9379644"
+ },
+ {
+  "name": "The Faculty of Mathematics and Computer Science, Nicolaus Copernicus University",
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "qid": "Q9379534"
+ }
+]

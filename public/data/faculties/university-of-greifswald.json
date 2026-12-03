@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Ernst-Moritz-Arndt Universität Greifswald Mathematisch-Naturwissenschaftliche Fakultät",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q101258272"
+ },
+ {
+  "name": "Ernst-Moritz-Arndt-Universität Greifswald Theologische Fakultät",
+  "fields": [
+   "philosophy"
+  ],
+  "qid": "Q101258296"
+ },
+ {
+  "name": "University of Greifswald Faculty of Law and Economics",
+  "fields": [
+   "economics",
+   "law"
+  ],
+  "qid": "Q7895473"
+ }
+]

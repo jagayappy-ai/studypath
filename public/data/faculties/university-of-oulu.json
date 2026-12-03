@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Faculty of Education and Psychology at the University of Oulu",
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "qid": "Q18659896"
+ },
+ {
+  "name": "Faculty of Humanities at the University of Oulu",
+  "fields": [
+   "history",
+   "philosophy",
+   "linguistics"
+  ],
+  "qid": "Q18659191"
+ },
+ {
+  "name": "Faculty of Information Technology and Electrical Engineering at the University of Oulu",
+  "fields": [
+   "computer-science",
+   "electrical-engineering",
+   "mechanical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q18661138"
+ },
+ {
+  "name": "Faculty of Medicine at the University of Oulu",
+  "fields": [
+   "medicine"
+  ],
+  "qid": "Q11886123"
+ },
+ {
+  "name": "Faculty of Science at the University of Oulu",
+  "fields": [
+   "mathematics",
+   "physics",
+   "chemistry",
+   "biology"
+  ],
+  "qid": "Q18660647"
+ },
+ {
+  "name": "Faculty of Technology at the University of Oulu",
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering",
+   "civil-engineering"
+  ],
+  "qid": "Q18661137"
+ },
+ {
+  "name": "Oulu Business School",
+  "fields": [
+   "business"
+  ],
+  "qid": "Q11886122"
+ }
+]
