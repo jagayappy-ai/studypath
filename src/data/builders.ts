@@ -7,7 +7,6 @@ import type {
   DocumentType,
   FieldId,
   InstructionLanguage,
-  LocalAdmission,
   LocalizedText,
   PrepStep,
   Program,
@@ -15,7 +14,6 @@ import type {
   Scholarship,
   University,
 } from '@/types';
-import { photoFor } from './photos';
 
 /** Shorthand for a trilingual string: uz, ru, en. */
 export const t = (uz: string, ru: string, en: string): LocalizedText => ({ uz, ru, en });
@@ -25,7 +23,7 @@ export const deadlines = (...pairs: [DeadlineType, string][]): Deadline[] =>
 
 const DESIGN_FIELDS: FieldId[] = ['architecture', 'design'];
 
-function buildForeignDocuments(
+export function buildForeignDocuments(
   req: Requirement,
   fields: FieldId[],
   degrees: DegreeLevel[],
@@ -48,16 +46,16 @@ function buildForeignDocuments(
   return docs;
 }
 
-function buildLocalDocuments(req: Requirement): Document[] {
+export function buildLocalDocuments(req: Requirement): Document[] {
   const docs: Document[] = [
     { type: 'passport', required: true },
     { type: 'diploma', required: true },
     { type: 'photo', required: true },
   ];
-  if (req.dtmGrant) docs.push({ type: 'dtm-certificate', required: true });
+  if (!req.internalExam) docs.push({ type: 'dtm-certificate', required: true });
   docs.push({ type: 'medical-certificate', required: true });
-  if (req.ielts) docs.push({ type: 'language-certificate', required: !req.dtmGrant });
-  if (req.internalExam && !req.dtmGrant) docs.push({ type: 'motivation-letter', required: false });
+  if (req.ielts) docs.push({ type: 'language-certificate', required: !!req.internalExam });
+  if (req.internalExam) docs.push({ type: 'motivation-letter', required: false });
   docs.push({ type: 'military-id', required: false });
   return docs;
 }
@@ -111,7 +109,7 @@ function buildPrograms(
   return programs;
 }
 
-function buildForeignPrep(req: Requirement, hasPortfolio: boolean): PrepStep[] {
+export function buildForeignPrep(req: Requirement, hasPortfolio: boolean): PrepStep[] {
   const steps: PrepStep[] = [
     {
       monthsBefore: 18,
@@ -247,8 +245,8 @@ function buildForeignPrep(req: Requirement, hasPortfolio: boolean): PrepStep[] {
   return steps;
 }
 
-function buildLocalPrep(req: Requirement): PrepStep[] {
-  if (!req.dtmGrant) {
+export function buildLocalPrep(req: Requirement): PrepStep[] {
+  if (req.internalExam) {
     return [
       {
         monthsBefore: 12,
@@ -326,15 +324,21 @@ function buildLocalPrep(req: Requirement): PrepStep[] {
     {
       monthsBefore: 10,
       title: t(
-        `Grant uchun ${req.dtmGrant}+ ball maqsad`,
-        `Цель для гранта — ${req.dtmGrant}+ баллов`,
-        `Target ${req.dtmGrant}+ points for a grant`,
+        'Oʻtish ballaridan yuqori maqsad qoʻying',
+        'Цельтесь выше проходного балла',
+        'Aim above the passing score',
       ),
-      description: t(
-        `Oʻtgan yili grant uchun oʻtish bali taxminan ${req.dtmGrant}, kontrakt uchun ${req.dtmContract ?? 60} ball edi. Har kuni 30–40 ta test yeching.`,
-        `В прошлом году проходной балл на грант был около ${req.dtmGrant}, на контракт — ${req.dtmContract ?? 60}. Решайте 30–40 тестов в день.`,
-        `Last year the passing score was about ${req.dtmGrant} for a grant and ${req.dtmContract ?? 60} for contract. Solve 30–40 test questions a day.`,
-      ),
+      description: req.dtmContract
+        ? t(
+            `Oxirgi yili bu universitetda kontrakt uchun eng past oʻtish bali ${req.dtmContract} edi. Grant uchun ancha yuqori ball kerak boʻladi. Har kuni 30–40 ta test yeching.`,
+            `В последний год минимальный проходной балл на контракт здесь был ${req.dtmContract}. Для гранта нужен заметно более высокий балл. Решайте 30–40 тестов в день.`,
+            `In the latest year the lowest contract passing score here was ${req.dtmContract}. A grant needs a noticeably higher score. Solve 30–40 test questions a day.`,
+          )
+        : t(
+            'Yoʻnalishlar jadvalidagi oʻtgan yillar ballarini koʻrib chiqing va ulardan yuqori maqsad qoʻying. Har kuni 30–40 ta test yeching.',
+            'Посмотрите баллы прошлых лет в таблице направлений и ставьте цель выше них. Решайте 30–40 тестов в день.',
+            'Check past passing scores in the directions table and aim above them. Solve 30–40 test questions a day.',
+          ),
     },
     {
       monthsBefore: 7,
@@ -389,6 +393,7 @@ interface BaseInput {
   shortName: string;
   country: CountryCode;
   city: LocalizedText;
+  /** QS world rank (approximate). */
   rank: number;
   founded: number;
   website: string;
@@ -403,54 +408,43 @@ interface BaseInput {
   requirements: Requirement;
   deadlines: Deadline[];
   scholarships: Scholarship[];
-  photoIndex: number;
+  /** Real programmes with their exact names (added to the generated list). */
+  namedPrograms?: Omit<Program, 'language' | 'tuitionUsd'>[];
   /** 3-year bachelor / 1-year master (UK-style). */
   shortCycle?: boolean;
 }
 
-export function foreign(input: BaseInput): University {
+/** Hand-collected admission details for a foreign university (approximate). */
+export function foreign({ namedPrograms = [], ...input }: BaseInput): University {
   const degreeLevels = input.degreeLevels ?? ['bachelor', 'master', 'phd'];
+  const generic = buildPrograms(
+    input.fields,
+    degreeLevels,
+    input.languages[0],
+    input.tuitionUsd,
+    !!input.shortCycle,
+  );
+  const named: Program[] = namedPrograms.map((p) => ({
+    ...p,
+    language: input.languages[0],
+    tuitionUsd: generic.find((g) => g.degree === p.degree)?.tuitionUsd ?? input.tuitionUsd.max,
+  }));
   return {
     ...input,
+    names: { en: input.name },
     section: 'foreign',
-    photo: photoFor(input.photoIndex),
+    curated: true,
+    notability: 0,
     intakeMonths: input.intakeMonths ?? [9],
     degreeLevels,
+    fields: [...new Set([...input.fields, ...named.map((p) => p.field)])],
     hasScholarship: input.scholarships.length > 0,
     documents: buildForeignDocuments(input.requirements, input.fields, degreeLevels),
-    programs: buildPrograms(
-      input.fields,
-      degreeLevels,
-      input.languages[0],
-      input.tuitionUsd,
-      !!input.shortCycle,
-    ),
+    programs: [...named, ...generic],
     prepPlan: buildForeignPrep(
       input.requirements,
       input.fields.some((f) => DESIGN_FIELDS.includes(f)),
     ),
-  };
-}
-
-export function local(input: Omit<BaseInput, 'country'> & { local: LocalAdmission }): University {
-  const degreeLevels = input.degreeLevels ?? ['bachelor', 'master'];
-  return {
-    ...input,
-    country: 'UZ',
-    section: 'local',
-    photo: photoFor(input.photoIndex),
-    intakeMonths: input.intakeMonths ?? [9],
-    degreeLevels,
-    hasScholarship: input.scholarships.length > 0,
-    documents: buildLocalDocuments(input.requirements),
-    programs: buildPrograms(
-      input.fields,
-      degreeLevels,
-      input.languages[0],
-      input.tuitionUsd,
-      false,
-    ),
-    prepPlan: buildLocalPrep(input.requirements),
   };
 }
 

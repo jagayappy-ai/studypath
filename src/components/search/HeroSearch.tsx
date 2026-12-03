@@ -5,12 +5,14 @@ import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/Button';
 import { Select } from '@/components/ui/Select';
 import { useFilterOptions } from '@/hooks/queries';
+import { useLocale } from '@/hooks/useLocale';
 import type { DegreeLevel } from '@/types';
 import { SearchAutocomplete } from './SearchAutocomplete';
 
 /** The big search form on the home page: field/profession + country + degree. */
 export function HeroSearch() {
   const { t } = useTranslation();
+  const { country: countryName } = useLocale();
   const navigate = useNavigate();
   const { data: options } = useFilterOptions();
   const [query, setQuery] = useState('');
@@ -49,7 +51,7 @@ export function HeroSearch() {
             <option value="">{t('search.anyCountry')}</option>
             {options?.countries.map((c) => (
               <option key={c.code} value={c.code}>
-                {t(`countries.${c.code}`)}
+                {countryName(c.code)}
               </option>
             ))}
           </Select>

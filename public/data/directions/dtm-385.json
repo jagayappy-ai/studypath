@@ -1,0 +1,1033 @@
+[
+ {
+  "id": 17565,
+  "name": "Bank ishi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    86.3
+   ],
+   [
+    2024,
+    null,
+    68.8
+   ]
+  ]
+ },
+ {
+  "id": 15933,
+  "name": "Bank ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    105.4
+   ],
+   [
+    2024,
+    null,
+    98.3
+   ]
+  ]
+ },
+ {
+  "id": 16889,
+  "name": "Bank ishi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    117.1
+   ],
+   [
+    2024,
+    null,
+    99.9
+   ]
+  ]
+ },
+ {
+  "id": 14559,
+  "name": "Bank ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    118.9
+   ],
+   [
+    2024,
+    null,
+    110.3
+   ]
+  ]
+ },
+ {
+  "id": 17569,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    86.5
+   ],
+   [
+    2024,
+    null,
+    67.4
+   ]
+  ]
+ },
+ {
+  "id": 17762,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.4
+   ]
+  ]
+ },
+ {
+  "id": 16937,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    113.8
+   ],
+   [
+    2024,
+    null,
+    96.6
+   ]
+  ]
+ },
+ {
+  "id": 15931,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95.7
+   ],
+   [
+    2024,
+    null,
+    95
+   ]
+  ]
+ },
+ {
+  "id": 14556,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    111.9
+   ],
+   [
+    2024,
+    null,
+    104
+   ]
+  ]
+ },
+ {
+  "id": 17015,
+  "name": "Inson resurslarini boshqarish",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    73.8
+   ]
+  ]
+ },
+ {
+  "id": 14561,
+  "name": "Inson resurslarini boshqarish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ],
+   [
+    2024,
+    null,
+    93.4
+   ],
+   [
+    2023,
+    null,
+    60.2
+   ]
+  ]
+ },
+ {
+  "id": 17024,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    127.8
+   ],
+   [
+    2024,
+    null,
+    105.8
+   ]
+  ]
+ },
+ {
+  "id": 14555,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    129.5
+   ],
+   [
+    2024,
+    null,
+    121.4
+   ]
+  ]
+ },
+ {
+  "id": 15930,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.3
+   ],
+   [
+    2024,
+    null,
+    108.5
+   ]
+  ]
+ },
+ {
+  "id": 17601,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    105.2
+   ],
+   [
+    2024,
+    null,
+    81.2
+   ]
+  ]
+ },
+ {
+  "id": 17761,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78
+   ],
+   [
+    2024,
+    null,
+    58.9
+   ]
+  ]
+ },
+ {
+  "id": 14562,
+  "name": "Jahon iqtisodiyoti va xalqaro iqtisodiy munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "international-relations"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    149.7
+   ],
+   [
+    2024,
+    null,
+    130.6
+   ]
+  ]
+ },
+ {
+  "id": 17052,
+  "name": "Jahon iqtisodiyoti va xalqaro iqtisodiy munosabatlar",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "international-relations"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    129.1
+   ],
+   [
+    2024,
+    null,
+    81.7
+   ]
+  ]
+ },
+ {
+  "id": 17107,
+  "name": "Logistika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    96.8
+   ],
+   [
+    2024,
+    null,
+    82.1
+   ]
+  ]
+ },
+ {
+  "id": 14567,
+  "name": "Logistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    97.9
+   ],
+   [
+    2024,
+    null,
+    101.9
+   ]
+  ]
+ },
+ {
+  "id": 15935,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    92.8
+   ],
+   [
+    2024,
+    null,
+    85.4
+   ]
+  ]
+ },
+ {
+  "id": 17133,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    94.9
+   ],
+   [
+    2024,
+    null,
+    79
+   ]
+  ]
+ },
+ {
+  "id": 14563,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95
+   ],
+   [
+    2024,
+    null,
+    93.8
+   ]
+  ]
+ },
+ {
+  "id": 14560,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    103
+   ],
+   [
+    2024,
+    null,
+    100.7
+   ]
+  ]
+ },
+ {
+  "id": 17185,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    104.3
+   ],
+   [
+    2024,
+    null,
+    85
+   ]
+  ]
+ },
+ {
+  "id": 15934,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    96.8
+   ],
+   [
+    2024,
+    null,
+    98.1
+   ]
+  ]
+ },
+ {
+  "id": 14564,
+  "name": "Metrologiya va standartlashtirish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17623,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    86.1
+   ],
+   [
+    2024,
+    null,
+    70.5
+   ],
+   [
+    2023,
+    null,
+    70.9
+   ]
+  ]
+ },
+ {
+  "id": 17763,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.3
+   ],
+   [
+    2024,
+    null,
+    58
+   ]
+  ]
+ },
+ {
+  "id": 14558,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    114
+   ],
+   [
+    2024,
+    null,
+    103
+   ],
+   [
+    2023,
+    null,
+    107.4
+   ]
+  ]
+ },
+ {
+  "id": 15932,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    106.3
+   ],
+   [
+    2024,
+    null,
+    100.1
+   ],
+   [
+    2023,
+    null,
+    87.4
+   ]
+  ]
+ },
+ {
+  "id": 17230,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    114.7
+   ],
+   [
+    2024,
+    null,
+    91.7
+   ],
+   [
+    2023,
+    null,
+    94.9
+   ]
+  ]
+ },
+ {
+  "id": 14565,
+  "name": "Oziq-ovqat texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "food-technology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57
+   ]
+  ]
+ },
+ {
+  "id": 14557,
+  "name": "Soliqlar va soliqqa tortish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    106.1
+   ],
+   [
+    2024,
+    null,
+    82.9
+   ]
+  ]
+ },
+ {
+  "id": 17651,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    86.3
+   ],
+   [
+    2024,
+    null,
+    69.9
+   ]
+  ]
+ },
+ {
+  "id": 17469,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    103.6
+   ],
+   [
+    2024,
+    null,
+    92.2
+   ],
+   [
+    2023,
+    null,
+    64.1
+   ]
+  ]
+ },
+ {
+  "id": 14566,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    109.8
+   ],
+   [
+    2024,
+    null,
+    91.3
+   ],
+   [
+    2023,
+    null,
+    75.2
+   ]
+  ]
+ },
+ {
+  "id": 17764,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    67.3
+   ]
+  ]
+ },
+ {
+  "id": 15936,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    89.7
+   ],
+   [
+    2024,
+    null,
+    90.4
+   ],
+   [
+    2023,
+    null,
+    76.9
+   ]
+  ]
+ }
+]

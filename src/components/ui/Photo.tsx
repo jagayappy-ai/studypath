@@ -3,7 +3,7 @@ import { GraduationCap } from 'lucide-react';
 import { cn } from '@/lib/cn';
 
 interface PhotoProps {
-  src: string;
+  src?: string;
   alt: string;
   className?: string;
   /** Text drawn on the fallback when the photo can't load. */
@@ -13,7 +13,8 @@ interface PhotoProps {
 
 /** Image with lazy loading, a fade-in, and a designed fallback if it fails. */
 export function Photo({ src, alt, className, fallbackLabel, eager }: PhotoProps) {
-  const [state, setState] = useState<'loading' | 'loaded' | 'error'>('loading');
+  const [loaded, setLoaded] = useState<'loading' | 'loaded' | 'error'>('loading');
+  const state = src ? loaded : 'error';
   return (
     <div className={cn('bg-surface-2 relative overflow-hidden', className)}>
       {state !== 'error' && (
@@ -22,8 +23,8 @@ export function Photo({ src, alt, className, fallbackLabel, eager }: PhotoProps)
           alt={alt}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
-          onLoad={() => setState('loaded')}
-          onError={() => setState('error')}
+          onLoad={() => setLoaded('loaded')}
+          onError={() => setLoaded('error')}
           className={cn(
             'size-full object-cover transition-opacity duration-500',
             state === 'loaded' ? 'opacity-100' : 'opacity-0',
@@ -46,7 +47,9 @@ export function Photo({ src, alt, className, fallbackLabel, eager }: PhotoProps)
           </svg>
           <GraduationCap className="absolute top-4 right-4 size-6 opacity-60" aria-hidden />
           {fallbackLabel && (
-            <span className="font-display relative text-2xl font-extrabold">{fallbackLabel}</span>
+            <span className="font-display relative line-clamp-2 text-2xl font-extrabold break-words">
+              {fallbackLabel}
+            </span>
           )}
         </div>
       )}

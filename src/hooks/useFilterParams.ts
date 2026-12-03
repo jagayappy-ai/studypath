@@ -5,6 +5,7 @@ import type {
   DegreeLevel,
   FieldId,
   InstructionLanguage,
+  Ownership,
   SortKey,
   UniversityFilters,
 } from '@/types';
@@ -23,6 +24,7 @@ const P = {
   language: 'lang',
   rankMin: 'rmin',
   rankMax: 'rmax',
+  ownership: 'own',
   sort: 'sort',
   page: 'page',
 } as const;
@@ -35,7 +37,9 @@ const num = (v: string | null): number | undefined => {
   return Number.isFinite(n) ? n : undefined;
 };
 
-export type FilterPatch = Partial<Omit<UniversityFilters, 'section' | 'pageSize'>>;
+export type FilterPatch = Partial<
+  Omit<UniversityFilters, 'section' | 'pageSize' | 'matchFields' | 'matchQuery'>
+>;
 
 export function parseFilters(params: URLSearchParams): UniversityFilters {
   return {
@@ -51,6 +55,7 @@ export function parseFilters(params: URLSearchParams): UniversityFilters {
     language: (params.get(P.language) as InstructionLanguage | null) ?? undefined,
     rankMin: num(params.get(P.rankMin)),
     rankMax: num(params.get(P.rankMax)),
+    ownership: (params.get(P.ownership) as Ownership | null) ?? undefined,
     sort: (params.get(P.sort) as SortKey | null) ?? undefined,
     page: num(params.get(P.page)),
   };
@@ -123,6 +128,7 @@ export function useFilterParams() {
     filters.intakeMonth,
     filters.language,
     filters.rankMin !== undefined || filters.rankMax !== undefined,
+    filters.ownership,
   ].filter(Boolean).length;
 
   return { filters, update, reset, params, setParams, activeCount };

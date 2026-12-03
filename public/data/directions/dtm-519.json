@@ -1,0 +1,492 @@
+[
+ {
+  "id": 7015,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 7014,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 7013,
+  "name": "Axborot xavfsizligi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "cybersecurity"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 7012,
+  "name": "Axborot xavfsizligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "cybersecurity"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 7008,
+  "name": "Bank ishi va auditi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 7009,
+  "name": "Bank ishi va auditi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 6976,
+  "name": "Biznes va menejment (Xalqaro biznes boshqaruv)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business",
+   "international-relations"
+  ],
+  "contractFee": 18750000,
+  "scores": []
+ },
+ {
+  "id": 6975,
+  "name": "Biznes va menejment (Xalqaro biznes boshqaruv)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business",
+   "international-relations"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 7000,
+  "name": "Boshlang‘ich ta’lim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Matematika"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 6973,
+  "name": "Buxgalteriya hisobi va moliya (Xalqaro amaliy buxgalteriya va moliya)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 18750000,
+  "scores": []
+ },
+ {
+  "id": 6974,
+  "name": "Buxgalteriya hisobi va moliya (Xalqaro amaliy buxgalteriya va moliya)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 7005,
+  "name": "Filologiya va tillarni o‘qitish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 7007,
+  "name": "Iqtisodiyot (tarmoqlar va sohalar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 7006,
+  "name": "Iqtisodiyot (tarmoqlar va sohalar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 7017,
+  "name": "Buxgalteriya hisobi",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "contractFee": 24375000,
+  "scores": []
+ },
+ {
+  "id": 7019,
+  "name": "Davlat moliyaviy nazorat va auditi",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 24375000,
+  "scores": []
+ },
+ {
+  "id": 7018,
+  "name": "Pedagogika",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 24375000,
+  "scores": []
+ },
+ {
+  "id": 7016,
+  "name": "Xorijiy til va adabiyoti",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "contractFee": 24375000,
+  "scores": []
+ },
+ {
+  "id": 7002,
+  "name": "Maktabgacha ta'lim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 7011,
+  "name": "Marketing (tarmoqlar va sohalar bo'yicha)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 7010,
+  "name": "Marketing (tarmoqlar va sohalar bo'yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 12992,
+  "name": "menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 6993,
+  "name": "Moliya sohasida boshqaruv (Menejment va boshqaruv hisoboti)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "business"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 6992,
+  "name": "Moliya sohasida boshqaruv (Menejment va boshqaruv hisoboti)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "business"
+  ],
+  "contractFee": 18750000,
+  "scores": []
+ },
+ {
+  "id": 6996,
+  "name": "Pedagogika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 6999,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 6998,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ },
+ {
+  "id": 6994,
+  "name": "Xalqaro munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "contractFee": 18750000,
+  "scores": []
+ },
+ {
+  "id": 6995,
+  "name": "Xalqaro munosabatlar",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "contractFee": 9375000,
+  "scores": []
+ },
+ {
+  "id": 7004,
+  "name": "Xorijiy til va adabiyoti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "contractFee": 17250000,
+  "scores": []
+ }
+]

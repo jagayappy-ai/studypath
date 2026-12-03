@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { Flag } from '@/components/ui/Flag';
-import { hasFlag } from '@/components/ui/flags';
+import { hasFlag } from '@/lib/flags';
 import { Pagination } from '@/components/ui/Pagination';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { EmptyState } from '@/components/ui/StateMessage';
@@ -14,11 +14,16 @@ import { FiltersLayout } from '@/components/filters/FiltersLayout';
 import { SortSelect } from '@/components/filters/SortSelect';
 import { SearchAutocomplete } from '@/components/search/SearchAutocomplete';
 import { UniversityGrid } from '@/components/university/UniversityGrid';
-import { useDirectory, useSearchResolution, useUniversities } from '@/hooks/queries';
+import {
+  useDirectory,
+  useProgramMatches,
+  useSearchResolution,
+  useUniversities,
+} from '@/hooks/queries';
 import { useFilterParams } from '@/hooks/useFilterParams';
 import { useLocale } from '@/hooks/useLocale';
 import { directoryKeywordFor, POPULAR_QUERIES } from '@/services';
-import type { FieldId, Section, UniversityFilters } from '@/types';
+import type { FieldId, ProgramMatch, Section, UniversityFilters } from '@/types';
 import { cn } from '@/lib/cn';
 
 const GROUP_SIZE = 6;
@@ -29,12 +34,14 @@ function ResultGroup({
   page,
   onPage,
   onReset,
+  matches,
 }: {
   section: Section;
   filters: UniversityFilters;
   page: number;
   onPage: (p: number) => void;
   onReset: () => void;
+  matches?: Record<string, ProgramMatch[]>;
 }) {
   const { t } = useTranslation();
   const q = useUniversities({ ...filters, section, page, pageSize: GROUP_SIZE });
@@ -61,6 +68,7 @@ function ResultGroup({
         isError={q.isError}
         onRetry={() => void q.refetch()}
         skeletonCount={3}
+        matches={matches}
         empty={
           <EmptyState
             title={t('empty.title')}
@@ -112,7 +120,7 @@ function Directory({ term }: { term: string }) {
           {q.data.items.map((d) => (
             <li key={`${d.name}-${d.country}`} className="card flex items-center gap-3 px-4 py-3">
               {hasFlag(d.countryCode) ? (
-                <Flag code={d.countryCode!} />
+                <Flag code={d.countryCode} />
               ) : (
                 <Globe2 className="text-muted size-4" aria-hidden />
               )}
@@ -177,6 +185,8 @@ export default function SearchPage() {
     ...filters,
     fields: noFieldMatch ? undefined : selected,
     query: noFieldMatch ? q : filters.query,
+    matchFields: noFieldMatch ? undefined : selected,
+    matchQuery: q,
   };
 
   const submit = (value: string) => {
@@ -203,6 +213,7 @@ export default function SearchPage() {
       return next;
     });
 
+  const programs = useProgramMatches(noFieldMatch ? [] : selected, q);
   const directoryTerm = noFieldMatch ? q : directoryKeywordFor(selected[0]);
 
   return (
@@ -338,6 +349,7 @@ export default function SearchPage() {
                   page={filters.page ?? 1}
                   onPage={(page) => update({ page })}
                   onReset={clear}
+                  matches={programs.data}
                 />
                 <ResultGroup
                   section="local"
@@ -345,6 +357,7 @@ export default function SearchPage() {
                   page={Number(params.get('lpage') ?? 1)}
                   onPage={setLocalPage}
                   onReset={clear}
+                  matches={programs.data}
                 />
                 {directoryTerm && <Directory term={directoryTerm} />}
               </FiltersLayout>

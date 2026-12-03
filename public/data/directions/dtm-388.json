@@ -1,0 +1,580 @@
+[
+ {
+  "id": 16352,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58
+   ],
+   [
+    2024,
+    null,
+    58.1
+   ]
+  ]
+ },
+ {
+  "id": 15576,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    74.5
+   ],
+   [
+    2024,
+    null,
+    67.3
+   ]
+  ]
+ },
+ {
+  "id": 17930,
+  "name": "Axborot xavfsizligi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "cybersecurity"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62.1
+   ]
+  ]
+ },
+ {
+  "id": 16353,
+  "name": "Axborot xavfsizligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "cybersecurity"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.2
+   ],
+   [
+    2024,
+    null,
+    60.2
+   ]
+  ]
+ },
+ {
+  "id": 15577,
+  "name": "Axborot xavfsizligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "cybersecurity"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    118.1
+   ],
+   [
+    2024,
+    null,
+    97.8
+   ]
+  ]
+ },
+ {
+  "id": 17956,
+  "name": "Axborot xavfsizligi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "cybersecurity"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.2
+   ]
+  ]
+ },
+ {
+  "id": 16355,
+  "name": "Dasturiy injiniring",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.4
+   ],
+   [
+    2024,
+    null,
+    62.3
+   ]
+  ]
+ },
+ {
+  "id": 17932,
+  "name": "Dasturiy injiniring",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61.2
+   ],
+   [
+    2024,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17958,
+  "name": "Dasturiy injiniring",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ],
+   [
+    2024,
+    null,
+    58.8
+   ]
+  ]
+ },
+ {
+  "id": 15579,
+  "name": "Dasturiy injiniring",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83
+   ],
+   [
+    2024,
+    null,
+    65.6
+   ]
+  ]
+ },
+ {
+  "id": 17955,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    80.1
+   ]
+  ]
+ },
+ {
+  "id": 17929,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    70.1
+   ]
+  ]
+ },
+ {
+  "id": 16351,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    107.3
+   ],
+   [
+    2024,
+    null,
+    99.8
+   ]
+  ]
+ },
+ {
+  "id": 15575,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    117.4
+   ],
+   [
+    2024,
+    null,
+    89.6
+   ]
+  ]
+ },
+ {
+  "id": 15578,
+  "name": "Kompyuter injiniringi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.3
+   ],
+   [
+    2024,
+    null,
+    71.3
+   ],
+   [
+    2023,
+    null,
+    111.1
+   ]
+  ]
+ },
+ {
+  "id": 17931,
+  "name": "Kompyuter injiniringi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.8
+   ],
+   [
+    2024,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17957,
+  "name": "Kompyuter injiniringi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.5
+   ],
+   [
+    2024,
+    null,
+    57.2
+   ]
+  ]
+ },
+ {
+  "id": 16354,
+  "name": "Kompyuter injiniringi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.8
+   ],
+   [
+    2024,
+    null,
+    60.3
+   ],
+   [
+    2023,
+    null,
+    73.7
+   ]
+  ]
+ },
+ {
+  "id": 15580,
+  "name": "Sunʼiy intellekt",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "artificial-intelligence",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    70.6
+   ],
+   [
+    2024,
+    null,
+    65.2
+   ]
+  ]
+ },
+ {
+  "id": 16356,
+  "name": "Sunʼiy intellekt",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "artificial-intelligence",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57
+   ],
+   [
+    2024,
+    null,
+    59.1
+   ]
+  ]
+ },
+ {
+  "id": 16357,
+  "name": "Telekommunikatsiya texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61.2
+   ],
+   [
+    2024,
+    null,
+    57.7
+   ],
+   [
+    2023,
+    null,
+    68.5
+   ]
+  ]
+ },
+ {
+  "id": 15581,
+  "name": "Telekommunikatsiya texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63
+   ],
+   [
+    2024,
+    null,
+    66.1
+   ],
+   [
+    2023,
+    null,
+    94.3
+   ]
+  ]
+ }
+]

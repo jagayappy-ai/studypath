@@ -2,11 +2,14 @@ import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { useLocale } from '@/hooks/useLocale';
 import { formatUsd } from '@/lib/format';
+import { SourceNote } from '@/components/ui/SourceNote';
+import { DirectionsTab } from './DirectionsTab';
 import { Panel } from './shared';
 
 export function ProgramsTab({ university: u }: { university: University }) {
   const { t } = useTranslation();
   const { locale } = useLocale();
+  if (u.kind === 'dtm') return <DirectionsTab university={u} />;
   return (
     <Panel title={t('university.programs.title')}>
       <div className="-mx-5 overflow-x-auto sm:-mx-7">
@@ -34,7 +37,12 @@ export function ProgramsTab({ university: u }: { university: University }) {
             {u.programs.map((p) => (
               <tr key={p.id} className="border-line hover:bg-bg border-b last:border-b-0">
                 <th scope="row" className="text-ink px-5 py-3 font-semibold sm:px-7">
-                  {t(`fields.${p.field}`)}
+                  {p.name ?? t(`fields.${p.field}`)}
+                  {p.name && (
+                    <span className="text-muted block text-xs font-normal">
+                      {t(`fields.${p.field}`)}
+                    </span>
+                  )}
                 </th>
                 <td className="text-muted px-3 py-3">{t(`degrees.${p.degree}`)}</td>
                 <td className="text-muted px-3 py-3">
@@ -49,6 +57,7 @@ export function ProgramsTab({ university: u }: { university: University }) {
           </tbody>
         </table>
       </div>
+      <SourceNote approximate website={u.website} className="mt-5" />
     </Panel>
   );
 }

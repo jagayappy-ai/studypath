@@ -87,6 +87,22 @@ const HU_TR_CYCLE: Deadline[] = deadlines(
 export const foreignUniversities: University[] = [
   foreign({
     id: 'mit',
+    namedPrograms: [
+      {
+        id: 'mit-6-4',
+        name: 'Artificial Intelligence and Decision Making (Course 6-4)',
+        field: 'artificial-intelligence',
+        degree: 'bachelor',
+        durationYears: 4,
+      },
+      {
+        id: 'mit-6-3',
+        name: 'Computer Science and Engineering (Course 6-3)',
+        field: 'computer-science',
+        degree: 'bachelor',
+        durationYears: 4,
+      },
+    ],
     name: 'Massachusetts Institute of Technology',
     shortName: 'MIT',
     country: 'US',
@@ -115,10 +131,18 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.9, ielts: 7.0, toefl: 100, duolingo: 125, sat: 1520, act: 34 },
     deadlines: US_CYCLE,
     scholarships: [S.needBlind],
-    photoIndex: 0,
   }),
   foreign({
     id: 'imperial',
+    namedPrograms: [
+      {
+        id: 'imperial-msc-ai',
+        name: 'MSc Artificial Intelligence',
+        field: 'artificial-intelligence',
+        degree: 'master',
+        durationYears: 1,
+      },
+    ],
     name: 'Imperial College London',
     shortName: 'Imperial',
     country: 'GB',
@@ -147,12 +171,20 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.8, ielts: 7.0, toefl: 100, sat: 1500 },
     deadlines: UK_CYCLE,
     scholarships: [S.chevening, S.merit('imperial-president', '£5 000')],
-    photoIndex: 1,
     shortCycle: true,
     intakeMonths: [10],
   }),
   foreign({
     id: 'stanford',
+    namedPrograms: [
+      {
+        id: 'stanford-cs-ai',
+        name: 'BS Computer Science, Artificial Intelligence track',
+        field: 'artificial-intelligence',
+        degree: 'bachelor',
+        durationYears: 4,
+      },
+    ],
     name: 'Stanford University',
     shortName: 'Stanford',
     country: 'US',
@@ -181,10 +213,25 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.9, ielts: 7.0, toefl: 100, sat: 1510, act: 34 },
     deadlines: US_CYCLE,
     scholarships: [S.needAware],
-    photoIndex: 2,
   }),
   foreign({
     id: 'oxford',
+    namedPrograms: [
+      {
+        id: 'oxford-cs',
+        name: 'BA Computer Science',
+        field: 'computer-science',
+        degree: 'bachelor',
+        durationYears: 3,
+      },
+      {
+        id: 'oxford-msc-acs',
+        name: 'MSc Advanced Computer Science',
+        field: 'computer-science',
+        degree: 'master',
+        durationYears: 1,
+      },
+    ],
     name: 'University of Oxford',
     shortName: 'Oxford',
     country: 'GB',
@@ -225,7 +272,6 @@ export const foreignUniversities: University[] = [
     },
     deadlines: UK_OXBRIDGE,
     scholarships: [S.chevening, S.merit('reach-oxford', 'Toʻliq / Полностью / Full')],
-    photoIndex: 3,
     shortCycle: true,
     intakeMonths: [10],
   }),
@@ -259,10 +305,18 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.9, ielts: 7.5, toefl: 105, sat: 1500, act: 34 },
     deadlines: US_CYCLE,
     scholarships: [S.needBlind],
-    photoIndex: 4,
   }),
   foreign({
     id: 'cambridge',
+    namedPrograms: [
+      {
+        id: 'cambridge-cst',
+        name: 'Computer Science Tripos',
+        field: 'computer-science',
+        degree: 'bachelor',
+        durationYears: 3,
+      },
+    ],
     name: 'University of Cambridge',
     shortName: 'Cambridge',
     country: 'GB',
@@ -292,12 +346,27 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.9, ielts: 7.5, toefl: 110, sat: 1500, act: 33 },
     deadlines: UK_OXBRIDGE,
     scholarships: [S.chevening, S.merit('cambridge-trust', 'Toʻliq / Полностью / Full')],
-    photoIndex: 5,
     shortCycle: true,
     intakeMonths: [10],
   }),
   foreign({
     id: 'eth-zurich',
+    namedPrograms: [
+      {
+        id: 'eth-msc-cyber',
+        name: 'MSc Cyber Security',
+        field: 'cybersecurity',
+        degree: 'master',
+        durationYears: 2,
+      },
+      {
+        id: 'eth-msc-ds',
+        name: 'MSc Data Science',
+        field: 'data-science',
+        degree: 'master',
+        durationYears: 2,
+      },
+    ],
     name: 'ETH Zurich',
     shortName: 'ETH',
     country: 'CH',
@@ -336,10 +405,25 @@ export const foreignUniversities: University[] = [
     },
     deadlines: EU_CYCLE,
     scholarships: [S.merit('eth-excellence', 'CHF 12 000')],
-    photoIndex: 6,
   }),
   foreign({
     id: 'nus',
+    namedPrograms: [
+      {
+        id: 'nus-infosec',
+        name: 'Bachelor of Computing in Information Security',
+        field: 'cybersecurity',
+        degree: 'bachelor',
+        durationYears: 4,
+      },
+      {
+        id: 'nus-cs',
+        name: 'Bachelor of Computing in Computer Science',
+        field: 'computer-science',
+        degree: 'bachelor',
+        durationYears: 4,
+      },
+    ],
     name: 'National University of Singapore',
     shortName: 'NUS',
     country: 'SG',
@@ -368,11 +452,19 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.8, ielts: 6.5, toefl: 92, sat: 1450, act: 32 },
     deadlines: ASIA_CYCLE,
     scholarships: [S.merit('moe-tuition-grant', '−60%')],
-    photoIndex: 7,
     intakeMonths: [8],
   }),
   foreign({
     id: 'ntu',
+    namedPrograms: [
+      {
+        id: 'ntu-msc-cyber',
+        name: 'MSc Cyber Security',
+        field: 'cybersecurity',
+        degree: 'master',
+        durationYears: 1,
+      },
+    ],
     name: 'Nanyang Technological University',
     shortName: 'NTU',
     country: 'SG',
@@ -400,7 +492,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.7, ielts: 6.5, toefl: 90, sat: 1400 },
     deadlines: ASIA_CYCLE,
     scholarships: [S.merit('ntu-science', 'S$ 6 000')],
-    photoIndex: 8,
     intakeMonths: [8],
   }),
   foreign({
@@ -442,7 +533,6 @@ export const foreignUniversities: University[] = [
     },
     deadlines: ASIA_CYCLE,
     scholarships: [S.csc],
-    photoIndex: 9,
   }),
   foreign({
     id: 'melbourne',
@@ -467,10 +557,25 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.5, ielts: 6.5, toefl: 79, sat: 1350 },
     deadlines: AU_CYCLE,
     scholarships: [S.merit('melbourne-international', '50–100%')],
-    photoIndex: 10,
   }),
   foreign({
     id: 'tum',
+    namedPrograms: [
+      {
+        id: 'tum-informatics',
+        name: 'BSc Informatics',
+        field: 'computer-science',
+        degree: 'bachelor',
+        durationYears: 3,
+      },
+      {
+        id: 'tum-msc-dea',
+        name: 'MSc Data Engineering and Analytics',
+        field: 'data-science',
+        degree: 'master',
+        durationYears: 2,
+      },
+    ],
     name: 'Technical University of Munich',
     shortName: 'TUM',
     country: 'DE',
@@ -509,7 +614,6 @@ export const foreignUniversities: University[] = [
     },
     deadlines: DE_CYCLE,
     scholarships: [S.daad, S.elYurt],
-    photoIndex: 11,
   }),
   foreign({
     id: 'mcgill',
@@ -533,10 +637,18 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.6, ielts: 6.5, toefl: 90, sat: 1400 },
     deadlines: CA_CYCLE,
     scholarships: [S.merit('mcgill-entrance', 'CA$ 3 000–12 000')],
-    photoIndex: 12,
   }),
   foreign({
     id: 'toronto',
+    namedPrograms: [
+      {
+        id: 'toronto-cs',
+        name: 'BSc Computer Science (Specialist)',
+        field: 'computer-science',
+        degree: 'bachelor',
+        durationYears: 4,
+      },
+    ],
     name: 'University of Toronto',
     shortName: 'U of T',
     country: 'CA',
@@ -581,10 +693,25 @@ export const foreignUniversities: University[] = [
         ),
       },
     ],
-    photoIndex: 13,
   }),
   foreign({
     id: 'manchester',
+    namedPrograms: [
+      {
+        id: 'manchester-bsc-ai',
+        name: 'BSc Artificial Intelligence',
+        field: 'artificial-intelligence',
+        degree: 'bachelor',
+        durationYears: 3,
+      },
+      {
+        id: 'manchester-msc-acs',
+        name: 'MSc Advanced Computer Science',
+        field: 'computer-science',
+        degree: 'master',
+        durationYears: 1,
+      },
+    ],
     name: 'University of Manchester',
     shortName: 'Manchester',
     country: 'GB',
@@ -613,7 +740,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.5, ielts: 6.5, toefl: 90, sat: 1350 },
     deadlines: UK_CYCLE,
     scholarships: [S.chevening, S.merit('manchester-global-futures', '£8 000')],
-    photoIndex: 0,
     shortCycle: true,
   }),
   foreign({
@@ -646,7 +772,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.7, ielts: 7.0, toefl: 100, sat: 1450 },
     deadlines: ASIA_CYCLE,
     scholarships: [S.mext],
-    photoIndex: 1,
   }),
   foreign({
     id: 'snu',
@@ -687,10 +812,25 @@ export const foreignUniversities: University[] = [
     },
     deadlines: KR_CYCLE,
     scholarships: [S.gks],
-    photoIndex: 2,
   }),
   foreign({
     id: 'delft',
+    namedPrograms: [
+      {
+        id: 'delft-cse',
+        name: 'BSc Computer Science and Engineering',
+        field: 'computer-science',
+        degree: 'bachelor',
+        durationYears: 3,
+      },
+      {
+        id: 'delft-msc-cs-cyber',
+        name: 'MSc Computer Science, Cyber Security specialisation',
+        field: 'cybersecurity',
+        degree: 'master',
+        durationYears: 2,
+      },
+    ],
     name: 'Delft University of Technology',
     shortName: 'TU Delft',
     country: 'NL',
@@ -718,10 +858,18 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.6, ielts: 6.5, toefl: 90 },
     deadlines: EU_CYCLE,
     scholarships: [S.merit('holland-scholarship', '€5 000')],
-    photoIndex: 3,
   }),
   foreign({
     id: 'kaist',
+    namedPrograms: [
+      {
+        id: 'kaist-ms-ai',
+        name: 'MS in Artificial Intelligence (Kim Jaechul Graduate School of AI)',
+        field: 'artificial-intelligence',
+        degree: 'master',
+        durationYears: 2,
+      },
+    ],
     name: 'KAIST',
     shortName: 'KAIST',
     country: 'KR',
@@ -750,10 +898,18 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.6, ielts: 6.5, toefl: 83 },
     deadlines: KR_CYCLE,
     scholarships: [S.merit('kaist-international', 'Toʻliq / Полностью / Full'), S.gks],
-    photoIndex: 4,
   }),
   foreign({
     id: 'amsterdam',
+    namedPrograms: [
+      {
+        id: 'uva-msc-ai',
+        name: 'MSc Artificial Intelligence',
+        field: 'artificial-intelligence',
+        degree: 'master',
+        durationYears: 2,
+      },
+    ],
     name: 'University of Amsterdam',
     shortName: 'UvA',
     country: 'NL',
@@ -782,7 +938,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.5, ielts: 6.5, toefl: 92 },
     deadlines: EU_CYCLE,
     scholarships: [S.merit('amsterdam-merit', '€25 000')],
-    photoIndex: 5,
   }),
   foreign({
     id: 'lmu',
@@ -816,7 +971,6 @@ export const foreignUniversities: University[] = [
     },
     deadlines: DE_CYCLE,
     scholarships: [S.daad, S.elYurt],
-    photoIndex: 6,
   }),
   foreign({
     id: 'malaya',
@@ -848,7 +1002,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.2, ielts: 6.0, toefl: 80 },
     deadlines: ASIA_CYCLE,
     scholarships: [S.merit('malaysia-international', 'Toʻliq / Полностью / Full')],
-    photoIndex: 7,
   }),
   foreign({
     id: 'sorbonne',
@@ -893,10 +1046,18 @@ export const foreignUniversities: University[] = [
         ),
       },
     ],
-    photoIndex: 8,
   }),
   foreign({
     id: 'polimi',
+    namedPrograms: [
+      {
+        id: 'polimi-msc-cse',
+        name: 'MSc Computer Science and Engineering',
+        field: 'computer-science',
+        degree: 'master',
+        durationYears: 2,
+      },
+    ],
     name: 'Politecnico di Milano',
     shortName: 'PoliMi',
     country: 'IT',
@@ -950,10 +1111,25 @@ export const foreignUniversities: University[] = [
         ),
       },
     ],
-    photoIndex: 9,
   }),
   foreign({
     id: 'asu',
+    namedPrograms: [
+      {
+        id: 'asu-bs-cyber',
+        name: 'BS Cybersecurity',
+        field: 'cybersecurity',
+        degree: 'bachelor',
+        durationYears: 4,
+      },
+      {
+        id: 'asu-bs-ai',
+        name: 'BS Artificial Intelligence',
+        field: 'artificial-intelligence',
+        degree: 'bachelor',
+        durationYears: 4,
+      },
+    ],
     name: 'Arizona State University',
     shortName: 'ASU',
     country: 'US',
@@ -988,7 +1164,6 @@ export const foreignUniversities: University[] = [
     },
     deadlines: US_CYCLE,
     scholarships: [S.merit('new-american-university', '$8 000–15 500')],
-    photoIndex: 10,
   }),
   foreign({
     id: 'warsaw',
@@ -1019,10 +1194,18 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.0, ielts: 6.0, toefl: 80 },
     deadlines: EU_CYCLE,
     scholarships: [S.merit('nawa', 'PLN 1 500 / oy')],
-    photoIndex: 11,
   }),
   foreign({
     id: 'metu',
+    namedPrograms: [
+      {
+        id: 'metu-msc-cyber',
+        name: 'MSc Cyber Security',
+        field: 'cybersecurity',
+        degree: 'master',
+        durationYears: 2,
+      },
+    ],
     name: 'Middle East Technical University',
     shortName: 'METU',
     country: 'TR',
@@ -1050,7 +1233,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.3, ielts: 6.5, toefl: 79, sat: 1250 },
     deadlines: HU_TR_CYCLE,
     scholarships: [S.turkiye],
-    photoIndex: 12,
   }),
   foreign({
     id: 'koc',
@@ -1081,7 +1263,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.5, ielts: 6.5, toefl: 80, sat: 1300 },
     deadlines: HU_TR_CYCLE,
     scholarships: [S.merit('koc-merit', '50–100%')],
-    photoIndex: 13,
   }),
   foreign({
     id: 'ctu-prague',
@@ -1111,7 +1292,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.0, ielts: 5.5, toefl: 72 },
     deadlines: EU_CYCLE,
     scholarships: [],
-    photoIndex: 0,
   }),
   foreign({
     id: 'inha',
@@ -1142,10 +1322,18 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.0, ielts: 5.5, toefl: 71 },
     deadlines: KR_CYCLE,
     scholarships: [S.gks, S.merit('inha-international', '30–100%')],
-    photoIndex: 1,
   }),
   foreign({
     id: 'bme',
+    namedPrograms: [
+      {
+        id: 'bme-ce',
+        name: 'BSc Computer Engineering',
+        field: 'computer-science',
+        degree: 'bachelor',
+        durationYears: 3.5,
+      },
+    ],
     name: 'Budapest University of Technology and Economics',
     shortName: 'BME',
     country: 'HU',
@@ -1173,7 +1361,6 @@ export const foreignUniversities: University[] = [
     requirements: { gpa: 4.0, ielts: 5.5, toefl: 72 },
     deadlines: HU_TR_CYCLE,
     scholarships: [S.hungaricum],
-    photoIndex: 2,
   }),
   foreign({
     id: 'debrecen',
@@ -1206,6 +1393,5 @@ export const foreignUniversities: University[] = [
     },
     deadlines: HU_TR_CYCLE,
     scholarships: [S.hungaricum],
-    photoIndex: 3,
   }),
 ];

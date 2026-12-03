@@ -1,0 +1,1165 @@
+[
+ {
+  "id": 13829,
+  "name": "Arxitektura",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "architecture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.2
+   ]
+  ]
+ },
+ {
+  "id": 13816,
+  "name": "Atrof-muhit muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.9
+   ]
+  ]
+ },
+ {
+  "id": 18005,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62
+   ]
+  ]
+ },
+ {
+  "id": 13802,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.1
+   ]
+  ]
+ },
+ {
+  "id": 13799,
+  "name": "Bank ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    101.2
+   ]
+  ]
+ },
+ {
+  "id": 18002,
+  "name": "Bank ishi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59
+   ]
+  ]
+ },
+ {
+  "id": 13817,
+  "name": "Barqaror transport",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "logistics",
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.3
+   ]
+  ]
+ },
+ {
+  "id": 13812,
+  "name": "Biotibbiyot muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 18000,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.9
+   ]
+  ]
+ },
+ {
+  "id": 13797,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    81.9
+   ]
+  ]
+ },
+ {
+  "id": 13795,
+  "name": "Dizayn: avtomobilsozlik dizayni",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "design"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    88.1
+   ]
+  ]
+ },
+ {
+  "id": 13806,
+  "name": "Elektr muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 13808,
+  "name": "Elektronika va asbobsozlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 13805,
+  "name": "Energetika muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.8
+   ]
+  ]
+ },
+ {
+  "id": 13826,
+  "name": "Geodeziya va geoinformatika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "geography"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.1
+   ]
+  ]
+ },
+ {
+  "id": 13807,
+  "name": "Gidroenergetika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 13834,
+  "name": "Gidrotexnika va geotexnika muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17999,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.4
+   ]
+  ]
+ },
+ {
+  "id": 13796,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    114
+   ]
+  ]
+ },
+ {
+  "id": 15816,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.5
+   ]
+  ]
+ },
+ {
+  "id": 13828,
+  "name": "Ishlab chqarish muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 13827,
+  "name": "Kadastr",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "geography"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61.8
+   ]
+  ]
+ },
+ {
+  "id": 13804,
+  "name": "Kimyo muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "mechanical-engineering",
+   "chemistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 13830,
+  "name": "Kommunal infratuzilmani tashkil etish va boshqarish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 13837,
+  "name": "Logistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95.8
+   ]
+  ]
+ },
+ {
+  "id": 18004,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.7
+   ]
+  ]
+ },
+ {
+  "id": 13801,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82.1
+   ]
+  ]
+ },
+ {
+  "id": 13822,
+  "name": "Materialshunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 13838,
+  "name": "Mehnat muhofazasi va texnika xavfsizligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.7
+   ]
+  ]
+ },
+ {
+  "id": 18003,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.9
+   ]
+  ]
+ },
+ {
+  "id": 13800,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95.7
+   ]
+  ]
+ },
+ {
+  "id": 13814,
+  "name": "Metallar texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.7
+   ]
+  ]
+ },
+ {
+  "id": 13813,
+  "name": "Metallurgiya muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 13809,
+  "name": "Metrologiya va standartlashtirish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 15817,
+  "name": "Mexanika muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57
+   ]
+  ]
+ },
+ {
+  "id": 13820,
+  "name": "Mexanika muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 13811,
+  "name": "Mexatronika va robototexnika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "mechanical-engineering",
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 18001,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.8
+   ]
+  ]
+ },
+ {
+  "id": 13798,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    99.2
+   ]
+  ]
+ },
+ {
+  "id": 13832,
+  "name": "Muhandislik kommunikatsiyalari qurilish va ekspluatatsiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.2
+   ]
+  ]
+ },
+ {
+  "id": 15818,
+  "name": "Neftʼ va neft-gazni qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "geology-mining"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 13824,
+  "name": "Neftʼ va neft-gazni qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "geology-mining"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57
+   ]
+  ]
+ },
+ {
+  "id": 13821,
+  "name": "Oziq-ovqat texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "food-technology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78.8
+   ]
+  ]
+ },
+ {
+  "id": 13818,
+  "name": "Qayta tiklanuvchi energiya manbalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 13835,
+  "name": "Qiymat injiniringi va koʻchmas mulkni boshqarish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 13831,
+  "name": "Qurilish muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 13819,
+  "name": "Sanoat muhandisligi va menejmenti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering",
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.6
+   ]
+  ]
+ },
+ {
+  "id": 13836,
+  "name": "Shahar qurilishi va loyihalash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "architecture",
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 13803,
+  "name": "Sunʼiy intellekt",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "artificial-intelligence",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57
+   ]
+  ]
+ },
+ {
+  "id": 13810,
+  "name": "Texnologik jarayonlar va ishlab chiqarishni avtomatlashtirish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 13823,
+  "name": "Texnologik mashinalar va jihozlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.1
+   ]
+  ]
+ },
+ {
+  "id": 13815,
+  "name": "Transport vositalari muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering",
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 13825,
+  "name": "Yengil sanoat muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 13839,
+  "name": "Yoʻl harakatini tashkil etish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.9
+   ]
+  ]
+ },
+ {
+  "id": 13833,
+  "name": "Yoʻl muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ }
+]

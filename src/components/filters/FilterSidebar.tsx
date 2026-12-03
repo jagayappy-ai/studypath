@@ -1,5 +1,11 @@
 import { useTranslation } from 'react-i18next';
-import type { DegreeLevel, InstructionLanguage, Section, UniversityFilters } from '@/types';
+import type {
+  DegreeLevel,
+  InstructionLanguage,
+  Ownership,
+  Section,
+  UniversityFilters,
+} from '@/types';
 import type { FilterPatch } from '@/hooks/useFilterParams';
 import { useFilterOptions } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
@@ -21,7 +27,8 @@ export type FilterKey =
   | 'scholarship'
   | 'intake'
   | 'language'
-  | 'ranking';
+  | 'ranking'
+  | 'ownership';
 
 interface FilterSidebarProps {
   section?: Section;
@@ -38,7 +45,7 @@ const optNum = (v: string): number | undefined =>
 
 export function FilterSidebar({ section, filters, update, hide = [] }: FilterSidebarProps) {
   const { t } = useTranslation();
-  const { l } = useLocale();
+  const { l, country } = useLocale();
   const { data: options, isLoading } = useFilterOptions(section);
   const show = (k: FilterKey) => !hide.includes(k);
 
@@ -83,7 +90,7 @@ export function FilterSidebar({ section, filters, update, hide = [] }: FilterSid
                 label={
                   <span className="flex items-center gap-2">
                     <Flag code={c.code} />
-                    {t(`countries.${c.code}`)}
+                    {country(c.code)}
                   </span>
                 }
                 hint={c.count}
@@ -111,6 +118,36 @@ export function FilterSidebar({ section, filters, update, hide = [] }: FilterSid
         </FilterGroup>
       )}
 
+      {show('ownership') && options.hasOwnership && (
+        <FilterGroup title={t('filters.ownership')}>
+          <div
+            role="radiogroup"
+            aria-label={t('filters.ownership')}
+            className="flex flex-wrap gap-1.5"
+          >
+            {([undefined, 'state', 'private'] as (Ownership | undefined)[]).map((o) => {
+              const active = filters.ownership === o;
+              return (
+                <button
+                  key={o ?? 'any'}
+                  type="button"
+                  role="radio"
+                  aria-checked={active}
+                  onClick={() => update({ ownership: o })}
+                  className={
+                    active
+                      ? 'border-primary bg-primary text-on-primary min-h-11 rounded-full border px-4 text-sm font-semibold'
+                      : 'border-line bg-surface text-ink hover:border-muted/60 min-h-11 rounded-full border px-4 text-sm font-medium'
+                  }
+                >
+                  {o ? t(`ownership.${o}`) : t('common.any')}
+                </button>
+              );
+            })}
+          </div>
+        </FilterGroup>
+      )}
+
       {show('degree') && (
         <FilterGroup title={t('filters.degree')}>
           <div
@@ -129,8 +166,8 @@ export function FilterSidebar({ section, filters, update, hide = [] }: FilterSid
                   onClick={() => update({ degree: d })}
                   className={
                     active
-                      ? 'border-primary bg-primary text-on-primary rounded-full border px-3 py-1.5 text-sm font-semibold'
-                      : 'border-line bg-surface text-ink hover:border-muted/60 rounded-full border px-3 py-1.5 text-sm font-medium'
+                      ? 'border-primary bg-primary text-on-primary min-h-11 rounded-full border px-4 text-sm font-semibold'
+                      : 'border-line bg-surface text-ink hover:border-muted/60 min-h-11 rounded-full border px-4 text-sm font-medium'
                   }
                 >
                   {d ? t(`degrees.${d}`) : t('common.any')}
@@ -157,7 +194,7 @@ export function FilterSidebar({ section, filters, update, hide = [] }: FilterSid
         </FilterGroup>
       )}
 
-      {show('tuition') && (
+      {show('tuition') && options.tuition.max > 0 && (
         <FilterGroup title={t('filters.tuition')}>
           <div className="grid grid-cols-2 gap-2">
             <label className="text-muted text-xs">
@@ -238,7 +275,7 @@ export function FilterSidebar({ section, filters, update, hide = [] }: FilterSid
         </FilterGroup>
       )}
 
-      {show('ranking') && (
+      {show('ranking') && options.rank.max > 0 && (
         <FilterGroup title={t('filters.ranking')}>
           <div className="grid grid-cols-2 gap-2">
             <label className="text-muted text-xs">
@@ -277,7 +314,7 @@ export function FilterSidebar({ section, filters, update, hide = [] }: FilterSid
                   key={`${a}-${b}`}
                   type="button"
                   onClick={() => update({ rankMin: a, rankMax: b })}
-                  className="bg-surface-2 text-muted hover:text-ink rounded-md px-2 py-1 text-xs font-semibold"
+                  className="bg-surface-2 text-muted hover:text-ink min-h-11 rounded-md px-3 text-xs font-semibold"
                 >
                   {b ? `${a}–${b}` : `${a}+`}
                 </button>

@@ -1,0 +1,88 @@
+[
+ {
+  "id": 17954,
+  "name": "Dasturiy injiniring",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78.1
+   ]
+  ]
+ },
+ {
+  "id": 17928,
+  "name": "Dasturiy injiniring",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 17953,
+  "name": "Kompyuter injiniringi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 17927,
+  "name": "Kompyuter injiniringi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ }
+]

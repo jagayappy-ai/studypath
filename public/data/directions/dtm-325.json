@@ -1,0 +1,111 @@
+[
+ {
+  "id": 15514,
+  "name": "Sanʼatshunoslik: xoreografiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    123.2
+   ],
+   [
+    2024,
+    null,
+    95
+   ]
+  ]
+ },
+ {
+  "id": 15515,
+  "name": "Xoreografiya (xoreografiya jamoalari rahbari)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    81
+   ],
+   [
+    2024,
+    null,
+    63.7
+   ]
+  ]
+ },
+ {
+  "id": 16318,
+  "name": "Xoreografiya (xoreografiya jamoalari rahbari)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    84.3
+   ],
+   [
+    2024,
+    null,
+    111
+   ],
+   [
+    2023,
+    null,
+    66.5
+   ]
+  ]
+ },
+ {
+  "id": 16319,
+  "name": "Xoreografiya (zamonaviy raqs)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    139.8
+   ],
+   [
+    2024,
+    null,
+    107.4
+   ]
+  ]
+ }
+]

@@ -1,0 +1,214 @@
+[
+ {
+  "id": 12818,
+  "name": "Akusherlik va Ginekologiya",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "environmental-science",
+   "medicine"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 12812,
+  "name": "Boshlang‘ich ta‘lim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Matematika"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 12000000,
+  "scores": []
+ },
+ {
+  "id": 12809,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 22000000,
+  "scores": []
+ },
+ {
+  "id": 12815,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 12000000,
+  "scores": []
+ },
+ {
+  "id": 12814,
+  "name": "Filologiya va tillarni o‘qitish: o‘zbek tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 12000,
+  "scores": []
+ },
+ {
+  "id": 12816,
+  "name": "Filologiya va tillarni o‘qitish: rus tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Rus tili va adabiyot",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 12000000,
+  "scores": []
+ },
+ {
+  "id": 12813,
+  "name": "Iqtisodiyot (tarmoqlari va sohalari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 12000000,
+  "scores": []
+ },
+ {
+  "id": 12819,
+  "name": "Neyroxirurgiya",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 25000,
+  "scores": []
+ },
+ {
+  "id": 12821,
+  "name": "O'zbek tili va adabiyoti",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 12811,
+  "name": "Psixologiya (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "contractFee": 12000000,
+  "scores": []
+ },
+ {
+  "id": 12810,
+  "name": "Stomatologiya (yo‘nalishlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "dentistry"
+  ],
+  "contractFee": 22000000,
+  "scores": []
+ },
+ {
+  "id": 12820,
+  "name": "Travmatologiya va ortopediya",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 12817,
+  "name": "Xirurgiya",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ }
+]

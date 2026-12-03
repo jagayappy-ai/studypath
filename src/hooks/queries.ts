@@ -1,6 +1,9 @@
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import {
+  getDataMeta,
+  getDirections,
   getFeaturedUniversities,
+  getPhotoCredit,
   getFilterOptions,
   getSiteStats,
   getUniversities,
@@ -9,8 +12,9 @@ import {
   getUniversityIndex,
   resolveSearch,
   searchDirectory,
+  searchPrograms,
 } from '@/services';
-import type { Section, UniversityFilters } from '@/types';
+import type { FieldId, Section, UniversityFilters } from '@/types';
 
 export const queryKeys = {
   universities: (f: UniversityFilters) => ['universities', f] as const,
@@ -22,6 +26,10 @@ export const queryKeys = {
   featured: ['featured'] as const,
   search: (q: string) => ['search', q] as const,
   directory: (q: string) => ['directory', q] as const,
+  directions: (id: string) => ['directions', id] as const,
+  programs: (fields: FieldId[], q: string) => ['programs', fields, q] as const,
+  meta: ['meta'] as const,
+  credit: (id: string) => ['credit', id] as const,
 };
 
 export const useUniversities = (filters: UniversityFilters, enabled = true) =>
@@ -69,4 +77,31 @@ export const useDirectory = (q: string) =>
     queryFn: () => searchDirectory(q),
     enabled: q.trim().length >= 3,
     staleTime: 60 * 60 * 1000,
+  });
+
+export const useDirections = (id: string, enabled = true) =>
+  useQuery({
+    queryKey: queryKeys.directions(id),
+    queryFn: () => getDirections(id),
+    enabled,
+    staleTime: Infinity,
+  });
+
+export const useProgramMatches = (fields: FieldId[], q: string) =>
+  useQuery({
+    queryKey: queryKeys.programs(fields, q),
+    queryFn: () => searchPrograms(fields, q),
+    enabled: fields.length > 0 || q.trim().length >= 4,
+    placeholderData: keepPreviousData,
+  });
+
+export const useDataMeta = () =>
+  useQuery({ queryKey: queryKeys.meta, queryFn: getDataMeta, staleTime: Infinity });
+
+export const usePhotoCredit = (id: string, enabled: boolean) =>
+  useQuery({
+    queryKey: queryKeys.credit(id),
+    queryFn: () => getPhotoCredit(id),
+    enabled,
+    staleTime: Infinity,
   });

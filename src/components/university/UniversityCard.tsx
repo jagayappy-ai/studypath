@@ -1,27 +1,31 @@
+import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import type { University } from '@/types';
+import type { ProgramMatch, University } from '@/types';
 import { buttonClass } from '@/components/ui/buttonStyles';
 import { Flag } from '@/components/ui/Flag';
 import { Photo } from '@/components/ui/Photo';
 import { Skeleton } from '@/components/ui/Skeleton';
+import { UniversityLogo } from '@/components/ui/UniversityLogo';
 import { useLocale } from '@/hooks/useLocale';
+import { useWhere } from '@/hooks/useWhere';
 import { formatNumber, formatUsd } from '@/lib/format';
-import { sizedPhoto } from '@/data/photos';
 import { CompareButton, SaveButton } from './CollectionButtons';
 import { RankBadge } from './RankBadge';
 
 export function TuitionValue({ university }: { university: University }) {
   const { t } = useTranslation();
   const { locale } = useLocale();
-  if (university.local && university.local.contractFeeUzs) {
+  if (university.feeUzs) {
     return (
       <>
-        {t('common.contractUzs', { amount: formatNumber(university.local.contractFeeUzs, locale) })}
+        {t('common.from')} {t('common.uzs', { amount: formatNumber(university.feeUzs[0], locale) })}
       </>
     );
   }
+  if (!university.tuitionUsd)
+    return <span className="text-muted font-normal">{t('common.noData')}</span>;
   if (university.tuitionUsd.max === 0) return <>{t('common.free')}</>;
   return (
     <>
@@ -30,60 +34,132 @@ export function TuitionValue({ university }: { university: University }) {
   );
 }
 
-export function UniversityCard({ university }: { university: University }) {
+/** The two most useful numbers for a card, depending on what is known. */
+function KeyFacts({ university: u }: { university: University }) {
   const { t } = useTranslation();
-  const { l } = useLocale();
+  const { locale } = useLocale();
+  const facts: { label: string; value: ReactNode }[] = [];
+  if (u.scoreRange) {
+    facts.push({
+      label: t('card.contractScore', { year: u.scoreYear }),
+      value: `${formatNumber(u.scoreRange[0], locale)}–${formatNumber(u.scoreRange[1], locale)}`,
+    });
+  }
+  if (u.directionCount) facts.push({ label: t('card.directions'), value: u.directionCount });
+  if (u.tuitionUsd || u.feeUzs)
+    facts.push({ label: t('common.tuition'), value: <TuitionValue university={u} /> });
+  if (u.acceptanceRate !== undefined)
+    facts.push({ label: t('common.acceptance'), value: `${u.acceptanceRate}%` });
+  if (u.kind === 'branch') facts.push({ label: t('card.admission'), value: t('card.ownExam') });
+  if (u.founded) facts.push({ label: t('common.founded'), value: u.founded });
+  if (u.students)
+    facts.push({ label: t('common.students'), value: formatNumber(u.students, locale) });
+  if (facts.length === 0) return null;
+  return (
+    <dl className="border-line mt-4 grid grid-cols-2 gap-3 border-t pt-4 text-sm">
+      {facts.slice(0, 2).map((f) => (
+        <div key={f.label} className="min-w-0">
+          <dt className="text-muted truncate text-xs">{f.label}</dt>
+          <dd className="text-ink mt-0.5 font-semibold tabular-nums">{f.value}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+function MatchedPrograms({ matches }: { matches: ProgramMatch[] }) {
+  const { t } = useTranslation();
+  const { locale } = useLocale();
+  const shown = matches.slice(0, 3);
+  return (
+    <div className="border-line mt-4 border-t pt-3">
+      <p className="text-muted text-xs font-semibold">{t('card.matching')}</p>
+      <ul className="mt-1.5 space-y-1.5 text-sm">
+        {shown.map((m) => (
+          <li key={`${m.name}-${m.degree}`} className="flex items-baseline justify-between gap-3">
+            <span className="text-ink min-w-0">
+              {m.name}
+              {m.degree === 'master' && (
+                <span className="text-muted"> · {t('degrees.master')}</span>
+              )}
+            </span>
+            {m.score != null && (
+              <span
+                className="text-primary shrink-0 text-xs font-bold tabular-nums"
+                title={t('card.contractScore', { year: m.scoreYear })}
+              >
+                {formatNumber(m.score, locale)}
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
+      {matches.length > shown.length && (
+        <p className="text-muted mt-1.5 text-xs">
+          {t('card.morePrograms', { count: matches.length - shown.length })}
+        </p>
+      )}
+    </div>
+  );
+}
+
+export function UniversityCard({
+  university,
+  matches,
+}: {
+  university: University;
+  matches?: ProgramMatch[];
+}) {
+  const { t } = useTranslation();
+  const { name } = useLocale();
+  const where = useWhere();
   const href = `/university/${university.id}`;
+  const title = name(university);
 
   return (
     <article className="card group relative flex h-full flex-col overflow-hidden transition-shadow duration-200 hover:shadow-[var(--shadow-lift)]">
       <div className="relative">
         <Photo
-          src={sizedPhoto(university.photo, 640)}
-          alt={`${university.name} campus`}
-          fallbackLabel={university.shortName}
-          className="aspect-[16/10] transition-transform duration-500"
+          src={university.photo}
+          alt={t('card.photoAlt', { name: title })}
+          fallbackLabel={university.shortName ?? undefined}
+          className="aspect-[16/9]"
         />
         <RankBadge university={university} className="absolute top-3 left-3" />
         <SaveButton
           id={university.id}
-          name={university.name}
+          name={title}
           look="icon"
           className="absolute top-3 right-3"
         />
+        <UniversityLogo
+          src={university.logo}
+          name={university.name}
+          shortName={university.shortName}
+          className="absolute -bottom-6 left-5 size-14"
+        />
       </div>
-      <div className="flex flex-1 flex-col p-5">
+      <div className="flex flex-1 flex-col p-5 pt-8">
         <p className="text-muted flex items-center gap-2 text-sm">
           <Flag code={university.country} />
-          <span className="truncate">
-            {l(university.city)}, {t(`countries.${university.country}`)}
-          </span>
+          <span className="truncate">{where(university)}</span>
         </p>
-        <h3 className="mt-2 text-lg leading-snug font-bold">
+        <h3 className="mt-2 text-lg leading-snug font-bold break-words">
           <Link to={href} className="after:absolute after:inset-0 focus-visible:outline-none">
-            {university.name}
+            {title}
           </Link>
         </h3>
-        <dl className="border-line mt-4 grid grid-cols-2 gap-3 border-t pt-4 text-sm">
-          <div>
-            <dt className="text-muted text-xs">{t('common.tuition')}</dt>
-            <dd className="text-ink mt-0.5 font-semibold">
-              <TuitionValue university={university} />
-            </dd>
-          </div>
-          <div>
-            <dt className="text-muted text-xs">{t('common.acceptance')}</dt>
-            <dd className="text-ink mt-0.5 font-semibold tabular-nums">
-              {university.acceptanceRate}%
-            </dd>
-          </div>
-        </dl>
-        <div className="relative z-10 mt-5 flex items-center justify-between gap-2 pt-1">
-          <CompareButton id={university.id} name={university.name} size="sm" className="-ml-2" />
+        {matches?.length ? (
+          <MatchedPrograms matches={matches} />
+        ) : (
+          <KeyFacts university={university} />
+        )}
+        <div className="relative z-10 mt-auto flex items-center justify-between gap-2 pt-5">
+          <CompareButton id={university.id} name={title} size="sm" className="-ml-2" />
           <Link
             to={href}
             className={buttonClass('primary', 'sm')}
-            aria-label={`${t('common.details')}: ${university.name}`}
+            aria-label={`${t('common.details')}: ${title}`}
           >
             {t('common.details')}
             <ArrowRight className="size-4" aria-hidden />
@@ -97,8 +173,8 @@ export function UniversityCard({ university }: { university: University }) {
 export function UniversityCardSkeleton() {
   return (
     <div className="card overflow-hidden" aria-hidden>
-      <Skeleton className="aspect-[16/10] rounded-none" />
-      <div className="space-y-3 p-5">
+      <Skeleton className="aspect-[16/9] rounded-none" />
+      <div className="space-y-3 p-5 pt-8">
         <Skeleton className="h-4 w-1/2" />
         <Skeleton className="h-6 w-4/5" />
         <div className="grid grid-cols-2 gap-3 pt-3">
@@ -106,18 +182,20 @@ export function UniversityCardSkeleton() {
           <Skeleton className="h-9" />
         </div>
         <div className="flex justify-between pt-2">
-          <Skeleton className="h-9 w-24" />
-          <Skeleton className="h-9 w-24" />
+          <Skeleton className="h-11 w-24" />
+          <Skeleton className="h-11 w-24" />
         </div>
       </div>
     </div>
   );
 }
 
-/** Compact horizontal card used in the home page strip. */
+/** Compact card used in the home page strip. */
 export function UniversityMiniCard({ university }: { university: University }) {
+  const { name } = useLocale();
   const { t } = useTranslation();
-  const { l } = useLocale();
+  const where = useWhere();
+  const title = name(university);
   return (
     <Link
       to={`/university/${university.id}`}
@@ -125,21 +203,29 @@ export function UniversityMiniCard({ university }: { university: University }) {
     >
       <div className="relative">
         <Photo
-          src={sizedPhoto(university.photo, 480)}
-          alt={`${university.name} campus`}
+          src={university.photo}
+          alt={t('card.photoAlt', { name: title })}
           fallbackLabel={university.shortName}
           className="aspect-[4/3]"
         />
         <RankBadge university={university} className="absolute bottom-3 left-3" />
       </div>
-      <div className="p-4">
-        <p className="text-muted flex items-center gap-2 text-xs">
-          <Flag code={university.country} />
-          {t(`countries.${university.country}`)} · {l(university.city)}
-        </p>
-        <p className="font-display text-ink group-hover:text-primary mt-1.5 line-clamp-2 font-bold">
-          {university.name}
-        </p>
+      <div className="flex items-start gap-3 p-4">
+        <UniversityLogo
+          src={university.logo}
+          name={university.name}
+          shortName={university.shortName}
+          className="size-10"
+        />
+        <div className="min-w-0">
+          <p className="text-muted flex items-center gap-2 text-xs">
+            <Flag code={university.country} />
+            <span className="truncate">{where(university)}</span>
+          </p>
+          <p className="font-display text-ink group-hover:text-primary mt-1 line-clamp-2 font-bold">
+            {title}
+          </p>
+        </div>
       </div>
     </Link>
   );

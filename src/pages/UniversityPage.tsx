@@ -1,4 +1,4 @@
-import type { ComponentType } from 'react';
+import type { ComponentType, ReactNode } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
@@ -18,14 +18,15 @@ import { useTranslation } from 'react-i18next';
 import { ButtonLink } from '@/components/ui/Button';
 import { buttonClass } from '@/components/ui/buttonStyles';
 import { Flag } from '@/components/ui/Flag';
-import { Monogram } from '@/components/ui/Monogram';
 import { Photo } from '@/components/ui/Photo';
+import { UniversityLogo } from '@/components/ui/UniversityLogo';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { ErrorState, EmptyState } from '@/components/ui/StateMessage';
 import { Tabs, type TabItem } from '@/components/ui/Tabs';
 import { CompareButton, SaveButton } from '@/components/university/CollectionButtons';
 import { RankBadge } from '@/components/university/RankBadge';
 import { TuitionValue } from '@/components/university/UniversityCard';
+import { useWhere } from '@/hooks/useWhere';
 import { AdmissionTab } from '@/components/university/detail/AdmissionTab';
 import { CostsTab } from '@/components/university/detail/CostsTab';
 import { DeadlinesTab } from '@/components/university/detail/DeadlinesTab';
@@ -67,21 +68,38 @@ function DetailSkeleton() {
 export default function UniversityPage() {
   const { id = '' } = useParams();
   const { t } = useTranslation();
-  const { l, locale } = useLocale();
+  const { locale, name } = useLocale();
+  const where = useWhere();
   const [params, setParams] = useSearchParams();
   const { data: u, isLoading, isError, refetch } = useUniversity(id);
 
-  const tabs: TabItem<TabId>[] = [
+  const allTabs: TabItem<TabId>[] = [
     { id: 'overview', label: t('university.tabs.overview'), icon: LayoutGrid },
+    {
+      id: 'programs',
+      label: u?.kind === 'dtm' ? t('university.tabs.directions') : t('university.tabs.programs'),
+      icon: BookOpen,
+    },
     { id: 'admission', label: t('university.tabs.admission'), icon: GraduationCap },
     { id: 'documents', label: t('university.tabs.documents'), icon: FileText },
     { id: 'deadlines', label: t('university.tabs.deadlines'), icon: CalendarDays },
     { id: 'costs', label: t('university.tabs.costs'), icon: Wallet },
-    { id: 'programs', label: t('university.tabs.programs'), icon: BookOpen },
     { id: 'prepare', label: t('university.tabs.prepare'), icon: Rocket },
   ];
+  const available = new Set<TabId>(
+    !u
+      ? []
+      : u.kind === 'dtm'
+        ? ['overview', 'programs', 'admission', 'documents', 'deadlines', 'costs', 'prepare']
+        : u.kind === 'branch'
+          ? ['overview', 'admission', 'documents', 'deadlines', 'costs', 'prepare']
+          : u.curated
+            ? ['overview', 'programs', 'admission', 'documents', 'deadlines', 'costs', 'prepare']
+            : ['overview', 'documents', 'prepare'],
+  );
+  const tabs = allTabs.filter((x) => available.has(x.id));
   const requested = params.get('tab') as TabId | null;
-  const tab: TabId = requested && requested in PANELS ? requested : 'overview';
+  const tab: TabId = requested && available.has(requested) ? requested : 'overview';
   const setTab = (next: TabId) =>
     setParams(
       (prev) => {
@@ -116,6 +134,23 @@ export default function UniversityPage() {
     );
 
   const Panel = PANELS[tab];
+  const title = name(u);
+  const facts: { label: string; value: ReactNode }[] = [];
+  if (u.scoreRange)
+    facts.push({
+      label: t('card.contractScore', { year: u.scoreYear }),
+      value: `${formatNumber(u.scoreRange[0], locale)}–${formatNumber(u.scoreRange[1], locale)}`,
+    });
+  if (u.directionCount) facts.push({ label: t('card.directions'), value: u.directionCount });
+  if (u.tuitionUsd || u.feeUzs)
+    facts.push({ label: t('common.tuition'), value: <TuitionValue university={u} /> });
+  if (u.acceptanceRate !== undefined)
+    facts.push({ label: t('common.acceptance'), value: `${u.acceptanceRate}%` });
+  if (u.requirements?.ielts)
+    facts.push({ label: t('university.requirements.ielts'), value: u.requirements.ielts });
+  if (u.founded) facts.push({ label: t('common.founded'), value: u.founded });
+  if (u.students)
+    facts.push({ label: t('common.students'), value: formatNumber(u.students, locale) });
   const backTo = u.section === 'local' ? '/uzbekistan' : '/universities';
 
   return (
@@ -123,7 +158,7 @@ export default function UniversityPage() {
       <div className="relative">
         <Photo
           src={u.photo}
-          alt={`${u.name} campus`}
+          alt={t('card.photoAlt', { name: title })}
           fallbackLabel={u.shortName}
           eager
           className="h-56 sm:h-72 lg:h-80"
@@ -152,67 +187,57 @@ export default function UniversityPage() {
         >
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div className="flex gap-4 sm:gap-5">
-              <Monogram name={u.shortName} className="size-16 sm:size-20" />
+              <UniversityLogo
+                src={u.logo}
+                name={u.name}
+                shortName={u.shortName}
+                className="size-16 sm:size-20"
+              />
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
                   <RankBadge university={u} className="bg-surface-2 shadow-none" />
                 </div>
-                <h1 className="mt-2 text-2xl leading-tight font-extrabold sm:text-3xl lg:text-4xl">
-                  {u.name}
+                <h1 className="mt-2 text-2xl leading-tight font-extrabold break-words sm:text-3xl lg:text-4xl">
+                  {title}
                 </h1>
+                {title !== u.name && <p className="text-muted mt-1 text-sm">{u.name}</p>}
                 <p className="text-muted mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
                   <span className="inline-flex items-center gap-1.5">
                     <MapPin className="size-4" aria-hidden />
                     <span className="sr-only">{t('university.location')}:</span>
-                    {l(u.city)}, {t(`countries.${u.country}`)}
+                    {where(u)}
                     <Flag code={u.country} />
                   </span>
-                  <a
-                    href={u.website}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-primary inline-flex items-center gap-1 font-semibold hover:underline"
-                  >
-                    {t('common.website')}
-                    <ArrowUpRight className="size-3.5" aria-hidden />
-                    <span className="sr-only">({t('common.opensInNewTab')})</span>
-                  </a>
+                  {u.website && (
+                    <a
+                      href={u.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-primary inline-flex min-h-11 items-center gap-1 font-semibold hover:underline"
+                    >
+                      {t('common.website')}
+                      <ArrowUpRight className="size-3.5" aria-hidden />
+                      <span className="sr-only">({t('common.opensInNewTab')})</span>
+                    </a>
+                  )}
                 </p>
               </div>
             </div>
             <div className="flex flex-wrap items-center gap-2">
-              <SaveButton id={u.id} name={u.name} />
-              <CompareButton id={u.id} name={u.name} className="border-line border" />
+              <SaveButton id={u.id} name={title} />
+              <CompareButton id={u.id} name={title} className="border-line border" />
             </div>
           </div>
-          <dl className="border-line mt-6 grid grid-cols-2 gap-4 border-t pt-5 sm:grid-cols-4">
-            <div>
-              <dt className="text-muted text-xs">{t('common.tuition')}</dt>
-              <dd className="mt-0.5 font-semibold">
-                <TuitionValue university={u} />
-              </dd>
-            </div>
-            <div>
-              <dt className="text-muted text-xs">{t('common.acceptance')}</dt>
-              <dd className="mt-0.5 font-semibold tabular-nums">{u.acceptanceRate}%</dd>
-            </div>
-            <div>
-              <dt className="text-muted text-xs">
-                {u.requirements.dtmGrant
-                  ? t('university.requirements.dtmGrant')
-                  : t('university.requirements.ielts')}
-              </dt>
-              <dd className="mt-0.5 font-semibold tabular-nums">
-                {u.requirements.dtmGrant ?? u.requirements.ielts ?? '—'}
-              </dd>
-            </div>
-            <div>
-              <dt className="text-muted text-xs">{t('common.students')}</dt>
-              <dd className="mt-0.5 font-semibold tabular-nums">
-                {formatNumber(u.students, locale)}
-              </dd>
-            </div>
-          </dl>
+          {facts.length > 0 && (
+            <dl className="border-line mt-6 grid grid-cols-2 gap-4 border-t pt-5 sm:grid-cols-4">
+              {facts.slice(0, 4).map((f) => (
+                <div key={f.label} className="min-w-0">
+                  <dt className="text-muted text-xs">{f.label}</dt>
+                  <dd className="mt-0.5 font-semibold tabular-nums">{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
         </motion.header>
 
         <div className="border-line bg-bg/95 sticky top-16 z-20 mt-6 border-b backdrop-blur">

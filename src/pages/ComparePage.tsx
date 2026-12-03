@@ -4,12 +4,13 @@ import { GitCompareArrows, Plus, Trash2, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Button, ButtonLink } from '@/components/ui/Button';
 import { Flag } from '@/components/ui/Flag';
-import { Monogram } from '@/components/ui/Monogram';
+import { UniversityLogo } from '@/components/ui/UniversityLogo';
 import { PageHeader } from '@/components/ui/PageHeader';
 import { Select } from '@/components/ui/Select';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { EmptyState, ErrorState } from '@/components/ui/StateMessage';
 import { TuitionValue } from '@/components/university/UniversityCard';
+import { useWhere } from '@/hooks/useWhere';
 import { MAX_COMPARE, useCollections } from '@/context/collections';
 import { useUniversitiesByIds, useUniversityIndex } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
@@ -35,7 +36,8 @@ const lowest = (get: (u: University) => number | undefined) => (list: University
 
 export default function ComparePage() {
   const { t } = useTranslation();
-  const { l, locale } = useLocale();
+  const { l, locale, name, country } = useLocale();
+  const where = useWhere();
   const { compare, removeCompare, toggleCompare, clearCompare } = useCollections();
   const { data, isLoading, isError, refetch } = useUniversitiesByIds(compare);
   const { data: index } = useUniversityIndex();
@@ -45,27 +47,30 @@ export default function ComparePage() {
     { label: t('compare.rows.section'), render: (u) => t(`sections.${u.section}.short`) },
     {
       label: t('compare.rows.location'),
-      render: (u) => `${l(u.city)}, ${t(`countries.${u.country}`)}`,
+      render: (u) => where(u),
     },
     {
       label: t('compare.rows.rank'),
-      render: (u) => `#${u.rank} ${u.section === 'local' ? 'UZ' : 'QS'}`,
+      render: (u) => (u.rank !== undefined ? `#${u.rank} QS` : '—'),
     },
     {
       label: t('compare.rows.tuition'),
       render: (u) => <TuitionValue university={u} />,
-      best: lowest((u) => u.tuitionUsd.min),
+      best: lowest((u) => u.tuitionUsd?.min),
     },
-    { label: t('compare.rows.acceptance'), render: (u) => `${u.acceptanceRate}%` },
-    { label: t('compare.rows.gpa'), render: (u) => dash(u.requirements.gpa) },
-    { label: t('compare.rows.ielts'), render: (u) => dash(u.requirements.ielts) },
-    { label: t('compare.rows.toefl'), render: (u) => dash(u.requirements.toefl) },
-    { label: t('compare.rows.sat'), render: (u) => dash(u.requirements.sat) },
+    {
+      label: t('compare.rows.acceptance'),
+      render: (u) => (u.acceptanceRate !== undefined ? `${u.acceptanceRate}%` : '—'),
+    },
+    { label: t('compare.rows.gpa'), render: (u) => dash(u.requirements?.gpa) },
+    { label: t('compare.rows.ielts'), render: (u) => dash(u.requirements?.ielts) },
+    { label: t('compare.rows.toefl'), render: (u) => dash(u.requirements?.toefl) },
+    { label: t('compare.rows.sat'), render: (u) => dash(u.requirements?.sat) },
     {
       label: t('compare.rows.dtm'),
       render: (u) =>
-        u.requirements.dtmGrant
-          ? `${u.requirements.dtmGrant} / ${u.requirements.dtmContract ?? '—'}`
+        u.scoreRange
+          ? `${formatNumber(u.scoreRange[0], locale)}–${formatNumber(u.scoreRange[1], locale)} (${u.scoreYear})`
           : '—',
     },
     {
@@ -75,11 +80,17 @@ export default function ComparePage() {
     },
     {
       label: t('compare.rows.languages'),
-      render: (u) => u.languages.map((x) => t(`instructionLanguages.${x}`)).join(', '),
+      render: (u) =>
+        u.languages.length
+          ? u.languages.map((x) => t(`instructionLanguages.${x}`)).join(', ')
+          : '—',
     },
     {
       label: t('compare.rows.intakes'),
-      render: (u) => u.intakeMonths.map((m) => t(`months.${m}` as 'months.1')).join(', '),
+      render: (u) =>
+        u.intakeMonths.length
+          ? u.intakeMonths.map((m) => t(`months.${m}` as 'months.1')).join(', ')
+          : '—',
     },
     {
       label: t('compare.rows.deadline'),
@@ -90,7 +101,10 @@ export default function ComparePage() {
         return d ? formatDate(d.date, locale) : '—';
       },
     },
-    { label: t('compare.rows.students'), render: (u) => formatNumber(u.students, locale) },
+    {
+      label: t('compare.rows.students'),
+      render: (u) => (u.students ? formatNumber(u.students, locale) : '—'),
+    },
   ];
 
   const available = index?.filter((u) => !compare.includes(u.id)) ?? [];
@@ -107,7 +121,7 @@ export default function ComparePage() {
               .filter((u) => u.section === 'foreign')
               .map((u) => (
                 <option key={u.id} value={u.id}>
-                  {u.name}
+                  {name(u)}
                 </option>
               ))}
           </optgroup>
@@ -116,7 +130,7 @@ export default function ComparePage() {
               .filter((u) => u.section === 'local')
               .map((u) => (
                 <option key={u.id} value={u.id}>
-                  {u.name}
+                  {name(u)}
                 </option>
               ))}
           </optgroup>
@@ -174,12 +188,17 @@ export default function ComparePage() {
                       className="border-line border-l p-4 text-left font-normal"
                     >
                       <div className="flex items-start justify-between gap-2">
-                        <Monogram name={u.shortName} className="size-11" />
+                        <UniversityLogo
+                          src={u.logo}
+                          name={u.name}
+                          shortName={u.shortName}
+                          className="size-11"
+                        />
                         <button
                           type="button"
                           onClick={() => removeCompare(u.id)}
-                          aria-label={`${t('common.remove')}: ${u.name}`}
-                          className="text-muted hover:bg-surface-2 hover:text-ink grid size-8 place-items-center rounded-lg"
+                          aria-label={`${t('common.remove')}: ${name(u)}`}
+                          className="text-muted hover:bg-surface-2 hover:text-ink grid size-11 place-items-center rounded-lg"
                         >
                           <X className="size-4" aria-hidden />
                         </button>
@@ -188,11 +207,11 @@ export default function ComparePage() {
                         to={`/university/${u.id}`}
                         className="font-display text-ink hover:text-primary mt-3 block text-base leading-snug font-bold"
                       >
-                        {u.name}
+                        {name(u)}
                       </Link>
                       <p className="text-muted mt-1 flex items-center gap-1.5 text-xs">
                         <Flag code={u.country} />
-                        {t(`countries.${u.country}`)}
+                        {country(u.country)}
                       </p>
                     </th>
                   ))}

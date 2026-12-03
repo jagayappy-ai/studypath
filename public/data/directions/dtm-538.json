@@ -1,0 +1,1335 @@
+[
+ {
+  "id": 5947,
+  "name": "Arxitektura (turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "architecture"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 6000,
+  "name": "Arxitektura (turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "architecture"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5933,
+  "name": "Bank ishi va auditi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5966,
+  "name": "Bank ishi va auditi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5941,
+  "name": "Boshlang‘ich ta’lim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 6005,
+  "name": "Boshlang‘ich ta’lim",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5951,
+  "name": "Buxgalteriya hisobi va audit (tarmoqlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5917,
+  "name": "Buxgalteriya hisoboti va audit (tarmoqlar boʻyicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5921,
+  "name": "Dasturiy injiniring",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5958,
+  "name": "Dasturiy injiniring",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5971,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 6007,
+  "name": "Defektologiya (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5926,
+  "name": "Defektologiya (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5973,
+  "name": "Dizayn (turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "design"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 6013,
+  "name": "Dizayn (turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "design"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5972,
+  "name": "Farmatsiya (turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 5919,
+  "name": "Filologiya va tillarni o‘qitish: arab tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5976,
+  "name": "Filologiya va tillarni o‘qitish: arab tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5937,
+  "name": "Filologiya va tillarni o‘qitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5942,
+  "name": "Filologiya va tillarni o‘qitish: koreys tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5932,
+  "name": "Filologiya va tillarni o‘qitish: rus tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5996,
+  "name": "Filologiya va tillarni o‘qitish: rus tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5928,
+  "name": "Filologiya va tillarni o‘qitish: xitoy tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 6006,
+  "name": "Filologiya va tillarni o‘qitish: xitoy tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5930,
+  "name": "Filologiya va tillarni o‘qitish: yapon tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5975,
+  "name": "Filologiya va tillarni o‘qitish: yapon tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5994,
+  "name": "Geodeziya, kartografiya va kadastr (funksiyalari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "geography"
+  ],
+  "contractFee": 15000000,
+  "scores": []
+ },
+ {
+  "id": 5969,
+  "name": "Iqtisodiyot (tarmoqlari va sohalari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5931,
+  "name": "Iqtisodiyot (tarmoqlari va sohalari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5922,
+  "name": "Jurnalistika (faoliyat turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 6008,
+  "name": "Jurnalistika (faoliyat turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5923,
+  "name": "Jurnalistika: internet jurnalistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5974,
+  "name": "Jurnalistika: internet jurnalistika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5929,
+  "name": "Kiberxavfsizlik injiniringi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "cybersecurity"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5955,
+  "name": "Kiberxavfsizlik injiniringi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "cybersecurity"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5944,
+  "name": "Logistika (yo‘nalishlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5952,
+  "name": "Logistika (yo‘nalishlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 6010,
+  "name": "Maktabgacha ta’lim",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5920,
+  "name": "Maktabgacha ta’lim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5956,
+  "name": "Marketing (tarmoqlar va sohalar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5935,
+  "name": "Marketing (tarmoqlar va sohalar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5936,
+  "name": "Matematika va informatika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5957,
+  "name": "Matematika va informatika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "computer-science",
+   "mathematics"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5970,
+  "name": "Mehmonxona xo‘jaligini tashkil etish va boshqarish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 6012,
+  "name": "Mehmonxona xo‘jaligini tashkil etish va boshqarish",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "contractFee": 15000000,
+  "scores": []
+ },
+ {
+  "id": 5924,
+  "name": "Menejment (tarmoqlar va sohalar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5962,
+  "name": "Menejment (tarmoqlar va sohalar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 6014,
+  "name": "Milliy g‘oya, ma’naviyat asoslari va huquq ta’limi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "law",
+   "education",
+   "philosophy"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5995,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5927,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5961,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5943,
+  "name": "Ona tili va adabiyot: rus tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5960,
+  "name": "Ona tili va adabiyot: rus tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5938,
+  "name": "O‘zbek tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5959,
+  "name": "O‘zbek tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5977,
+  "name": "Pedagogika va psixologiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5934,
+  "name": "Pedagogika va psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology",
+   "education"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5967,
+  "name": "Pediatriya ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 24000000,
+  "scores": []
+ },
+ {
+  "id": 5997,
+  "name": "Psixologiya (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5940,
+  "name": "Psixologiya (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5964,
+  "name": "Sanoat farmatsiyasi (turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "contractFee": 24000000,
+  "scores": []
+ },
+ {
+  "id": 5963,
+  "name": "Soliqlar va soliqqa tortish (faoliyat turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 5939,
+  "name": "Soliqlar va soliqqa tortish (faoliyat turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 5945,
+  "name": "Sport faoliyati: dzyudo",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5993,
+  "name": "Sport faoliyati: dzyudo",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5968,
+  "name": "sport faoliyati (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 6011,
+  "name": "sport faoliyati (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5948,
+  "name": "Sport faoliyati: futbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5999,
+  "name": "Sport faoliyati: futbol",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5950,
+  "name": "Sport faoliyati: karate VKF",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5992,
+  "name": "Sport faoliyati: karate VKF",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5946,
+  "name": "Sport faoliyati: kikboksing",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 5998,
+  "name": "Sport faoliyati: kikboksing",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5953,
+  "name": "Sport faoliyati: kurash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 6001,
+  "name": "Sport faoliyati: kurash",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5949,
+  "name": "Stomatologiya (yo‘nalishlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "dentistry"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 5925,
+  "name": "Sun’iy intellekt",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "artificial-intelligence",
+   "computer-science"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 6002,
+  "name": "Tarix",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "history"
+  ],
+  "contractFee": 16000000,
+  "scores": []
+ },
+ {
+  "id": 5918,
+  "name": "Tarix",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "history"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 6003,
+  "name": "Turizm (faoliyat yo‘nalishlari bo‘yicha )",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "contractFee": 15000000,
+  "scores": []
+ },
+ {
+  "id": 5954,
+  "name": "Turizm (faoliyat yo‘nalishlari bo‘yicha )",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ },
+ {
+  "id": 6004,
+  "name": "Xalqaro munosabatlar",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "contractFee": 17000000,
+  "scores": []
+ }
+]

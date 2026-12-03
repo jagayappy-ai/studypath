@@ -1,0 +1,128 @@
+[
+ {
+  "id": 16788,
+  "name": "Dorivor oʻsimliklarni yetishtirish va qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    75.6
+   ]
+  ]
+ },
+ {
+  "id": 14370,
+  "name": "Dorivor oʻsimliklarni yetishtirish va qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    86.7
+   ]
+  ]
+ },
+ {
+  "id": 17284,
+  "name": "Oziq-ovqat texnologiyasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "food-technology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 14369,
+  "name": "Oziq-ovqat texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "food-technology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58.9
+   ]
+  ]
+ },
+ {
+  "id": 17736,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    74.6
+   ]
+  ]
+ },
+ {
+  "id": 14371,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78.9
+   ]
+  ]
+ }
+]

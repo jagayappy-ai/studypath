@@ -4,17 +4,27 @@ import type { University } from '@/types';
 import { Badge } from '@/components/ui/Badge';
 import { useLocale } from '@/hooks/useLocale';
 import { formatNumber, formatUsd } from '@/lib/format';
+import { SourceNote } from '@/components/ui/SourceNote';
+import { useDataMeta } from '@/hooks/queries';
 import { Panel } from './shared';
 
 export function CostsTab({ university: u }: { university: University }) {
   const { t } = useTranslation();
   const { l, locale } = useLocale();
-  const range =
-    u.tuitionUsd.max === 0
-      ? t('common.free')
-      : u.tuitionUsd.min === u.tuitionUsd.max
-        ? formatUsd(u.tuitionUsd.min, locale)
-        : `${formatUsd(u.tuitionUsd.min, locale)} – ${formatUsd(u.tuitionUsd.max, locale)}`;
+  const meta = useDataMeta();
+  const usd = u.tuitionUsd;
+  const uzs = (n: number) => t('common.uzs', { amount: formatNumber(n, locale) });
+  const range = u.feeUzs
+    ? u.feeUzs[0] === u.feeUzs[1]
+      ? uzs(u.feeUzs[0])
+      : `${uzs(u.feeUzs[0])} – ${uzs(u.feeUzs[1])}`
+    : !usd
+      ? t('common.noData')
+      : usd.max === 0
+        ? t('common.free')
+        : usd.min === usd.max
+          ? formatUsd(usd.min, locale)
+          : `${formatUsd(usd.min, locale)} – ${formatUsd(usd.max, locale)}`;
   return (
     <div className="grid gap-6 lg:grid-cols-[1fr_1.5fr]">
       <Panel title={t('university.costs.title')}>
@@ -28,14 +38,28 @@ export function CostsTab({ university: u }: { university: University }) {
             <p className="text-muted text-sm">{t('common.perYear')}</p>
           </div>
         </div>
-        {u.local && (
+        {u.feeUzs && usd && (
           <p className="bg-bg mt-5 rounded-xl p-4 text-sm">
-            <span className="text-muted">{t('university.quotas.fee')}: </span>
+            <span className="text-muted">{t('university.costs.inUsd')}: </span>
             <strong>
-              {t('common.contractUzs', { amount: formatNumber(u.local.contractFeeUzs, locale) })}
+              {formatUsd(usd.min, locale)} – {formatUsd(usd.max, locale)}
             </strong>
+            {meta.data?.usdUzs && (
+              <span className="text-muted mt-1 block text-xs">
+                {t('university.costs.rate', { rate: formatNumber(meta.data.usdUzs, locale) })}
+              </span>
+            )}
           </p>
         )}
+        {u.feeUzs ? (
+          <>
+            <p className="text-muted mt-4 text-xs">{t('university.costs.feeNote')}</p>
+            <SourceNote source="dtm" href={u.sourceUrl} className="mt-2" />
+            <SourceNote source="rates" className="mt-1.5" />
+          </>
+        ) : usd ? (
+          <SourceNote approximate website={u.website} className="mt-5" />
+        ) : null}
         <p className="text-muted mt-5 text-sm">{t('university.costs.living')}</p>
       </Panel>
       <Panel title={t('university.costs.scholarships')}>

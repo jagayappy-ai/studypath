@@ -68,6 +68,9 @@ export function PrepareTab({ university: u }: { university: University }) {
           );
         })}
       </ol>
+      {!u.curated && u.kind !== 'dtm' && (
+        <p className="text-muted mt-6 text-xs">{t('university.generalGuidance')}</p>
+      )}
     </Panel>
   );
 }

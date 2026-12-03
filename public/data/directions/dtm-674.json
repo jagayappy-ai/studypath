@@ -1,0 +1,234 @@
+[
+ {
+  "id": 7166,
+  "name": "Arxitektura va dizayn",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "architecture",
+   "design"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7165,
+  "name": "Biotibbiyot muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7162,
+  "name": "Buxgalteriya va moliya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7154,
+  "name": "Informatika (Dasturiy ta'minot)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7161,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7158,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7157,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7155,
+  "name": "PR Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7164,
+  "name": "Sanoat muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7141,
+  "name": "Stomatologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "dentistry"
+  ],
+  "contractFee": 108000000,
+  "scores": []
+ },
+ {
+  "id": 7159,
+  "name": "Ta'lim muassasalarini boshqaruv bakalavri",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business",
+   "education"
+  ],
+  "contractFee": 54000000,
+  "scores": []
+ },
+ {
+  "id": 7142,
+  "name": "Tibbiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 135000000,
+  "scores": []
+ },
+ {
+  "id": 7163,
+  "name": "Turizm va mehmondo'stlik menejmenti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business",
+   "tourism"
+  ],
+  "contractFee": 81000000,
+  "scores": []
+ },
+ {
+  "id": 7160,
+  "name": "Xalqaro biznes",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business",
+   "international-relations"
+  ],
+  "contractFee": 94500000,
+  "scores": []
+ }
+]

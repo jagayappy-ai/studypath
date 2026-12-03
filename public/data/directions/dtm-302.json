@@ -1,0 +1,354 @@
+[
+ {
+  "id": 17996,
+  "name": "Filologiya va tillarni oʻqitish: oʻzbek tili",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    140.2
+   ]
+  ]
+ },
+ {
+  "id": 13786,
+  "name": "Filologiya va tillarni oʻqitish: oʻzbek tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    161.4
+   ],
+   [
+    2024,
+    null,
+    123.6
+   ]
+  ]
+ },
+ {
+  "id": 17998,
+  "name": "Ijtimoiy ish",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.1
+   ]
+  ]
+ },
+ {
+  "id": 13794,
+  "name": "Ijtimoiy ish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.3
+   ]
+  ]
+ },
+ {
+  "id": 13791,
+  "name": "Kompyuter lingvistikasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Matematika"
+  ],
+  "fields": [
+   "linguistics",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    114
+   ],
+   [
+    2024,
+    null,
+    103.5
+   ]
+  ]
+ },
+ {
+  "id": 13790,
+  "name": "Noshirlik ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    142
+   ],
+   [
+    2024,
+    null,
+    119.4
+   ]
+  ]
+ },
+ {
+  "id": 17273,
+  "name": "Oʻzbek tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    139
+   ],
+   [
+    2024,
+    null,
+    116.5
+   ]
+  ]
+ },
+ {
+  "id": 13785,
+  "name": "Oʻzbek tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    157.1
+   ],
+   [
+    2024,
+    null,
+    118.4
+   ]
+  ]
+ },
+ {
+  "id": 13792,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78
+   ],
+   [
+    2024,
+    null,
+    90.2
+   ]
+  ]
+ },
+ {
+  "id": 17997,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.8
+   ]
+  ]
+ },
+ {
+  "id": 13793,
+  "name": "Sotsiologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    67
+   ],
+   [
+    2024,
+    null,
+    61.7
+   ]
+  ]
+ },
+ {
+  "id": 13788,
+  "name": "Tarjima nazariyasi va amaliyoti: fransuz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fransuz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    58.8
+   ]
+  ]
+ },
+ {
+  "id": 13787,
+  "name": "Tarjima nazariyasi va amaliyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    174
+   ],
+   [
+    2024,
+    null,
+    162.2
+   ]
+  ]
+ },
+ {
+  "id": 13789,
+  "name": "Tarjima nazariyasi va amaliyoti: nemis tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Nemis tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    79.1
+   ],
+   [
+    2023,
+    null,
+    71.2
+   ]
+  ]
+ }
+]

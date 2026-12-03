@@ -1,0 +1,353 @@
+[
+ {
+  "id": 13338,
+  "name": "Buxgalteriya hisobi va moliya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 13337,
+  "name": "Buxgalteriya hisobi va moliya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 13339,
+  "name": "Buxgalteriya hisobi va moliya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 13291,
+  "name": "Davlat va jamiyat boshqaruvi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 13293,
+  "name": "Davlat va jamiyat boshqaruvi(eng)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "contractFee": 22000000,
+  "scores": []
+ },
+ {
+  "id": 13292,
+  "name": "Davlat va jamiyat boshqaruvi(rus)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "contractFee": 22000000,
+  "scores": []
+ },
+ {
+  "id": 13346,
+  "name": "Ingliz tili va uni xorijiy til sifatida o'qitish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 13348,
+  "name": "Ingliz tili va uni xorijiy til sifatida o'qitish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 13347,
+  "name": "Ingliz tili va uni xorijiy til sifatida o'qitish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 13308,
+  "name": "Iqtisodiyot va biznes tahlil",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "business"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 13294,
+  "name": "Iqtisodiyot va biznes tahlil",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "business"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 13336,
+  "name": "Iqtisodiyot va biznes tahlil",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "business"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 13340,
+  "name": "Kompyuter ilmlari.",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 13341,
+  "name": "Kompyuter ilmlari.",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 13342,
+  "name": "Kompyuter ilmlari.",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 13350,
+  "name": "Raqamli marketing va menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 13349,
+  "name": "Raqamli marketing va menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 13351,
+  "name": "Raqamli marketing va menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business",
+   "marketing"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 13343,
+  "name": "Xorijiy mamlakatalar iqtisodiyoti va mamlakatshunoslik(yaponshunoslik)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "international-relations"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 13345,
+  "name": "Xorijiy mamlakatalar iqtisodiyoti va mamlakatshunoslik(yaponshunoslik)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "international-relations"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 13344,
+  "name": "Xorijiy mamlakatlar iqtisodiyoti va mamlakatshunoslik(yaponshunoslik)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "international-relations"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ }
+]

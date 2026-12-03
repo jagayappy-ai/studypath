@@ -1,8 +1,6 @@
-import { foreignUniversities } from '@/data/foreignUniversities';
-import { localUniversities } from '@/data/localUniversities';
 import { normalize } from '@/lib/format';
-import type { DirectoryEntry } from '@/types';
-import { resources } from '@/i18n';
+import type { DirectoryEntry, University } from '@/types';
+import { getStore } from './dataStore';
 
 /**
  * Global university directory from the free Hipolabs API
@@ -24,29 +22,46 @@ export interface DirectoryResult {
   items: DirectoryEntry[];
 }
 
-const OWN = [...foreignUniversities, ...localUniversities];
+const domainOf = (url?: string) =>
+  url
+    ?.toLowerCase()
+    .replace(/^https?:\/\//, '')
+    .replace(/^www\./, '')
+    .replace(/\/.*$/, '');
 
-function linkOwn(entry: DirectoryEntry): DirectoryEntry {
+function linkOwn(own: University[], entry: DirectoryEntry): DirectoryEntry {
   const n = normalize(entry.name);
-  const own = OWN.find((u) => normalize(u.name) === n);
-  return own ? { ...entry, universityId: own.id } : entry;
+  const d = domainOf(entry.website);
+  const match = own.find(
+    (u) =>
+      normalize(u.name) === n ||
+      (d && u.country === entry.countryCode && domainOf(u.website) === d),
+  );
+  return match ? { ...entry, universityId: match.id } : entry;
 }
 
-function fallback(query: string): DirectoryEntry[] {
+function fallback(own: University[], query: string): DirectoryEntry[] {
   const q = normalize(query);
-  return OWN.filter((u) => normalize(`${u.name} ${u.shortName}`).includes(q)).map((u) => ({
-    name: u.name,
-    country: resources.en.translation.countries[u.country],
-    countryCode: u.country,
-    website: u.website,
-    universityId: u.id,
-  }));
+  const regionNames =
+    typeof Intl.DisplayNames === 'function'
+      ? new Intl.DisplayNames(['en'], { type: 'region' })
+      : null;
+  return own
+    .filter((u) => normalize(`${u.name} ${u.shortName ?? ''}`).includes(q))
+    .map((u) => ({
+      name: u.name,
+      country: regionNames?.of(u.country) ?? u.country,
+      countryCode: u.country,
+      website: u.website,
+      universityId: u.id,
+    }));
 }
 
 /** Searches the global directory by name; falls back to local data on any failure. */
 export async function searchDirectory(query: string, limit = 12): Promise<DirectoryResult> {
   const q = query.trim();
   if (q.length < 3) return { source: 'live', items: [] };
+  const { all } = await getStore();
   try {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 6000);
@@ -67,7 +82,7 @@ export async function searchDirectory(query: string, limit = 12): Promise<Direct
       })
       .slice(0, limit)
       .map((d) =>
-        linkOwn({
+        linkOwn(all, {
           name: d.name,
           country: d.country,
           countryCode: d.alpha_two_code,
@@ -76,6 +91,6 @@ export async function searchDirectory(query: string, limit = 12): Promise<Direct
       );
     return { source: 'live', items };
   } catch {
-    return { source: 'fallback', items: fallback(q).slice(0, limit) };
+    return { source: 'fallback', items: fallback(all, q).slice(0, limit) };
   }
 }

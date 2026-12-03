@@ -1,0 +1,194 @@
+[
+ {
+  "id": 13677,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.2
+   ],
+   [
+    2024,
+    null,
+    58.6
+   ]
+  ]
+ },
+ {
+  "id": 13676,
+  "name": "Bank ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95.9
+   ],
+   [
+    2024,
+    null,
+    78.5
+   ]
+  ]
+ },
+ {
+  "id": 13673,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    80.9
+   ],
+   [
+    2024,
+    null,
+    74.4
+   ],
+   [
+    2023,
+    null,
+    72.9
+   ]
+  ]
+ },
+ {
+  "id": 13672,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    111.3
+   ],
+   [
+    2024,
+    null,
+    86
+   ]
+  ]
+ },
+ {
+  "id": 13675,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    80.9
+   ],
+   [
+    2024,
+    null,
+    74.7
+   ],
+   [
+    2023,
+    null,
+    73.4
+   ]
+  ]
+ },
+ {
+  "id": 13674,
+  "name": "Soliqlar va soliqqa tortish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83.2
+   ],
+   [
+    2024,
+    null,
+    68.9
+   ]
+  ]
+ },
+ {
+  "id": 13678,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    75.6
+   ],
+   [
+    2024,
+    null,
+    92.8
+   ]
+  ]
+ }
+]

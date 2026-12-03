@@ -1,0 +1,855 @@
+[
+ {
+  "id": 15284,
+  "name": "Agrokimyo va tuproqshunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture",
+   "chemistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    80.9
+   ],
+   [
+    2024,
+    null,
+    100
+   ]
+  ]
+ },
+ {
+  "id": 16840,
+  "name": "Agronomiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    80.7
+   ]
+  ]
+ },
+ {
+  "id": 15285,
+  "name": "Agronomiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    84
+   ],
+   [
+    2024,
+    null,
+    99.7
+   ]
+  ]
+ },
+ {
+  "id": 15280,
+  "name": "Biznesni boshqarish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    74.6
+   ],
+   [
+    2024,
+    null,
+    70.6
+   ]
+  ]
+ },
+ {
+  "id": 17895,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65
+   ]
+  ]
+ },
+ {
+  "id": 15278,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78.3
+   ],
+   [
+    2024,
+    null,
+    66.5
+   ]
+  ]
+ },
+ {
+  "id": 15292,
+  "name": "Dorivor oʻsimliklarni yetishtirish va qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    103.6
+   ],
+   [
+    2024,
+    null,
+    100.8
+   ]
+  ]
+ },
+ {
+  "id": 15281,
+  "name": "Ekologiya va atrof-muhit muhofazasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.1
+   ],
+   [
+    2024,
+    null,
+    71.4
+   ]
+  ]
+ },
+ {
+  "id": 15294,
+  "name": "Gidrotexnika inshootlari va nasos stansiyalaridan foydalanish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.7
+   ],
+   [
+    2024,
+    null,
+    56.9
+   ],
+   [
+    2023,
+    null,
+    60.2
+   ]
+  ]
+ },
+ {
+  "id": 16951,
+  "name": "Gidrotexnika inshootlari va nasos stansiyalaridan foydalanish",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "civil-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.5
+   ]
+  ]
+ },
+ {
+  "id": 15290,
+  "name": "Ipakchilik va tutchilik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    79.9
+   ],
+   [
+    2024,
+    null,
+    79.7
+   ]
+  ]
+ },
+ {
+  "id": 17894,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63
+   ]
+  ]
+ },
+ {
+  "id": 15277,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    94.6
+   ],
+   [
+    2024,
+    null,
+    74.8
+   ]
+  ]
+ },
+ {
+  "id": 15298,
+  "name": "Logistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    77.1
+   ],
+   [
+    2024,
+    null,
+    70.4
+   ]
+  ]
+ },
+ {
+  "id": 17896,
+  "name": "Logistika",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.4
+   ]
+  ]
+ },
+ {
+  "id": 15291,
+  "name": "Meva-sabzavotchilik va uzumchilik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    87.1
+   ],
+   [
+    2024,
+    null,
+    77.7
+   ],
+   [
+    2023,
+    null,
+    60.7
+   ]
+  ]
+ },
+ {
+  "id": 15279,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    79.9
+   ],
+   [
+    2024,
+    null,
+    64.5
+   ]
+  ]
+ },
+ {
+  "id": 15296,
+  "name": "Oʻrmonchilik va aholi yashash joylarini koʻkalamzorlashtirish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    76.5
+   ],
+   [
+    2024,
+    null,
+    74.3
+   ],
+   [
+    2023,
+    null,
+    67.1
+   ]
+  ]
+ },
+ {
+  "id": 15286,
+  "name": "Oʻsimliklar himoyasi va karantini",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    67.2
+   ],
+   [
+    2024,
+    null,
+    62
+   ],
+   [
+    2023,
+    null,
+    58.7
+   ]
+  ]
+ },
+ {
+  "id": 17265,
+  "name": "Oʻsimliklar himoyasi va karantini",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.9
+   ]
+  ]
+ },
+ {
+  "id": 15287,
+  "name": "Qishloq xoʻjaligi ekinlari seleksiyasi va urugʻchiligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    90
+   ],
+   [
+    2024,
+    null,
+    79.9
+   ]
+  ]
+ },
+ {
+  "id": 15283,
+  "name": "Qishloq xoʻjaligini mexanizatsiyalashtirish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering",
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ],
+   [
+    2024,
+    null,
+    56.7
+   ],
+   [
+    2023,
+    null,
+    59.7
+   ]
+  ]
+ },
+ {
+  "id": 17316,
+  "name": "Qishloq xoʻjaligini mexanizatsiyalashtirish",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mechanical-engineering",
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17322,
+  "name": "Qishloq xoʻjalik mahsulotlarini saqlash va qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "food-technology",
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58
+   ]
+  ]
+ },
+ {
+  "id": 15288,
+  "name": "Qishloq xoʻjalik mahsulotlarini saqlash va qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "food-technology",
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.1
+   ],
+   [
+    2024,
+    null,
+    60.9
+   ],
+   [
+    2023,
+    null,
+    67.2
+   ]
+  ]
+ },
+ {
+  "id": 15293,
+  "name": "Suv xoʻjaligi va melioratsiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ],
+   [
+    2024,
+    null,
+    56.7
+   ],
+   [
+    2023,
+    null,
+    79.6
+   ]
+  ]
+ },
+ {
+  "id": 17392,
+  "name": "Suv xoʻjaligi va melioratsiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17437,
+  "name": "Texnologik jarayonlar va ishlab chiqarishni avtomatlashtirish",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 15282,
+  "name": "Texnologik jarayonlar va ishlab chiqarishni avtomatlashtirish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "electrical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.9
+   ],
+   [
+    2024,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 17473,
+  "name": "Veterinariya meditsinasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "veterinary"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    81.9
+   ]
+  ]
+ },
+ {
+  "id": 15297,
+  "name": "Veterinariya meditsinasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "veterinary"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    86.2
+   ],
+   [
+    2024,
+    null,
+    92.9
+   ]
+  ]
+ },
+ {
+  "id": 15295,
+  "name": "Yer kadastri va yer tuzish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "geography"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62.4
+   ],
+   [
+    2024,
+    null,
+    61
+   ],
+   [
+    2023,
+    null,
+    57.1
+   ]
+  ]
+ },
+ {
+  "id": 15289,
+  "name": "Zooinjeneriya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83.9
+   ],
+   [
+    2024,
+    null,
+    79.7
+   ],
+   [
+    2023,
+    null,
+    60
+   ]
+  ]
+ }
+]

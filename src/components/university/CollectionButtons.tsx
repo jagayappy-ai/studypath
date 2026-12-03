@@ -33,7 +33,7 @@ export function SaveButton({
         aria-label={label}
         title={saved ? t('common.saved') : t('common.save')}
         className={cn(
-          'grid size-9 place-items-center rounded-full shadow-[var(--shadow-soft)] backdrop-blur transition-colors',
+          'grid size-11 place-items-center rounded-full shadow-[var(--shadow-soft)] backdrop-blur transition-colors',
           saved ? 'bg-accent text-[#2b1a00]' : 'bg-surface/90 text-ink hover:bg-surface',
           className,
         )}

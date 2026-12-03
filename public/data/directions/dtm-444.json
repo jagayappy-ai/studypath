@@ -1,0 +1,489 @@
+[
+ {
+  "id": 16237,
+  "name": "Biotibbiyot muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 15348,
+  "name": "Biotibbiyot muhandisligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "medicine",
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82.7
+   ]
+  ]
+ },
+ {
+  "id": 15350,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    183.5
+   ]
+  ]
+ },
+ {
+  "id": 16239,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    158.9
+   ]
+  ]
+ },
+ {
+  "id": 15346,
+  "name": "Ekologiya va atrof-muhit muhofazasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    107
+   ]
+  ]
+ },
+ {
+  "id": 16235,
+  "name": "Ekologiya va atrof-muhit muhofazasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.9
+   ]
+  ]
+ },
+ {
+  "id": 16244,
+  "name": "Farmatsiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    79
+   ]
+  ]
+ },
+ {
+  "id": 15355,
+  "name": "Farmatsiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    135.8
+   ]
+  ]
+ },
+ {
+  "id": 16243,
+  "name": "Fundamental tibbiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.3
+   ]
+  ]
+ },
+ {
+  "id": 15354,
+  "name": "Fundamental tibbiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    131
+   ]
+  ]
+ },
+ {
+  "id": 16236,
+  "name": "Kimyo",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "chemistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.5
+   ]
+  ]
+ },
+ {
+  "id": 15347,
+  "name": "Kimyo",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "chemistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    79.7
+   ]
+  ]
+ },
+ {
+  "id": 15344,
+  "name": "Maxsus pedagogika: surdotarjimonlik faoliyati",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15345,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    128.2
+   ]
+  ]
+ },
+ {
+  "id": 16234,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    113.8
+   ]
+  ]
+ },
+ {
+  "id": 15353,
+  "name": "Oliy hamshiralik ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    146.4
+   ]
+  ]
+ },
+ {
+  "id": 16242,
+  "name": "Oliy hamshiralik ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "nursing",
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    111.4
+   ]
+  ]
+ },
+ {
+  "id": 15351,
+  "name": "Pediatriya ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    173.4
+   ]
+  ]
+ },
+ {
+  "id": 16240,
+  "name": "Pediatriya ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    144
+   ]
+  ]
+ },
+ {
+  "id": 16238,
+  "name": "Stomatologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "dentistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    152.1
+   ]
+  ]
+ },
+ {
+  "id": 15349,
+  "name": "Stomatologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "dentistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    170.3
+   ]
+  ]
+ },
+ {
+  "id": 16241,
+  "name": "Tibbiy profilaktika ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    68.6
+   ]
+  ]
+ },
+ {
+  "id": 15352,
+  "name": "Tibbiy profilaktika ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    127.4
+   ]
+  ]
+ }
+]

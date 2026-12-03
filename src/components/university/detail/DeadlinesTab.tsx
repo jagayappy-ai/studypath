@@ -5,6 +5,7 @@ import { Badge } from '@/components/ui/Badge';
 import { useLocale } from '@/hooks/useLocale';
 import { daysUntil, formatDate } from '@/lib/format';
 import { cn } from '@/lib/cn';
+import { SourceNote } from '@/components/ui/SourceNote';
 import { Panel } from './shared';
 
 export function DeadlinesTab({ university: u }: { university: University }) {
@@ -57,6 +58,7 @@ export function DeadlinesTab({ university: u }: { university: University }) {
           );
         })}
       </ol>
+      <SourceNote approximate website={u.website} className="mt-6" />
     </Panel>
   );
 }

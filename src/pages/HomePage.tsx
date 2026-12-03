@@ -19,7 +19,6 @@ import { HeroSearch } from '@/components/search/HeroSearch';
 import { UniversityMiniCard } from '@/components/university/UniversityCard';
 import { useFeaturedUniversities, useSiteStats } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
-import { heroPhotos } from '@/data/photos';
 import { professions } from '@/data/professions';
 import { POPULAR_QUERIES } from '@/services';
 import type { CountryCode } from '@/types';
@@ -77,6 +76,7 @@ function FloatingCountry({
   className: string;
   delay: number;
 }) {
+  const { country } = useLocale();
   const { t } = useTranslation();
   return (
     <motion.div
@@ -94,7 +94,7 @@ function FloatingCountry({
       >
         <Flag code={code} className="h-5 w-[30px]" />
         <span className="leading-tight">
-          <span className="text-ink block text-sm font-bold">{t(`countries.${code}`)}</span>
+          <span className="text-ink block text-sm font-bold">{country(code)}</span>
           <span className="text-muted block text-xs">
             {count} {t('home.floatingLabel')}
           </span>
@@ -106,14 +106,36 @@ function FloatingCountry({
 
 function HeroVisual() {
   const { data: stats } = useSiteStats();
+  const { data: featured } = useFeaturedUniversities();
+  const { name } = useLocale();
+  const shots = (featured ?? []).filter((u) => u.photo).slice(0, 3);
+  const shot = (i: number) => shots[i];
   const count = (code: CountryCode) => stats?.byCountry.find((c) => c.code === code)?.count ?? 0;
   return (
     <div className="relative mx-auto hidden w-full max-w-[460px] lg:block">
       <div className="grid grid-cols-[1.25fr_1fr] gap-4">
-        <Photo src={heroPhotos[0]} alt="" eager className="row-span-2 aspect-[3/4.3] rounded-2xl" />
-        <Photo src={heroPhotos[1]} alt="" eager className="mt-10 aspect-square rounded-2xl" />
+        <Photo
+          src={shot(0)?.photo}
+          alt={shot(0) ? name(shot(0)) : ''}
+          fallbackLabel={shot(0)?.shortName}
+          eager
+          className="row-span-2 aspect-[3/4.3] rounded-2xl"
+        />
+        <Photo
+          src={shot(1)?.photo}
+          alt={shot(1) ? name(shot(1)) : ''}
+          fallbackLabel={shot(1)?.shortName}
+          eager
+          className="mt-10 aspect-square rounded-2xl"
+        />
         <div className="relative">
-          <Photo src={heroPhotos[2]} alt="" eager className="aspect-[4/3.4] rounded-2xl" />
+          <Photo
+            src={shot(2)?.photo}
+            alt={shot(2) ? name(shot(2)) : ''}
+            fallbackLabel={shot(2)?.shortName}
+            eager
+            className="aspect-[4/3.4] rounded-2xl"
+          />
         </div>
       </div>
       <div
@@ -132,7 +154,7 @@ function Stats() {
   const items = [
     { value: data?.universities, label: t('home.stats.universities') },
     { value: data?.countries, label: t('home.stats.countries') },
-    { value: data?.scholarships, label: t('home.stats.scholarships') },
+    { value: data?.directions, label: t('home.stats.directions') },
     { value: professions.length, label: t('home.stats.professions') },
   ];
   return (
@@ -181,7 +203,7 @@ function Strip() {
             type="button"
             onClick={() => scroll(-1)}
             aria-label={t('pagination.prev')}
-            className="border-line bg-surface hover:border-muted/60 grid size-10 place-items-center rounded-full border"
+            className="border-line bg-surface hover:border-muted/60 grid size-11 place-items-center rounded-full border"
           >
             <ChevronLeft className="size-4" aria-hidden />
           </button>
@@ -189,7 +211,7 @@ function Strip() {
             type="button"
             onClick={() => scroll(1)}
             aria-label={t('pagination.next')}
-            className="border-line bg-surface hover:border-muted/60 grid size-10 place-items-center rounded-full border"
+            className="border-line bg-surface hover:border-muted/60 grid size-11 place-items-center rounded-full border"
           >
             <ChevronRight className="size-4" aria-hidden />
           </button>

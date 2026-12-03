@@ -3,18 +3,20 @@ import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { cn } from '@/lib/cn';
 
+/** QS world rank badge (hand-collected, so only shown when known). */
 export function RankBadge({
   university,
   className,
 }: {
-  university: Pick<University, 'rank' | 'section'>;
+  university: Pick<University, 'rank'>;
   className?: string;
 }) {
   const { t } = useTranslation();
-  const label = university.section === 'local' ? t('common.nationalRank') : t('common.worldRank');
+  if (university.rank === undefined) return null;
+  const label = t('common.worldRank');
   return (
     <span
-      title={label}
+      title={`${label} (QS, ${t('common.approx')})`}
       className={cn(
         'bg-surface/95 text-ink inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-bold shadow-[var(--shadow-soft)]',
         className,
@@ -22,9 +24,7 @@ export function RankBadge({
     >
       <Trophy className="text-accent size-3.5" aria-hidden />
       <span className="sr-only">{label}:</span>#{university.rank}
-      <span className="text-muted font-semibold">
-        {university.section === 'local' ? 'UZ' : 'QS'}
-      </span>
+      <span className="text-muted font-semibold">QS</span>
     </span>
   );
 }

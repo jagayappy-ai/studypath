@@ -1,0 +1,143 @@
+[
+ {
+  "id": 15773,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    148.2
+   ],
+   [
+    2024,
+    null,
+    118.5
+   ]
+  ]
+ },
+ {
+  "id": 17027,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    115.6
+   ]
+  ]
+ },
+ {
+  "id": 15772,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    93.4
+   ],
+   [
+    2024,
+    null,
+    87.5
+   ]
+  ]
+ },
+ {
+  "id": 17306,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    70.9
+   ]
+  ]
+ },
+ {
+  "id": 15774,
+  "name": "Yurisprudensiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Davlat va huquq asoslari",
+   "Chet tili"
+  ],
+  "fields": [
+   "law"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    169.1
+   ],
+   [
+    2024,
+    null,
+    164.9
+   ]
+  ]
+ },
+ {
+  "id": 17518,
+  "name": "Yurisprudensiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Davlat va huquq asoslari",
+   "Chet tili"
+  ],
+  "fields": [
+   "law"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    165.1
+   ]
+  ]
+ }
+]

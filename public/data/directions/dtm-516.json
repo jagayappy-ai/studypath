@@ -1,0 +1,391 @@
+[
+ {
+  "id": 12935,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "contractFee": 33000000,
+  "scores": []
+ },
+ {
+  "id": 5690,
+  "name": "Axborot tizimlari va texnologiyalari (tarmoqlar va sohalar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 5693,
+  "name": "Bank ishi va auditi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 13000000,
+  "scores": []
+ },
+ {
+  "id": 5692,
+  "name": "Bank ishi va auditi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance",
+   "accounting"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 12936,
+  "name": "Biznesni boshqarish (Master of business Administration - MBA)",
+  "degree": "master",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business"
+  ],
+  "contractFee": 65000000,
+  "scores": []
+ },
+ {
+  "id": 12931,
+  "name": "Biznes va menejment (Xalqaro biznes boshqaruv)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business",
+   "international-relations"
+  ],
+  "contractFee": 33000000,
+  "scores": []
+ },
+ {
+  "id": 5676,
+  "name": "Boshlang‘ich ta’lim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 12932,
+  "name": "Buxgalteriya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "contractFee": 33000000,
+  "scores": []
+ },
+ {
+  "id": 5680,
+  "name": "Buxgalteriya hisobi va audit (tarmoqlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 5681,
+  "name": "Buxgalteriya hisobi va audit (tarmoqlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "contractFee": 13000000,
+  "scores": []
+ },
+ {
+  "id": 5682,
+  "name": "Filologiya va tillarni o'qitish (Ingliz tili)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 12930,
+  "name": "Iqtisodiyot (tarmoqlari va sohalari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 13000000,
+  "scores": []
+ },
+ {
+  "id": 5698,
+  "name": "Iqtisodiyot (tarmoqlari va sohalari bo‘yicha)",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 5678,
+  "name": "Iqtisodiyot (tarmoqlari va sohalari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 12933,
+  "name": "Logistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "contractFee": 33000000,
+  "scores": []
+ },
+ {
+  "id": 5694,
+  "name": "Logistika (yo‘nalishlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 5695,
+  "name": "Logistika (yo‘nalishlar bo‘yicha)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "logistics"
+  ],
+  "contractFee": 13000000,
+  "scores": []
+ },
+ {
+  "id": 5674,
+  "name": "Maktabgacha ta’lim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 5685,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "contractFee": 13000000,
+  "scores": []
+ },
+ {
+  "id": 5684,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 5688,
+  "name": "Pedagogika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "education"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 5686,
+  "name": "Psixologiya (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "contractFee": 20000000,
+  "scores": []
+ },
+ {
+  "id": 5687,
+  "name": "Psixologiya (faoliyat turlari bo'yicha)",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "contractFee": 13000000,
+  "scores": []
+ },
+ {
+  "id": 12934,
+  "name": "Turizm menejmenti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "en",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business",
+   "tourism"
+  ],
+  "contractFee": 33000000,
+  "scores": []
+ }
+]

@@ -1,0 +1,1448 @@
+[
+ {
+  "id": 16713,
+  "name": "Adaptiv jismoniy tarbiya va sport",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.5
+   ],
+   [
+    2024,
+    null,
+    121.6
+   ]
+  ]
+ },
+ {
+  "id": 15717,
+  "name": "Adaptiv jismoniy tarbiya va sport",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    121.9
+   ],
+   [
+    2024,
+    null,
+    120.9
+   ]
+  ]
+ },
+ {
+  "id": 15690,
+  "name": "Jismoniy madaniyat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    115.2
+   ]
+  ]
+ },
+ {
+  "id": 16686,
+  "name": "Jismoniy madaniyat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    115
+   ]
+  ]
+ },
+ {
+  "id": 15691,
+  "name": "Sport faoliyati: akademik eshkak eshish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16687,
+  "name": "Sport faoliyati: akademik eshkak eshish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    90.3
+   ],
+   [
+    2024,
+    null,
+    111.7
+   ]
+  ]
+ },
+ {
+  "id": 15692,
+  "name": "Sport faoliyati: badiiy gimnastika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    104.2
+   ],
+   [
+    2024,
+    null,
+    103.3
+   ]
+  ]
+ },
+ {
+  "id": 16688,
+  "name": "Sport faoliyati: badiiy gimnastika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    144.7
+   ],
+   [
+    2024,
+    null,
+    110.3
+   ]
+  ]
+ },
+ {
+  "id": 15693,
+  "name": "Sport faoliyati: badminton",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    131
+   ],
+   [
+    2024,
+    null,
+    86.1
+   ]
+  ]
+ },
+ {
+  "id": 16689,
+  "name": "Sport faoliyati: badminton",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    107.6
+   ]
+  ]
+ },
+ {
+  "id": 16691,
+  "name": "Sport faoliyati: basketbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78.6
+   ],
+   [
+    2024,
+    null,
+    68.2
+   ]
+  ]
+ },
+ {
+  "id": 15695,
+  "name": "Sport faoliyati: basketbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    93.3
+   ],
+   [
+    2024,
+    null,
+    77.5
+   ]
+  ]
+ },
+ {
+  "id": 15694,
+  "name": "Sport faoliyati: baydarka va kanoeda eshkak eshish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    123.5
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16690,
+  "name": "Sport faoliyati: baydarka va kanoeda eshkak eshish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    98.4
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16692,
+  "name": "Sport faoliyati: boks",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    96.3
+   ],
+   [
+    2024,
+    null,
+    106.8
+   ]
+  ]
+ },
+ {
+  "id": 15696,
+  "name": "Sport faoliyati: boks",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    108.1
+   ],
+   [
+    2024,
+    null,
+    93.3
+   ]
+  ]
+ },
+ {
+  "id": 16695,
+  "name": "Sport faoliyati: dzyudo",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.8
+   ],
+   [
+    2024,
+    null,
+    106.7
+   ]
+  ]
+ },
+ {
+  "id": 15699,
+  "name": "Sport faoliyati: dzyudo",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    148.4
+   ],
+   [
+    2024,
+    null,
+    104.7
+   ]
+  ]
+ },
+ {
+  "id": 15715,
+  "name": "Sport faoliyati: erkin kurash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    100.5
+   ],
+   [
+    2024,
+    null,
+    59.3
+   ]
+  ]
+ },
+ {
+  "id": 16711,
+  "name": "Sport faoliyati: erkin kurash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    81.1
+   ],
+   [
+    2024,
+    null,
+    118.6
+   ]
+  ]
+ },
+ {
+  "id": 15713,
+  "name": "Sport faoliyati: futbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78.9
+   ],
+   [
+    2024,
+    null,
+    62.2
+   ]
+  ]
+ },
+ {
+  "id": 16709,
+  "name": "Sport faoliyati: futbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.4
+   ],
+   [
+    2024,
+    null,
+    110.4
+   ]
+  ]
+ },
+ {
+  "id": 16697,
+  "name": "Sport faoliyati: kamondan otish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.2
+   ],
+   [
+    2024,
+    null,
+    84.4
+   ]
+  ]
+ },
+ {
+  "id": 15701,
+  "name": "Sport faoliyati: kamondan otish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    89.3
+   ],
+   [
+    2024,
+    null,
+    80.5
+   ]
+  ]
+ },
+ {
+  "id": 15702,
+  "name": "Sport faoliyati: karate WKF",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    91.3
+   ],
+   [
+    2024,
+    null,
+    61
+   ]
+  ]
+ },
+ {
+  "id": 16698,
+  "name": "Sport faoliyati: karate WKF",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    99.2
+   ],
+   [
+    2024,
+    null,
+    79.2
+   ]
+  ]
+ },
+ {
+  "id": 16699,
+  "name": "Sport faoliyati: kurash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    107
+   ],
+   [
+    2024,
+    null,
+    129.7
+   ]
+  ]
+ },
+ {
+  "id": 15703,
+  "name": "Sport faoliyati: kurash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.4
+   ],
+   [
+    2024,
+    null,
+    101
+   ]
+  ]
+ },
+ {
+  "id": 15706,
+  "name": "Sport faoliyati: mini-futbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    86.1
+   ],
+   [
+    2024,
+    null,
+    108.5
+   ]
+  ]
+ },
+ {
+  "id": 16702,
+  "name": "Sport faoliyati: mini-futbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    107.7
+   ],
+   [
+    2024,
+    null,
+    80.1
+   ]
+  ]
+ },
+ {
+  "id": 16703,
+  "name": "Sport faoliyati: ogʻir atletika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    133.4
+   ],
+   [
+    2024,
+    null,
+    153.3
+   ]
+  ]
+ },
+ {
+  "id": 15707,
+  "name": "Sport faoliyati: ogʻir atletika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    127.3
+   ],
+   [
+    2024,
+    null,
+    122.3
+   ]
+  ]
+ },
+ {
+  "id": 15704,
+  "name": "Sport faoliyati: qilichbozlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16700,
+  "name": "Sport faoliyati: qilichbozlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16701,
+  "name": "Sport faoliyati: qoʻl toʻpi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.6
+   ],
+   [
+    2024,
+    null,
+    58.2
+   ]
+  ]
+ },
+ {
+  "id": 15705,
+  "name": "Sport faoliyati: qoʻl toʻpi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.9
+   ],
+   [
+    2024,
+    null,
+    87.7
+   ]
+  ]
+ },
+ {
+  "id": 16704,
+  "name": "Sport faoliyati: regbi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.7
+   ],
+   [
+    2024,
+    null,
+    77.9
+   ]
+  ]
+ },
+ {
+  "id": 15708,
+  "name": "Sport faoliyati: regbi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15714,
+  "name": "Sport faoliyati: shaxmat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    74
+   ],
+   [
+    2024,
+    null,
+    80.5
+   ]
+  ]
+ },
+ {
+  "id": 16710,
+  "name": "Sport faoliyati: shaxmat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16705,
+  "name": "Sport faoliyati: stol tennisi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    137
+   ],
+   [
+    2024,
+    null,
+    137.7
+   ]
+  ]
+ },
+ {
+  "id": 15709,
+  "name": "Sport faoliyati: stol tennisi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    81.4
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15710,
+  "name": "Sport faoliyati: suzish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    68
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16706,
+  "name": "Sport faoliyati: suzish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    75.5
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15711,
+  "name": "Sport faoliyati: taekvondo WTF",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    70.3
+   ],
+   [
+    2024,
+    null,
+    76.6
+   ]
+  ]
+ },
+ {
+  "id": 16707,
+  "name": "Sport faoliyati: taekvondo WTF",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    72
+   ],
+   [
+    2024,
+    null,
+    85.8
+   ]
+  ]
+ },
+ {
+  "id": 15712,
+  "name": "Sport faoliyati: tennis",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    91.1
+   ],
+   [
+    2024,
+    null,
+    83.5
+   ]
+  ]
+ },
+ {
+  "id": 16708,
+  "name": "Sport faoliyati: tennis",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    72.8
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16693,
+  "name": "Sport faoliyati: velosport",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83.9
+   ],
+   [
+    2024,
+    null,
+    123.9
+   ]
+  ]
+ },
+ {
+  "id": 15697,
+  "name": "Sport faoliyati: velosport",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    98.3
+   ],
+   [
+    2024,
+    null,
+    136.1
+   ]
+  ]
+ },
+ {
+  "id": 15698,
+  "name": "Sport faoliyati: voleybol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    76.8
+   ],
+   [
+    2024,
+    null,
+    96
+   ]
+  ]
+ },
+ {
+  "id": 16694,
+  "name": "Sport faoliyati: voleybol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    84.3
+   ],
+   [
+    2024,
+    null,
+    112.3
+   ]
+  ]
+ },
+ {
+  "id": 16696,
+  "name": "Sport faoliyati: yengil atletika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    70.7
+   ],
+   [
+    2024,
+    null,
+    64.8
+   ]
+  ]
+ },
+ {
+  "id": 15700,
+  "name": "Sport faoliyati: yengil atletika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.7
+   ],
+   [
+    2024,
+    null,
+    74.1
+   ]
+  ]
+ },
+ {
+  "id": 15716,
+  "name": "Sport faoliyati: yunon-rum kurashi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    75.3
+   ],
+   [
+    2024,
+    null,
+    97
+   ]
+  ]
+ },
+ {
+  "id": 16712,
+  "name": "Sport faoliyati: yunon-rum kurashi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    68.7
+   ],
+   [
+    2024,
+    null,
+    80.5
+   ]
+  ]
+ }
+]

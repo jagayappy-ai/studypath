@@ -2,8 +2,16 @@ import { FIELD_IDS } from '@/data/fields';
 import { professions } from '@/data/professions';
 import { resources } from '@/i18n';
 import { normalize } from '@/lib/format';
-import type { FieldId, Locale, Profession, SearchResolution, SearchSuggestion } from '@/types';
-import { apiFetch, delay, hasBackend, toQuery } from './apiClient';
+import type {
+  FieldId,
+  Locale,
+  Profession,
+  ProgramMatch,
+  SearchResolution,
+  SearchSuggestion,
+} from '@/types';
+import { apiFetch, hasBackend, toQuery } from './apiClient';
+import { getDirectionIndex, getStore } from './dataStore';
 
 const LOCALES: Locale[] = ['uz', 'ru', 'en'];
 
@@ -63,7 +71,6 @@ function matchProfessions(
 /** Fields of study whose name (in any language) matches the query. */
 export async function searchByField(field: string): Promise<FieldId[]> {
   if (hasBackend) return apiFetch(`/search/fields${toQuery({ q: field })}`);
-  await delay(60);
   return matchFields(normalize(field));
 }
 
@@ -72,7 +79,6 @@ export async function searchByProfession(
   query: string,
 ): Promise<{ professions: Profession[]; fields: FieldId[] }> {
   if (hasBackend) return apiFetch(`/search/professions${toQuery({ q: query })}`);
-  await delay(60);
   const found = matchProfessions(normalize(query));
   const top = found
     .filter((m) => m.s >= (found[0]?.s ?? 0) - 20)
@@ -157,3 +163,91 @@ const DIRECTORY_KEYWORDS: Partial<Record<FieldId, string>> = {
 
 export const directoryKeywordFor = (field?: FieldId): string | undefined =>
   field ? DIRECTORY_KEYWORDS[field] : undefined;
+
+/**
+ * How well a programme matches the search. The main field counts most when it
+ * is the programme's own main field; related fields count less; a name that
+ * contains the query adds a bonus.
+ */
+function relevance(programFields: FieldId[], name: string, fields: FieldId[], q: string): number {
+  const nameHit = q.length >= 4 && normalize(name).includes(q) ? 2 : 0;
+  const [main] = programFields;
+  if (main === fields[0]) return 4 + nameHit;
+  if (programFields.includes(fields[0])) return 3 + nameHit;
+  if (fields.includes(main)) return 2 + nameHit;
+  if (programFields.some((f) => fields.includes(f))) return 1 + nameHit;
+  return nameHit;
+}
+
+/**
+ * Exact programmes that match the selected fields (or the raw query), grouped
+ * by university and best match first: official DTM directions in Uzbekistan
+ * with their latest contract passing score, and named programmes collected for
+ * universities abroad.
+ */
+export async function searchPrograms(
+  fields: FieldId[],
+  query: string,
+): Promise<Record<string, ProgramMatch[]>> {
+  if (hasBackend) return apiFetch(`/search/programs${toQuery({ fields, q: query })}`);
+  const [index, { all }] = await Promise.all([getDirectionIndex(), getStore()]);
+  const q = normalize(query);
+  const out: Record<string, ProgramMatch[]> = {};
+  const push = (id: string, m: ProgramMatch) => (out[id] ??= []).push(m);
+  for (const entry of index) {
+    const rel = relevance(entry.fields, entry.name, fields, q);
+    if (!rel) continue;
+    for (const [id, master, year, score] of entry.offers) {
+      push(id, {
+        universityId: id,
+        name: entry.name,
+        degree: master ? 'master' : 'bachelor',
+        score,
+        scoreYear: year,
+        approximate: false,
+        relevance: rel,
+      });
+    }
+  }
+  for (const u of all) {
+    for (const p of u.programs) {
+      if (!p.name) continue;
+      const rel = relevance([p.field], p.name, fields, q);
+      if (rel)
+        push(u.id, {
+          universityId: u.id,
+          name: p.name,
+          degree: p.degree,
+          approximate: true,
+          relevance: rel,
+        });
+    }
+  }
+  // Best match first, then bachelor before master, then highest passing score;
+  // only the closest matches of each university are kept.
+  for (const [id, list] of Object.entries(out)) {
+    list.sort(
+      (a, b) =>
+        b.relevance - a.relevance ||
+        Number(a.degree === 'master') - Number(b.degree === 'master') ||
+        (b.score ?? -1) - (a.score ?? -1),
+    );
+    out[id] = list.filter((m) => m.relevance === list[0].relevance);
+  }
+  return out;
+}
+
+/** Relevance of each university for a search: its best programme match. */
+export async function searchRelevance(
+  fields: FieldId[],
+  query: string,
+): Promise<Map<string, number>> {
+  const matches = await searchPrograms(fields, query);
+  // Relevance first; among equals, the more competitive programme.
+  return new Map(
+    Object.entries(matches).map(([id, list]) => [
+      id,
+      (list[0]?.relevance ?? 0) * 1000 + (list[0]?.score ?? 0),
+    ]),
+  );
+}

@@ -9,29 +9,25 @@ export type Section = 'foreign' | 'local';
 export type DegreeLevel = 'bachelor' | 'master' | 'phd';
 
 export type InstructionLanguage =
-  'en' | 'uz' | 'ru' | 'de' | 'fr' | 'ja' | 'ko' | 'zh' | 'nl' | 'it' | 'tr';
+  | 'en'
+  | 'uz'
+  | 'ru'
+  | 'de'
+  | 'fr'
+  | 'ja'
+  | 'ko'
+  | 'zh'
+  | 'nl'
+  | 'it'
+  | 'tr'
+  | 'kaa'
+  | 'kk'
+  | 'tg'
+  | 'ky'
+  | 'tk';
 
 /** ISO 3166-1 alpha-2 country code. */
-export type CountryCode =
-  | 'US'
-  | 'GB'
-  | 'CH'
-  | 'SG'
-  | 'CA'
-  | 'DE'
-  | 'JP'
-  | 'KR'
-  | 'AU'
-  | 'CN'
-  | 'NL'
-  | 'FR'
-  | 'IT'
-  | 'TR'
-  | 'HU'
-  | 'CZ'
-  | 'PL'
-  | 'MY'
-  | 'UZ';
+export type CountryCode = string;
 
 export type FieldId =
   | 'computer-science'
@@ -65,10 +61,24 @@ export type FieldId =
   | 'agriculture'
   | 'environmental-science'
   | 'tourism'
-  | 'logistics';
+  | 'logistics'
+  | 'cybersecurity'
+  | 'artificial-intelligence'
+  | 'geography'
+  | 'geology-mining'
+  | 'aviation'
+  | 'veterinary'
+  | 'food-technology'
+  | 'history'
+  | 'philosophy'
+  | 'sociology'
+  | 'sports'
+  | 'arts';
 
 export interface Program {
   id: string;
+  /** Exact programme name, when known. */
+  name?: string;
   field: FieldId;
   degree: DegreeLevel;
   durationYears: number;
@@ -152,42 +162,121 @@ export interface PrepStep {
   description: LocalizedText;
 }
 
-export interface LocalAdmission {
-  grantQuota: number;
-  contractQuota: number;
-  /** Contract fee per year in Uzbek so'm. */
-  contractFeeUzs: number;
+export type StudyForm = 'full-time' | 'evening' | 'part-time' | 'distance';
+
+/** [year, grant passing score, contract passing score] */
+export type ScoreRow = [number, number | null, number | null];
+
+/** One direction (programme) of a university in Uzbekistan, from the DTM portal. */
+export interface Direction {
+  id: number;
+  /** Official name in Uzbek, exactly as published. */
+  name: string;
+  degree: DegreeLevel;
+  form: StudyForm;
+  language: InstructionLanguage;
+  /** Entrance test subjects (Uzbek names as published). */
+  subjects: string[];
+  fields: FieldId[];
+  /** Contract fee per year, so'm. */
+  contractFee?: number;
+  grantQuota?: number;
+  contractQuota?: number;
+  /** Newest year first. */
+  scores: ScoreRow[];
 }
+
+export interface PhotoCredit {
+  author?: string | null;
+  license?: string | null;
+  licenseUrl?: string | null;
+  url?: string;
+}
+
+export type Ownership = 'state' | 'private';
 
 export interface University {
   id: string;
   section: Section;
+  /** Wikidata item id (Q...). */
+  qid?: string;
+  /** University id on the DTM admissions portal. */
+  dtmId?: number;
+  /** For Uzbekistan: admitted through DTM, or a branch / international university with its own exams. */
+  kind?: 'dtm' | 'branch';
+  /** Name in its main language (English abroad, Uzbek for DTM universities). */
   name: string;
-  shortName: string;
+  names: Partial<LocalizedText>;
+  shortName?: string;
   country: CountryCode;
-  city: LocalizedText;
-  /** QS world rank for foreign universities, national rank for Uzbek ones. */
-  rank: number;
-  founded: number;
-  website: string;
-  photo: string;
-  students: number;
-  /** 0..100 */
-  acceptanceRate: number;
-  tuitionUsd: { min: number; max: number };
+  city?: LocalizedText;
+  region?: string;
+  ownership?: Ownership;
+  /** Partner university of a branch campus. */
+  partner?: { country: CountryCode; name: string };
+  /** QS world rank (hand-collected, approximate). */
+  rank?: number;
+  founded?: number;
+  website?: string;
+  websiteSource?: 'wikidata' | 'hipolabs';
+  phone?: string;
+  email?: string;
+  address?: string;
+  /** Page on the official source this record was taken from. */
+  sourceUrl?: string;
+  logo?: string;
+  photo?: string;
+  photoCredit?: PhotoCredit;
+  students?: number;
+  /** 0..100, hand-collected, approximate. */
+  acceptanceRate?: number;
+  tuitionUsd?: { min: number; max: number };
+  /** Contract fee range in so'm (DTM). */
+  feeUzs?: [number, number];
   languages: InstructionLanguage[];
   intakeMonths: number[];
   degreeLevels: DegreeLevel[];
   fields: FieldId[];
   hasScholarship: boolean;
-  description: LocalizedText;
-  requirements: Requirement;
+  /** Hand-written summary. */
+  description?: LocalizedText;
+  /** Short description from Wikidata. */
+  wikiDescription?: Partial<LocalizedText>;
+  requirements?: Requirement;
   documents: Document[];
   deadlines: Deadline[];
   scholarships: Scholarship[];
   programs: Program[];
   prepPlan: PrepStep[];
-  local?: LocalAdmission;
+  /** True when admission details were collected by hand (approximate). */
+  curated: boolean;
+  tests?: ('internal' | 'ielts')[];
+  directionCount?: number;
+  /** Year of the newest published passing scores. */
+  scoreYear?: number;
+  /** Lowest and highest contract passing score in scoreYear. */
+  scoreRange?: [number, number];
+  /** Popularity proxy used for default ordering (Wikidata sitelinks). */
+  notability: number;
+}
+
+export interface DataMeta {
+  updated: Partial<Record<'dtm' | 'wikidata' | 'hipolabs' | 'rates' | 'media', string>>;
+  usdUzs?: number;
+  sources: Record<'dtm' | 'wikidata' | 'hipolabs' | 'rates' | 'media', string>;
+}
+
+/** A matching programme for a search (exact name). */
+export interface ProgramMatch {
+  universityId: string;
+  name: string;
+  degree: DegreeLevel;
+  /** Latest contract passing score (DTM), if published. */
+  score?: number | null;
+  scoreYear?: number | null;
+  approximate: boolean;
+  /** Higher is a closer match to the search. */
+  relevance: number;
 }
 
 export interface Profession {
@@ -198,7 +287,14 @@ export interface Profession {
 }
 
 export type SortKey =
-  'rank' | 'tuition-asc' | 'tuition-desc' | 'acceptance-desc' | 'acceptance-asc';
+  | 'rank'
+  | 'name'
+  | 'tuition-asc'
+  | 'tuition-desc'
+  | 'acceptance-desc'
+  | 'acceptance-asc'
+  | 'score-desc'
+  | 'score-asc';
 
 export interface UniversityFilters {
   section?: Section;
@@ -214,6 +310,10 @@ export interface UniversityFilters {
   language?: InstructionLanguage;
   rankMin?: number;
   rankMax?: number;
+  ownership?: Ownership;
+  /** Search mode: rank universities by how well their programmes match these fields (main field first). */
+  matchFields?: FieldId[];
+  matchQuery?: string;
   sort?: SortKey;
   page?: number;
   pageSize?: number;
@@ -234,6 +334,7 @@ export interface FilterOptions {
   languages: InstructionLanguage[];
   tuition: { min: number; max: number };
   rank: { min: number; max: number };
+  hasOwnership: boolean;
 }
 
 export interface SearchSuggestion {

@@ -1,0 +1,331 @@
+[
+ {
+  "id": 15521,
+  "name": "Aktyorlik sanʼati: maqom teatri aktyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    116.5
+   ]
+  ]
+ },
+ {
+  "id": 15518,
+  "name": "Amaliy sanʼat: sozgarlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58.8
+   ]
+  ]
+ },
+ {
+  "id": 15519,
+  "name": "Bastakorlik sanʼati",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    125.1
+   ],
+   [
+    2023,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15524,
+  "name": "Cholgʻu ijrochiligi: anʼanaviy cholgʻular",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    144
+   ],
+   [
+    2024,
+    null,
+    93.4
+   ]
+  ]
+ },
+ {
+  "id": 15527,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66
+   ]
+  ]
+ },
+ {
+  "id": 17910,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 15522,
+  "name": "Rejissyorlik: maqom teatri rejissyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15520,
+  "name": "Sanʼatshunoslik: musiqashunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82.4
+   ],
+   [
+    2024,
+    null,
+    64.1
+   ]
+  ]
+ },
+ {
+  "id": 15517,
+  "name": "Texnogen san'at: musiqiy ovoz rejissorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    77.6
+   ]
+  ]
+ },
+ {
+  "id": 15528,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    89.2
+   ]
+  ]
+ },
+ {
+  "id": 17911,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.9
+   ]
+  ]
+ },
+ {
+  "id": 15523,
+  "name": "Vokal sanʼati: anʼanaviy xonandalik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    143.7
+   ],
+   [
+    2024,
+    null,
+    123.9
+   ],
+   [
+    2023,
+    null,
+    120.2
+   ]
+  ]
+ },
+ {
+  "id": 15526,
+  "name": "Xalq ijodiyoti: anʼanaviy xonandalik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    94.1
+   ]
+  ]
+ },
+ {
+  "id": 15525,
+  "name": "Xalq ijodiyoti: baxshichilik va dostonchilik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    115.2
+   ],
+   [
+    2024,
+    null,
+    65.9
+   ]
+  ]
+ }
+]

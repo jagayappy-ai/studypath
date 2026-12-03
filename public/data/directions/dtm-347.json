@@ -1,0 +1,933 @@
+[
+ {
+  "id": 14578,
+  "name": "Filologiya va tillarni oʻqitish: arab tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    173.4
+   ],
+   [
+    2024,
+    null,
+    167.6
+   ],
+   [
+    2023,
+    null,
+    135.7
+   ]
+  ]
+ },
+ {
+  "id": 14572,
+  "name": "Filologiya va tillarni oʻqitish: fransuz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fransuz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    80.9
+   ]
+  ]
+ },
+ {
+  "id": 16872,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    166.8
+   ],
+   [
+    2024,
+    null,
+    153.6
+   ]
+  ]
+ },
+ {
+  "id": 14570,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    175.6
+   ],
+   [
+    2024,
+    null,
+    168.7
+   ]
+  ]
+ },
+ {
+  "id": 15938,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    163.2
+   ],
+   [
+    2024,
+    null,
+    162.3
+   ]
+  ]
+ },
+ {
+  "id": 17583,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    141
+   ],
+   [
+    2024,
+    null,
+    140.1
+   ]
+  ]
+ },
+ {
+  "id": 14573,
+  "name": "Filologiya va tillarni oʻqitish: ispan tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    163.6
+   ],
+   [
+    2024,
+    null,
+    151.6
+   ]
+  ]
+ },
+ {
+  "id": 15940,
+  "name": "Filologiya va tillarni oʻqitish: ispan tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    124.3
+   ]
+  ]
+ },
+ {
+  "id": 15941,
+  "name": "Filologiya va tillarni oʻqitish: italyan tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.2
+   ],
+   [
+    2023,
+    null,
+    133.7
+   ]
+  ]
+ },
+ {
+  "id": 14574,
+  "name": "Filologiya va tillarni oʻqitish: italyan tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    167.9
+   ],
+   [
+    2024,
+    null,
+    153.5
+   ],
+   [
+    2023,
+    null,
+    114.7
+   ]
+  ]
+ },
+ {
+  "id": 14575,
+  "name": "Filologiya va tillarni oʻqitish: koreys tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    171.7
+   ],
+   [
+    2024,
+    null,
+    162.2
+   ]
+  ]
+ },
+ {
+  "id": 15942,
+  "name": "Filologiya va tillarni oʻqitish: koreys tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    127.4
+   ]
+  ]
+ },
+ {
+  "id": 15939,
+  "name": "Filologiya va tillarni oʻqitish: nemis tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Nemis tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2023,
+    null,
+    101.9
+   ]
+  ]
+ },
+ {
+  "id": 14571,
+  "name": "Filologiya va tillarni oʻqitish: nemis tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Nemis tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    88.3
+   ]
+  ]
+ },
+ {
+  "id": 15944,
+  "name": "Filologiya va tillarni oʻqitish: rus tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    138.3
+   ],
+   [
+    2024,
+    null,
+    97.5
+   ]
+  ]
+ },
+ {
+  "id": 14579,
+  "name": "Filologiya va tillarni oʻqitish: turk tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    165.3
+   ],
+   [
+    2024,
+    null,
+    157.9
+   ]
+  ]
+ },
+ {
+  "id": 15943,
+  "name": "Filologiya va tillarni oʻqitish: xitoy tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    122
+   ]
+  ]
+ },
+ {
+  "id": 14577,
+  "name": "Filologiya va tillarni oʻqitish: xitoy tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    170.2
+   ],
+   [
+    2024,
+    null,
+    156.7
+   ],
+   [
+    2023,
+    null,
+    98.9
+   ]
+  ]
+ },
+ {
+  "id": 14576,
+  "name": "Filologiya va tillarni oʻqitish: yapon tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    166.3
+   ],
+   [
+    2024,
+    null,
+    156
+   ],
+   [
+    2023,
+    null,
+    101.9
+   ]
+  ]
+ },
+ {
+  "id": 14585,
+  "name": "Jurnalistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    100.9
+   ],
+   [
+    2024,
+    null,
+    91.3
+   ]
+  ]
+ },
+ {
+  "id": 14584,
+  "name": "Kompyuter lingvistikasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Matematika"
+  ],
+  "fields": [
+   "linguistics",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.6
+   ],
+   [
+    2024,
+    null,
+    107
+   ]
+  ]
+ },
+ {
+  "id": 14568,
+  "name": "Oʻzbek tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    148.9
+   ],
+   [
+    2024,
+    null,
+    124.6
+   ]
+  ]
+ },
+ {
+  "id": 17267,
+  "name": "Oʻzbek tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    135.4
+   ]
+  ]
+ },
+ {
+  "id": 14582,
+  "name": "Tarjima nazariyasi va amaliyoti: fransuz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fransuz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15945,
+  "name": "Tarjima nazariyasi va amaliyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    145.3
+   ],
+   [
+    2024,
+    null,
+    148
+   ]
+  ]
+ },
+ {
+  "id": 14580,
+  "name": "Tarjima nazariyasi va amaliyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    172.5
+   ],
+   [
+    2024,
+    null,
+    166.6
+   ]
+  ]
+ },
+ {
+  "id": 14581,
+  "name": "Tarjima nazariyasi va amaliyoti: nemis tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Nemis tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15946,
+  "name": "Tarjima nazariyasi va amaliyoti: rus tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Rus tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95.5
+   ],
+   [
+    2023,
+    null,
+    136.6
+   ]
+  ]
+ },
+ {
+  "id": 14583,
+  "name": "Tarjima nazariyasi va amaliyoti: xitoy tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    145.2
+   ]
+  ]
+ },
+ {
+  "id": 17765,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    80.8
+   ]
+  ]
+ },
+ {
+  "id": 14586,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    123.6
+   ],
+   [
+    2024,
+    null,
+    123.1
+   ]
+  ]
+ },
+ {
+  "id": 15947,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    104.5
+   ]
+  ]
+ },
+ {
+  "id": 14569,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    174.3
+   ],
+   [
+    2024,
+    null,
+    167.5
+   ]
+  ]
+ },
+ {
+  "id": 17653,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    136.8
+   ],
+   [
+    2024,
+    null,
+    141.1
+   ]
+  ]
+ },
+ {
+  "id": 15937,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    143
+   ],
+   [
+    2024,
+    null,
+    154.5
+   ]
+  ]
+ },
+ {
+  "id": 17484,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    163.8
+   ],
+   [
+    2024,
+    null,
+    150.3
+   ]
+  ]
+ }
+]

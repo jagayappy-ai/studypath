@@ -73,6 +73,7 @@ export function DocumentsTab({ university: u }: { university: University }) {
           );
         })}
       </ul>
+      {!u.curated && <p className="text-muted mt-6 text-xs">{t('university.generalGuidance')}</p>}
     </Panel>
   );
 }

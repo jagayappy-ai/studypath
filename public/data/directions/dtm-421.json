@@ -1,0 +1,802 @@
+[
+ {
+  "id": 16300,
+  "name": "Bastakorlik sanʼati",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ],
+   [
+    2023,
+    null,
+    139.37
+   ]
+  ]
+ },
+ {
+  "id": 15457,
+  "name": "Bastakorlik sanʼati",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ],
+   [
+    2023,
+    null,
+    157.43
+   ]
+  ]
+ },
+ {
+  "id": 15463,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (fleyta, goboy)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2023,
+    null,
+    111.4
+   ]
+  ]
+ },
+ {
+  "id": 16306,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (fleyta, goboy)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2023,
+    null,
+    87.37
+   ]
+  ]
+ },
+ {
+  "id": 15470,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (fortepiano)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    137.2
+   ],
+   [
+    2024,
+    null,
+    126.9
+   ]
+  ]
+ },
+ {
+  "id": 16313,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (fortepiano)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    141.4
+   ],
+   [
+    2024,
+    null,
+    165.5
+   ]
+  ]
+ },
+ {
+  "id": 15467,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (gitara)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    91.4
+   ],
+   [
+    2024,
+    null,
+    122.1
+   ]
+  ]
+ },
+ {
+  "id": 16310,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (gitara)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.8
+   ],
+   [
+    2024,
+    null,
+    126.1
+   ]
+  ]
+ },
+ {
+  "id": 16311,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (gitara bas)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    86.8
+   ]
+  ]
+ },
+ {
+  "id": 15468,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (gitara bas)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.8
+   ],
+   [
+    2024,
+    null,
+    102.3
+   ]
+  ]
+ },
+ {
+  "id": 15464,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (saksofon)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.5
+   ],
+   [
+    2024,
+    null,
+    68.8
+   ]
+  ]
+ },
+ {
+  "id": 16307,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (saksofon)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    79.3
+   ]
+  ]
+ },
+ {
+  "id": 16304,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (skripka, al't)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2023,
+    null,
+    161.83
+   ]
+  ]
+ },
+ {
+  "id": 15461,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (skripka, al't)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    133.3
+   ],
+   [
+    2023,
+    null,
+    83.6
+   ]
+  ]
+ },
+ {
+  "id": 15465,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (trombon)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.4
+   ],
+   [
+    2024,
+    null,
+    107.3
+   ]
+  ]
+ },
+ {
+  "id": 16308,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (trombon)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16309,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (truba)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15466,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (truba)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    106.5
+   ],
+   [
+    2024,
+    null,
+    88.7
+   ]
+  ]
+ },
+ {
+  "id": 15462,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (violchel', kontrabas)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65.9
+   ]
+  ]
+ },
+ {
+  "id": 16305,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (violchel', kontrabas)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    100
+   ]
+  ]
+ },
+ {
+  "id": 15469,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (zarbli cholgʻular)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.2
+   ],
+   [
+    2024,
+    null,
+    79.9
+   ]
+  ]
+ },
+ {
+  "id": 16312,
+  "name": "Cholgʻu ijrochiligi: estrada cholgʻulari (zarbli cholgʻular)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    127.1
+   ],
+   [
+    2024,
+    null,
+    103
+   ]
+  ]
+ },
+ {
+  "id": 16302,
+  "name": "Dirijyorlik: estrada orkestri dirijyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15459,
+  "name": "Dirijyorlik: estrada orkestri dirijyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15458,
+  "name": "Sanʼatshunoslik: musiqashunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    114.4
+   ],
+   [
+    2024,
+    null,
+    87.6
+   ]
+  ]
+ },
+ {
+  "id": 16301,
+  "name": "Sanʼatshunoslik: musiqashunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    123.5
+   ],
+   [
+    2024,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 16299,
+  "name": "Texnogen san'at: musiqiy ovoz rejissorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    134.8
+   ],
+   [
+    2024,
+    null,
+    101.6
+   ],
+   [
+    2023,
+    null,
+    155.1
+   ]
+  ]
+ },
+ {
+  "id": 15456,
+  "name": "Texnogen san'at: musiqiy ovoz rejissorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    88.1
+   ],
+   [
+    2024,
+    null,
+    71.8
+   ],
+   [
+    2023,
+    null,
+    77.33
+   ]
+  ]
+ },
+ {
+  "id": 16303,
+  "name": "Vokal sanʼati: estrada xonandaligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    160.4
+   ],
+   [
+    2024,
+    null,
+    67.2
+   ],
+   [
+    2023,
+    null,
+    109.37
+   ]
+  ]
+ },
+ {
+  "id": 15460,
+  "name": "Vokal sanʼati: estrada xonandaligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    136.4
+   ],
+   [
+    2024,
+    null,
+    113.1
+   ],
+   [
+    2023,
+    null,
+    129.17
+   ]
+  ]
+ }
+]

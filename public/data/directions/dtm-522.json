@@ -1,0 +1,263 @@
+[
+ {
+  "id": 12707,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "contractFee": 24000000,
+  "scores": []
+ },
+ {
+  "id": 12704,
+  "name": "Bank ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "contractFee": 19900000,
+  "scores": []
+ },
+ {
+  "id": 12703,
+  "name": "Biznesni boshqarish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "contractFee": 24000000,
+  "scores": []
+ },
+ {
+  "id": 12714,
+  "name": "Biznesni boshqarish (Master of business Administration - MBA)",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 12705,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "contractFee": 19900000,
+  "scores": []
+ },
+ {
+  "id": 12708,
+  "name": "Filologiya va tillarni o‘qitish: arab tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 12709,
+  "name": "Filologiya va tillarni o‘qitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 12710,
+  "name": "Filologiya va tillarni o‘qitish: xitoy tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 12702,
+  "name": "Iqtisodiyot (tarmoqlari va sohalari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 24000000,
+  "scores": []
+ },
+ {
+  "id": 12701,
+  "name": "Jahon iqtisodiyoti va xalqaro iqtisodiy munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "international-relations"
+  ],
+  "contractFee": 24000000,
+  "scores": []
+ },
+ {
+  "id": 12715,
+  "name": "Kompyuter tizimlari va ularning dasturiy ta’minoti",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "software-engineering",
+   "computer-science"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 12706,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "contractFee": 19000000,
+  "scores": []
+ },
+ {
+  "id": 12711,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "contractFee": 18000000,
+  "scores": []
+ },
+ {
+  "id": 12713,
+  "name": "Raqamli iqtisodiyot (tarmoqlar va sohalar bo‘yicha)",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "contractFee": 25000000,
+  "scores": []
+ },
+ {
+  "id": 12700,
+  "name": "Xalqaro munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "contractFee": 24000000,
+  "scores": []
+ },
+ {
+  "id": 12712,
+  "name": "Xalqaro munosabatlar va zamonaviy siyosiy jarayonlar",
+  "degree": "master",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "contractFee": 30000000,
+  "scores": []
+ }
+]

@@ -61,7 +61,9 @@
     "viewAll": "View all",
     "opensInNewTab": "opens in a new tab",
     "approx": "approx.",
-    "contractUzs": "{{amount}} so'm per year"
+    "contractUzs": "{{amount}} so'm per year",
+    "uzs": "{{amount}} so'm",
+    "noData": "No data"
   },
   "months": {
     "1": "January",
@@ -80,12 +82,12 @@
   "sections": {
     "foreign": {
       "title": "Universities abroad",
-      "subtitle": "Top-ranked universities and strong options outside the top 100, with requirements explained for applicants from Uzbekistan.",
+      "subtitle": "Well-known universities in 45 countries, with official logos, photos and key facts.",
       "short": "Abroad"
     },
     "local": {
       "title": "Universities in Uzbekistan",
-      "subtitle": "DTM passing scores, grant and contract quotas, fees, documents and admission dates for the country's leading universities.",
+      "subtitle": "Every state and private university plus international branches: official programmes, passing scores, quotas and fees.",
       "short": "Uzbekistan"
     }
   },
@@ -93,15 +95,15 @@
     "eyebrow": "For school students and graduates from Uzbekistan",
     "title": "Pick a university. Know exactly how to get in.",
     "titleAccent": "how to get in",
-    "subtitle": "Scores, documents, deadlines, costs and a month-by-month preparation plan for {{count}} universities abroad and at home.",
+    "subtitle": "{{count}} universities: official passing scores in Uzbekistan and universities abroad, with documents, deadlines and a preparation plan.",
     "ctaForeign": "Universities abroad",
     "ctaLocal": "Universities in Uzbekistan",
     "floatingLabel": "universities",
     "stats": {
-      "universities": "universities with full admission guides",
+      "universities": "universities",
       "countries": "countries",
-      "scholarships": "scholarships and grants",
-      "professions": "professions matched to fields"
+      "professions": "professions matched to fields",
+      "directions": "official programmes with passing scores"
     },
     "strip": {
       "title": "Where students are applying",
@@ -125,7 +127,7 @@
     },
     "local": {
       "title": "Applying at home?",
-      "text": "See last year's DTM passing scores for grant and contract places, quotas and contract fees for {{count}} universities in Uzbekistan.",
+      "text": "Official programmes, contract passing scores by year, quotas and contract fees for {{count}} universities and branches.",
       "cta": "Open the Uzbekistan section"
     }
   },
@@ -180,7 +182,8 @@
     "rankTo": "To",
     "showMore": "Show {{count}} more",
     "showLess": "Show less",
-    "active": "Active filters"
+    "active": "Active filters",
+    "ownership": "Ownership"
   },
   "sort": {
     "label": "Sort by",
@@ -188,7 +191,10 @@
     "tuition-asc": "Tuition: low to high",
     "tuition-desc": "Tuition: high to low",
     "acceptance-desc": "Acceptance: easiest first",
-    "acceptance-asc": "Acceptance: most selective first"
+    "acceptance-asc": "Acceptance: most selective first",
+    "name": "By name",
+    "score-desc": "Passing score: highest first",
+    "score-asc": "Passing score: lowest first"
   },
   "pagination": {
     "label": "Pagination",
@@ -219,7 +225,8 @@
       "deadlines": "Deadlines",
       "costs": "Costs & scholarships",
       "programs": "Programs",
-      "prepare": "Start preparing now"
+      "prepare": "Start preparing now",
+      "directions": "Programmes and scores"
     },
     "location": "Location",
     "about": "About the university",
@@ -242,7 +249,10 @@
       "dtmMax": "out of 189",
       "internalExam": "Own entrance exam",
       "internalExamText": "The university runs its own test (usually English and maths) instead of the DTM exam.",
-      "notes": "Note"
+      "notes": "Note",
+      "dtmContractMin": "Lowest contract score, {{year}}",
+      "dtmContractMax": "Highest contract score, {{year}}",
+      "dtmHint": "Every programme has its own score. See the full table in the “Programmes and scores” tab."
     },
     "quotas": {
       "title": "Places and fees",
@@ -268,7 +278,10 @@
       "range": "Tuition range",
       "living": "Living costs are not included. Budget for housing, food and insurance separately.",
       "scholarships": "Scholarships and funding",
-      "none": "This university doesn't list scholarships for international students. Look for government programs in the search instead."
+      "none": "This university doesn't list scholarships for international students. Look for government programs in the search instead.",
+      "inUsd": "Roughly in US dollars",
+      "rate": "Central Bank rate: 1 USD = {{rate}} so'm",
+      "feeNote": "Contract fees are the amounts published on the portal for each programme."
     },
     "programs": {
       "title": "Programs",
@@ -289,8 +302,35 @@
     },
     "notFound": "We couldn't find this university.",
     "backToList": "Back to the list",
-    "dataNote": "Figures are based on recent admission cycles and may change. Check the official website before applying.",
-    "compareFull": "You can compare up to 3 universities. Remove one first."
+    "dataNote": "Figures from official sources show their source; hand-collected ones are marked approximate. Check the official website before applying.",
+    "compareFull": "You can compare up to 3 universities. Remove one first.",
+    "directions": {
+      "title": "Programmes and passing scores",
+      "subtitle": "{{count}} programmes on the official portal. Names are shown exactly as published, in Uzbek.",
+      "search": "Search programme name",
+      "allDegrees": "All degrees",
+      "form": "Study form",
+      "allForms": "All forms",
+      "name": "Programme",
+      "subjects": "Test subjects",
+      "quota": "Places",
+      "grantShort": "Grant",
+      "contractShort": "Contract",
+      "fee": "Contract fee (per year)",
+      "scoreYear": "Contract score {{year}}",
+      "empty": "No programmes match.",
+      "showMore": "Show more ({{count}})",
+      "grantNote": "Grant passing scores are not published by the source, so they are not shown. A grant usually needs a much higher score than a contract place. Maximum is 189."
+    },
+    "aboutDtm": "{{type}} higher education institution in {{region}}. Admission through the DTM test: {{count}} programmes on the official portal.",
+    "aboutBranch": "University run with {{partner}} ({{country}}). Students are admitted through its own entrance exam, not the DTM test.",
+    "aboutInternational": "International university. Students are admitted through its own entrance exam, not the DTM test.",
+    "aboutForeign": "University in {{where}}.",
+    "aboutFounded": "Founded in {{year}}.",
+    "partner": "Partner university",
+    "contacts": "Contacts",
+    "photoCredit": "Photo",
+    "generalGuidance": "This is general guidance, not specific to this university. Check the exact requirements on the official website."
   },
   "degrees": {
     "bachelor": "Bachelor's",
@@ -316,7 +356,10 @@
       "name": "Passport",
       "hint": "Valid for at least 6 months after the start of studies."
     },
-    "photo": { "name": "Photos 3×4", "hint": "Usually 6 photos on a white background." },
+    "photo": {
+      "name": "Photos 3×4",
+      "hint": "Usually 6 photos on a white background."
+    },
     "motivation-letter": {
       "name": "Motivation letter",
       "hint": "500–650 words on why this field and this university."
@@ -337,7 +380,10 @@
       "name": "SAT / ACT scores",
       "hint": "Send officially from College Board or ACT."
     },
-    "portfolio": { "name": "Portfolio", "hint": "10–20 of your best creative or design works." },
+    "portfolio": {
+      "name": "Portfolio",
+      "hint": "10–20 of your best creative or design works."
+    },
     "medical-certificate": {
       "name": "Medical certificate (form 086)",
       "hint": "Issued by your local clinic."
@@ -381,27 +427,59 @@
     "zh": "Chinese",
     "nl": "Dutch",
     "it": "Italian",
-    "tr": "Turkish"
+    "tr": "Turkish",
+    "kaa": "Karakalpak",
+    "kk": "Kazakh",
+    "tg": "Tajik",
+    "ky": "Kyrgyz",
+    "tk": "Turkmen"
   },
   "countries": {
     "US": "United States",
     "GB": "United Kingdom",
-    "CH": "Switzerland",
-    "SG": "Singapore",
-    "CA": "Canada",
     "DE": "Germany",
-    "JP": "Japan",
-    "KR": "South Korea",
+    "CA": "Canada",
     "AU": "Australia",
-    "CN": "China",
-    "NL": "Netherlands",
     "FR": "France",
     "IT": "Italy",
-    "TR": "Türkiye",
-    "HU": "Hungary",
-    "CZ": "Czech Republic",
+    "ES": "Spain",
+    "NL": "Netherlands",
+    "BE": "Belgium",
+    "CH": "Switzerland",
+    "AT": "Austria",
+    "SE": "Sweden",
+    "FI": "Finland",
+    "DK": "Denmark",
+    "NO": "Norway",
+    "IE": "Ireland",
+    "PT": "Portugal",
     "PL": "Poland",
+    "CZ": "Czechia",
+    "SK": "Slovakia",
+    "HU": "Hungary",
+    "RO": "Romania",
+    "LV": "Latvia",
+    "LT": "Lithuania",
+    "EE": "Estonia",
+    "TR": "Türkiye",
+    "KR": "South Korea",
+    "JP": "Japan",
+    "CN": "China",
+    "TW": "Taiwan",
+    "HK": "Hong Kong",
+    "SG": "Singapore",
     "MY": "Malaysia",
+    "IN": "India",
+    "AE": "United Arab Emirates",
+    "QA": "Qatar",
+    "SA": "Saudi Arabia",
+    "IL": "Israel",
+    "RU": "Russia",
+    "KZ": "Kazakhstan",
+    "KG": "Kyrgyzstan",
+    "AZ": "Azerbaijan",
+    "GE": "Georgia",
+    "NZ": "New Zealand",
     "UZ": "Uzbekistan"
   },
   "fields": {
@@ -436,7 +514,19 @@
     "psychology": "Psychology",
     "education": "Education",
     "linguistics": "Languages & Linguistics",
-    "journalism": "Journalism & Media"
+    "journalism": "Journalism & Media",
+    "cybersecurity": "Cybersecurity",
+    "artificial-intelligence": "Artificial Intelligence",
+    "geography": "Geography & Geodesy",
+    "geology-mining": "Geology, Mining, Oil & Gas",
+    "aviation": "Aviation & Aerospace",
+    "veterinary": "Veterinary Medicine",
+    "food-technology": "Food Technology",
+    "history": "History & Archaeology",
+    "philosophy": "Philosophy & Religious Studies",
+    "sociology": "Sociology & Social Work",
+    "sports": "Sport & Physical Education",
+    "arts": "Arts, Music & Film"
   },
   "compare": {
     "title": "Compare universities",
@@ -478,11 +568,21 @@
     "whyTitle": "Why we built it",
     "whyText": "Admission information is scattered across dozens of websites in different languages. Students lose time and miss deadlines simply because nobody put the pieces together. StudyPath collects scores, documents, deadlines, costs and scholarships in one clear format, in Uzbek, Russian and English.",
     "dataTitle": "Where the data comes from",
-    "dataText": "Rankings are based on the QS World University Rankings; requirements, fees and dates come from official university pages and recent admission cycles. For Uzbek universities we use published DTM results and quotas. The global directory comes from the open Hipolabs universities list.",
+    "dataText": "Universities in Uzbekistan, their programmes, test subjects, quotas, contract fees and passing scores come from the official portal of the Knowledge and Skills Assessment Agency (my.uzbmb.uz). Facts about universities abroad (founding year, students, website, logo, photo) come from Wikidata and Wikimedia Commons. Data refreshes automatically every month, and every day during the admission season (July to September).",
     "disclaimerTitle": "Please double-check",
     "disclaimerText": "Rules and numbers change every year. Treat StudyPath as a starting point and always confirm details on the university's official website before applying.",
     "next": "What's next",
-    "nextText": "Personal accounts, saved preparation progress across devices and reminders before deadlines."
+    "nextText": "Personal accounts, saved preparation progress across devices and reminders before deadlines.",
+    "sourcesTitle": "Data sources",
+    "sourcesText": "Every number on the site shows its source and the date it was last updated.",
+    "sources": {
+      "dtm": "Programmes, test subjects, quotas, contract fees and contract passing scores by year.",
+      "wikidata": "Names, city, founding year, number of students and official website.",
+      "media": "Official logos and campus photos, with author and licence.",
+      "rates": "Central Bank exchange rate used to convert so'm to dollars.",
+      "hipolabs": "Websites for universities missing one in Wikidata, and the global directory."
+    },
+    "approxText": "Marked as approximate: world rankings of universities abroad, IELTS/SAT requirements, tuition, acceptance rates, deadlines and scholarships, and requirements of international branch campuses. They are collected by hand, so check the official website before applying. Grant passing scores are not published by the source, so the site does not show them."
   },
   "notFound": {
     "title": "This page doesn't exist",
@@ -496,5 +596,56 @@
     "help": "Help",
     "rights": "Information is for guidance only. Confirm details with universities.",
     "madeIn": "Made in Tashkent"
+  },
+  "ownership": {
+    "state": "State",
+    "private": "Private"
+  },
+  "card": {
+    "contractScore": "Contract score, {{year}}",
+    "directions": "Programmes",
+    "admission": "Admission",
+    "ownExam": "Own entrance exam",
+    "matching": "Matching programmes",
+    "morePrograms_one": "{{count}} more",
+    "morePrograms_other": "{{count}} more",
+    "photoAlt": "{{name}} campus"
+  },
+  "source": {
+    "label": "Source",
+    "updated": "updated {{date}}",
+    "approximate": "Approximate: collected by hand and may have changed.",
+    "checkOfficial": "Check the official website",
+    "names": {
+      "dtm": "Knowledge and Skills Assessment Agency (my.uzbmb.uz)",
+      "wikidata": "Wikidata",
+      "hipolabs": "Hipolabs university list",
+      "rates": "Central Bank rate (cbu.uz)",
+      "media": "Wikimedia Commons"
+    }
+  },
+  "forms": {
+    "full-time": "Full-time",
+    "evening": "Evening",
+    "part-time": "Part-time",
+    "distance": "Distance"
+  },
+  "subjects": {
+    "Matematika": "Mathematics",
+    "Fizika": "Physics",
+    "Tarix": "History",
+    "Chet tili": "Foreign language",
+    "Biologiya": "Biology",
+    "Kimyo": "Chemistry",
+    "Ingliz tili": "English",
+    "Ona tili va adabiyot": "Native language and literature",
+    "Geografiya": "Geography",
+    "Fransuz tili": "French",
+    "Nemis tili": "German",
+    "Rus tili": "Russian",
+    "Rus tili va adabiyot": "Russian language and literature",
+    "O'zbek tili va adabiyot": "Uzbek language and literature",
+    "Davlat va huquq asoslari": "Basics of state and law",
+    "Kasbiy ijodiy imtihon": "Creative / professional exam"
   }
 }

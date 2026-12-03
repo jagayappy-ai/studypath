@@ -1,0 +1,3263 @@
+[
+ {
+  "id": 14719,
+  "name": "Adaptiv jismoniy tarbiya va sport",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    126.4
+   ]
+  ]
+ },
+ {
+  "id": 14690,
+  "name": "Agrokimyo va tuproqshunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture",
+   "chemistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95.2
+   ],
+   [
+    2024,
+    null,
+    106.9
+   ]
+  ]
+ },
+ {
+  "id": 14691,
+  "name": "Agronomiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    93.3
+   ],
+   [
+    2024,
+    null,
+    79.6
+   ]
+  ]
+ },
+ {
+  "id": 16848,
+  "name": "Amaliy matematika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mathematics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60
+   ]
+  ]
+ },
+ {
+  "id": 14688,
+  "name": "Amaliy matematika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mathematics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    126.9
+   ],
+   [
+    2024,
+    null,
+    117.6
+   ],
+   [
+    2023,
+    null,
+    112.6
+   ]
+  ]
+ },
+ {
+  "id": 15964,
+  "name": "Amaliy matematika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mathematics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58
+   ],
+   [
+    2024,
+    null,
+    57.8
+   ]
+  ]
+ },
+ {
+  "id": 14668,
+  "name": "Arxeologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Geografiya"
+  ],
+  "fields": [
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    77.8
+   ],
+   [
+    2024,
+    null,
+    74.4
+   ],
+   [
+    2023,
+    null,
+    112.1
+   ]
+  ]
+ },
+ {
+  "id": 14674,
+  "name": "Arxivshunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Matematika"
+  ],
+  "fields": [
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.2
+   ],
+   [
+    2024,
+    null,
+    60.2
+   ]
+  ]
+ },
+ {
+  "id": 15965,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59
+   ]
+  ]
+ },
+ {
+  "id": 16999,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 14689,
+  "name": "Axborot tizimlari va texnologiyalari",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83.1
+   ],
+   [
+    2024,
+    null,
+    82.2
+   ],
+   [
+    2023,
+    null,
+    93.7
+   ]
+  ]
+ },
+ {
+  "id": 14682,
+  "name": "Biologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    147.2
+   ],
+   [
+    2024,
+    null,
+    134.4
+   ]
+  ]
+ },
+ {
+  "id": 16893,
+  "name": "Biologiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    127.7
+   ]
+  ]
+ },
+ {
+  "id": 15961,
+  "name": "Biologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    107.3
+   ]
+  ]
+ },
+ {
+  "id": 14653,
+  "name": "Boshlangʻich taʼlim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Matematika"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    122.3
+   ],
+   [
+    2024,
+    null,
+    121.4
+   ]
+  ]
+ },
+ {
+  "id": 15953,
+  "name": "Boshlangʻich taʼlim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Matematika"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    76.2
+   ],
+   [
+    2024,
+    null,
+    78.7
+   ]
+  ]
+ },
+ {
+  "id": 16932,
+  "name": "Boshlangʻich taʼlim",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Matematika"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    109.5
+   ]
+  ]
+ },
+ {
+  "id": 14676,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.7
+   ],
+   [
+    2024,
+    null,
+    121.6
+   ]
+  ]
+ },
+ {
+  "id": 14659,
+  "name": "Chaqiriqqacha harbiy taʼlim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    77.2
+   ],
+   [
+    2024,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 14666,
+  "name": "Cholgʻu ijrochiligi: anʼanaviy cholgʻular",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    119.9
+   ],
+   [
+    2024,
+    null,
+    72.6
+   ]
+  ]
+ },
+ {
+  "id": 16791,
+  "name": "Dorivor oʻsimliklarni yetishtirish va qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95.9
+   ]
+  ]
+ },
+ {
+  "id": 14694,
+  "name": "Dorivor oʻsimliklarni yetishtirish va qayta ishlash texnologiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    114.5
+   ],
+   [
+    2024,
+    null,
+    112.8
+   ]
+  ]
+ },
+ {
+  "id": 16796,
+  "name": "Ekologiya va atrof-muhit muhofazasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    75.4
+   ]
+  ]
+ },
+ {
+  "id": 14683,
+  "name": "Ekologiya va atrof-muhit muhofazasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    90.5
+   ],
+   [
+    2024,
+    null,
+    84
+   ]
+  ]
+ },
+ {
+  "id": 14669,
+  "name": "Falsafa",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "philosophy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    78
+   ],
+   [
+    2024,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 16835,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    164.4
+   ]
+  ]
+ },
+ {
+  "id": 15959,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    163.7
+   ],
+   [
+    2024,
+    null,
+    145
+   ]
+  ]
+ },
+ {
+  "id": 14671,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    179.5
+   ],
+   [
+    2024,
+    null,
+    177
+   ]
+  ]
+ },
+ {
+  "id": 16960,
+  "name": "Filologiya va tillarni oʻqitish: oʻzbek tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    147.9
+   ]
+  ]
+ },
+ {
+  "id": 14670,
+  "name": "Filologiya va tillarni oʻqitish: oʻzbek tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    165.9
+   ],
+   [
+    2024,
+    null,
+    134.4
+   ]
+  ]
+ },
+ {
+  "id": 15960,
+  "name": "Filologiya va tillarni oʻqitish: rus tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    145.2
+   ],
+   [
+    2024,
+    null,
+    117.6
+   ]
+  ]
+ },
+ {
+  "id": 17589,
+  "name": "Filologiya va tillarni oʻqitish: rus tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    104.1
+   ]
+  ]
+ },
+ {
+  "id": 16722,
+  "name": "Filologiya va tillarni oʻqitish: tojik tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "tg",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    84.9
+   ],
+   [
+    2024,
+    null,
+    66
+   ]
+  ]
+ },
+ {
+  "id": 15962,
+  "name": "Fizika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "physics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ],
+   [
+    2024,
+    null,
+    60.7
+   ]
+  ]
+ },
+ {
+  "id": 16983,
+  "name": "Fizika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "physics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57
+   ]
+  ]
+ },
+ {
+  "id": 14686,
+  "name": "Fizika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "physics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65.2
+   ],
+   [
+    2024,
+    null,
+    80.2
+   ]
+  ]
+ },
+ {
+  "id": 14685,
+  "name": "Geografiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Geografiya",
+   "Matematika"
+  ],
+  "fields": [
+   "geography"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.2
+   ],
+   [
+    2024,
+    null,
+    69.5
+   ]
+  ]
+ },
+ {
+  "id": 16995,
+  "name": "Geografiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Geografiya",
+   "Matematika"
+  ],
+  "fields": [
+   "geography"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.9
+   ]
+  ]
+ },
+ {
+  "id": 16955,
+  "name": "Ijtimoiy ish",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.3
+   ]
+  ]
+ },
+ {
+  "id": 14695,
+  "name": "Ijtimoiy ish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    71.4
+   ],
+   [
+    2024,
+    null,
+    78.8
+   ]
+  ]
+ },
+ {
+  "id": 14680,
+  "name": "Inson resurslarini boshqarish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    96.8
+   ],
+   [
+    2024,
+    null,
+    67.4
+   ]
+  ]
+ },
+ {
+  "id": 17785,
+  "name": "Inson resurslarini boshqarish",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59
+   ]
+  ]
+ },
+ {
+  "id": 17783,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    75.9
+   ]
+  ]
+ },
+ {
+  "id": 14675,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    156.7
+   ],
+   [
+    2024,
+    null,
+    132.2
+   ]
+  ]
+ },
+ {
+  "id": 17044,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    120.5
+   ]
+  ]
+ },
+ {
+  "id": 14661,
+  "name": "Jismoniy madaniyat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    165.9
+   ],
+   [
+    2024,
+    null,
+    155.3
+   ],
+   [
+    2023,
+    null,
+    137.3
+   ]
+  ]
+ },
+ {
+  "id": 17053,
+  "name": "Jismoniy madaniyat",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    132.7
+   ]
+  ]
+ },
+ {
+  "id": 15957,
+  "name": "Jismoniy madaniyat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    132.8
+   ],
+   [
+    2024,
+    null,
+    128.2
+   ]
+  ]
+ },
+ {
+  "id": 14684,
+  "name": "Kimyo",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "chemistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62.7
+   ],
+   [
+    2024,
+    null,
+    65.1
+   ]
+  ]
+ },
+ {
+  "id": 17069,
+  "name": "Kimyo",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Matematika"
+  ],
+  "fields": [
+   "chemistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17786,
+  "name": "Kompyuter injiniringi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.8
+   ]
+  ]
+ },
+ {
+  "id": 15952,
+  "name": "Maktabgacha taʼlim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.1
+   ],
+   [
+    2024,
+    null,
+    67.2
+   ],
+   [
+    2023,
+    null,
+    67.6
+   ]
+  ]
+ },
+ {
+  "id": 17122,
+  "name": "Maktabgacha taʼlim",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    74
+   ]
+  ]
+ },
+ {
+  "id": 14649,
+  "name": "Maktabgacha taʼlim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    94.2
+   ],
+   [
+    2024,
+    null,
+    89.9
+   ],
+   [
+    2023,
+    null,
+    82.3
+   ]
+  ]
+ },
+ {
+  "id": 15963,
+  "name": "Matematika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mathematics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.7
+   ],
+   [
+    2024,
+    null,
+    57.6
+   ],
+   [
+    2023,
+    null,
+    63.5
+   ]
+  ]
+ },
+ {
+  "id": 14687,
+  "name": "Matematika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mathematics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    127.6
+   ],
+   [
+    2024,
+    null,
+    116.3
+   ],
+   [
+    2023,
+    null,
+    117.7
+   ]
+  ]
+ },
+ {
+  "id": 17141,
+  "name": "Matematika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mathematics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58.2
+   ]
+  ]
+ },
+ {
+  "id": 14650,
+  "name": "Maxsus pedagogika: logopediya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    110
+   ],
+   [
+    2024,
+    null,
+    106.7
+   ]
+  ]
+ },
+ {
+  "id": 14652,
+  "name": "Maxsus pedagogika: olegofrenopedagogika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    77.5
+   ],
+   [
+    2024,
+    null,
+    90.5
+   ]
+  ]
+ },
+ {
+  "id": 14651,
+  "name": "Maxsus pedagogika: surdopedagogika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    91.8
+   ],
+   [
+    2024,
+    null,
+    83.1
+   ]
+  ]
+ },
+ {
+  "id": 14679,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    111.4
+   ]
+  ]
+ },
+ {
+  "id": 14693,
+  "name": "Meva-sabzavotchilik va uzumchilik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    88.1
+   ],
+   [
+    2024,
+    null,
+    91
+   ]
+  ]
+ },
+ {
+  "id": 14660,
+  "name": "Milliy gʻoya, maʼnaviyat asoslari va huquq taʼlimi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "law",
+   "education",
+   "philosophy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    90.9
+   ],
+   [
+    2024,
+    null,
+    67.1
+   ]
+  ]
+ },
+ {
+  "id": 17228,
+  "name": "Milliy gʻoya, maʼnaviyat asoslari va huquq taʼlimi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "law",
+   "education",
+   "philosophy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.2
+   ]
+  ]
+ },
+ {
+  "id": 14677,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    129.3
+   ],
+   [
+    2024,
+    null,
+    118.9
+   ]
+  ]
+ },
+ {
+  "id": 17784,
+  "name": "Moliya va moliyaviy texnologiyalar",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "finance"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61
+   ]
+  ]
+ },
+ {
+  "id": 17245,
+  "name": "Musiqa taʼlimi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "education",
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    89.8
+   ]
+  ]
+ },
+ {
+  "id": 14655,
+  "name": "Musiqa taʼlimi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "education",
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    110.5
+   ],
+   [
+    2024,
+    null,
+    129.9
+   ]
+  ]
+ },
+ {
+  "id": 14663,
+  "name": "Muzeyshunoslik: muzey menejmenti va madaniy turizm",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business",
+   "tourism",
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    71.8
+   ],
+   [
+    2024,
+    null,
+    67.2
+   ]
+  ]
+ },
+ {
+  "id": 17632,
+  "name": "Ona tili va adabiyoti: rus tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    71.6
+   ]
+  ]
+ },
+ {
+  "id": 15954,
+  "name": "Ona tili va adabiyoti: rus tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Tarix"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82.1
+   ],
+   [
+    2024,
+    null,
+    72.6
+   ]
+  ]
+ },
+ {
+  "id": 14648,
+  "name": "Pedagogika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    81.4
+   ],
+   [
+    2024,
+    null,
+    70.5
+   ],
+   [
+    2023,
+    null,
+    86
+   ]
+  ]
+ },
+ {
+  "id": 17309,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    72.4
+   ]
+  ]
+ },
+ {
+  "id": 14672,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    92.5
+   ],
+   [
+    2024,
+    null,
+    90.5
+   ],
+   [
+    2023,
+    null,
+    91.1
+   ]
+  ]
+ },
+ {
+  "id": 14664,
+  "name": "Rangtasvir: dastgohli",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65.6
+   ],
+   [
+    2024,
+    null,
+    57.4
+   ]
+  ]
+ },
+ {
+  "id": 14673,
+  "name": "Sotsiologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61.3
+   ],
+   [
+    2024,
+    null,
+    62.3
+   ]
+  ]
+ },
+ {
+  "id": 14709,
+  "name": "Sport faoliyati: badiiy gimnastika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83
+   ]
+  ]
+ },
+ {
+  "id": 17358,
+  "name": "Sport faoliyati: badiiy gimnastika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.1
+   ]
+  ]
+ },
+ {
+  "id": 14714,
+  "name": "Sport faoliyati: badminton",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.2
+   ]
+  ]
+ },
+ {
+  "id": 17359,
+  "name": "Sport faoliyati: basketbol",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.3
+   ]
+  ]
+ },
+ {
+  "id": 14701,
+  "name": "Sport faoliyati: basketbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    72.8
+   ]
+  ]
+ },
+ {
+  "id": 17360,
+  "name": "Sport faoliyati: belbogʻli kurash",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    97.2
+   ]
+  ]
+ },
+ {
+  "id": 14712,
+  "name": "Sport faoliyati: belbogʻli kurash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    126.7
+   ]
+  ]
+ },
+ {
+  "id": 14702,
+  "name": "Sport faoliyati: boks",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    111
+   ]
+  ]
+ },
+ {
+  "id": 17361,
+  "name": "Sport faoliyati: boks",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    85.4
+   ]
+  ]
+ },
+ {
+  "id": 17364,
+  "name": "Sport faoliyati: dzyudo",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    70.7
+   ]
+  ]
+ },
+ {
+  "id": 14710,
+  "name": "Sport faoliyati: dzyudo",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.8
+   ]
+  ]
+ },
+ {
+  "id": 14711,
+  "name": "Sport faoliyati: erkin kurash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    111.8
+   ]
+  ]
+ },
+ {
+  "id": 17365,
+  "name": "Sport faoliyati: erkin kurash",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.9
+   ]
+  ]
+ },
+ {
+  "id": 14698,
+  "name": "Sport faoliyati: futbol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    121.1
+   ],
+   [
+    2024,
+    null,
+    137.7
+   ]
+  ]
+ },
+ {
+  "id": 14700,
+  "name": "Sport faoliyati: gimnastika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.1
+   ],
+   [
+    2024,
+    null,
+    72.3
+   ]
+  ]
+ },
+ {
+  "id": 17369,
+  "name": "Sport faoliyati: gimnastika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 14717,
+  "name": "Sport faoliyati: karate WKF",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62.2
+   ]
+  ]
+ },
+ {
+  "id": 17370,
+  "name": "Sport faoliyati: karate WKF",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58.1
+   ]
+  ]
+ },
+ {
+  "id": 14697,
+  "name": "Sport faoliyati: kurash",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    109.3
+   ],
+   [
+    2024,
+    null,
+    112.6
+   ]
+  ]
+ },
+ {
+  "id": 17372,
+  "name": "Sport faoliyati: kurash",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    99.7
+   ]
+  ]
+ },
+ {
+  "id": 14707,
+  "name": "Sport faoliyati: ogʻir atletika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.2
+   ]
+  ]
+ },
+ {
+  "id": 17374,
+  "name": "Sport faoliyati: ogʻir atletika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 17376,
+  "name": "Sport faoliyati: qoʻl toʻpi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 14706,
+  "name": "Sport faoliyati: qoʻl toʻpi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83.9
+   ]
+  ]
+ },
+ {
+  "id": 17378,
+  "name": "Sport faoliyati: shaxmat",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 14716,
+  "name": "Sport faoliyati: shaxmat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    76.4
+   ]
+  ]
+ },
+ {
+  "id": 14718,
+  "name": "Sport faoliyati: stol tennisi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61.6
+   ]
+  ]
+ },
+ {
+  "id": 14704,
+  "name": "Sport faoliyati: suzish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.5
+   ]
+  ]
+ },
+ {
+  "id": 14713,
+  "name": "Sport faoliyati: taekvondo WTF",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    81.1
+   ]
+  ]
+ },
+ {
+  "id": 17380,
+  "name": "Sport faoliyati: taekvondo WTF",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61.1
+   ]
+  ]
+ },
+ {
+  "id": 14708,
+  "name": "Sport faoliyati: tennis",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83.7
+   ]
+  ]
+ },
+ {
+  "id": 14703,
+  "name": "Sport faoliyati: velosport",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    84.5
+   ]
+  ]
+ },
+ {
+  "id": 17381,
+  "name": "Sport faoliyati: voleybol",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    57.2
+   ]
+  ]
+ },
+ {
+  "id": 14699,
+  "name": "Sport faoliyati: voleybol",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    95.4
+   ],
+   [
+    2024,
+    null,
+    87.8
+   ]
+  ]
+ },
+ {
+  "id": 14705,
+  "name": "Sport faoliyati: yengil atletika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.7
+   ]
+  ]
+ },
+ {
+  "id": 17383,
+  "name": "Sport faoliyati: yunon-rum kurashi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.1
+   ]
+  ]
+ },
+ {
+  "id": 14715,
+  "name": "Sport faoliyati: yunon-rum kurashi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    123.5
+   ]
+  ]
+ },
+ {
+  "id": 14678,
+  "name": "Statistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "data-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    85.5
+   ],
+   [
+    2024,
+    null,
+    68.8
+   ]
+  ]
+ },
+ {
+  "id": 17787,
+  "name": "Sunʼiy intellekt",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "artificial-intelligence",
+   "computer-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 15958,
+  "name": "Tarix",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Geografiya"
+  ],
+  "fields": [
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.3
+   ],
+   [
+    2024,
+    null,
+    58.1
+   ]
+  ]
+ },
+ {
+  "id": 17397,
+  "name": "Tarix",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Geografiya"
+  ],
+  "fields": [
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    76.9
+   ]
+  ]
+ },
+ {
+  "id": 17782,
+  "name": "Tarix",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Geografiya"
+  ],
+  "fields": [
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65.4
+   ]
+  ]
+ },
+ {
+  "id": 14667,
+  "name": "Tarix",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Geografiya"
+  ],
+  "fields": [
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    121
+   ],
+   [
+    2024,
+    null,
+    137.5
+   ]
+  ]
+ },
+ {
+  "id": 14654,
+  "name": "Tasviriy sanʼat va muhandislik grafikasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "design",
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    100.2
+   ],
+   [
+    2024,
+    null,
+    108.3
+   ],
+   [
+    2023,
+    null,
+    114.4
+   ]
+  ]
+ },
+ {
+  "id": 17419,
+  "name": "Tasviriy sanʼat va muhandislik grafikasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "design",
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.5
+   ]
+  ]
+ },
+ {
+  "id": 14662,
+  "name": "Texnologik taʼlim",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58.1
+   ],
+   [
+    2024,
+    null,
+    63
+   ],
+   [
+    2023,
+    null,
+    96.6
+   ]
+  ]
+ },
+ {
+  "id": 17451,
+  "name": "Texnologik taʼlim",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "education"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 14696,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    111.6
+   ],
+   [
+    2024,
+    null,
+    130.2
+   ]
+  ]
+ },
+ {
+  "id": 17788,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    86.3
+   ]
+  ]
+ },
+ {
+  "id": 14665,
+  "name": "Vokal sanʼati: anʼanaviy xonandalik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    67.5
+   ],
+   [
+    2024,
+    null,
+    87.4
+   ]
+  ]
+ },
+ {
+  "id": 14658,
+  "name": "Xorijiy til va adabiyoti: fransuz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fransuz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    68.7
+   ]
+  ]
+ },
+ {
+  "id": 14656,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    179.9
+   ],
+   [
+    2024,
+    null,
+    175.6
+   ]
+  ]
+ },
+ {
+  "id": 15955,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    154.9
+   ],
+   [
+    2024,
+    null,
+    142
+   ]
+  ]
+ },
+ {
+  "id": 17486,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    168.7
+   ]
+  ]
+ },
+ {
+  "id": 15956,
+  "name": "Xorijiy til va adabiyoti: nemis tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Nemis tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    62.5
+   ]
+  ]
+ },
+ {
+  "id": 14657,
+  "name": "Xorijiy til va adabiyoti: nemis tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Nemis tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ],
+   [
+    2024,
+    null,
+    75.1
+   ]
+  ]
+ },
+ {
+  "id": 17495,
+  "name": "Xorijiy til va adabiyoti: nemis tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Nemis tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 17514,
+  "name": "Yurisprudensiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Davlat va huquq asoslari",
+   "Chet tili"
+  ],
+  "fields": [
+   "law"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    158.3
+   ]
+  ]
+ },
+ {
+  "id": 14681,
+  "name": "Yurisprudensiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Davlat va huquq asoslari",
+   "Chet tili"
+  ],
+  "fields": [
+   "law"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    163.4
+   ],
+   [
+    2024,
+    null,
+    161.5
+   ]
+  ]
+ },
+ {
+  "id": 14692,
+  "name": "Zooinjeneriya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    96.5
+   ],
+   [
+    2024,
+    null,
+    88
+   ]
+  ]
+ }
+]

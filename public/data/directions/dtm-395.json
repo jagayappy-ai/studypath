@@ -1,0 +1,1137 @@
+[
+ {
+  "id": 16882,
+  "name": "Axborot xizmati va jamoatchilik bilan aloqalar",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing",
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    97.4
+   ],
+   [
+    2024,
+    null,
+    84.9
+   ],
+   [
+    2023,
+    null,
+    60.3
+   ]
+  ]
+ },
+ {
+  "id": 16176,
+  "name": "Axborot xizmati va jamoatchilik bilan aloqalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing",
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    97.4
+   ],
+   [
+    2024,
+    null,
+    59.8
+   ],
+   [
+    2023,
+    null,
+    61.8
+   ]
+  ]
+ },
+ {
+  "id": 18021,
+  "name": "Axborot xizmati va jamoatchilik bilan aloqalar",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing",
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    80.3
+   ]
+  ]
+ },
+ {
+  "id": 13461,
+  "name": "Axborot xizmati va jamoatchilik bilan aloqalar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing",
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    101.7
+   ],
+   [
+    2024,
+    null,
+    93.5
+   ],
+   [
+    2023,
+    null,
+    87.2
+   ]
+  ]
+ },
+ {
+  "id": 13448,
+  "name": "Dizayn: mediadizayn",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "design"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    75.4
+   ],
+   [
+    2024,
+    null,
+    81.3
+   ]
+  ]
+ },
+ {
+  "id": 16786,
+  "name": "Dizayn: mediadizayn",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "design"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    67.3
+   ],
+   [
+    2024,
+    null,
+    73.4
+   ]
+  ]
+ },
+ {
+  "id": 13452,
+  "name": "Filologiya va tillarni oʻqitish: arab tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    178.3
+   ]
+  ]
+ },
+ {
+  "id": 16827,
+  "name": "Filologiya va tillarni oʻqitish: arab tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    165.2
+   ]
+  ]
+ },
+ {
+  "id": 16174,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    159
+   ],
+   [
+    2024,
+    null,
+    150.6
+   ]
+  ]
+ },
+ {
+  "id": 13450,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    175.3
+   ],
+   [
+    2024,
+    null,
+    169.7
+   ]
+  ]
+ },
+ {
+  "id": 16833,
+  "name": "Filologiya va tillarni oʻqitish: ingliz tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    169.5
+   ],
+   [
+    2024,
+    null,
+    147.1
+   ]
+  ]
+ },
+ {
+  "id": 13454,
+  "name": "Filologiya va tillarni oʻqitish: koreys tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    170.4
+   ]
+  ]
+ },
+ {
+  "id": 16879,
+  "name": "Filologiya va tillarni oʻqitish: koreys tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    161.1
+   ]
+  ]
+ },
+ {
+  "id": 13449,
+  "name": "Filologiya va tillarni oʻqitish: oʻzbek tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    155.9
+   ],
+   [
+    2024,
+    null,
+    114.9
+   ]
+  ]
+ },
+ {
+  "id": 16963,
+  "name": "Filologiya va tillarni oʻqitish: oʻzbek tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    136.2
+   ],
+   [
+    2024,
+    null,
+    114.2
+   ]
+  ]
+ },
+ {
+  "id": 16967,
+  "name": "Filologiya va tillarni oʻqitish: turk tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    153
+   ]
+  ]
+ },
+ {
+  "id": 13451,
+  "name": "Filologiya va tillarni oʻqitish: turk tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    167.6
+   ]
+  ]
+ },
+ {
+  "id": 13453,
+  "name": "Filologiya va tillarni oʻqitish: xitoy tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    168.7
+   ]
+  ]
+ },
+ {
+  "id": 16968,
+  "name": "Filologiya va tillarni oʻqitish: xitoy tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    155.8
+   ]
+  ]
+ },
+ {
+  "id": 13455,
+  "name": "Filologiya va tillarni oʻqitish: yapon tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Chet tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    165.2
+   ]
+  ]
+ },
+ {
+  "id": 13464,
+  "name": "Ijtimoiy ish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    76.6
+   ],
+   [
+    2024,
+    null,
+    75.7
+   ]
+  ]
+ },
+ {
+  "id": 18024,
+  "name": "Ijtimoiy ish",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.5
+   ]
+  ]
+ },
+ {
+  "id": 17011,
+  "name": "Ijtimoiy ish",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    72.9
+   ]
+  ]
+ },
+ {
+  "id": 18020,
+  "name": "Jurnalistika",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    88.2
+   ],
+   [
+    2024,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17062,
+  "name": "Jurnalistika",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    100.7
+   ],
+   [
+    2024,
+    null,
+    85.7
+   ]
+  ]
+ },
+ {
+  "id": 13460,
+  "name": "Jurnalistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    102.8
+   ],
+   [
+    2024,
+    null,
+    97.3
+   ]
+  ]
+ },
+ {
+  "id": 16175,
+  "name": "Jurnalistika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Chet tili"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    92
+   ],
+   [
+    2024,
+    null,
+    62.7
+   ]
+  ]
+ },
+ {
+  "id": 18023,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.9
+   ]
+  ]
+ },
+ {
+  "id": 13463,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    119.8
+   ],
+   [
+    2024,
+    null,
+    112.7
+   ]
+  ]
+ },
+ {
+  "id": 17134,
+  "name": "Marketing",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "marketing"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    108.3
+   ]
+  ]
+ },
+ {
+  "id": 17178,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    104.3
+   ]
+  ]
+ },
+ {
+  "id": 18022,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61.9
+   ]
+  ]
+ },
+ {
+  "id": 13462,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    118.7
+   ],
+   [
+    2024,
+    null,
+    109.4
+   ]
+  ]
+ },
+ {
+  "id": 17272,
+  "name": "Oʻzbek tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    134.9
+   ]
+  ]
+ },
+ {
+  "id": 13446,
+  "name": "Oʻzbek tili va adabiyoti",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    152.2
+   ]
+  ]
+ },
+ {
+  "id": 18019,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.4
+   ]
+  ]
+ },
+ {
+  "id": 17297,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82
+   ],
+   [
+    2024,
+    null,
+    83.1
+   ]
+  ]
+ },
+ {
+  "id": 13458,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82.3
+   ],
+   [
+    2024,
+    null,
+    81.2
+   ]
+  ]
+ },
+ {
+  "id": 17351,
+  "name": "Siyosatshunoslik",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    128.6
+   ]
+  ]
+ },
+ {
+  "id": 13456,
+  "name": "Siyosatshunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    126
+   ],
+   [
+    2024,
+    null,
+    161.6
+   ]
+  ]
+ },
+ {
+  "id": 13459,
+  "name": "Sotsiologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65.6
+   ],
+   [
+    2024,
+    null,
+    65.3
+   ]
+  ]
+ },
+ {
+  "id": 17357,
+  "name": "Sotsiologiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "sociology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65.2
+   ]
+  ]
+ },
+ {
+  "id": 13457,
+  "name": "Xalqaro munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    167.7
+   ],
+   [
+    2024,
+    null,
+    161.5
+   ]
+  ]
+ },
+ {
+  "id": 17479,
+  "name": "Xalqaro munosabatlar",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    161.5
+   ],
+   [
+    2024,
+    null,
+    154.5
+   ]
+  ]
+ },
+ {
+  "id": 17492,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    168
+   ]
+  ]
+ },
+ {
+  "id": 13447,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    173.4
+   ]
+  ]
+ },
+ {
+  "id": 16173,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    148.7
+   ]
+  ]
+ }
+]

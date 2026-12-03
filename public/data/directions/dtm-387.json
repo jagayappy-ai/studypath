@@ -1,0 +1,482 @@
+[
+ {
+  "id": 15339,
+  "name": "Agronomiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    67.1
+   ],
+   [
+    2024,
+    null,
+    70.3
+   ]
+  ]
+ },
+ {
+  "id": 16843,
+  "name": "Agronomiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62
+   ]
+  ]
+ },
+ {
+  "id": 16911,
+  "name": "Biotexnologiya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    81.6
+   ],
+   [
+    2023,
+    null,
+    73.7
+   ]
+  ]
+ },
+ {
+  "id": 15338,
+  "name": "Biotexnologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    103.5
+   ],
+   [
+    2024,
+    null,
+    99.8
+   ],
+   [
+    2023,
+    null,
+    92.3
+   ]
+  ]
+ },
+ {
+  "id": 16766,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    75.6
+   ],
+   [
+    2024,
+    null,
+    63.7
+   ]
+  ]
+ },
+ {
+  "id": 17904,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 15336,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    77
+   ],
+   [
+    2024,
+    null,
+    70.3
+   ]
+  ]
+ },
+ {
+  "id": 15337,
+  "name": "Ekologiya va atrof-muhit muhofazasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62.7
+   ],
+   [
+    2024,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 16798,
+  "name": "Ekologiya va atrof-muhit muhofazasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "environmental-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 17048,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    84
+   ],
+   [
+    2024,
+    null,
+    60.9
+   ]
+  ]
+ },
+ {
+  "id": 17903,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    60.8
+   ]
+  ]
+ },
+ {
+  "id": 15335,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    93.4
+   ],
+   [
+    2024,
+    null,
+    69.4
+   ]
+  ]
+ },
+ {
+  "id": 15342,
+  "name": "Veterinariya farmatsevtikasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "veterinary",
+   "pharmacy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    96.2
+   ],
+   [
+    2024,
+    null,
+    90.2
+   ],
+   [
+    2023,
+    null,
+    94.5
+   ]
+  ]
+ },
+ {
+  "id": 16233,
+  "name": "Veterinariya meditsinasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "veterinary"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    85
+   ],
+   [
+    2024,
+    null,
+    73.9
+   ]
+  ]
+ },
+ {
+  "id": 15341,
+  "name": "Veterinariya meditsinasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "veterinary"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82.2
+   ],
+   [
+    2024,
+    null,
+    85.7
+   ]
+  ]
+ },
+ {
+  "id": 15343,
+  "name": "Veterinariya sanitariya ekspertizasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "veterinary"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65.2
+   ],
+   [
+    2024,
+    null,
+    73.2
+   ],
+   [
+    2023,
+    null,
+    75.8
+   ]
+  ]
+ },
+ {
+  "id": 17477,
+  "name": "Veterinariya sanitariya ekspertizasi",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "veterinary"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.8
+   ]
+  ]
+ },
+ {
+  "id": 15340,
+  "name": "Zooinjeneriya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    70.3
+   ],
+   [
+    2024,
+    null,
+    65.3
+   ]
+  ]
+ },
+ {
+  "id": 17522,
+  "name": "Zooinjeneriya",
+  "degree": "bachelor",
+  "form": "evening",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "agriculture"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    65.1
+   ]
+  ]
+ }
+]

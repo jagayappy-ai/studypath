@@ -1,0 +1,212 @@
+[
+ {
+  "id": 15637,
+  "name": "Jahon iqtisodiyoti va xalqaro iqtisodiy munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "international-relations"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    181.3
+   ],
+   [
+    2024,
+    null,
+    165.8
+   ]
+  ]
+ },
+ {
+  "id": 16397,
+  "name": "Jahon iqtisodiyoti va xalqaro iqtisodiy munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics",
+   "international-relations"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    173.2
+   ],
+   [
+    2024,
+    null,
+    158.2
+   ]
+  ]
+ },
+ {
+  "id": 15635,
+  "name": "Siyosatshunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    183.5
+   ],
+   [
+    2024,
+    null,
+    181.3
+   ]
+  ]
+ },
+ {
+  "id": 16395,
+  "name": "Siyosatshunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    166.3
+   ],
+   [
+    2024,
+    null,
+    137
+   ]
+  ]
+ },
+ {
+  "id": 16396,
+  "name": "Xalqaro munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    172.5
+   ],
+   [
+    2024,
+    null,
+    153.6
+   ]
+  ]
+ },
+ {
+  "id": 15636,
+  "name": "Xalqaro munosabatlar",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "international-relations"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    185.7
+   ],
+   [
+    2024,
+    null,
+    185.7
+   ]
+  ]
+ },
+ {
+  "id": 16398,
+  "name": "Yurisprudensiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Davlat va huquq asoslari",
+   "Chet tili"
+  ],
+  "fields": [
+   "law"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    159.2
+   ],
+   [
+    2024,
+    null,
+    158.3
+   ]
+  ]
+ },
+ {
+  "id": 15638,
+  "name": "Yurisprudensiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Davlat va huquq asoslari",
+   "Chet tili"
+  ],
+  "fields": [
+   "law"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    172.4
+   ],
+   [
+    2024,
+    null,
+    168.5
+   ]
+  ]
+ }
+]

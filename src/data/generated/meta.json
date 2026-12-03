@@ -1,0 +1,17 @@
+{
+ "updated": {
+  "dtm": "2026-12-03",
+  "wikidata": "2026-12-03",
+  "hipolabs": "2026-12-03",
+  "rates": "2026-12-03",
+  "media": "2026-12-03"
+ },
+ "usdUzs": 12045.97,
+ "sources": {
+  "dtm": "https://my.uzbmb.uz/university/1",
+  "wikidata": "https://www.wikidata.org",
+  "hipolabs": "https://github.com/Hipo/university-domains-list",
+  "rates": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
+  "media": "https://commons.wikimedia.org"
+ }
+}

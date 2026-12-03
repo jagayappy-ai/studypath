@@ -1,28 +1,28 @@
 import { ClipboardList, Info } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
+import { SourceNote } from '@/components/ui/SourceNote';
 import { useLocale } from '@/hooks/useLocale';
-import { formatNumber } from '@/lib/format';
 import { Panel, ScoreTile } from './shared';
 
 export function AdmissionTab({ university: u }: { university: University }) {
   const { t } = useTranslation();
-  const { l, locale } = useLocale();
-  const r = u.requirements;
+  const { l } = useLocale();
+  const r = u.requirements ?? {};
   const tiles: { label: string; value?: number; suffix?: string; highlight?: boolean }[] = [
     {
-      label: t('university.requirements.dtmGrant'),
-      value: r.dtmGrant,
+      label: t('university.requirements.dtmContractMin', { year: u.scoreYear }),
+      value: u.scoreRange?.[0],
       suffix: t('university.requirements.dtmMax'),
       highlight: true,
     },
     {
-      label: t('university.requirements.dtmContract'),
-      value: r.dtmContract,
+      label: t('university.requirements.dtmContractMax', { year: u.scoreYear }),
+      value: u.scoreRange?.[1],
       suffix: t('university.requirements.dtmMax'),
     },
     { label: t('university.requirements.gpa'), value: r.gpa, suffix: '/ 5' },
-    { label: t('university.requirements.ielts'), value: r.ielts, highlight: !r.dtmGrant },
+    { label: t('university.requirements.ielts'), value: r.ielts, highlight: !u.scoreRange },
     { label: t('university.requirements.toefl'), value: r.toefl },
     { label: t('university.requirements.duolingo'), value: r.duolingo },
     { label: t('university.requirements.sat'), value: r.sat },
@@ -58,6 +58,12 @@ export function AdmissionTab({ university: u }: { university: University }) {
             </div>
           </div>
         )}
+        {u.kind === 'dtm' && (
+          <p className="bg-bg text-muted mt-5 flex gap-2.5 rounded-xl p-4 text-sm">
+            <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
+            {t('university.requirements.dtmHint')}
+          </p>
+        )}
         {r.notes && (
           <p className="bg-accent-soft text-accent-ink mt-5 flex gap-2.5 rounded-xl p-4 text-sm">
             <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
@@ -66,27 +72,12 @@ export function AdmissionTab({ university: u }: { university: University }) {
             </span>
           </p>
         )}
+        {u.kind === 'dtm' ? (
+          <SourceNote source="dtm" href={u.sourceUrl} className="mt-5" />
+        ) : (
+          <SourceNote approximate website={u.website} className="mt-5" />
+        )}
       </Panel>
-      {u.local && (
-        <Panel title={t('university.quotas.title')}>
-          <div className="grid gap-3 sm:grid-cols-3">
-            <ScoreTile
-              label={t('university.quotas.grant')}
-              value={u.local.grantQuota ? formatNumber(u.local.grantQuota, locale) : '—'}
-              highlight
-            />
-            <ScoreTile
-              label={t('university.quotas.contract')}
-              value={formatNumber(u.local.contractQuota, locale)}
-            />
-            <ScoreTile
-              label={t('university.quotas.fee')}
-              value={formatNumber(u.local.contractFeeUzs / 1_000_000, locale)}
-              suffix={locale === 'en' ? 'mln so‘m' : locale === 'ru' ? 'млн сум' : 'mln soʻm'}
-            />
-          </div>
-        </Panel>
-      )}
     </div>
   );
 }

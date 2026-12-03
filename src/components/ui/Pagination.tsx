@@ -27,7 +27,7 @@ export function Pagination({ page, pageCount, onChange, className }: PaginationP
   const { t } = useTranslation();
   if (pageCount <= 1) return null;
   const btn =
-    'grid h-10 min-w-10 place-items-center rounded-lg px-2 text-sm font-semibold transition-colors disabled:opacity-40 disabled:pointer-events-none';
+    'grid h-11 min-w-11 place-items-center rounded-lg px-2 text-sm font-semibold transition-colors disabled:opacity-40 disabled:pointer-events-none';
   return (
     <nav
       aria-label={t('pagination.label')}

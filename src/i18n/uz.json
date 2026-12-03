@@ -61,7 +61,9 @@
     "viewAll": "Hammasini koʻrish",
     "opensInNewTab": "yangi oynada ochiladi",
     "approx": "taxm.",
-    "contractUzs": "yiliga {{amount}} soʻm"
+    "contractUzs": "yiliga {{amount}} soʻm",
+    "uzs": "{{amount}} soʻm",
+    "noData": "Maʼlumot yoʻq"
   },
   "months": {
     "1": "Yanvar",
@@ -80,12 +82,12 @@
   "sections": {
     "foreign": {
       "title": "Xorijiy universitetlar",
-      "subtitle": "Dunyoning eng kuchli universitetlari va top-100 dan tashqaridagi yaxshi variantlar — talablar Oʻzbekistondan boʻlgan abituriyentlar uchun tushuntirilgan.",
+      "subtitle": "Dunyoning 45 ta davlatidagi taniqli universitetlar: rasmiy logotip, surat va asosiy faktlar bilan.",
       "short": "Xorijda"
     },
     "local": {
       "title": "Oʻzbekiston universitetlari",
-      "subtitle": "Yetakchi oliygohlarning DTM oʻtish ballari, grant va kontrakt kvotalari, narxlar, hujjatlar va qabul muddatlari.",
+      "subtitle": "Barcha davlat va nodavlat oliy taʼlim muassasalari hamda xalqaro filiallar: rasmiy yoʻnalishlar, oʻtish ballari, kvotalar va narxlar.",
       "short": "Oʻzbekiston"
     }
   },
@@ -93,15 +95,15 @@
     "eyebrow": "Oʻzbekistonlik maktab oʻquvchilari va bitiruvchilari uchun",
     "title": "Universitetni tanlang. Qanday kirishni aniq biling.",
     "titleAccent": "Qanday kirishni aniq biling.",
-    "subtitle": "Xorijdagi va Oʻzbekistondagi {{count}} ta universitet uchun ballar, hujjatlar, muddatlar, narxlar va oyma-oy tayyorgarlik rejasi.",
+    "subtitle": "{{count}} ta universitet: Oʻzbekistondagi rasmiy oʻtish ballari va xorijdagi universitetlar, hujjatlar, muddatlar va tayyorgarlik rejasi.",
     "ctaForeign": "Xorijiy universitetlar",
     "ctaLocal": "Oʻzbekiston universitetlari",
     "floatingLabel": "universitet",
     "stats": {
-      "universities": "toʻliq qabul qoʻllanmasi bor universitet",
+      "universities": "universitet",
       "countries": "davlat",
-      "scholarships": "stipendiya va grant",
-      "professions": "kasb yoʻnalishlarga bogʻlangan"
+      "professions": "kasb yoʻnalishlarga bogʻlangan",
+      "directions": "rasmiy yoʻnalish va oʻtish ballari"
     },
     "strip": {
       "title": "Talabalar qayerga hujjat topshiryapti",
@@ -125,7 +127,7 @@
     },
     "local": {
       "title": "Oʻzbekistonda oʻqimoqchimisiz?",
-      "text": "Oʻzbekistondagi {{count}} ta oliygohning grant va kontrakt boʻyicha oʻtgan yilgi DTM oʻtish ballari, kvotalari va kontrakt narxlari.",
+      "text": "{{count}} ta universitet va filialning rasmiy yoʻnalishlari, kontrakt oʻtish ballari (yillar boʻyicha), kvotalar va kontrakt narxlari.",
       "cta": "Oʻzbekiston boʻlimini ochish"
     }
   },
@@ -180,7 +182,8 @@
     "rankTo": "Gacha",
     "showMore": "Yana {{count}} ta",
     "showLess": "Yigʻish",
-    "active": "Faol filtrlar"
+    "active": "Faol filtrlar",
+    "ownership": "Mulkchilik shakli"
   },
   "sort": {
     "label": "Saralash",
@@ -188,7 +191,10 @@
     "tuition-asc": "Avval arzonlari",
     "tuition-desc": "Avval qimmatlari",
     "acceptance-desc": "Avval kirish osonlari",
-    "acceptance-asc": "Avval tanlovi qattiqlari"
+    "acceptance-asc": "Avval tanlovi qattiqlari",
+    "name": "Nomi boʻyicha",
+    "score-desc": "Oʻtish bali: yuqoridan",
+    "score-asc": "Oʻtish bali: pastdan"
   },
   "pagination": {
     "label": "Sahifalar",
@@ -219,7 +225,8 @@
       "deadlines": "Muddatlar",
       "costs": "Narx va stipendiyalar",
       "programs": "Dasturlar",
-      "prepare": "Hozirdan tayyorlaning"
+      "prepare": "Hozirdan tayyorlaning",
+      "directions": "Yoʻnalishlar va ballar"
     },
     "location": "Manzil",
     "about": "Universitet haqida",
@@ -242,7 +249,10 @@
       "dtmMax": "189 dan",
       "internalExam": "Oʻz kirish imtihoni",
       "internalExamText": "Universitet DTM oʻrniga oʻz testini oʻtkazadi (odatda ingliz tili va matematika).",
-      "notes": "Izoh"
+      "notes": "Izoh",
+      "dtmContractMin": "Eng past kontrakt bali, {{year}}",
+      "dtmContractMax": "Eng yuqori kontrakt bali, {{year}}",
+      "dtmHint": "Har bir yoʻnalishning oʻz bali bor. Toʻliq jadval “Yoʻnalishlar va ballar” boʻlimida."
     },
     "quotas": {
       "title": "Oʻrinlar va narx",
@@ -268,7 +278,10 @@
       "range": "Narx oraligʻi",
       "living": "Yashash xarajatlari kiritilmagan. Turar joy, ovqat va sugʻurta uchun alohida byudjet ajrating.",
       "scholarships": "Stipendiyalar va moliyalashtirish",
-      "none": "Universitet xorijlik talabalar uchun stipendiya koʻrsatmagan. Qidiruv orqali davlat dasturlarini izlab koʻring."
+      "none": "Universitet xorijlik talabalar uchun stipendiya koʻrsatmagan. Qidiruv orqali davlat dasturlarini izlab koʻring.",
+      "inUsd": "Dollarda taxminan",
+      "rate": "Markaziy bank kursi: 1 USD = {{rate}} soʻm",
+      "feeNote": "Kontrakt narxi har bir yoʻnalish uchun portalda eʼlon qilingan miqdor."
     },
     "programs": {
       "title": "Dasturlar",
@@ -289,8 +302,35 @@
     },
     "notFound": "Bu universitet topilmadi.",
     "backToList": "Roʻyxatga qaytish",
-    "dataNote": "Raqamlar soʻnggi qabul mavsumlariga asoslangan va oʻzgarishi mumkin. Topshirishdan oldin rasmiy saytni tekshiring.",
-    "compareFull": "Bir vaqtda 3 tagacha universitetni solishtirish mumkin. Avval bittasini olib tashlang."
+    "dataNote": "Rasmiy manbadan olingan raqamlar manbasi bilan, qoʻlda yigʻilganlari esa “taxminiy” deb belgilangan. Topshirishdan oldin rasmiy saytda tekshiring.",
+    "compareFull": "Bir vaqtda 3 tagacha universitetni solishtirish mumkin. Avval bittasini olib tashlang.",
+    "directions": {
+      "title": "Yoʻnalishlar va oʻtish ballari",
+      "subtitle": "Rasmiy portalda {{count}} ta yoʻnalish. Nomlar portaldagidek, oʻzbek tilida.",
+      "search": "Yoʻnalish nomi boʻyicha qidirish",
+      "allDegrees": "Barcha darajalar",
+      "form": "Taʼlim shakli",
+      "allForms": "Barcha shakllar",
+      "name": "Yoʻnalish",
+      "subjects": "Test fanlari",
+      "quota": "Qabul kvotasi",
+      "grantShort": "Grant",
+      "contractShort": "Kontrakt",
+      "fee": "Kontrakt narxi (yiliga)",
+      "scoreYear": "Kontrakt bali {{year}}",
+      "empty": "Bunday yoʻnalish topilmadi.",
+      "showMore": "Yana koʻrsatish ({{count}})",
+      "grantNote": "Grant oʻtish ballari manbada eʼlon qilinmagan, shuning uchun koʻrsatilmaydi. Grant uchun odatda kontraktdan ancha yuqori ball kerak. Eng yuqori ball — 189."
+    },
+    "aboutDtm": "{{type}} oliy taʼlim muassasasi, {{region}}. Qabul DTM testi orqali: rasmiy portalda {{count}} ta yoʻnalish.",
+    "aboutBranch": "{{partner}} ({{country}}) bilan hamkorlikdagi universitet. Oʻqishga oʻz kirish imtihoni orqali qabul qilinadi, DTM testi talab qilinmaydi.",
+    "aboutInternational": "Xalqaro universitet. Oʻqishga oʻz kirish imtihoni orqali qabul qilinadi, DTM testi talab qilinmaydi.",
+    "aboutForeign": "Universitet: {{where}}.",
+    "aboutFounded": "{{year}}-yilda tashkil etilgan.",
+    "partner": "Hamkor universitet",
+    "contacts": "Aloqa",
+    "photoCredit": "Surat",
+    "generalGuidance": "Bu umumiy tavsiya, aynan shu universitetga tegishli emas. Aniq talablarni rasmiy saytdan tekshiring."
   },
   "degrees": {
     "bachelor": "Bakalavriat",
@@ -316,7 +356,10 @@
       "name": "Pasport",
       "hint": "Oʻqish boshlangandan keyin kamida 6 oy amal qilishi kerak."
     },
-    "photo": { "name": "3×4 rasm", "hint": "Odatda oq fonda 6 dona." },
+    "photo": {
+      "name": "3×4 rasm",
+      "hint": "Odatda oq fonda 6 dona."
+    },
     "motivation-letter": {
       "name": "Motivatsion xat",
       "hint": "Nega aynan shu yoʻnalish va shu universitet — 500–650 soʻz."
@@ -384,27 +427,59 @@
     "zh": "Xitoy tili",
     "nl": "Niderland tili",
     "it": "Italyan tili",
-    "tr": "Turk tili"
+    "tr": "Turk tili",
+    "kaa": "Qoraqalpoq tili",
+    "kk": "Qozoq tili",
+    "tg": "Tojik tili",
+    "ky": "Qirgʻiz tili",
+    "tk": "Turkman tili"
   },
   "countries": {
     "US": "AQSH",
     "GB": "Buyuk Britaniya",
-    "CH": "Shveytsariya",
-    "SG": "Singapur",
-    "CA": "Kanada",
     "DE": "Germaniya",
-    "JP": "Yaponiya",
-    "KR": "Janubiy Koreya",
+    "CA": "Kanada",
     "AU": "Avstraliya",
-    "CN": "Xitoy",
-    "NL": "Niderlandiya",
     "FR": "Fransiya",
     "IT": "Italiya",
-    "TR": "Turkiya",
-    "HU": "Vengriya",
-    "CZ": "Chexiya",
+    "ES": "Ispaniya",
+    "NL": "Niderlandiya",
+    "BE": "Belgiya",
+    "CH": "Shveytsariya",
+    "AT": "Avstriya",
+    "SE": "Shvetsiya",
+    "FI": "Finlyandiya",
+    "DK": "Daniya",
+    "NO": "Norvegiya",
+    "IE": "Irlandiya",
+    "PT": "Portugaliya",
     "PL": "Polsha",
+    "CZ": "Chexiya",
+    "SK": "Slovakiya",
+    "HU": "Vengriya",
+    "RO": "Ruminiya",
+    "LV": "Latviya",
+    "LT": "Litva",
+    "EE": "Estoniya",
+    "TR": "Turkiya",
+    "KR": "Janubiy Koreya",
+    "JP": "Yaponiya",
+    "CN": "Xitoy",
+    "TW": "Tayvan",
+    "HK": "Gonkong",
+    "SG": "Singapur",
     "MY": "Malayziya",
+    "IN": "Hindiston",
+    "AE": "BAA",
+    "QA": "Qatar",
+    "SA": "Saudiya Arabistoni",
+    "IL": "Isroil",
+    "RU": "Rossiya",
+    "KZ": "Qozogʻiston",
+    "KG": "Qirgʻiziston",
+    "AZ": "Ozarbayjon",
+    "GE": "Gruziya",
+    "NZ": "Yangi Zelandiya",
     "UZ": "Oʻzbekiston"
   },
   "fields": {
@@ -439,7 +514,19 @@
     "psychology": "Psixologiya",
     "education": "Pedagogika",
     "linguistics": "Tillar va tilshunoslik",
-    "journalism": "Jurnalistika va media"
+    "journalism": "Jurnalistika va media",
+    "cybersecurity": "Kiberxavfsizlik",
+    "artificial-intelligence": "Sunʼiy intellekt",
+    "geography": "Geografiya va geodeziya",
+    "geology-mining": "Geologiya, konchilik, neft va gaz",
+    "aviation": "Aviatsiya va aerokosmik",
+    "veterinary": "Veterinariya",
+    "food-technology": "Oziq-ovqat texnologiyasi",
+    "history": "Tarix va arxeologiya",
+    "philosophy": "Falsafa va dinshunoslik",
+    "sociology": "Sotsiologiya va ijtimoiy ish",
+    "sports": "Sport va jismoniy tarbiya",
+    "arts": "Sanʼat, musiqa va kino"
   },
   "compare": {
     "title": "Universitetlarni solishtirish",
@@ -481,11 +568,21 @@
     "whyTitle": "Nega yaratdik",
     "whyText": "Qabul haqidagi maʼlumotlar turli tillardagi oʻnlab saytlarga sochilib ketgan. Talabalar vaqt yoʻqotadi va muddatlarni oʻtkazib yuboradi — chunki hech kim hammasini bir joyga yigʻmagan. StudyPath ballar, hujjatlar, muddatlar, narxlar va stipendiyalarni oʻzbek, rus va ingliz tillarida bitta tushunarli koʻrinishda jamlaydi.",
     "dataTitle": "Maʼlumotlar qayerdan olinadi",
-    "dataText": "Reytinglar QS World University Rankings asosida; talablar, narxlar va sanalar universitetlarning rasmiy sahifalari va soʻnggi qabul mavsumlaridan olingan. Oʻzbekiston oliygohlari uchun DTM eʼlon qilgan natijalar va kvotalardan foydalanamiz. Jahon katalogi ochiq Hipolabs roʻyxatidan olinadi.",
+    "dataText": "Oʻzbekistondagi universitetlar, yoʻnalishlar, test fanlari, kvotalar, kontrakt narxlari va oʻtish ballari Bilim va malakalarni baholash agentligining rasmiy portalidan (my.uzbmb.uz) olinadi. Xorijdagi universitetlar haqidagi faktlar (tashkil etilgan yil, talabalar soni, sayt, logotip, surat) Wikidata va Wikimedia Commons'dan olinadi. Maʼlumotlar har oy, qabul mavsumida (iyul–sentabr) esa har kuni avtomatik yangilanadi.",
     "disclaimerTitle": "Albatta qayta tekshiring",
     "disclaimerText": "Qoidalar va raqamlar har yili oʻzgaradi. StudyPath’dan boshlangʻich nuqta sifatida foydalaning va topshirishdan oldin har doim universitetning rasmiy saytida tekshiring.",
     "next": "Keyingi rejalar",
-    "nextText": "Shaxsiy kabinetlar, tayyorgarlik natijalarini barcha qurilmalarda saqlash va muddatlardan oldin eslatmalar."
+    "nextText": "Shaxsiy kabinetlar, tayyorgarlik natijalarini barcha qurilmalarda saqlash va muddatlardan oldin eslatmalar.",
+    "sourcesTitle": "Maʼlumot manbalari",
+    "sourcesText": "Har bir raqam yonida manba va yangilangan sana koʻrsatiladi.",
+    "sources": {
+      "dtm": "Yoʻnalishlar, test fanlari, kvotalar, kontrakt narxi va kontrakt oʻtish ballari (yillar boʻyicha).",
+      "wikidata": "Nomlar, shahar, tashkil etilgan yil, talabalar soni va rasmiy sayt.",
+      "media": "Rasmiy logotiplar va kampus suratlari, muallif va litsenziya bilan.",
+      "rates": "Soʻmni dollarga aylantirish uchun Markaziy bank kursi.",
+      "hipolabs": "Wikidata'da sayti boʻlmagan universitetlar uchun sayt manzili va global katalog."
+    },
+    "approxText": "Taxminiy deb belgilangan qiymatlar: xorijiy universitetlarning reytingi, IELTS/SAT talablari, oʻqish narxi, qabul ehtimoli, muddatlar va stipendiyalar, xalqaro filiallarning talablari. Ular qoʻlda yigʻilgan — topshirishdan oldin rasmiy saytda tekshiring. Grant oʻtish ballari manbada eʼlon qilinmaydi, shuning uchun koʻrsatilmaydi."
   },
   "notFound": {
     "title": "Bunday sahifa yoʻq",
@@ -499,5 +596,56 @@
     "help": "Yordam",
     "rights": "Maʼlumotlar yoʻnalish berish uchun. Tafsilotlarni universitetlardan aniqlang.",
     "madeIn": "Toshkentda yaratildi"
+  },
+  "ownership": {
+    "state": "Davlat",
+    "private": "Nodavlat"
+  },
+  "card": {
+    "contractScore": "Kontrakt bali, {{year}}",
+    "directions": "Yoʻnalishlar",
+    "admission": "Qabul",
+    "ownExam": "Oʻz imtihoni",
+    "matching": "Mos yoʻnalishlar",
+    "morePrograms_one": "yana {{count}} ta",
+    "morePrograms_other": "yana {{count}} ta",
+    "photoAlt": "{{name}} binosi"
+  },
+  "source": {
+    "label": "Manba",
+    "updated": "yangilangan: {{date}}",
+    "approximate": "Taxminiy maʼlumot: qoʻlda yigʻilgan va oʻzgargan boʻlishi mumkin.",
+    "checkOfficial": "Rasmiy saytda tekshiring",
+    "names": {
+      "dtm": "Bilim va malakalarni baholash agentligi (my.uzbmb.uz)",
+      "wikidata": "Wikidata",
+      "hipolabs": "Hipolabs universitetlar roʻyxati",
+      "rates": "Markaziy bank kursi (cbu.uz)",
+      "media": "Wikimedia Commons"
+    }
+  },
+  "forms": {
+    "full-time": "Kunduzgi",
+    "evening": "Kechki",
+    "part-time": "Sirtqi",
+    "distance": "Masofaviy"
+  },
+  "subjects": {
+    "Matematika": "Matematika",
+    "Fizika": "Fizika",
+    "Tarix": "Tarix",
+    "Chet tili": "Chet tili",
+    "Biologiya": "Biologiya",
+    "Kimyo": "Kimyo",
+    "Ingliz tili": "Ingliz tili",
+    "Ona tili va adabiyot": "Ona tili va adabiyot",
+    "Geografiya": "Geografiya",
+    "Fransuz tili": "Fransuz tili",
+    "Nemis tili": "Nemis tili",
+    "Rus tili": "Rus tili",
+    "Rus tili va adabiyot": "Rus tili va adabiyot",
+    "O'zbek tili va adabiyot": "Oʻzbek tili va adabiyot",
+    "Davlat va huquq asoslari": "Davlat va huquq asoslari",
+    "Kasbiy ijodiy imtihon": "Kasbiy (ijodiy) imtihon"
   }
 }

@@ -1,0 +1,106 @@
+[
+ {
+  "id": 15589,
+  "name": "Davlat va jamiyat boshqaruvi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    185.6
+   ],
+   [
+    2024,
+    null,
+    183.5
+   ]
+  ]
+ },
+ {
+  "id": 16365,
+  "name": "Davlat va jamiyat boshqaruvi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "political-science"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    168.8
+   ],
+   [
+    2024,
+    null,
+    149.2
+   ]
+  ]
+ },
+ {
+  "id": 15588,
+  "name": "Yurisprudensiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Davlat va huquq asoslari",
+   "Chet tili"
+  ],
+  "fields": [
+   "law"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    175.3
+   ],
+   [
+    2024,
+    null,
+    170.7
+   ]
+  ]
+ },
+ {
+  "id": 16364,
+  "name": "Yurisprudensiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Davlat va huquq asoslari",
+   "Chet tili"
+  ],
+  "fields": [
+   "law"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    160.3
+   ],
+   [
+    2024,
+    null,
+    159.6
+   ]
+  ]
+ }
+]

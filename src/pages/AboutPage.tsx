@@ -1,8 +1,66 @@
-import { Database, Heart, ShieldAlert, Sparkles } from 'lucide-react';
+import {
+  AlertTriangle,
+  ArrowUpRight,
+  Database,
+  Heart,
+  ShieldAlert,
+  ShieldCheck,
+  Sparkles,
+} from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { PageHeader } from '@/components/ui/PageHeader';
-import { Photo } from '@/components/ui/Photo';
-import { photoFor } from '@/data/photos';
+import { useDataMeta } from '@/hooks/queries';
+import { useLocale } from '@/hooks/useLocale';
+import { formatDate } from '@/lib/format';
+import type { DataMeta } from '@/types';
+
+type SourceKey = keyof DataMeta['sources'];
+const SOURCES: SourceKey[] = ['dtm', 'wikidata', 'media', 'rates', 'hipolabs'];
+
+function DataSources() {
+  const { t } = useTranslation();
+  const { locale } = useLocale();
+  const { data } = useDataMeta();
+  return (
+    <section className="card p-6 sm:p-7" aria-labelledby="sources-title">
+      <h2 id="sources-title" className="text-xl font-extrabold">
+        {t('about.sourcesTitle')}
+      </h2>
+      <p className="text-muted mt-2 text-sm">{t('about.sourcesText')}</p>
+      <ul className="mt-5 space-y-3">
+        {SOURCES.map((key) => (
+          <li key={key} className="border-line rounded-xl border p-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <a
+                href={data?.sources[key]}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-ink hover:text-primary inline-flex items-center gap-1 font-semibold"
+              >
+                {t(`source.names.${key}`)}
+                <ArrowUpRight className="size-3.5" aria-hidden />
+                <span className="sr-only">({t('common.opensInNewTab')})</span>
+              </a>
+              {data?.updated[key] && (
+                <span className="text-muted text-xs">
+                  {t('source.updated', { date: formatDate(data.updated[key]!, locale) })}
+                </span>
+              )}
+            </div>
+            <p className="text-muted mt-1.5 flex items-start gap-2 text-sm">
+              <ShieldCheck className="text-success mt-0.5 size-4 shrink-0" aria-hidden />
+              {t(`about.sources.${key}`)}
+            </p>
+          </li>
+        ))}
+      </ul>
+      <p className="bg-accent-soft text-accent-ink mt-5 flex items-start gap-2 rounded-xl p-4 text-sm">
+        <AlertTriangle className="mt-0.5 size-4 shrink-0" aria-hidden />
+        {t('about.approxText')}
+      </p>
+    </section>
+  );
+}
 
 export default function AboutPage() {
   const { t } = useTranslation();
@@ -15,8 +73,8 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader title={t('about.title')} subtitle={t('about.lead')} />
-      <div className="container-page grid gap-10 py-12 lg:grid-cols-[1fr_1.4fr]">
-        <Photo src={photoFor(8)} alt="" className="aspect-[4/5] rounded-2xl lg:sticky lg:top-24" />
+      <div className="container-page grid gap-6 py-12 lg:grid-cols-[1.2fr_1fr] lg:items-start">
+        <DataSources />
         <div className="space-y-5">
           {blocks.map(({ icon: Icon, title, text }) => (
             <section key={title} className="card p-6 sm:p-7">

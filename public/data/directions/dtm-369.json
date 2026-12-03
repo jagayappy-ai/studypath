@@ -1,0 +1,215 @@
+[
+ {
+  "id": 15387,
+  "name": "Biotexnologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "biology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    145.3
+   ],
+   [
+    2024,
+    null,
+    134.9
+   ]
+  ]
+ },
+ {
+  "id": 15389,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    174.6
+   ]
+  ]
+ },
+ {
+  "id": 16258,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    148.7
+   ]
+  ]
+ },
+ {
+  "id": 16259,
+  "name": "Farmatsiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83.2
+   ],
+   [
+    2024,
+    null,
+    79.2
+   ],
+   [
+    2023,
+    null,
+    71.7
+   ]
+  ]
+ },
+ {
+  "id": 15390,
+  "name": "Farmatsiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    130
+   ],
+   [
+    2024,
+    null,
+    119
+   ],
+   [
+    2023,
+    null,
+    109
+   ]
+  ]
+ },
+ {
+  "id": 15388,
+  "name": "Metrologiya va standartlashtirish",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Fizika",
+   "Matematika"
+  ],
+  "fields": [
+   "mechanical-engineering"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    59.3
+   ],
+   [
+    2024,
+    null,
+    56.8
+   ]
+  ]
+ },
+ {
+  "id": 16260,
+  "name": "Sanoat farmatsiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    64.5
+   ],
+   [
+    2024,
+    null,
+    67.5
+   ]
+  ]
+ },
+ {
+  "id": 15391,
+  "name": "Sanoat farmatsiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    117.7
+   ],
+   [
+    2024,
+    null,
+    104.1
+   ],
+   [
+    2023,
+    null,
+    134
+   ]
+  ]
+ }
+]

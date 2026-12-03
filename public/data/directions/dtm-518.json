@@ -1,0 +1,114 @@
+[
+ {
+  "id": 5589,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 33000000,
+  "scores": []
+ },
+ {
+  "id": 5590,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 33000000,
+  "scores": []
+ },
+ {
+  "id": 5584,
+  "name": "Farmatsiya (turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "contractFee": 29000000,
+  "scores": []
+ },
+ {
+  "id": 5585,
+  "name": "Farmatsiya (turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "contractFee": 29000000,
+  "scores": []
+ },
+ {
+  "id": 5587,
+  "name": "Sanoat farmatsiyasi (turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "contractFee": 26000000,
+  "scores": []
+ },
+ {
+  "id": 5586,
+  "name": "Sanoat farmatsiyasi (turlari bo‘yicha)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "contractFee": 26000000,
+  "scores": []
+ },
+ {
+  "id": 5588,
+  "name": "Tibbiy profilaktika ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "contractFee": 29000000,
+  "scores": []
+ }
+]

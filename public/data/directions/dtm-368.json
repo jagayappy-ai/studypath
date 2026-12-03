@@ -1,0 +1,178 @@
+[
+ {
+  "id": 15357,
+  "name": "Davolash ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    159.6
+   ],
+   [
+    2024,
+    null,
+    147.6
+   ],
+   [
+    2023,
+    null,
+    143.5
+   ]
+  ]
+ },
+ {
+  "id": 15361,
+  "name": "Farmatsiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "pharmacy"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    120.4
+   ],
+   [
+    2024,
+    null,
+    100.2
+   ]
+  ]
+ },
+ {
+  "id": 15360,
+  "name": "Fundamental tibbiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.3
+   ],
+   [
+    2024,
+    null,
+    90.1
+   ]
+  ]
+ },
+ {
+  "id": 15358,
+  "name": "Pediatriya ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    154.2
+   ],
+   [
+    2024,
+    null,
+    144.7
+   ],
+   [
+    2023,
+    null,
+    141.3
+   ]
+  ]
+ },
+ {
+  "id": 15356,
+  "name": "Stomatologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Kimyo"
+  ],
+  "fields": [
+   "dentistry"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    154.5
+   ],
+   [
+    2024,
+    null,
+    145.4
+   ],
+   [
+    2023,
+    null,
+    141.3
+   ]
+  ]
+ },
+ {
+  "id": 15359,
+  "name": "Tibbiy profilaktika ishi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kimyo",
+   "Biologiya"
+  ],
+  "fields": [
+   "medicine"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    106.8
+   ],
+   [
+    2024,
+    null,
+    94.5
+   ],
+   [
+    2023,
+    null,
+    105.2
+   ]
+  ]
+ }
+]

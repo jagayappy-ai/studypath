@@ -1,0 +1,831 @@
+[
+ {
+  "id": 16314,
+  "name": "Aktyorlik sanʼati: dramatik teatr va kino aktyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    135.4
+   ]
+  ]
+ },
+ {
+  "id": 15477,
+  "name": "Aktyorlik sanʼati: dramatik teatr va kino aktyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    122.5
+   ],
+   [
+    2024,
+    null,
+    132.9
+   ]
+  ]
+ },
+ {
+  "id": 15481,
+  "name": "Aktyorlik sanʼati: estrada aktyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    97.6
+   ],
+   [
+    2024,
+    null,
+    111
+   ]
+  ]
+ },
+ {
+  "id": 15479,
+  "name": "Aktyorlik sanʼati: maqom teatri aktyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    109.3
+   ]
+  ]
+ },
+ {
+  "id": 15478,
+  "name": "Aktyorlik sanʼati: musiqali teatr aktyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    99.8
+   ],
+   [
+    2024,
+    null,
+    90.4
+   ]
+  ]
+ },
+ {
+  "id": 15480,
+  "name": "Aktyorlik sanʼati: qoʻgʻirchoq teatr aktyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    89.6
+   ],
+   [
+    2024,
+    null,
+    100.5
+   ]
+  ]
+ },
+ {
+  "id": 15471,
+  "name": "Kino-teleoperatorlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    61.7
+   ],
+   [
+    2024,
+    null,
+    128.1
+   ],
+   [
+    2023,
+    null,
+    57.5
+   ]
+  ]
+ },
+ {
+  "id": 16316,
+  "name": "Kutubxona-axborot faoliyati",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    79.1
+   ],
+   [
+    2024,
+    null,
+    63.2
+   ]
+  ]
+ },
+ {
+  "id": 15492,
+  "name": "Kutubxona-axborot faoliyati",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    58.8
+   ],
+   [
+    2024,
+    null,
+    60
+   ]
+  ]
+ },
+ {
+  "id": 17907,
+  "name": "Kutubxona-axborot faoliyati",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "journalism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62.1
+   ]
+  ]
+ },
+ {
+  "id": 15493,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    83
+   ],
+   [
+    2024,
+    null,
+    61.1
+   ]
+  ]
+ },
+ {
+  "id": 17908,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    56.7
+   ]
+  ]
+ },
+ {
+  "id": 16317,
+  "name": "Menejment",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "business"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    101.1
+   ],
+   [
+    2024,
+    null,
+    80.3
+   ]
+  ]
+ },
+ {
+  "id": 17905,
+  "name": "Muzeyshunoslik: muzey menejmenti va madaniy turizm",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business",
+   "tourism",
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.3
+   ]
+  ]
+ },
+ {
+  "id": 15472,
+  "name": "Muzeyshunoslik: muzey menejmenti va madaniy turizm",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "business",
+   "tourism",
+   "history"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    74.9
+   ]
+  ]
+ },
+ {
+  "id": 15484,
+  "name": "Rejissyorlik: dramatik teatr rejissyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    122
+   ],
+   [
+    2024,
+    null,
+    99
+   ]
+  ]
+ },
+ {
+  "id": 15483,
+  "name": "Rejissyorlik: estrada va ommaviy tomoshalar rejissyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    69.9
+   ],
+   [
+    2024,
+    null,
+    122.1
+   ],
+   [
+    2023,
+    null,
+    106.5
+   ]
+  ]
+ },
+ {
+  "id": 16315,
+  "name": "Rejissyorlik: kino va televideniye rejissyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "ru",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    146.7
+   ],
+   [
+    2024,
+    null,
+    60.9
+   ]
+  ]
+ },
+ {
+  "id": 15482,
+  "name": "Rejissyorlik: kino va televideniye rejissyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    116.2
+   ],
+   [
+    2024,
+    null,
+    86.4
+   ],
+   [
+    2023,
+    null,
+    91
+   ]
+  ]
+ },
+ {
+  "id": 15485,
+  "name": "Rejissyorlik: musiqali teatr rejissyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    91
+   ],
+   [
+    2023,
+    null,
+    71.2
+   ]
+  ]
+ },
+ {
+  "id": 15486,
+  "name": "Rejissyorlik: qoʻgʻirchoq teatr rejissyorligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    108
+   ],
+   [
+    2024,
+    null,
+    80.2
+   ],
+   [
+    2023,
+    null,
+    68.3
+   ]
+  ]
+ },
+ {
+  "id": 15474,
+  "name": "Sanʼatshunoslik: kino sanʼati tanqidi va tahlili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.9
+   ],
+   [
+    2024,
+    null,
+    86.1
+   ],
+   [
+    2023,
+    null,
+    109.2
+   ]
+  ]
+ },
+ {
+  "id": 15473,
+  "name": "Sanʼatshunoslik: sahna va ekran sanʼati dramaturgiyasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    71
+   ],
+   [
+    2024,
+    null,
+    99.2
+   ],
+   [
+    2023,
+    null,
+    96.1
+   ]
+  ]
+ },
+ {
+  "id": 15476,
+  "name": "Sanʼatshunoslik: sanʼat jurnalistikasi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "journalism",
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82.3
+   ],
+   [
+    2024,
+    null,
+    74.5
+   ]
+  ]
+ },
+ {
+  "id": 17906,
+  "name": "Sanʼatshunoslik: sanʼat jurnalistikasi",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "journalism",
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    null
+   ]
+  ]
+ },
+ {
+  "id": 15475,
+  "name": "Sanʼatshunoslik: teatrshunoslik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    77.5
+   ],
+   [
+    2024,
+    null,
+    81.9
+   ]
+  ]
+ },
+ {
+  "id": 17909,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "distance",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    79
+   ]
+  ]
+ },
+ {
+  "id": 15494,
+  "name": "Turizm va mehmondoʻstlik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Tarix",
+   "Chet tili"
+  ],
+  "fields": [
+   "tourism"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    111.6
+   ],
+   [
+    2024,
+    null,
+    98.8
+   ]
+  ]
+ },
+ {
+  "id": 15491,
+  "name": "Xalq ijodiyoti: anʼanaviy xonandalik",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    119.2
+   ]
+  ]
+ },
+ {
+  "id": 15489,
+  "name": "Xalq ijodiyoti: cholgʻu ijrochiligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    112.9
+   ]
+  ]
+ },
+ {
+  "id": 15490,
+  "name": "Xalq ijodiyoti: folklor ijrochiligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    102.4
+   ]
+  ]
+ },
+ {
+  "id": 15488,
+  "name": "Xalq ijodiyoti: vokal ijrochiligi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    100.6
+   ]
+  ]
+ },
+ {
+  "id": 15487,
+  "name": "Xoreografiya (xoreografiya jamoalari rahbari)",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "arts"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    73.2
+   ]
+  ]
+ }
+]

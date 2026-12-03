@@ -1,0 +1,351 @@
+[
+ {
+  "id": 16560,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    62.3
+   ],
+   [
+    2024,
+    null,
+    79
+   ]
+  ]
+ },
+ {
+  "id": 14248,
+  "name": "Buxgalteriya hisobi",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "accounting"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    71.2
+   ],
+   [
+    2024,
+    null,
+    72.2
+   ]
+  ]
+ },
+ {
+  "id": 16557,
+  "name": "Filologiya va tillarni oʻqitish: qoraqalpoq tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Ona tili va adabiyot",
+   "Chet tili"
+  ],
+  "fields": [
+   "education",
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    122.2
+   ],
+   [
+    2024,
+    null,
+    96.2
+   ]
+  ]
+ },
+ {
+  "id": 16559,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.3
+   ],
+   [
+    2024,
+    null,
+    85.2
+   ]
+  ]
+ },
+ {
+  "id": 14247,
+  "name": "Iqtisodiyot",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Chet tili"
+  ],
+  "fields": [
+   "economics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    82.1
+   ],
+   [
+    2024,
+    null,
+    71.4
+   ]
+  ]
+ },
+ {
+  "id": 14245,
+  "name": "Jismoniy madaniyat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    121
+   ],
+   [
+    2024,
+    null,
+    128.5
+   ]
+  ]
+ },
+ {
+  "id": 16556,
+  "name": "Jismoniy madaniyat",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Kasbiy ijodiy imtihon",
+   "Kasbiy ijodiy imtihon"
+  ],
+  "fields": [
+   "sports"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    110.2
+   ],
+   [
+    2024,
+    null,
+    122.5
+   ]
+  ]
+ },
+ {
+  "id": 14249,
+  "name": "Matematika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mathematics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    66.4
+   ],
+   [
+    2024,
+    null,
+    68
+   ],
+   [
+    2023,
+    null,
+    75.8
+   ]
+  ]
+ },
+ {
+  "id": 16561,
+  "name": "Matematika",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Matematika",
+   "Fizika"
+  ],
+  "fields": [
+   "mathematics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    63.1
+   ],
+   [
+    2024,
+    null,
+    65
+   ],
+   [
+    2023,
+    null,
+    69.6
+   ]
+  ]
+ },
+ {
+  "id": 14246,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    67.5
+   ],
+   [
+    2024,
+    null,
+    75.6
+   ]
+  ]
+ },
+ {
+  "id": 16558,
+  "name": "Psixologiya",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Biologiya",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "psychology"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    80.8
+   ],
+   [
+    2024,
+    null,
+    79.8
+   ]
+  ]
+ },
+ {
+  "id": 16555,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "kaa",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    174.5
+   ],
+   [
+    2024,
+    null,
+    156.7
+   ]
+  ]
+ },
+ {
+  "id": 14244,
+  "name": "Xorijiy til va adabiyoti: ingliz tili",
+  "degree": "bachelor",
+  "form": "full-time",
+  "language": "uz",
+  "subjects": [
+   "Ingliz tili",
+   "Ona tili va adabiyot"
+  ],
+  "fields": [
+   "linguistics"
+  ],
+  "scores": [
+   [
+    2025,
+    null,
+    150.7
+   ],
+   [
+    2024,
+    null,
+    135.7
+   ]
+  ]
+ }
+]
