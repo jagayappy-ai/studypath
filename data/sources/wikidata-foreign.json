@@ -255,11 +255,10 @@
    "domain": "tongji.edu.cn",
    "imageFile": "Tongjidaxue Tushuguan.JPG",
    "city": {
-    "qid": "Q8686",
+    "qid": "Q661533",
     "names": {
-     "en": "Shanghai",
-     "ru": "Шанхай",
-     "uz": "Shanxay"
+     "en": "Yangpu District",
+     "ru": "Янпу"
     }
    },
    "sitelinks": 28,
@@ -316,7 +315,7 @@
      "uz": "Pekin"
     }
    },
-   "sitelinks": 70,
+   "sitelinks": 71,
    "country": "CN"
   },
   {
@@ -8088,11 +8087,10 @@
    "logoFile": "SJTU emblem 1940.jpg",
    "imageFile": "Shanghai Jiao Tong University 1.jpg",
    "city": {
-    "qid": "Q8686",
+    "qid": "Q661695",
     "names": {
-     "en": "Shanghai",
-     "ru": "Шанхай",
-     "uz": "Shanxay"
+     "en": "Minhang District",
+     "ru": "Миньхан"
     }
    },
    "sitelinks": 42,
@@ -8897,6 +8895,35 @@
    },
    "sitelinks": 26,
    "country": "PL"
+  },
+  {
+   "qid": "Q616359",
+   "names": {
+    "en": "Aoyama Gakuin University",
+    "ru": "Университет Аояма"
+   },
+   "descriptions": {
+    "en": "private university in Shibuya, Tokyo, Japan"
+   },
+   "founded": 1949,
+   "students": {
+    "value": 20285,
+    "asOf": "2022"
+   },
+   "website": "https://www.aoyama.ac.jp/",
+   "domain": "aoyama.ac.jp",
+   "logoFile": "青山学院.svg",
+   "imageFile": "Aoyama Gakuin Majima Memorial Hall.JPG",
+   "city": {
+    "qid": "Q193638",
+    "names": {
+     "en": "Shibuya",
+     "ru": "Сибуя",
+     "uz": "Shibuya"
+    }
+   },
+   "sitelinks": 15,
+   "country": "JP"
   },
   {
    "qid": "Q617433",
@@ -9759,7 +9786,7 @@
    },
    "descriptions": {
     "en": "private, not-for-profit, secular university in Kazakhstan, Kyrgyzstan, and Tajikistan",
-    "ru": "УЦА был учрежден в 2000 году. Договор и Устав данного частного, некоммерческого, светского университета были подписаны президентами Таджикистана, Кыргызстана и Казахстана и Его Высочеством Ага Ханом, и зарегистрированы в ООН."
+    "ru": "частное учебное заведение в Центральной Азии"
    },
    "founded": 2000,
    "website": "http://www.ucentralasia.org/",
@@ -10920,31 +10947,6 @@
    },
    "sitelinks": 43,
    "country": "US"
-  },
-  {
-   "qid": "Q781371",
-   "names": {
-    "en": "Australian Catholic University",
-    "ru": "Австралийский католический университет"
-   },
-   "descriptions": {
-    "en": "university with six campuses across Australia"
-   },
-   "founded": 1991,
-   "website": "http://www.acu.edu.au/",
-   "domain": "acu.edu.au",
-   "logoFile": "Logo AustralianCatholicUniversity.svg",
-   "imageFile": "Australian Catholic University - Signadou Campus.jpg",
-   "city": {
-    "qid": "Q36074",
-    "names": {
-     "en": "Queensland",
-     "ru": "Квинсленд",
-     "uz": "Kvinslend"
-    }
-   },
-   "sitelinks": 19,
-   "country": "AU"
   },
   {
    "qid": "Q782600",
@@ -12668,29 +12670,6 @@
    "country": "FR"
   },
   {
-   "qid": "Q1030172",
-   "names": {
-    "en": "Osaka University of Arts"
-   },
-   "descriptions": {
-    "en": "higher education institution in Osaka Prefecture, Japan"
-   },
-   "founded": 1945,
-   "website": "https://www.osaka-geidai.ac.jp/",
-   "domain": "osaka-geidai.ac.jp",
-   "imageFile": "Osaka University of Arts Junior College Itami campus01bs.jpg",
-   "city": {
-    "qid": "Q35765",
-    "names": {
-     "en": "Osaka",
-     "ru": "Осака",
-     "uz": "Osaka"
-    }
-   },
-   "sitelinks": 15,
-   "country": "JP"
-  },
-  {
    "qid": "Q1030305",
    "names": {
     "en": "University of Prince Edward Island",
@@ -12965,6 +12944,33 @@
    },
    "sitelinks": 36,
    "country": "CA"
+  },
+  {
+   "qid": "Q1053985",
+   "names": {
+    "en": "Central Queensland University",
+    "ru": "Центральный университет Квинсленда"
+   },
+   "descriptions": {
+    "en": "Australian public university based in Queensland, with main campus in Rockhampton"
+   },
+   "founded": 1992,
+   "students": {
+    "value": 26000
+   },
+   "website": "https://www.cqu.edu.au/",
+   "domain": "cqu.edu.au",
+   "imageFile": "CQU Engineering building.jpg",
+   "city": {
+    "qid": "Q36074",
+    "names": {
+     "en": "Queensland",
+     "ru": "Квинсленд",
+     "uz": "Kvinslend"
+    }
+   },
+   "sitelinks": 19,
+   "country": "AU"
   },
   {
    "qid": "Q1054816",
@@ -13812,6 +13818,26 @@
    },
    "sitelinks": 46,
    "country": "BE"
+  },
+  {
+   "qid": "Q1141386",
+   "names": {
+    "en": "University Malaysia Sarawak"
+   },
+   "descriptions": {
+    "en": "university in Malaysia"
+   },
+   "founded": 1992,
+   "website": "https://www.unimas.my/",
+   "domain": "unimas.my",
+   "city": {
+    "qid": "Q6433814",
+    "names": {
+     "en": "Kota Samarahan"
+    }
+   },
+   "sitelinks": 11,
+   "country": "MY"
   },
   {
    "qid": "Q1141452",
@@ -15947,29 +15973,6 @@
    "country": "CA"
   },
   {
-   "qid": "Q1421182",
-   "names": {
-    "en": "Multimedia University"
-   },
-   "descriptions": {
-    "en": "Private research university in Malaysia"
-   },
-   "founded": 1996,
-   "website": "http://www.mmu.edu.my/",
-   "domain": "mmu.edu.my",
-   "logoFile": "Multimedia University secondary logo 2020.png",
-   "imageFile": "Multimedia University.JPG",
-   "city": {
-    "qid": "Q61089",
-    "names": {
-     "en": "Malacca",
-     "ru": "Малакка"
-    }
-   },
-   "sitelinks": 11,
-   "country": "MY"
-  },
-  {
    "qid": "Q1422458",
    "names": {
     "en": "University of Bath",
@@ -17307,7 +17310,7 @@
      "uz": "Doha"
     }
    },
-   "sitelinks": 26,
+   "sitelinks": 27,
    "country": "QA"
   },
   {
@@ -18921,30 +18924,6 @@
    },
    "sitelinks": 13,
    "country": "RU"
-  },
-  {
-   "qid": "Q2031560",
-   "names": {
-    "en": "Tianjin University",
-    "ru": "Тяньцзиньский университет"
-   },
-   "descriptions": {
-    "en": "university in Tianjin, China"
-   },
-   "founded": 1895,
-   "website": "http://www.tju.edu.cn",
-   "domain": "tju.edu.cn",
-   "imageFile": "TJU Gate.JPG",
-   "city": {
-    "qid": "Q11736",
-    "names": {
-     "en": "Tianjin",
-     "ru": "Тяньцзинь",
-     "uz": "Tyantszin"
-    }
-   },
-   "sitelinks": 18,
-   "country": "CN"
   },
   {
    "qid": "Q2034790",
@@ -20893,6 +20872,29 @@
    },
    "sitelinks": 12,
    "country": "TR"
+  },
+  {
+   "qid": "Q5100405",
+   "names": {
+    "en": "Chinese Center for Disease Control and Prevention",
+    "ru": "Китайский центр по контролю и профилактике заболеваний"
+   },
+   "descriptions": {
+    "en": "Chinese Public Health Agency"
+   },
+   "website": "http://www.chinacdc.cn/",
+   "domain": "chinacdc.cn",
+   "imageFile": "Chinese Center for Disease Control and Prevention (20220412133333).jpg",
+   "city": {
+    "qid": "Q956",
+    "names": {
+     "en": "Beijing",
+     "ru": "Пекин",
+     "uz": "Pekin"
+    }
+   },
+   "sitelinks": 18,
+   "country": "CN"
   },
   {
    "qid": "Q6399651",

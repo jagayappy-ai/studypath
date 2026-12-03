@@ -128737,20 +128737,6 @@
    "sourceUrl": "https://my.uzbmb.uz/university-about-direction/682",
    "directions": [
     {
-     "id": 13300,
-     "name": "Agrobiznesni boshqarish",
-     "form": "Magistratura",
-     "language": "Ingliz tili",
-     "subjects": [
-      "Matematika",
-      "Chet tili"
-     ],
-     "contractFee": 44800000,
-     "grantQuota": null,
-     "contractQuota": null,
-     "scores": []
-    },
-    {
      "id": 13295,
      "name": "Agroiqtisodiyot",
      "form": "Kunduzgi",
@@ -128835,22 +128821,22 @@
      "scores": []
     },
     {
-     "id": 13296,
-     "name": "Logistika (agrologistika)",
+     "id": 13304,
+     "name": "Iqtisodiyot (tarmoqlari va sohalari bo‘yicha)",
      "form": "Kunduzgi",
-     "language": "Ingliz tili",
+     "language": "Ruscha",
      "subjects": [
       "Matematika",
       "Chet tili"
      ],
-     "contractFee": 29900000,
+     "contractFee": 14000000,
      "grantQuota": null,
      "contractQuota": null,
      "scores": []
     },
     {
-     "id": 13297,
-     "name": "Oziq-ovqat xavfsizligini boshqarish",
+     "id": 13296,
+     "name": "Logistika (agrologistika)",
      "form": "Kunduzgi",
      "language": "Ingliz tili",
      "subjects": [

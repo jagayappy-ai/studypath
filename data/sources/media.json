@@ -4115,6 +4115,22 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
+  "Q616359": {
+   "logo": {
+    "file": "青山学院.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2.svg",
+    "author": "青山学院大学",
+    "license": "Public domain",
+    "licenseUrl": null
+   },
+   "photo": {
+    "file": "Aoyama Gakuin Majima Memorial Hall.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Aoyama_Gakuin_Majima_Memorial_Hall.JPG",
+    "author": "ペン太",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+   }
+  },
   "Q617433": {
    "logo": {
     "file": "Syracuse University wordmark.svg",
@@ -5072,22 +5088,6 @@
     "licenseUrl": null
    }
   },
-  "Q781371": {
-   "logo": {
-    "file": "Logo AustralianCatholicUniversity.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Logo_AustralianCatholicUniversity.svg",
-    "author": "Unknown author Unknown author",
-    "license": "Public domain",
-    "licenseUrl": null
-   },
-   "photo": {
-    "file": "Australian Catholic University - Signadou Campus.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Australian_Catholic_University_-_Signadou_Campus.jpg",
-    "author": "Bidgee",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-   }
-  },
   "Q782600": {
    "logo": {
     "file": "Linkoping University Logo.svg",
@@ -5861,15 +5861,6 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
-  "Q1030172": {
-   "photo": {
-    "file": "Osaka University of Arts Junior College Itami campus01bs.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Osaka_University_of_Arts_Junior_College_Itami_campus01bs.jpg",
-    "author": "663highland",
-    "license": "CC BY 2.5",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
-   }
-  },
   "Q1030305": {
    "logo": {
     "file": "UPEI Wordmark.svg",
@@ -6003,6 +5994,15 @@
     "file": "University of Waterloo (Waterloo Campus) - Waterloo, Ontario.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:University_of_Waterloo_(Waterloo_Campus)_-_Waterloo,_Ontario.jpg",
     "author": "JFVoll",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "Q1053985": {
+   "photo": {
+    "file": "CQU Engineering building.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CQU_Engineering_building.jpg",
+    "author": "RegionalQueenslander",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
@@ -7397,22 +7397,6 @@
     "licenseUrl": null
    }
   },
-  "Q1421182": {
-   "logo": {
-    "file": "Multimedia University secondary logo 2020.png",
-    "page": "https://commons.wikimedia.org/wiki/File:Multimedia_University_secondary_logo_2020.png",
-    "author": null,
-    "license": "Public domain",
-    "licenseUrl": null
-   },
-   "photo": {
-    "file": "Multimedia University.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Multimedia_University.JPG",
-    "author": "Chongkian",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
-  },
   "Q1422458": {
    "photo": {
     "file": "University of Bath.jpg",
@@ -8686,15 +8670,6 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
-  "Q2031560": {
-   "photo": {
-    "file": "TJU Gate.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:TJU_Gate.JPG",
-    "author": "Flsxx",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-   }
-  },
   "Q2034790": {
    "photo": {
     "file": "华东师范大学思群堂.jpg",
@@ -9482,6 +9457,15 @@
     "file": "Karadeniz Teknik Üniversitesi 01 Технички универзитет на Црном мору.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Karadeniz_Teknik_%C3%9Cniversitesi_01_%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D0%B7%D0%B8%D1%82%D0%B5%D1%82_%D0%BD%D0%B0_%D0%A6%D1%80%D0%BD%D0%BE%D0%BC_%D0%BC%D0%BE%D1%80%D1%83.jpg",
     "author": "MirkoS18",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  "Q5100405": {
+   "photo": {
+    "file": "Chinese Center for Disease Control and Prevention (20220412133333).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinese_Center_for_Disease_Control_and_Prevention_(20220412133333).jpg",
+    "author": "N509FZ",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }

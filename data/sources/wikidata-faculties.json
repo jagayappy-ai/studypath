@@ -27524,14 +27524,6 @@
    ],
    "disciplines": [
     {
-     "name": "engineering",
-     "fields": [
-      "mechanical-engineering",
-      "electrical-engineering",
-      "civil-engineering"
-     ]
-    },
-    {
      "name": "natural science",
      "fields": [
       "mathematics",
@@ -27541,9 +27533,25 @@
      ]
     },
     {
+     "name": "engineering",
+     "fields": [
+      "mechanical-engineering",
+      "electrical-engineering",
+      "civil-engineering"
+     ]
+    },
+    {
      "name": "computer science",
      "fields": [
       "computer-science"
+     ]
+    },
+    {
+     "name": "manufacturing engineering",
+     "fields": [
+      "mechanical-engineering",
+      "electrical-engineering",
+      "civil-engineering"
      ]
     },
     {
@@ -27561,14 +27569,6 @@
       "electrical-engineering",
       "civil-engineering",
       "architecture"
-     ]
-    },
-    {
-     "name": "manufacturing engineering",
-     "fields": [
-      "mechanical-engineering",
-      "electrical-engineering",
-      "civil-engineering"
      ]
     }
    ]
@@ -27630,14 +27630,14 @@
      ]
     },
     {
-     "qid": "Q125400773",
+     "qid": "Q125120915",
      "name": "Faculty of Social Sciences, Waseda University",
      "fields": [
       "sociology"
      ]
     },
     {
-     "qid": "Q125120915",
+     "qid": "Q125400773",
      "name": "Faculty of Social Sciences, Waseda University",
      "fields": [
       "sociology"
@@ -28767,7 +28767,7 @@
      ]
     },
     {
-     "qid": "Q105990734",
+     "qid": "Q101019705",
      "name": "Northwestern University Department of Industrial Engineering and Management Sciences",
      "fields": [
       "mechanical-engineering",
@@ -28777,7 +28777,7 @@
      ]
     },
     {
-     "qid": "Q101019705",
+     "qid": "Q105990734",
      "name": "Northwestern University Department of Industrial Engineering and Management Sciences",
      "fields": [
       "mechanical-engineering",
@@ -28866,14 +28866,14 @@
      ]
     },
     {
-     "qid": "Q105990745",
+     "qid": "Q101019724",
      "name": "Northwestern University Department of Philosophy",
      "fields": [
       "philosophy"
      ]
     },
     {
-     "qid": "Q101019724",
+     "qid": "Q105990745",
      "name": "Northwestern University Department of Philosophy",
      "fields": [
       "philosophy"
@@ -28887,13 +28887,6 @@
      ]
     },
     {
-     "qid": "Q105990747",
-     "name": "Northwestern University Department of Physics and Astronomy",
-     "fields": [
-      "physics"
-     ]
-    },
-    {
      "qid": "Q101019727",
      "name": "Northwestern University Department of Physics and Astronomy",
      "fields": [
@@ -28901,14 +28894,21 @@
      ]
     },
     {
-     "qid": "Q105990748",
+     "qid": "Q105990747",
+     "name": "Northwestern University Department of Physics and Astronomy",
+     "fields": [
+      "physics"
+     ]
+    },
+    {
+     "qid": "Q101019730",
      "name": "Northwestern University Department of Political Science",
      "fields": [
       "political-science"
      ]
     },
     {
-     "qid": "Q101019730",
+     "qid": "Q105990748",
      "name": "Northwestern University Department of Political Science",
      "fields": [
       "political-science"
@@ -28922,14 +28922,14 @@
      ]
     },
     {
-     "qid": "Q105990750",
+     "qid": "Q101019733",
      "name": "Northwestern University Department of Psychology",
      "fields": [
       "psychology"
      ]
     },
     {
-     "qid": "Q101019733",
+     "qid": "Q105990750",
      "name": "Northwestern University Department of Psychology",
      "fields": [
       "psychology"
@@ -39806,6 +39806,27 @@
    ],
    "disciplines": []
   },
+  "Q616359": {
+   "faculties": [
+    {
+     "qid": "Q117447621",
+     "name": "Faculty of Literature, Aoyama Gakuin University",
+     "fields": [
+      "linguistics"
+     ]
+    },
+    {
+     "qid": "Q117447623",
+     "name": "School of International Politics, Economics and Communication, Aoyama Gakuin University",
+     "fields": [
+      "economics",
+      "political-science",
+      "journalism"
+     ]
+    }
+   ],
+   "disciplines": []
+  },
   "Q617433": {
    "faculties": [
     {
@@ -42524,15 +42545,15 @@
      ]
     },
     {
-     "name": "international economics",
-     "fields": [
-      "economics"
-     ]
-    },
-    {
      "name": "political science",
      "fields": [
       "political-science"
+     ]
+    },
+    {
+     "name": "international economics",
+     "fields": [
+      "economics"
      ]
     },
     {
@@ -45561,56 +45582,6 @@
      "name": "Washington University School of Medicine",
      "fields": [
       "medicine"
-     ]
-    }
-   ],
-   "disciplines": []
-  },
-  "Q781371": {
-   "faculties": [
-    {
-     "qid": "Q101006204",
-     "name": "Australian Catholic University Faculty of Health Sciences",
-     "fields": [
-      "medicine"
-     ]
-    },
-    {
-     "qid": "Q101006073",
-     "name": "Australian Catholic University Faculty of Theology and Philosophy",
-     "fields": [
-      "philosophy"
-     ]
-    },
-    {
-     "qid": "Q100992019",
-     "name": "Australian Catholic University School of Nursing Midwifery and Paramedicine Ballarat Campus",
-     "fields": [
-      "nursing",
-      "medicine"
-     ]
-    },
-    {
-     "qid": "Q100992926",
-     "name": "Australian Catholic University School of Nursing Midwifery and Paramedicine Brisbane Campus",
-     "fields": [
-      "nursing",
-      "medicine"
-     ]
-    },
-    {
-     "qid": "Q100992897",
-     "name": "Australian Catholic University School of Nursing Midwifery and Paramedicine North Sydney Campus",
-     "fields": [
-      "nursing",
-      "medicine"
-     ]
-    },
-    {
-     "qid": "Q101005868",
-     "name": "Australian Catholic University School of Psychology",
-     "fields": [
-      "psychology"
      ]
     }
    ],
@@ -49585,13 +49556,13 @@
    "faculties": [],
    "disciplines": [
     {
-     "name": "higher education",
+     "name": "educational activity",
      "fields": [
       "education"
      ]
     },
     {
-     "name": "educational activity",
+     "name": "higher education",
      "fields": [
       "education"
      ]
@@ -52032,6 +52003,48 @@
    ],
    "disciplines": []
   },
+  "Q1053985": {
+   "faculties": [
+    {
+     "qid": "Q101006333",
+     "name": "Central Queensland University Faculty of Arts Business Informatics and Education",
+     "fields": [
+      "computer-science",
+      "business",
+      "education"
+     ]
+    },
+    {
+     "qid": "Q101006335",
+     "name": "Central Queensland University Faculty of Science Engineering and Health",
+     "fields": [
+      "mechanical-engineering",
+      "electrical-engineering",
+      "civil-engineering",
+      "mathematics",
+      "physics",
+      "chemistry",
+      "biology"
+     ]
+    },
+    {
+     "qid": "Q101006393",
+     "name": "Central Queensland University School of Medical and Applied Sciences",
+     "fields": [
+      "medicine"
+     ]
+    },
+    {
+     "qid": "Q101006395",
+     "name": "Central Queensland University School of Nursing and Midwifery",
+     "fields": [
+      "nursing",
+      "medicine"
+     ]
+    }
+   ],
+   "disciplines": []
+  },
   "Q1055243": {
    "faculties": [],
    "disciplines": [
@@ -53751,14 +53764,14 @@
      ]
     },
     {
-     "qid": "Q125102435",
+     "qid": "Q107638717",
      "name": "Faculty of Pharmaceutical Sciences, Tokyo University of Science",
      "fields": [
       "pharmacy"
      ]
     },
     {
-     "qid": "Q107638717",
+     "qid": "Q125102435",
      "name": "Faculty of Pharmaceutical Sciences, Tokyo University of Science",
      "fields": [
       "pharmacy"
@@ -65530,14 +65543,14 @@
   "Q1979891": {
    "faculties": [
     {
-     "qid": "Q29168906",
+     "qid": "Q10274368",
      "name": "National School of Public Health",
      "fields": [
       "medicine"
      ]
     },
     {
-     "qid": "Q10274368",
+     "qid": "Q29168906",
      "name": "National School of Public Health",
      "fields": [
       "medicine"
@@ -65632,48 +65645,6 @@
      ]
     }
    ]
-  },
-  "Q2031560": {
-   "faculties": [
-    {
-     "qid": "Q101010314",
-     "name": "Tianjin University School of Chemical Engineering And Technology",
-     "fields": [
-      "mechanical-engineering",
-      "electrical-engineering",
-      "civil-engineering",
-      "chemistry"
-     ]
-    },
-    {
-     "qid": "Q101010315",
-     "name": "Tianjin University School of Environmental Science and Engineering",
-     "fields": [
-      "mechanical-engineering",
-      "electrical-engineering",
-      "civil-engineering",
-      "environmental-science"
-     ]
-    },
-    {
-     "qid": "Q101010316",
-     "name": "Tianjin University School of Management",
-     "fields": [
-      "business"
-     ]
-    },
-    {
-     "qid": "Q101010317",
-     "name": "Tianjin University School of Science",
-     "fields": [
-      "mathematics",
-      "physics",
-      "chemistry",
-      "biology"
-     ]
-    }
-   ],
-   "disciplines": []
   },
   "Q2034790": {
    "faculties": [
