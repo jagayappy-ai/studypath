@@ -15416,7 +15416,8 @@
    "wikiDescription": {
     "en": "university in Seoul, South Korea"
    },
-   "logo": "/logos/Q491711.webp"
+   "logo": "/logos/Q491711.webp",
+   "photo": "/photos/Q491711.webp"
   },
   {
    "id": "tunghai-university",
@@ -15471,6 +15472,31 @@
    "photo": "/photos/Q773986.webp"
   },
   {
+   "id": "australian-catholic-university",
+   "section": "foreign",
+   "qid": "Q781371",
+   "name": "Australian Catholic University",
+   "names": {
+    "ru": "Австралийский католический университет"
+   },
+   "country": "AU",
+   "city": {
+    "uz": "Kvinslend",
+    "ru": "Квинсленд",
+    "en": "Queensland"
+   },
+   "founded": 1991,
+   "website": "http://www.acu.edu.au/",
+   "websiteSource": "wikidata",
+   "fields": [],
+   "notability": 19,
+   "wikiDescription": {
+    "en": "university with six campuses across Australia"
+   },
+   "logo": "/logos/Q781371.webp",
+   "photo": "/photos/Q781371.webp"
+  },
+  {
    "id": "xi-an-jiaotong-university",
    "section": "foreign",
    "qid": "Q981237",
@@ -15490,31 +15516,6 @@
     "en": "university in Xi'an, China"
    },
    "photo": "/photos/Q981237.webp"
-  },
-  {
-   "id": "central-queensland-university",
-   "section": "foreign",
-   "qid": "Q1053985",
-   "name": "Central Queensland University",
-   "names": {
-    "ru": "Центральный университет Квинсленда"
-   },
-   "country": "AU",
-   "city": {
-    "uz": "Kvinslend",
-    "ru": "Квинсленд",
-    "en": "Queensland"
-   },
-   "founded": 1992,
-   "students": 26000,
-   "website": "https://www.cqu.edu.au/",
-   "websiteSource": "wikidata",
-   "fields": [],
-   "notability": 19,
-   "wikiDescription": {
-    "en": "Australian public university based in Queensland, with main campus in Rockhampton"
-   },
-   "photo": "/photos/Q1053985.webp"
   },
   {
    "id": "indian-institute-of-technology-delhi",
@@ -15618,7 +15619,8 @@
    "wikiDescription": {
     "en": "university in Latvia",
     "ru": "университет в Латвии"
-   }
+   },
+   "photo": "/photos/Q1854796.webp"
   },
   {
    "id": "university-of-opole",
@@ -15797,7 +15799,8 @@
     "en": "research and liberal arts university in Seoul, South Korea",
     "ru": "университет в Сеуле, Южная Корея"
    },
-   "logo": "/logos/Q374457.webp"
+   "logo": "/logos/Q374457.webp",
+   "photo": "/photos/Q374457.webp"
   },
   {
    "id": "university-of-seoul",
@@ -15845,7 +15848,8 @@
    "notability": 18,
    "wikiDescription": {
     "en": "Private university of South Korea"
-   }
+   },
+   "photo": "/photos/Q491127.webp"
   },
   {
    "id": "beijing-language-and-culture-university",
@@ -15871,7 +15875,8 @@
    "notability": 18,
    "wikiDescription": {
     "en": "university in Beijing, China"
-   }
+   },
+   "photo": "/photos/Q549697.webp"
   },
   {
    "id": "copenhagen-business-school",
@@ -15899,7 +15904,8 @@
    "wikiDescription": {
     "en": "business school"
    },
-   "logo": "/logos/Q703620.webp"
+   "logo": "/logos/Q703620.webp",
+   "photo": "/photos/Q703620.webp"
   },
   {
    "id": "university-of-miskolc",
@@ -15924,7 +15930,8 @@
    "wikiDescription": {
     "en": "university in Hungary"
    },
-   "logo": "/logos/Q729786.webp"
+   "logo": "/logos/Q729786.webp",
+   "photo": "/photos/Q729786.webp"
   },
   {
    "id": "university-of-sopron",
@@ -15948,7 +15955,8 @@
    "wikiDescription": {
     "en": "university in Hungary"
    },
-   "logo": "/logos/Q897033.webp"
+   "logo": "/logos/Q897033.webp",
+   "photo": "/photos/Q897033.webp"
   },
   {
    "id": "lincoln-university",
@@ -17310,29 +17318,6 @@
    "photo": "/photos/Q754656.webp"
   },
   {
-   "id": "yokohama-city-university",
-   "section": "foreign",
-   "qid": "Q914024",
-   "name": "Yokohama City University",
-   "names": {},
-   "country": "JP",
-   "city": {
-    "uz": "Yokohama",
-    "ru": "Иокогама",
-    "en": "Yokohama"
-   },
-   "founded": 1949,
-   "website": "https://www.yokohama-cu.ac.jp/index-e.html",
-   "websiteSource": "wikidata",
-   "fields": [],
-   "notability": 15,
-   "wikiDescription": {
-    "en": "Japanese university"
-   },
-   "logo": "/logos/Q914024.webp",
-   "photo": "/photos/Q914024.webp"
-  },
-  {
    "id": "karaganda-state-university",
    "section": "foreign",
    "qid": "Q920456",
@@ -17356,6 +17341,30 @@
     "ru": "университет в Караганде, Казахстан"
    },
    "photo": "/photos/Q920456.webp"
+  },
+  {
+   "id": "osaka-university-of-arts",
+   "section": "foreign",
+   "qid": "Q1030172",
+   "name": "Osaka University of Arts",
+   "names": {},
+   "country": "JP",
+   "city": {
+    "uz": "Osaka",
+    "ru": "Осака",
+    "en": "Osaka"
+   },
+   "founded": 1945,
+   "website": "https://www.osaka-geidai.ac.jp/",
+   "websiteSource": "wikidata",
+   "fields": [
+    "arts"
+   ],
+   "notability": 15,
+   "wikiDescription": {
+    "en": "higher education institution in Osaka Prefecture, Japan"
+   },
+   "photo": "/photos/Q1030172.webp"
   },
   {
    "id": "university-of-prince-edward-island",
@@ -18346,36 +18355,31 @@
    "photo": "/photos/Q1576899.webp"
   },
   {
-   "id": "technical-university-of-kosice",
+   "id": "slovak-university-of-agriculture",
    "section": "foreign",
-   "qid": "Q1719038",
-   "name": "Technical University of Košice",
+   "qid": "Q1668416",
+   "name": "Slovak University of Agriculture",
    "names": {
-    "ru": "Технический университет в Кошице"
+    "ru": "Словацкий сельскохозяйственный университет в городе Нитра"
    },
    "country": "SK",
    "city": {
-    "uz": "Koshitse",
-    "ru": "Кошице",
-    "en": "Košice"
+    "uz": "Nitra",
+    "ru": "Нитра",
+    "en": "Nitra"
    },
    "founded": 1952,
-   "students": 9714,
-   "website": "https://tuke.sk/",
+   "website": "http://www.uniag.sk/",
    "websiteSource": "wikidata",
    "fields": [
-    "computer-science",
-    "electrical-engineering",
-    "mechanical-engineering",
-    "civil-engineering"
+    "agriculture",
+    "biology"
    ],
    "notability": 14,
    "wikiDescription": {
-    "en": "university in Slovakia",
-    "ru": "университет в Словакии"
+    "en": "university in Nitra, Slovakia"
    },
-   "logo": "/logos/Q1719038.webp",
-   "photo": "/photos/Q1719038.webp"
+   "photo": "/photos/Q1668416.webp"
   },
   {
    "id": "st-francis-xavier-university",
@@ -19294,6 +19298,34 @@
    "logo": "/logos/Q841775.webp"
   },
   {
+   "id": "rajalakshmi-engineering-college",
+   "section": "foreign",
+   "qid": "Q955176",
+   "name": "Rajalakshmi Engineering College",
+   "names": {},
+   "country": "IN",
+   "city": {
+    "uz": "Chennay",
+    "ru": "Ченнаи",
+    "en": "Chennai"
+   },
+   "founded": 1997,
+   "website": "http://www.rajalakshmi.org/",
+   "websiteSource": "wikidata",
+   "fields": [
+    "computer-science",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "civil-engineering"
+   ],
+   "notability": 12,
+   "wikiDescription": {
+    "en": "private engineering/management college in Thandalam, Sriperumbudur near Chennai, Tamil Nadu, India."
+   },
+   "logo": "/logos/Q955176.webp",
+   "photo": "/photos/Q955176.webp"
+  },
+  {
    "id": "vsb-technical-university-of-ostrava",
    "section": "foreign",
    "qid": "Q1247543",
@@ -19651,30 +19683,6 @@
    "logo": "/logos/Q3077453.webp"
   },
   {
-   "id": "university-of-kashmir",
-   "section": "foreign",
-   "qid": "Q3634524",
-   "name": "University of Kashmir",
-   "names": {
-    "ru": "Кашмирский университет"
-   },
-   "country": "IN",
-   "city": {
-    "uz": "Hazratbal",
-    "ru": "Hazratbal",
-    "en": "Hazratbal"
-   },
-   "founded": 1956,
-   "website": "https://www.kashmiruniversity.net",
-   "websiteSource": "wikidata",
-   "fields": [],
-   "notability": 12,
-   "wikiDescription": {
-    "en": "state public university in Srinagar, Jammu and Kashmir, India"
-   },
-   "photo": "/photos/Q3634524.webp"
-  },
-  {
    "id": "limkokwing-university-of-creative-technology",
    "section": "foreign",
    "qid": "Q4119675",
@@ -19917,27 +19925,6 @@
    }
   },
   {
-   "id": "university-malaysia-sarawak",
-   "section": "foreign",
-   "qid": "Q1141386",
-   "name": "University Malaysia Sarawak",
-   "names": {},
-   "country": "MY",
-   "city": {
-    "uz": "Kota Samarahan",
-    "ru": "Kota Samarahan",
-    "en": "Kota Samarahan"
-   },
-   "founded": 1992,
-   "website": "https://www.unimas.my/",
-   "websiteSource": "wikidata",
-   "fields": [],
-   "notability": 11,
-   "wikiDescription": {
-    "en": "university in Malaysia"
-   }
-  },
-  {
    "id": "ege-university",
    "section": "foreign",
    "qid": "Q1297001",
@@ -19963,6 +19950,29 @@
     "ru": "университет в Турции"
    },
    "logo": "/logos/Q1297001.webp"
+  },
+  {
+   "id": "multimedia-university",
+   "section": "foreign",
+   "qid": "Q1421182",
+   "name": "Multimedia University",
+   "names": {},
+   "country": "MY",
+   "city": {
+    "uz": "Malacca",
+    "ru": "Малакка",
+    "en": "Malacca"
+   },
+   "founded": 1996,
+   "website": "http://www.mmu.edu.my/",
+   "websiteSource": "wikidata",
+   "fields": [],
+   "notability": 11,
+   "wikiDescription": {
+    "en": "Private research university in Malaysia"
+   },
+   "logo": "/logos/Q1421182.webp",
+   "photo": "/photos/Q1421182.webp"
   },
   {
    "id": "university-of-madeira",

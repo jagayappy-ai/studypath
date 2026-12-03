@@ -2973,6 +2973,13 @@
     "author": "Sogang University",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "photo": {
+    "file": "Sguniv.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sguniv.jpg",
+    "author": "Original uploader was Octdog at ko.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
    }
   },
   "Q383568": {
@@ -3414,6 +3421,15 @@
     "licenseUrl": null
    }
   },
+  "Q491127": {
+   "photo": {
+    "file": "2 dankook o.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2_dankook_o.jpg",
+    "author": "Original uploader was HanKooKin at ko.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": null
+   }
+  },
   "Q491597": {
    "photo": {
     "file": "Korea National Open University-Incheon Regional Campus.jpg",
@@ -3430,6 +3446,13 @@
     "author": null,
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "photo": {
+    "file": "SejongCampus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SejongCampus.jpg",
+    "author": "Pgeorgie88",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   "Q492318": {
@@ -3808,6 +3831,15 @@
     "author": "Mark Boyce",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  "Q549697": {
+   "photo": {
+    "file": "South gate of BLCU (20230206132105).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:South_gate_of_BLCU_(20230206132105).jpg",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   "Q568554": {
@@ -4635,6 +4667,13 @@
     "author": "Unknown author Unknown author",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "photo": {
+    "file": "Copenhagen business school.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_business_school.jpg",
+    "author": "User:Nillerdk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   "Q706708": {
@@ -4764,6 +4803,13 @@
     "author": "Miskolci Egyetem",
     "license": "Public domain",
     "licenseUrl": null
+   },
+   "photo": {
+    "file": "UnivMiskolc Main.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:UnivMiskolc_Main.jpg",
+    "author": "No machine-readable author provided. Serinde assumed (based on copyright claims).",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
    }
   },
   "Q734764": {
@@ -5024,6 +5070,22 @@
     "author": "Baili Min",
     "license": "Attribution",
     "licenseUrl": null
+   }
+  },
+  "Q781371": {
+   "logo": {
+    "file": "Logo AustralianCatholicUniversity.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_AustralianCatholicUniversity.svg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": null
+   },
+   "photo": {
+    "file": "Australian Catholic University - Signadou Campus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Australian_Catholic_University_-_Signadou_Campus.jpg",
+    "author": "Bidgee",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   "Q782600": {
@@ -5483,6 +5545,13 @@
     "author": "Logo of Univercity Sopron",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "photo": {
+    "file": "DJI 0755+.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DJI_0755%2B.jpg",
+    "author": "Soproni Egyetem",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   "Q902189": {
@@ -5501,22 +5570,6 @@
     "author": "Unideb",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
-  },
-  "Q914024": {
-   "logo": {
-    "file": "Yokohama City University logo.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Yokohama_City_University_logo.svg",
-    "author": "Yokohama City University",
-    "license": "Public domain",
-    "licenseUrl": null
-   },
-   "photo": {
-    "file": "Yokohama-City-Univ-KanazawaHakkei-1991031901.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Yokohama-City-Univ-KanazawaHakkei-1991031901.jpg",
-    "author": "Hasec",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
    }
   },
   "Q917874": {
@@ -5667,6 +5720,22 @@
     "licenseUrl": null
    }
   },
+  "Q955176": {
+   "logo": {
+    "file": "Rajalakshmi Engineering College (REC) Chennai Logo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rajalakshmi_Engineering_College_(REC)_Chennai_Logo.jpg",
+    "author": "Sarath146",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   "photo": {
+    "file": "Rajalakshmi Institutions Main Head Office.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rajalakshmi_Institutions_Main_Head_Office.jpg",
+    "author": "P R",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  },
   "Q955609": {
    "logo": {
     "file": "Università degli Studi di Ferrara - logo.svg",
@@ -5790,6 +5859,15 @@
     "author": "Moonik",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  "Q1030172": {
+   "photo": {
+    "file": "Osaka University of Arts Junior College Itami campus01bs.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Osaka_University_of_Arts_Junior_College_Itami_campus01bs.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
    }
   },
   "Q1030305": {
@@ -5925,15 +6003,6 @@
     "file": "University of Waterloo (Waterloo Campus) - Waterloo, Ontario.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:University_of_Waterloo_(Waterloo_Campus)_-_Waterloo,_Ontario.jpg",
     "author": "JFVoll",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
-  },
-  "Q1053985": {
-   "photo": {
-    "file": "CQU Engineering building.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:CQU_Engineering_building.jpg",
-    "author": "RegionalQueenslander",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
@@ -7328,6 +7397,22 @@
     "licenseUrl": null
    }
   },
+  "Q1421182": {
+   "logo": {
+    "file": "Multimedia University secondary logo 2020.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Multimedia_University_secondary_logo_2020.png",
+    "author": null,
+    "license": "Public domain",
+    "licenseUrl": null
+   },
+   "photo": {
+    "file": "Multimedia University.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Multimedia_University.JPG",
+    "author": "Chongkian",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
   "Q1422458": {
    "photo": {
     "file": "University of Bath.jpg",
@@ -8077,6 +8162,15 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
+  "Q1668416": {
+   "photo": {
+    "file": "Panorama-spu.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama-spu.png",
+    "author": "Lujza Záhoráková",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
   "Q1683103": {
    "logo": {
     "file": "Janáčkova akademie múzických umění logo.svg",
@@ -8139,22 +8233,6 @@
     "author": "Adrian Grycuk",
     "license": "CC BY-SA 3.0 pl",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en"
-   }
-  },
-  "Q1719038": {
-   "logo": {
-    "file": "Uni kosice logo.svg",
-    "page": "https://commons.wikimedia.org/wiki/File:Uni_kosice_logo.svg",
-    "author": "Unknown author Unknown author",
-    "license": "Public domain",
-    "licenseUrl": null
-   },
-   "photo": {
-    "file": "Technická univerzita v Košiciach -c.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Technick%C3%A1_univerzita_v_Ko%C5%A1iciach_-c.jpg",
-    "author": "Ladislav Luppa",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   "Q1723289": {
@@ -8375,6 +8453,15 @@
     "author": "Ammar shaker",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  "Q1854796": {
+   "photo": {
+    "file": "47364 Uniwersytet Dyneburski.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:47364_Uniwersytet_Dyneburski.jpg",
+    "author": "Robert Inflanty",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   "Q1858061": {
@@ -9143,15 +9230,6 @@
     "author": "Abasaa",
     "license": "Public domain",
     "licenseUrl": null
-   }
-  },
-  "Q3634524": {
-   "photo": {
-    "file": "Kashmir University 2.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Kashmir_University_2.jpg",
-    "author": "SerCrappucino",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   "Q3674310": {

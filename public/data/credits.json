@@ -3305,6 +3305,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Mechanikos_ir_transporto_in%C5%BEinerijos_fakultetai,_VGTU.JPG"
  },
+ "sejong-university": {
+  "author": "Pgeorgie88",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:SejongCampus.jpg"
+ },
  "tunghai-university": {
   "author": "Yakult6067",
   "license": "CC BY-SA 4.0",
@@ -3317,17 +3323,17 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/File:%E1%83%91%E1%83%90%E1%83%97%E1%83%A3%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%A8%E1%83%9D%E1%83%97%E1%83%90_%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%97%E1%83%90%E1%83%95%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AC%E1%83%98%E1%83%A4%E1%83%9D_%E1%83%A3%E1%83%9C%E1%83%98%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%98%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98_(%E1%83%9C%E1%83%98%E1%83%9C%E1%83%9D%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%A3%E1%83%9A%E1%83%90).JPG"
  },
+ "australian-catholic-university": {
+  "author": "Bidgee",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Australian_Catholic_University_-_Signadou_Campus.jpg"
+ },
  "xi-an-jiaotong-university": {
   "author": "Jucember",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "url": "https://commons.wikimedia.org/wiki/File:XJTU_Gate.jpg"
- },
- "central-queensland-university": {
-  "author": "RegionalQueenslander",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:CQU_Engineering_building.jpg"
  },
  "indian-institute-of-technology-delhi": {
   "author": "Nithinmohan",
@@ -3346,6 +3352,12 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Tomasz_Urbanowicz_Wielki_Wybuch_Uniwersytet_w_Bia%C5%82ymstoku.jpg"
+ },
+ "daugavpils-university": {
+  "author": "Robert Inflanty",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:47364_Uniwersytet_Dyneburski.jpg"
  },
  "university-of-opole": {
   "author": "Daviidos",
@@ -3383,11 +3395,47 @@
   "licenseUrl": null,
   "url": "https://commons.wikimedia.org/wiki/File:Kagoshima_University_Central_library.jpg"
  },
+ "sogang-university": {
+  "author": "Original uploader was Octdog at ko.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "url": "https://commons.wikimedia.org/wiki/File:Sguniv.jpg"
+ },
  "university-of-seoul": {
   "author": "Younghopark7",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "url": "https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EB%8C%80%ED%95%99%EA%B5%90_%EB%8F%99%EB%AC%B8%ED%83%91.jpg"
+ },
+ "dankook-university": {
+  "author": "Original uploader was HanKooKin at ko.wikipedia",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "url": "https://commons.wikimedia.org/wiki/File:2_dankook_o.jpg"
+ },
+ "beijing-language-and-culture-university": {
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:South_gate_of_BLCU_(20230206132105).jpg"
+ },
+ "copenhagen-business-school": {
+  "author": "User:Nillerdk",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Copenhagen_business_school.jpg"
+ },
+ "university-of-miskolc": {
+  "author": "No machine-readable author provided. Serinde assumed (based on copyright claims).",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:UnivMiskolc_Main.jpg"
+ },
+ "university-of-sopron": {
+  "author": "Soproni Egyetem",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:DJI_0755%2B.jpg"
  },
  "lincoln-university": {
   "author": "Michal Klajban",
@@ -3665,17 +3713,17 @@
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "url": "https://commons.wikimedia.org/wiki/File:AU2.jpg"
  },
- "yokohama-city-university": {
-  "author": "Hasec",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "url": "https://commons.wikimedia.org/wiki/File:Yokohama-City-Univ-KanazawaHakkei-1991031901.jpg"
- },
  "karaganda-state-university": {
   "author": "Nikolay Olkhovoy",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Karaganda_State_University.JPG"
+ },
+ "osaka-university-of-arts": {
+  "author": "663highland",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Osaka_University_of_Arts_Junior_College_Itami_campus01bs.jpg"
  },
  "university-of-prince-edward-island": {
   "author": "Martin Cathrae from Charlottetown, PE, Canada",
@@ -3857,11 +3905,11 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Universiti_Teknologi_MARA_(UiTM).jpg"
  },
- "technical-university-of-kosice": {
-  "author": "Ladislav Luppa",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Technick%C3%A1_univerzita_v_Ko%C5%A1iciach_-c.jpg"
+ "slovak-university-of-agriculture": {
+  "author": "Lujza Záhoráková",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Panorama-spu.png"
  },
  "st-francis-xavier-university": {
   "author": "Brendanriley",
@@ -4037,6 +4085,12 @@
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "url": "https://commons.wikimedia.org/wiki/File:Osh_State_University.jpg"
  },
+ "rajalakshmi-engineering-college": {
+  "author": "P R",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Rajalakshmi_Institutions_Main_Head_Office.jpg"
+ },
  "vsb-technical-university-of-ostrava": {
   "author": "Zoran Holzmann",
   "license": "CC BY-SA 2.5",
@@ -4097,12 +4151,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "url": "https://commons.wikimedia.org/wiki/File:TOBB_Ekonomi_ve_Teknoloji_%C3%9Cniversitesi.jpg"
  },
- "university-of-kashmir": {
-  "author": "SerCrappucino",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Kashmir_University_2.jpg"
- },
  "limkokwing-university-of-creative-technology": {
   "author": "CLF",
   "license": "CC BY 2.0",
@@ -4138,6 +4186,12 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Mktu.jpg"
+ },
+ "multimedia-university": {
+  "author": "Chongkian",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Multimedia_University.JPG"
  },
  "university-of-madeira": {
   "author": "Jos van Leeuwen",

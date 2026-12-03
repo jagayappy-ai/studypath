@@ -10922,6 +10922,31 @@
    "country": "US"
   },
   {
+   "qid": "Q781371",
+   "names": {
+    "en": "Australian Catholic University",
+    "ru": "Австралийский католический университет"
+   },
+   "descriptions": {
+    "en": "university with six campuses across Australia"
+   },
+   "founded": 1991,
+   "website": "http://www.acu.edu.au/",
+   "domain": "acu.edu.au",
+   "logoFile": "Logo AustralianCatholicUniversity.svg",
+   "imageFile": "Australian Catholic University - Signadou Campus.jpg",
+   "city": {
+    "qid": "Q36074",
+    "names": {
+     "en": "Queensland",
+     "ru": "Квинсленд",
+     "uz": "Kvinslend"
+    }
+   },
+   "sitelinks": 19,
+   "country": "AU"
+  },
+  {
    "qid": "Q782600",
    "names": {
     "en": "Linköping University",
@@ -12039,31 +12064,6 @@
    "country": "HU"
   },
   {
-   "qid": "Q914024",
-   "names": {
-    "en": "Yokohama City University"
-   },
-   "descriptions": {
-    "en": "Japanese university"
-   },
-   "shortName": "横市",
-   "founded": 1949,
-   "website": "https://www.yokohama-cu.ac.jp/index-e.html",
-   "domain": "yokohama-cu.ac.jp",
-   "logoFile": "Yokohama City University logo.svg",
-   "imageFile": "Yokohama-City-Univ-KanazawaHakkei-1991031901.jpg",
-   "city": {
-    "qid": "Q38283",
-    "names": {
-     "en": "Yokohama",
-     "ru": "Иокогама",
-     "uz": "Yokohama"
-    }
-   },
-   "sitelinks": 15,
-   "country": "JP"
-  },
-  {
    "qid": "Q917874",
    "names": {
     "en": "Åbo Akademi University",
@@ -12373,6 +12373,30 @@
    "country": "SG"
   },
   {
+   "qid": "Q955176",
+   "names": {
+    "en": "Rajalakshmi Engineering College"
+   },
+   "descriptions": {
+    "en": "private engineering/management college in Thandalam, Sriperumbudur near Chennai, Tamil Nadu, India."
+   },
+   "founded": 1997,
+   "website": "http://www.rajalakshmi.org/",
+   "domain": "rajalakshmi.org",
+   "logoFile": "Rajalakshmi Engineering College (REC) Chennai Logo.jpg",
+   "imageFile": "Rajalakshmi Institutions Main Head Office.jpg",
+   "city": {
+    "qid": "Q1352",
+    "names": {
+     "en": "Chennai",
+     "ru": "Ченнаи",
+     "uz": "Chennay"
+    }
+   },
+   "sitelinks": 12,
+   "country": "IN"
+  },
+  {
    "qid": "Q955609",
    "names": {
     "en": "University of Ferrara",
@@ -12642,6 +12666,29 @@
    },
    "sitelinks": 55,
    "country": "FR"
+  },
+  {
+   "qid": "Q1030172",
+   "names": {
+    "en": "Osaka University of Arts"
+   },
+   "descriptions": {
+    "en": "higher education institution in Osaka Prefecture, Japan"
+   },
+   "founded": 1945,
+   "website": "https://www.osaka-geidai.ac.jp/",
+   "domain": "osaka-geidai.ac.jp",
+   "imageFile": "Osaka University of Arts Junior College Itami campus01bs.jpg",
+   "city": {
+    "qid": "Q35765",
+    "names": {
+     "en": "Osaka",
+     "ru": "Осака",
+     "uz": "Osaka"
+    }
+   },
+   "sitelinks": 15,
+   "country": "JP"
   },
   {
    "qid": "Q1030305",
@@ -12918,33 +12965,6 @@
    },
    "sitelinks": 36,
    "country": "CA"
-  },
-  {
-   "qid": "Q1053985",
-   "names": {
-    "en": "Central Queensland University",
-    "ru": "Центральный университет Квинсленда"
-   },
-   "descriptions": {
-    "en": "Australian public university based in Queensland, with main campus in Rockhampton"
-   },
-   "founded": 1992,
-   "students": {
-    "value": 26000
-   },
-   "website": "https://www.cqu.edu.au/",
-   "domain": "cqu.edu.au",
-   "imageFile": "CQU Engineering building.jpg",
-   "city": {
-    "qid": "Q36074",
-    "names": {
-     "en": "Queensland",
-     "ru": "Квинсленд",
-     "uz": "Kvinslend"
-    }
-   },
-   "sitelinks": 19,
-   "country": "AU"
   },
   {
    "qid": "Q1054816",
@@ -13792,26 +13812,6 @@
    },
    "sitelinks": 46,
    "country": "BE"
-  },
-  {
-   "qid": "Q1141386",
-   "names": {
-    "en": "University Malaysia Sarawak"
-   },
-   "descriptions": {
-    "en": "university in Malaysia"
-   },
-   "founded": 1992,
-   "website": "https://www.unimas.my/",
-   "domain": "unimas.my",
-   "city": {
-    "qid": "Q6433814",
-    "names": {
-     "en": "Kota Samarahan"
-    }
-   },
-   "sitelinks": 11,
-   "country": "MY"
   },
   {
    "qid": "Q1141452",
@@ -15947,6 +15947,29 @@
    "country": "CA"
   },
   {
+   "qid": "Q1421182",
+   "names": {
+    "en": "Multimedia University"
+   },
+   "descriptions": {
+    "en": "Private research university in Malaysia"
+   },
+   "founded": 1996,
+   "website": "http://www.mmu.edu.my/",
+   "domain": "mmu.edu.my",
+   "logoFile": "Multimedia University secondary logo 2020.png",
+   "imageFile": "Multimedia University.JPG",
+   "city": {
+    "qid": "Q61089",
+    "names": {
+     "en": "Malacca",
+     "ru": "Малакка"
+    }
+   },
+   "sitelinks": 11,
+   "country": "MY"
+  },
+  {
    "qid": "Q1422458",
    "names": {
     "en": "University of Bath",
@@ -17667,6 +17690,30 @@
    "country": "HK"
   },
   {
+   "qid": "Q1668416",
+   "names": {
+    "en": "Slovak University of Agriculture",
+    "ru": "Словацкий сельскохозяйственный университет в городе Нитра"
+   },
+   "descriptions": {
+    "en": "university in Nitra, Slovakia"
+   },
+   "founded": 1952,
+   "website": "http://www.uniag.sk/",
+   "domain": "uniag.sk",
+   "imageFile": "Panorama-spu.png",
+   "city": {
+    "qid": "Q26397",
+    "names": {
+     "en": "Nitra",
+     "ru": "Нитра",
+     "uz": "Nitra"
+    }
+   },
+   "sitelinks": 14,
+   "country": "SK"
+  },
+  {
    "qid": "Q1683103",
    "names": {
     "en": "Janáček Academy of Music and Performing Arts",
@@ -17775,36 +17822,6 @@
    },
    "sitelinks": 29,
    "country": "PL"
-  },
-  {
-   "qid": "Q1719038",
-   "names": {
-    "en": "Technical University of Košice",
-    "ru": "Технический университет в Кошице"
-   },
-   "descriptions": {
-    "en": "university in Slovakia",
-    "ru": "университет в Словакии"
-   },
-   "founded": 1952,
-   "students": {
-    "value": 9714,
-    "asOf": "2020"
-   },
-   "website": "https://tuke.sk/",
-   "domain": "tuke.sk",
-   "logoFile": "Uni kosice logo.svg",
-   "imageFile": "Technická univerzita v Košiciach -c.jpg",
-   "city": {
-    "qid": "Q25409",
-    "names": {
-     "en": "Košice",
-     "ru": "Кошице",
-     "uz": "Koshitse"
-    }
-   },
-   "sitelinks": 14,
-   "country": "SK"
   },
   {
    "qid": "Q1723289",
@@ -20219,28 +20236,6 @@
    },
    "sitelinks": 16,
    "country": "JP"
-  },
-  {
-   "qid": "Q3634524",
-   "names": {
-    "en": "University of Kashmir",
-    "ru": "Кашмирский университет"
-   },
-   "descriptions": {
-    "en": "state public university in Srinagar, Jammu and Kashmir, India"
-   },
-   "founded": 1956,
-   "website": "https://www.kashmiruniversity.net",
-   "domain": "kashmiruniversity.net",
-   "imageFile": "Kashmir University 2.jpg",
-   "city": {
-    "qid": "Q18125502",
-    "names": {
-     "en": "Hazratbal"
-    }
-   },
-   "sitelinks": 12,
-   "country": "IN"
   },
   {
    "qid": "Q3674310",
