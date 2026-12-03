@@ -4,7 +4,9 @@ StudyPath — Oʻzbekistonlik oʻquvchilar uchun universitet tanlash va unga kir
 
 Sayt uch tilda ishlaydi: **oʻzbekcha (lotin, asosiy til)**, **ruscha** va **inglizcha**. Kunduzgi va tungi rejimlari bor.
 
-> Hozircha bu faqat frontend: backend va login yoʻq. Barcha maʼlumotlar `src/data` papkasidan olinadi va `src/services` orqali beriladi, shuning uchun keyinchalik ularni haqiqiy API bilan oson almashtirish mumkin.
+Saytdagi maʼlumotlar **haqiqiy manbalardan** olinadi va **oʻzi yangilanadi** (pastdagi “Maʼlumotlar” boʻlimiga qarang). Sayt telefonga ilova sifatida oʻrnatiladi (PWA) va 320 px dan katta ekranlargacha toʻgʻri ishlaydi.
+
+> Hozircha backend va login yoʻq. Maʼlumotlar `src/services` orqali beriladi, shuning uchun keyinchalik ularni haqiqiy API bilan oson almashtirish mumkin.
 
 ---
 
@@ -28,6 +30,10 @@ Boshqa buyruqlar:
 | `npm run lint`         | ESLint bilan kodni tekshirish                           |
 | `npm run format`       | Prettier bilan kodni formatlash                         |
 | `npm run typecheck`    | TypeScript xatolarini tekshirish                        |
+| `npm run data:update`  | Barcha manbalardan maʼlumotlarni qayta yuklash          |
+| `npm run data:build`   | Yuklangan maʼlumotlardan sayt fayllarini yigʻish        |
+| `npm run icons`        | Logotipdan favicon va ilova ikonkalarini yaratish       |
+| `npm run test:e2e`     | Playwright testlari (7 xil ekran, kunduzgi/tungi rejim) |
 
 ---
 
@@ -91,7 +97,7 @@ src/
 │   ├── ui/        # Umumiy komponentlar: Button, Badge, Skeleton, Tabs...
 │   └── university/ # Universitet kartasi va batafsil sahifa boʻlimlari
 ├── context/       # Mavzu (tema), saqlanganlar/solishtirish, xabarlar
-├── data/          # Universitetlar, kasblar, stipendiyalar (mock maʼlumotlar)
+├── data/          # Kasblar, qoʻlda yigʻilgan maʼlumotlar va generated/ (avtomatik)
 ├── hooks/         # TanStack Query hooklari, URL filtrlari va boshqalar
 ├── i18n/          # uz.json, ru.json, en.json tarjimalar
 ├── layouts/       # Sahifa karkasi
@@ -101,14 +107,40 @@ src/
 └── types/         # TypeScript turlari
 ```
 
-### Maʼlumotlar
+### Maʼlumotlar va ularning manbalari
 
-- **32 ta xorijiy universitet** (top-100 va undan tashqaridagilar) va **16 ta Oʻzbekiston universiteti**.
-- **60 ta kasb** oʻzbek, rus va ingliz tilidagi sinonimlari bilan (`src/data/professions.ts`). Masalan: *shifokor*, *dasturchi*, *врач*, *lawyer*.
-- Universitet tavsiflari va tayyorgarlik rejalari uch tilda.
-- Qoʻshimcha manba: bepul [Hipolabs](http://universities.hipolabs.com) katalogi (nomi, davlati, sayti). U ishlamasa, sayt avtomatik ravishda oʻz maʼlumotlarini koʻrsatadi.
+| Maʼlumot | Manba | Holati |
+| --- | --- | --- |
+| Oʻzbekistondagi 165 ta universitet va filial, 5 900+ yoʻnalish, test fanlari, kvotalar, kontrakt narxi, kontrakt oʻtish ballari (yillar boʻyicha) | [my.uzbmb.uz](https://my.uzbmb.uz/university/1) — Bilim va malakalarni baholash agentligi | Rasmiy, tekshirilgan |
+| Xorijdagi 777 ta universitet (45 davlat): nomlar, shahar, tashkil etilgan yil, talabalar soni, sayt | [Wikidata](https://www.wikidata.org) | Tekshirilgan |
+| Rasmiy logotiplar va kampus suratlari (muallif va litsenziya bilan) | [Wikimedia Commons](https://commons.wikimedia.org) | Tekshirilgan |
+| Soʻm → dollar kursi | [cbu.uz](https://cbu.uz) — Markaziy bank | Rasmiy |
+| Wikidata’da yoʻq saytlar, global katalog | [Hipolabs](https://github.com/Hipo/university-domains-list) | Ochiq maʼlumot |
+| Xalqaro filiallar roʻyxati (Westminster, Inha, Turin, MDIS, Amity, Webster va b.) | Qoʻlda, rasmiy saytlar tekshirilgan (`scripts/manual/uz-branches.json`) | Qoʻlda |
+| QS reytingi, IELTS/SAT talablari, xorijdagi oʻqish narxi, muddatlar, stipendiyalar (32 ta universitet) | Qoʻlda yigʻilgan (`src/data/foreignUniversities.ts`) | **Taxminiy** |
 
-> Raqamlar (ballar, narxlar, sanalar) soʻnggi qabul mavsumlariga asoslangan va taxminiy. Rasmiy saytlarda tekshirib turing.
+- Grant oʻtish ballari manbada eʼlon qilinmaydi, shuning uchun saytda koʻrsatilmaydi (taxmin qilib yozilmaydi).
+- Har bir raqam yonida manba va yangilangan sana yoki “taxminiy” belgisi koʻrsatiladi.
+- **114 ta kasb** oʻzbek, rus va ingliz tilidagi sinonimlari bilan (`src/data/professions.ts`): *kiberxavfsizlik*, *кибербезопасность*, *dasturchi*, *shifokor*, *AI engineer* va h.k.
+
+### Maʼlumotlar qanday yangilanadi
+
+```
+scripts/
+├── fetch-uzbekistan.mjs  # my.uzbmb.uz: universitetlar, yoʻnalishlar, ballar
+├── fetch-wikidata.mjs    # Wikidata: xorijiy va oʻzbek universitetlari haqidagi faktlar
+├── fetch-hipolabs.mjs    # Hipolabs katalogi
+├── fetch-rates.mjs       # Markaziy bank kursi
+├── fetch-media.mjs       # Logotip va suratlar → public/logos, public/photos (WebP)
+├── build-data.mjs        # Hammasini birlashtirib src/data/generated ga yozadi
+└── update-data.mjs       # Yuqoridagilarning hammasini ketma-ket ishga tushiradi
+```
+
+- Yuklangan xom maʼlumotlar `data/sources/` da, sayt oʻqiydigan fayllar `src/data/generated/` va `public/data/` da saqlanadi.
+- **GitHub Actions** (`.github/workflows/update-data.yml`) har oyning 1-sanasida va qabul mavsumida (iyul–sentabr) har kuni ishga tushadi. Oʻzgarish boʻlsa, commit qilib push qiladi va Vercel saytni avtomatik yangilaydi.
+- Biror manba ishlamasa yoki sahifa tuzilishi oʻzgarsa, **eski maʼlumot saqlanib qoladi** (hech qachon oʻchirilmaydi), workflow esa qizil (xato) boʻlib tugaydi — GitHub sizga email yuboradi.
+- Oʻtgan yillar ballari saqlanib boradi: portal faqat oxirgi yillarni koʻrsatsa ham, tarix oʻsib boradi.
+- Qoʻlda ishga tushirish: GitHub’da **Actions → Update data → Run workflow**.
 
 ### Servislar (keyinchalik backend bilan almashtirish uchun)
 
@@ -132,4 +164,4 @@ Hammasi `Promise` qaytaradi. `VITE_API_BASE_URL` berilsa, ular `src/services/api
 
 ## Texnologiyalar
 
-React 19 · Vite · TypeScript · Tailwind CSS 4 · React Router · react-i18next · TanStack Query · framer-motion · lucide-react · ESLint · Prettier
+React 19 · Vite · TypeScript · Tailwind CSS 4 · React Router · react-i18next · TanStack Query · framer-motion · lucide-react · vite-plugin-pwa · sharp · Playwright · ESLint · Prettier
