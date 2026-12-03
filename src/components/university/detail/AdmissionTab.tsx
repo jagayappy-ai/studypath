@@ -1,13 +1,43 @@
-import { ClipboardList, Info } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, ClipboardList, Info } from 'lucide-react';
+import { BranchHowTo } from '@/components/admission/BranchHowTo';
+import { DtmTestScheme } from '@/components/admission/DtmTestScheme';
+import { ForeignHowTo } from '@/components/admission/ForeignHowTo';
 import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { SourceNote } from '@/components/ui/SourceNote';
 import { useLocale } from '@/hooks/useLocale';
 import { Panel, ScoreTile } from './shared';
 
+function DtmOverview() {
+  const { t } = useTranslation();
+  return (
+    <Panel title={t('howto.title')} subtitle={t('howto.dtm.overviewLead')}>
+      <div className="grid gap-6 lg:grid-cols-2">
+        <DtmTestScheme subjects={[]} />
+        <div className="space-y-4 text-sm">
+          <p className="text-muted">{t('howto.dtm.overviewText')}</p>
+          <p className="bg-accent-soft text-accent-ink rounded-xl p-3.5 text-xs leading-relaxed">
+            {t('howto.dtm.certificate')}
+          </p>
+          <Link
+            to="/checker"
+            className="text-primary inline-flex min-h-11 items-center gap-1.5 font-semibold underline-offset-2 hover:underline"
+          >
+            {t('howto.checkChance')}
+            <ArrowRight className="size-4" aria-hidden />
+          </Link>
+        </div>
+      </div>
+    </Panel>
+  );
+}
+
 export function AdmissionTab({ university: u }: { university: University }) {
   const { t } = useTranslation();
   const { l } = useLocale();
+  if (u.section === 'foreign') return <ForeignHowTo university={u} />;
+  if (u.kind === 'branch') return <BranchHowTo university={u} />;
   const r = u.requirements ?? {};
   const tiles: { label: string; value?: number; suffix?: string; highlight?: boolean }[] = [
     {
@@ -30,6 +60,7 @@ export function AdmissionTab({ university: u }: { university: University }) {
   ];
   return (
     <div className="space-y-6">
+      {u.kind === 'dtm' && <DtmOverview />}
       <Panel
         title={t('university.requirements.title')}
         subtitle={t('university.requirements.subtitle')}

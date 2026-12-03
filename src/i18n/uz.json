@@ -13,7 +13,13 @@
     "openMenu": "Menyuni ochish",
     "closeMenu": "Menyuni yopish",
     "skipToContent": "Asosiy qismga oʻtish",
-    "primary": "Asosiy navigatsiya"
+    "primary": "Asosiy navigatsiya",
+    "login": "Kirish",
+    "profile": "Profil",
+    "logout": "Chiqish",
+    "account": "Hisob: {{name}}",
+    "accountMenu": "Hisob menyusi",
+    "checker": "Kira olamanmi?"
   },
   "theme": {
     "toLight": "Kunduzgi rejimga oʻtish",
@@ -320,7 +326,8 @@
       "scoreYear": "Kontrakt bali {{year}}",
       "empty": "Bunday yoʻnalish topilmadi.",
       "showMore": "Yana koʻrsatish ({{count}})",
-      "grantNote": "Grant oʻtish ballari manbada eʼlon qilinmagan, shuning uchun koʻrsatilmaydi. Grant uchun odatda kontraktdan ancha yuqori ball kerak. Eng yuqori ball — 189."
+      "grantNote": "Grant oʻtish ballari manbada eʼlon qilinmagan, shuning uchun koʻrsatilmaydi. Grant uchun odatda kontraktdan ancha yuqori ball kerak. Eng yuqori ball — 189.",
+      "contractFrom": "Kontrakt, {{year}}"
     },
     "aboutDtm": "{{type}} oliy taʼlim muassasasi, {{region}}. Qabul DTM testi orqali: rasmiy portalda {{count}} ta yoʻnalish.",
     "aboutBranch": "{{partner}} ({{country}}) bilan hamkorlikdagi universitet. Oʻqishga oʻz kirish imtihoni orqali qabul qilinadi, DTM testi talab qilinmaydi.",
@@ -330,7 +337,14 @@
     "partner": "Hamkor universitet",
     "contacts": "Aloqa",
     "photoCredit": "Surat",
-    "generalGuidance": "Bu umumiy tavsiya, aynan shu universitetga tegishli emas. Aniq talablarni rasmiy saytdan tekshiring."
+    "generalGuidance": "Bu umumiy tavsiya, aynan shu universitetga tegishli emas. Aniq talablarni rasmiy saytdan tekshiring.",
+    "faculties": {
+      "title": "Fakultetlar va maktablar",
+      "source": "Roʻyxat Wikidata maʼlumotlaridan olingan.",
+      "more": "Yana {{count}} tasini koʻrsatish",
+      "less": "Kamroq koʻrsatish",
+      "guessed": "Yoʻnalishlar taxminiy: universitet nomidan aniqlangan. Aniq dasturlar roʻyxatini rasmiy saytdan tekshiring."
+    }
   },
   "degrees": {
     "bachelor": "Bakalavriat",
@@ -609,7 +623,9 @@
     "matching": "Mos yoʻnalishlar",
     "morePrograms_one": "yana {{count}} ta",
     "morePrograms_other": "yana {{count}} ta",
-    "photoAlt": "{{name}} binosi"
+    "photoAlt": "{{name}} binosi",
+    "howToDtm": "{{subjects}} · kontrakt {{score}} dan",
+    "howToForeign": "Kirish: {{summary}}"
   },
   "source": {
     "label": "Manba",
@@ -647,5 +663,311 @@
     "O'zbek tili va adabiyot": "Oʻzbek tili va adabiyot",
     "Davlat va huquq asoslari": "Davlat va huquq asoslari",
     "Kasbiy ijodiy imtihon": "Kasbiy (ijodiy) imtihon"
+  },
+  "auth": {
+    "backToSite": "Saytga qaytish",
+    "asideEyebrow": "StudyPath hisobi",
+    "asideTitle": "Tanlovlaringiz har qanday qurilmada siz bilan",
+    "asideText": "Saqlangan universitetlar va solishtirish roʻyxati hisobingizga bogʻlanadi. Telefonda boshlang, kompyuterda davom eting.",
+    "photoCaption": "Westminster xalqaro universiteti, Toshkent",
+    "photoCredit": "Surat: {{author}}, {{license}}",
+    "showPassword": "Parolni koʻrsatish",
+    "hidePassword": "Parolni yashirish",
+    "fields": {
+      "name": "Ismingiz",
+      "email": "Elektron pochta",
+      "password": "Parol",
+      "confirm": "Parolni takrorlang",
+      "newPassword": "Yangi parol",
+      "currentPassword": "Joriy parol"
+    },
+    "login": {
+      "title": "Xush kelibsiz",
+      "subtitle": "Saqlangan universitetlaringizni koʻrish uchun hisobingizga kiring.",
+      "remember": "Meni eslab qol",
+      "forgot": "Parolni unutdingizmi?",
+      "submit": "Kirish",
+      "loading": "Kirilmoqda…",
+      "noAccount": "Hisobingiz yoʻqmi?",
+      "create": "Roʻyxatdan oʻting"
+    },
+    "register": {
+      "title": "Hisob yaratish",
+      "subtitle": "Bir daqiqa vaqt oladi. Tanlovlaringiz hisobingizda saqlanadi.",
+      "terms": "<terms>Foydalanish shartlari</terms> va maxfiylik qoidalariga roziman",
+      "submit": "Hisob yaratish",
+      "loading": "Yaratilmoqda…",
+      "haveAccount": "Hisobingiz bormi?",
+      "login": "Kirish",
+      "loginInstead": "Kirish sahifasiga oʻting."
+    },
+    "forgot": {
+      "title": "Parolni tiklash",
+      "subtitle": "Elektron pochtangizni yozing, parolni yangilash havolasini yuboramiz.",
+      "submit": "Havolani yuborish",
+      "loading": "Yuborilmoqda…",
+      "sentTitle": "Pochtangizni tekshiring",
+      "sentText": "Agar {{email}} manzili bilan hisob boʻlsa, unga parolni yangilash havolasini yubordik. Xat bir necha daqiqada keladi.",
+      "back": "Kirish sahifasiga qaytish"
+    },
+    "reset": {
+      "title": "Yangi parol",
+      "subtitle": "Kamida 8 ta belgi, harf va raqam bilan yangi parol oʻylab toping.",
+      "submit": "Parolni saqlash",
+      "loading": "Saqlanmoqda…",
+      "again": "Yangi havola soʻrang."
+    },
+    "notice": {
+      "reset": "Parol yangilandi. Endi yangi parol bilan kiring.",
+      "loggedOut": "Hisobdan chiqdingiz."
+    },
+    "strength": {
+      "hint": "Uzunroq parol va belgilar xavfsizroq",
+      "weak": "Zaif",
+      "fair": "Oʻrtacha",
+      "good": "Yaxshi",
+      "strong": "Kuchli"
+    },
+    "validation": {
+      "nameRequired": "Ismingizni yozing.",
+      "nameShort": "Ism kamida 2 ta harfdan iborat boʻlsin.",
+      "emailRequired": "Elektron pochtani yozing.",
+      "emailInvalid": "Elektron pochta notoʻgʻri. Masalan: ism@gmail.com",
+      "passwordRequired": "Parolni yozing.",
+      "passwordShort": "Parol kamida 8 ta belgidan iborat boʻlsin.",
+      "passwordLetterNumber": "Parolda kamida bitta harf va bitta raqam boʻlsin.",
+      "passwordMismatch": "Parollar bir xil emas.",
+      "termsRequired": "Davom etish uchun shartlarga rozilik bering."
+    },
+    "errors": {
+      "invalidCredentials": "Elektron pochta yoki parol notoʻgʻri. Qaytadan urinib koʻring.",
+      "emailTaken": "Bu elektron pochta bilan hisob allaqachon bor.",
+      "invalidToken": "Havola eskirgan yoki notoʻgʻri.",
+      "wrongPassword": "Joriy parol notoʻgʻri.",
+      "rateLimited": "Urinishlar juda koʻp. Bir necha daqiqadan keyin qayta urinib koʻring.",
+      "network": "Serverga ulanib boʻlmadi. Internetni tekshirib, qayta urinib koʻring.",
+      "generic": "Nimadir xato ketdi. Birozdan keyin qayta urinib koʻring."
+    },
+    "demo": {
+      "title": "Sinov rejimi",
+      "text": "Server hali ulanmagan: hisoblar faqat shu oynada saqlanadi va sahifa yangilanganda oʻchadi.",
+      "fill": "Sinov hisobi bilan toʻldirish ({{email}})",
+      "resetText": "Sinov rejimida xat yuborilmaydi.",
+      "resetLink": "Parolni yangilash havolasini ochish",
+      "profile": "Sinov rejimi: maʼlumotlar sahifa yangilanguncha saqlanadi."
+    }
+  },
+  "profile": {
+    "memberSince": "{{date}} dan beri aʼzo",
+    "syncNote": "Saqlanganlar va solishtirish roʻyxati hisobingizga avtomatik saqlanadi.",
+    "detailsTitle": "Shaxsiy maʼlumotlar",
+    "detailsText": "Ismingiz saytda shu koʻrinishda chiqadi.",
+    "passwordTitle": "Parolni almashtirish",
+    "passwordText": "Avval joriy parolni, keyin yangisini yozing.",
+    "save": "Saqlash",
+    "saving": "Saqlanmoqda…",
+    "saved": "Oʻzgarishlar saqlandi.",
+    "changePassword": "Parolni almashtirish",
+    "passwordChanged": "Parol almashtirildi."
+  },
+  "terms": {
+    "title": "Foydalanish shartlari",
+    "lead": "Qisqa va tushunarli: StudyPath qanday ishlaydi va maʼlumotlaringiz bilan nima qilamiz.",
+    "useTitle": "Sayt nima uchun",
+    "useText": "StudyPath universitet tanlashga yordam beradi. Bu maʼlumotnoma, rasmiy qabul tizimi emas: hujjat topshirishdan oldin har doim universitet saytini va DTM rasmiy maʼlumotlarini tekshiring.",
+    "dataTitle": "Maʼlumotlar aniqligi",
+    "dataText": "Ballar, kvotalar va kontrakt narxlari ochiq rasmiy manbalardan olinadi. Ular har yili oʻzgaradi, shuning uchun saytdagi raqamlar kafolat emas.",
+    "accountTitle": "Hisob",
+    "accountText": "Hisob uchun ism, elektron pochta va parol kerak. Parolingizni hech kimga bermang. Hisobni istalgan vaqtda oʻchirishni soʻrashingiz mumkin.",
+    "privacyTitle": "Maxfiylik",
+    "privacyText": "Biz faqat ism, elektron pochta, saqlangan universitetlar va solishtirish roʻyxatini saqlaymiz. Maʼlumotlaringizni sotmaymiz va reklama uchun bermaymiz."
+  },
+  "howto": {
+    "title": "Qanday kiriladi",
+    "checkChance": "Kira olamanmi? Tekshirib koʻring",
+    "officialSite": "Universitetning rasmiy sayti",
+    "localLanguage": "Mahalliy tilda oʻqitiladigan dasturlar uchun: {{test}}",
+    "noExtraExams": "Qoʻshimcha imtihon odatda talab qilinmaydi: hujjatlar va til sertifikati asosida tanlanadi.",
+    "dtm": {
+      "testTitle": "DTM testi",
+      "testLead": "Test 5 blokdan iborat, eng yuqori ball — {{max}}.",
+      "overviewLead": "Bu universitetga DTM testi orqali kiriladi. Har bir yoʻnalishning oʻz fanlari va ballari bor.",
+      "overviewText": "Fanlar yoʻnalishga qarab tanlanadi: 1-fan eng koʻp ball beradi. “Yoʻnalishlar va ballar” boʻlimida har bir yoʻnalishni oching — u yerda aniq fanlar, oʻtgan yillardagi ballar, oʻrinlar va narx koʻrsatilgan.",
+      "block": "Blok",
+      "block1": "1-fan (asosiy)",
+      "block2": "2-fan",
+      "mandatory": "Majburiy blok",
+      "mandatorySubjects": "Ona tili, matematika, Oʻzbekiston tarixi",
+      "byDirection": "Yoʻnalishga qarab",
+      "questionsCol": "Savollar",
+      "pointsCol": "Ball",
+      "questions": "{{count}} savol × {{points}}",
+      "questionsMandatory": "3 × {{count}} savol × {{points}}",
+      "total": "Jami eng yuqori ball",
+      "creative": "Kasbiy (ijodiy) imtihonni universitetning oʻzi oʻtkazadi, natijasi shu blok bali sifatida hisoblanadi.",
+      "scoresTitle": "Kontrakt boʻyicha oʻtish ballari",
+      "noScores": "Oʻtish ballari hali eʼlon qilinmagan.",
+      "grantNote": "{{max}} balldan. Grant ballari DTM saytida eʼlon qilinmaydi, ular odatda kontraktdan yuqori boʻladi.",
+      "places": "Qabul oʻrinlari",
+      "placesValue": "Grant: {{grant}} · Kontrakt: {{contract}}",
+      "placesUnknown": "Hali eʼlon qilinmagan (odatda iyunda)",
+      "fee": "Kontrakt narxi",
+      "feeValue": "{{amount}} soʻm / yil",
+      "feeUnknown": "DTM saytida koʻrsatilmagan",
+      "language": "Taʼlim tili",
+      "form": "Taʼlim shakli",
+      "stepsTitle": "Qadamlar",
+      "step1": "my.uzbmb.uz saytida roʻyxatdan oʻting va yoʻnalishlar roʻyxatiga shu yoʻnalishni qoʻshing (odatda iyun–iyul).",
+      "step2": "Test kuni {{s1}} (1-fan), {{s2}} (2-fan) va majburiy blokdan test topshiring.",
+      "step2Generic": "Test kuni yoʻnalish fanlari va majburiy blokdan test topshiring.",
+      "step3": "Natijalar chiqqach, balingiz oʻtish balidan yuqori boʻlsa, tavsiya etilganlar roʻyxatiga kirasiz va shartnoma tuzasiz.",
+      "certificate": "Chet tili, ona tili, matematika yoki tarixdan milliy yoki xalqaro sertifikatingiz boʻlsa, u test bali oʻrnida hisoblanishi mumkin. Shartlari har yili uzbmb.uz saytida eʼlon qilinadi.",
+      "official": "DTM saytida koʻrish"
+    },
+    "master": {
+      "title": "Magistraturaga kirish",
+      "step1": "Bakalavr diplomingiz boʻlishi kerak (odatda shu yoki yaqin sohada).",
+      "step2": "Chet tili sertifikati kerak boʻladi (odatda kamida B1 darajasi yoki unga teng IELTS).",
+      "step3": "Universitet oʻtkazadigan mutaxassislik imtihonini topshirasiz; ballar oʻtish balidan yuqori boʻlsa, qabul qilinasiz.",
+      "note": "Talablar taxminiy: aniq tartibni universitet va DTM saytidan tekshiring."
+    },
+    "branch": {
+      "lead": "Bu universitet DTM testi oʻrniga oʻz tanlovini oʻtkazadi. Talablar har yili oʻzgarishi mumkin.",
+      "selection": "Tanlov qanday oʻtadi",
+      "language": "Til talabi",
+      "fee": "Oʻqish narxi (yiliga)",
+      "feeUzs": "{{from}} – {{to}} soʻm"
+    },
+    "foreign": {
+      "leadSpecific": "Shu universitet uchun tekshirilgan talablar. Dasturga qarab farq qilishi mumkin.",
+      "leadCountry": "Bu davlatdagi universitetlarning odatiy talablari. Aniq raqamlarni rasmiy saytdan tekshiring.",
+      "english": "Ingliz tili sertifikati (eng kamida)",
+      "exams": "Imtihonlar va tanlov",
+      "documents": "Hujjatlar",
+      "deadlines": "Muddatlar",
+      "window": "Arizalar odatda {{from}} – {{to}} oylarida qabul qilinadi.",
+      "portal": "{{name}} orqali ariza"
+    },
+    "exam": {
+      "test-math-english": {
+        "name": "Kirish testi: matematika va ingliz tili",
+        "text": "Universitetning oʻz testi. Yaxshi IELTS natijasi ingliz tili qismining oʻrnini bosishi mumkin."
+      },
+      "test-math-physics": {
+        "name": "Kirish testi: matematika va fizika",
+        "text": "Muhandislik yoʻnalishlari uchun, odatda ingliz tilida oʻtkaziladi."
+      },
+      "test-general": {
+        "name": "Umumiy qobiliyat testi",
+        "text": "Matematika, mantiq va ingliz tilidan savollar."
+      },
+      "russian-exams": {
+        "name": "Ichki imtihonlar rus tilida",
+        "text": "Mutaxassislik fanlaridan (masalan, matematika, fizika) universitetning oʻz imtihonlari."
+      },
+      "english-test": {
+        "name": "Ingliz tili testi",
+        "text": "IELTS sertifikatingiz boʻlmasa, universitet oʻz testini oʻtkazadi."
+      },
+      "interview": {
+        "name": "Suhbat",
+        "text": "Nima uchun shu yoʻnalishni tanlaganingiz va maqsadlaringiz haqida qisqa intervyu."
+      },
+      "essay": {
+        "name": "Esse va motivatsion xat",
+        "text": "Oʻzingiz, yutuqlaringiz va maqsadlaringiz haqida yozasiz."
+      },
+      "foundation": {
+        "name": "Tayyorlov yili (foundation)",
+        "text": "Talablarga toʻliq javob bermasangiz, bir yillik tayyorlov dasturidan boshlash mumkin."
+      },
+      "sat": {
+        "name": "SAT",
+        "text": "Matematika va ingliz tili boʻyicha xalqaro test, 1600 ballik."
+      },
+      "sat-optional": {
+        "name": "SAT (ixtiyoriy)",
+        "text": "Majburiy emas, lekin yaxshi natija arizani kuchaytiradi."
+      },
+      "act": {
+        "name": "ACT",
+        "text": "SAT oʻrniga qabul qilinadi, 36 ballik."
+      },
+      "a-levels": {
+        "name": "A-level, IB yoki tayyorlov yili",
+        "text": "Oʻzbekiston attestati odatda yetarli emas: A-level, IB yoki foundation talab qilinadi."
+      },
+      "studienkolleg": {
+        "name": "Studienkolleg",
+        "text": "Attestat bilan toʻgʻridan-toʻgʻri kirib boʻlmaydi: bir yillik Studienkolleg va yakuniy imtihon (yoki Oʻzbekistonda 1–2 kurs) kerak."
+      },
+      "yos": {
+        "name": "YÖS yoki SAT",
+        "text": "Chet ellik talabalar uchun universitet kirish imtihoni; koʻp universitetlar SAT natijasini ham qabul qiladi."
+      },
+      "eju": {
+        "name": "EJU",
+        "text": "Yaponiyada oʻqish uchun yagona imtihon (yapon tilida oʻqitiladigan dasturlar uchun)."
+      },
+      "national-exam": {
+        "name": "Milliy kirish imtihoni",
+        "text": "Davlatning yagona testi yoki uning chet elliklar uchun varianti."
+      },
+      "entrance-exam": {
+        "name": "Universitet kirish imtihoni",
+        "text": "Koʻp dasturlar hujjatlar asosida tanlaydi, baʼzilari oʻz imtihonini oʻtkazadi."
+      },
+      "imat": {
+        "name": "IMAT (tibbiyot)",
+        "text": "Ingliz tilidagi tibbiyot dasturlari uchun xalqaro test."
+      },
+      "gre": {
+        "name": "GRE",
+        "text": "Magistratura uchun umumiy test; koʻp dasturlar talab qiladi."
+      },
+      "gre-some": {
+        "name": "GRE (baʼzi dasturlarda)",
+        "text": "Koʻpincha talab qilinmaydi, lekin baʼzi texnik va iqtisodiy dasturlar soʻraydi."
+      },
+      "gmat": {
+        "name": "GMAT",
+        "text": "Biznes va MBA dasturlari uchun test."
+      }
+    }
+  },
+  "checker": {
+    "eyebrow": "DTM ballari boʻyicha",
+    "title": "Kira olamanmi?",
+    "lead": "Fanlaringizni va kutilayotgan balingizni kiriting — oʻtgan yilgi kontrakt ballariga qarab qaysi yoʻnalishlarga imkoniyatingiz borligini koʻrsatamiz.",
+    "formTitle": "Maʼlumotlaringiz",
+    "subject1": "1-fan",
+    "subject2": "2-fan",
+    "choose": "Tanlang",
+    "score": "Kutilayotgan bal (0–{{max}})",
+    "scorePlaceholder": "Masalan, 150",
+    "scoreError": "0 dan {{max}} gacha son kiriting.",
+    "showScheme": "Ballar qanday hisoblanadi",
+    "howTitle": "Qanday ishlaydi",
+    "how1": "DTM testida topshiradigan ikki fanni tanlang: 1-fan eng koʻp ball beradi.",
+    "how2": "Kutilayotgan umumiy balingizni yozing (189 dan).",
+    "how3": "Biz shu fanlar bilan kiriladigan barcha yoʻnalishlarni oʻtgan yilgi kontrakt bali bilan solishtiramiz.",
+    "note": "Hisob faqat kontrakt boʻyicha: grant ballari eʼlon qilinmaydi va odatda ancha yuqori. Ballar har yili oʻzgaradi, natija kafolat emas.",
+    "groupsLabel": "Imkoniyat darajasi",
+    "group": {
+      "likely": "Imkoniyat yuqori",
+      "borderline": "Chegarada",
+      "reach": "Qiyin"
+    },
+    "groupText": {
+      "likely": "Balingiz oʻtgan yilgi kontrakt balidan kamida 5 ball yuqori.",
+      "borderline": "Balingiz oʻtgan yilgi kontrakt baliga yaqin (±5 ball).",
+      "reach": "Balingiz 5–15 ball past: kirish qiyin, lekin ballar har yili oʻzgaradi."
+    },
+    "searchPlaceholder": "Yoʻnalish yoki universitet nomi",
+    "allLanguages": "Barcha tillar",
+    "passing": "Kontrakt bali, {{year}}",
+    "trend": "{{year}} yilda: {{score}}",
+    "points": "ball",
+    "empty": "Bu guruhda yoʻnalish topilmadi. Boshqa guruhni yoki filtrlarni oʻzgartirib koʻring."
   }
 }

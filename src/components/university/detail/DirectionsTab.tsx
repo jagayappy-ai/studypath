@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { Info, Search } from 'lucide-react';
+import { useId, useMemo, useState } from 'react';
+import { BookOpen, ChevronDown, Info, Search } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { DegreeLevel, Direction, StudyForm, University } from '@/types';
 import { Badge } from '@/components/ui/Badge';
@@ -11,57 +11,92 @@ import { useDirections } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
 import { useSubject } from '@/hooks/useSubject';
 import { formatNumber, normalize } from '@/lib/format';
+import { DirectionHowTo } from '@/components/admission/DirectionHowTo';
+import { cn } from '@/lib/cn';
 import { Panel } from './shared';
 
 const PAGE = 15;
 
-function ScoreCell({ value }: { value: number | null | undefined }) {
-  const { locale } = useLocale();
-  if (value == null) return <span className="text-muted">—</span>;
-  return <span className="font-semibold tabular-nums">{formatNumber(value, locale)}</span>;
-}
-
-function DirectionRow({ d, years }: { d: Direction; years: number[] }) {
+function DirectionCard({ d, university }: { d: Direction; university: University }) {
   const { t } = useTranslation();
   const { locale } = useLocale();
   const subject = useSubject();
-  const byYear = new Map(d.scores.map((s) => [s[0], s]));
+  const [open, setOpen] = useState(false);
+  const panelId = useId();
+  const scores = [...d.scores].sort((x, y) => y[0] - x[0]);
+  const latest = scores.find((r) => r[2] != null);
   return (
-    <tr className="border-line hover:bg-bg border-b align-top last:border-b-0">
-      <th scope="row" className="text-ink px-5 py-3 text-left font-semibold sm:px-7">
-        <span className="block min-w-[12rem]">{d.name}</span>
-        <span className="text-muted mt-1 flex flex-wrap gap-1.5 text-xs font-normal">
-          {d.degree === 'master' && <Badge tone="primary">{t('degrees.master')}</Badge>}
-          <span>{t(`forms.${d.form}`)}</span>
-          <span aria-hidden>·</span>
-          <span>{t(`instructionLanguages.${d.language}`)}</span>
-        </span>
-        {d.fields.length > 0 && (
-          <span className="mt-1 block text-xs font-normal">
-            {d.fields.map((f) => t(`fields.${f}`)).join(', ')}
-          </span>
-        )}
-      </th>
-      <td className="text-muted px-3 py-3 text-xs">
-        {d.subjects.length ? d.subjects.map(subject).join(', ') : '—'}
-      </td>
-      <td className="px-3 py-3 text-xs tabular-nums">
-        <span className="block whitespace-nowrap">
-          {t('university.directions.grantShort')}: {d.grantQuota ?? '—'}
-        </span>
-        <span className="text-muted block whitespace-nowrap">
-          {t('university.directions.contractShort')}: {d.contractQuota ?? '—'}
-        </span>
-      </td>
-      <td className="px-3 py-3 text-xs whitespace-nowrap tabular-nums">
-        {d.contractFee ? t('common.uzs', { amount: formatNumber(d.contractFee, locale) }) : '—'}
-      </td>
-      {years.map((y) => (
-        <td key={y} className="px-3 py-3 text-right last:pr-5 sm:last:pr-7">
-          <ScoreCell value={byYear.get(y)?.[2]} />
-        </td>
-      ))}
-    </tr>
+    <li className="border-line bg-surface overflow-hidden rounded-xl border">
+      <div className="flex flex-col gap-3 p-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6 sm:p-5">
+        <div className="min-w-0">
+          <h3 className="text-ink text-[15px] leading-snug font-bold">{d.name}</h3>
+          <p className="text-muted mt-1.5 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs">
+            {d.degree === 'master' && <Badge tone="primary">{t('degrees.master')}</Badge>}
+            <span>{t(`forms.${d.form}`)}</span>
+            <span aria-hidden>·</span>
+            <span>{t(`instructionLanguages.${d.language}`)}</span>
+            {d.contractFee ? (
+              <>
+                <span aria-hidden>·</span>
+                <span className="tabular-nums">
+                  {t('howto.dtm.feeValue', { amount: formatNumber(d.contractFee, locale) })}
+                </span>
+              </>
+            ) : null}
+          </p>
+          {d.subjects.length > 0 && (
+            <p className="text-ink mt-2.5 flex items-center gap-2 text-sm">
+              <BookOpen className="text-muted size-4 shrink-0" aria-hidden />
+              <span>
+                <span className="sr-only">{t('university.directions.subjects')}: </span>
+                {d.subjects.map(subject).join(' + ')}
+              </span>
+            </p>
+          )}
+        </div>
+        <div className="flex shrink-0 items-end gap-4 sm:flex-col sm:items-end sm:gap-1">
+          {latest ? (
+            <>
+              <p className="sm:text-right">
+                <span className="text-muted block text-xs">
+                  {t('university.directions.contractFrom', { year: latest[0] })}
+                </span>
+                <span className="font-display text-primary text-2xl font-extrabold tabular-nums">
+                  {formatNumber(latest[2]!, locale)}
+                </span>
+              </p>
+              <p className="text-muted text-xs tabular-nums">
+                {scores
+                  .filter((r) => r !== latest && r[2] != null)
+                  .slice(0, 2)
+                  .map((r) => `${r[0]}: ${formatNumber(r[2]!, locale)}`)
+                  .join(' · ')}
+              </p>
+            </>
+          ) : (
+            <p className="text-muted text-xs">{t('howto.dtm.noScores')}</p>
+          )}
+        </div>
+      </div>
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-controls={panelId}
+        onClick={() => setOpen((v) => !v)}
+        className="border-line text-primary hover:bg-bg flex min-h-11 w-full items-center justify-between gap-2 border-t px-4 text-left text-sm font-semibold sm:px-5"
+      >
+        {t('howto.title')}
+        <ChevronDown
+          className={cn('size-4 transition-transform duration-200', open && 'rotate-180')}
+          aria-hidden
+        />
+      </button>
+      {open && (
+        <div id={panelId} className="border-line bg-bg border-t p-4 sm:p-5">
+          <DirectionHowTo d={d} university={university} />
+        </div>
+      )}
+    </li>
   );
 }
 
@@ -75,11 +110,6 @@ export function DirectionsTab({ university: u }: { university: University }) {
   const [limit, setLimit] = useState(PAGE);
 
   const all = useMemo(() => q.data ?? [], [q.data]);
-  const years = useMemo(
-    () =>
-      [...new Set(all.flatMap((d) => d.scores.map((s) => s[0])))].sort((a, b) => b - a).slice(0, 3),
-    [all],
-  );
   const forms = useMemo(() => [...new Set(all.map((d) => d.form))], [all]);
   const list = useMemo(() => {
     const n = normalize(text);
@@ -149,41 +179,11 @@ export function DirectionsTab({ university: u }: { university: University }) {
       {list.length === 0 ? (
         <p className="text-muted mt-6 text-sm">{t('university.directions.empty')}</p>
       ) : (
-        <div className="-mx-5 mt-5 overflow-x-auto overscroll-x-contain sm:-mx-7">
-          <table className="w-full min-w-[720px] text-sm">
-            <caption className="sr-only">{t('university.directions.title')}</caption>
-            <thead>
-              <tr className="border-line text-muted border-b text-left text-xs">
-                <th scope="col" className="px-5 py-2.5 font-semibold sm:px-7">
-                  {t('university.directions.name')}
-                </th>
-                <th scope="col" className="px-3 py-2.5 font-semibold">
-                  {t('university.directions.subjects')}
-                </th>
-                <th scope="col" className="px-3 py-2.5 font-semibold">
-                  {t('university.directions.quota')}
-                </th>
-                <th scope="col" className="px-3 py-2.5 font-semibold">
-                  {t('university.directions.fee')}
-                </th>
-                {years.map((y) => (
-                  <th
-                    key={y}
-                    scope="col"
-                    className="px-3 py-2.5 text-right font-semibold last:pr-5 sm:last:pr-7"
-                  >
-                    {t('university.directions.scoreYear', { year: y })}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {list.slice(0, limit).map((d) => (
-                <DirectionRow key={d.id} d={d} years={years} />
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ul className="mt-5 space-y-3">
+          {list.slice(0, limit).map((d) => (
+            <DirectionCard key={d.id} d={d} university={u} />
+          ))}
+        </ul>
       )}
       {list.length > limit && (
         <button

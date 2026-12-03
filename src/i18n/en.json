@@ -13,7 +13,13 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "skipToContent": "Skip to content",
-    "primary": "Main navigation"
+    "primary": "Main navigation",
+    "login": "Log in",
+    "profile": "Profile",
+    "logout": "Log out",
+    "account": "Account: {{name}}",
+    "accountMenu": "Account menu",
+    "checker": "Can I get in?"
   },
   "theme": {
     "toLight": "Switch to day mode",
@@ -320,7 +326,8 @@
       "scoreYear": "Contract score {{year}}",
       "empty": "No programmes match.",
       "showMore": "Show more ({{count}})",
-      "grantNote": "Grant passing scores are not published by the source, so they are not shown. A grant usually needs a much higher score than a contract place. Maximum is 189."
+      "grantNote": "Grant passing scores are not published by the source, so they are not shown. A grant usually needs a much higher score than a contract place. Maximum is 189.",
+      "contractFrom": "Contract, {{year}}"
     },
     "aboutDtm": "{{type}} higher education institution in {{region}}. Admission through the DTM test: {{count}} programmes on the official portal.",
     "aboutBranch": "University run with {{partner}} ({{country}}). Students are admitted through its own entrance exam, not the DTM test.",
@@ -330,7 +337,14 @@
     "partner": "Partner university",
     "contacts": "Contacts",
     "photoCredit": "Photo",
-    "generalGuidance": "This is general guidance, not specific to this university. Check the exact requirements on the official website."
+    "generalGuidance": "This is general guidance, not specific to this university. Check the exact requirements on the official website.",
+    "faculties": {
+      "title": "Faculties and schools",
+      "source": "List taken from Wikidata.",
+      "more": "Show {{count}} more",
+      "less": "Show fewer",
+      "guessed": "Fields are approximate: inferred from the university's name. Check the official website for the exact list of programmes."
+    }
   },
   "degrees": {
     "bachelor": "Bachelor's",
@@ -609,7 +623,9 @@
     "matching": "Matching programmes",
     "morePrograms_one": "{{count}} more",
     "morePrograms_other": "{{count}} more",
-    "photoAlt": "{{name}} campus"
+    "photoAlt": "{{name}} campus",
+    "howToDtm": "{{subjects}} · contract from {{score}}",
+    "howToForeign": "To get in: {{summary}}"
   },
   "source": {
     "label": "Source",
@@ -647,5 +663,311 @@
     "O'zbek tili va adabiyot": "Uzbek language and literature",
     "Davlat va huquq asoslari": "Basics of state and law",
     "Kasbiy ijodiy imtihon": "Creative / professional exam"
+  },
+  "auth": {
+    "backToSite": "Back to the site",
+    "asideEyebrow": "StudyPath account",
+    "asideTitle": "Your shortlist, on every device",
+    "asideText": "Saved universities and your comparison list are tied to your account. Start on your phone, carry on at your desk.",
+    "photoCaption": "Westminster International University in Tashkent",
+    "photoCredit": "Photo: {{author}}, {{license}}",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "password": "Password",
+      "confirm": "Repeat password",
+      "newPassword": "New password",
+      "currentPassword": "Current password"
+    },
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Log in to see the universities you saved.",
+      "remember": "Remember me",
+      "forgot": "Forgot password?",
+      "submit": "Log in",
+      "loading": "Logging in…",
+      "noAccount": "No account?",
+      "create": "Create one"
+    },
+    "register": {
+      "title": "Create an account",
+      "subtitle": "It takes a minute. Your shortlist is kept in your account.",
+      "terms": "I agree to the <terms>terms of use</terms> and privacy rules",
+      "submit": "Create account",
+      "loading": "Creating…",
+      "haveAccount": "Already have an account?",
+      "login": "Log in",
+      "loginInstead": "Go to the login page."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "subtitle": "Enter your email and we will send you a link to set a new password.",
+      "submit": "Send link",
+      "loading": "Sending…",
+      "sentTitle": "Check your inbox",
+      "sentText": "If an account exists for {{email}}, we have sent it a link to reset the password. It should arrive within a few minutes.",
+      "back": "Back to log in"
+    },
+    "reset": {
+      "title": "New password",
+      "subtitle": "Choose a new password: at least 8 characters with letters and numbers.",
+      "submit": "Save password",
+      "loading": "Saving…",
+      "again": "Ask for a new link."
+    },
+    "notice": {
+      "reset": "Password updated. Log in with your new password.",
+      "loggedOut": "You have logged out."
+    },
+    "strength": {
+      "hint": "Longer passwords with symbols are safer",
+      "weak": "Weak",
+      "fair": "Fair",
+      "good": "Good",
+      "strong": "Strong"
+    },
+    "validation": {
+      "nameRequired": "Enter your name.",
+      "nameShort": "Your name should be at least 2 letters.",
+      "emailRequired": "Enter your email.",
+      "emailInvalid": "That email does not look right. Example: name@gmail.com",
+      "passwordRequired": "Enter your password.",
+      "passwordShort": "Use at least 8 characters.",
+      "passwordLetterNumber": "Use at least one letter and one number.",
+      "passwordMismatch": "The passwords do not match.",
+      "termsRequired": "Please accept the terms to continue."
+    },
+    "errors": {
+      "invalidCredentials": "Wrong email or password. Please try again.",
+      "emailTaken": "An account with this email already exists.",
+      "invalidToken": "This link has expired or is not valid.",
+      "wrongPassword": "Your current password is not correct.",
+      "rateLimited": "Too many attempts. Try again in a few minutes.",
+      "network": "We could not reach the server. Check your connection and try again.",
+      "generic": "Something went wrong. Please try again a little later."
+    },
+    "demo": {
+      "title": "Demo mode",
+      "text": "No server is connected yet: accounts live only in this tab and disappear when the page reloads.",
+      "fill": "Fill in the demo account ({{email}})",
+      "resetText": "No email is sent in demo mode.",
+      "resetLink": "Open the password reset link",
+      "profile": "Demo mode: data is kept until the page reloads."
+    }
+  },
+  "profile": {
+    "memberSince": "Member since {{date}}",
+    "syncNote": "Saved universities and the comparison list are saved to your account automatically.",
+    "detailsTitle": "Personal details",
+    "detailsText": "This is how your name appears on the site.",
+    "passwordTitle": "Change password",
+    "passwordText": "Enter your current password first, then the new one.",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Changes saved.",
+    "changePassword": "Change password",
+    "passwordChanged": "Password changed."
+  },
+  "terms": {
+    "title": "Terms of use",
+    "lead": "Short and plain: how StudyPath works and what we do with your data.",
+    "useTitle": "What the site is for",
+    "useText": "StudyPath helps you choose a university. It is a guide, not an official admissions system: always check the university website and official DTM information before you apply.",
+    "dataTitle": "How accurate the data is",
+    "dataText": "Scores, quotas and contract fees come from open official sources. They change every year, so the figures on this site are not a guarantee.",
+    "accountTitle": "Your account",
+    "accountText": "An account needs a name, an email and a password. Never share your password. You can ask for your account to be deleted at any time.",
+    "privacyTitle": "Privacy",
+    "privacyText": "We keep only your name, email, saved universities and comparison list. We do not sell your data or share it for advertising."
+  },
+  "howto": {
+    "title": "How to get in",
+    "checkChance": "Can I get in? Check now",
+    "officialSite": "Official university website",
+    "localLanguage": "For programmes taught in the local language: {{test}}",
+    "noExtraExams": "Usually no extra exam: selection is based on documents and a language certificate.",
+    "dtm": {
+      "testTitle": "DTM test",
+      "testLead": "The test has 5 blocks; the maximum score is {{max}}.",
+      "overviewLead": "Admission here is through the DTM test. Each direction has its own subjects and scores.",
+      "overviewText": "Subjects depend on the direction, and the 1st subject carries the most points. Open any direction under “Directions and scores” to see its exact subjects, past scores, places and fee.",
+      "block": "Block",
+      "block1": "1st subject (main)",
+      "block2": "2nd subject",
+      "mandatory": "Mandatory block",
+      "mandatorySubjects": "Native language, mathematics, history of Uzbekistan",
+      "byDirection": "Depends on the direction",
+      "questionsCol": "Questions",
+      "pointsCol": "Points",
+      "questions": "{{count}} questions × {{points}}",
+      "questionsMandatory": "3 × {{count}} questions × {{points}}",
+      "total": "Maximum score",
+      "creative": "The professional (creative) exam is run by the university itself; its result counts as this block's score.",
+      "scoresTitle": "Contract passing scores",
+      "noScores": "Passing scores have not been published yet.",
+      "grantNote": "Out of {{max}}. DTM does not publish grant scores; they are usually higher than contract scores.",
+      "places": "Places",
+      "placesValue": "Grant: {{grant}} · Contract: {{contract}}",
+      "placesUnknown": "Not announced yet (usually in June)",
+      "fee": "Contract fee",
+      "feeValue": "{{amount}} UZS / year",
+      "feeUnknown": "Not listed on the DTM site",
+      "language": "Language of study",
+      "form": "Form of study",
+      "stepsTitle": "Steps",
+      "step1": "Register on my.uzbmb.uz and add this direction to your list (usually June to July).",
+      "step2": "On test day, sit {{s1}} (1st subject), {{s2}} (2nd subject) and the mandatory block.",
+      "step2Generic": "On test day, sit the direction's subjects and the mandatory block.",
+      "step3": "When results are out, a score above the passing score puts you on the recommended list and you sign the contract.",
+      "certificate": "A national or international certificate in a foreign language, native language, mathematics or history can count instead of test points. The rules are published each year on uzbmb.uz.",
+      "official": "View on the DTM site"
+    },
+    "master": {
+      "title": "Getting into a master's",
+      "step1": "You need a bachelor's degree (usually in the same or a related field).",
+      "step2": "A foreign language certificate is required (usually at least B1 or the IELTS equivalent).",
+      "step3": "You sit the university's specialty exam; a score above the passing score gets you in.",
+      "note": "Approximate: check the exact procedure on the university and DTM websites."
+    },
+    "branch": {
+      "lead": "This university runs its own selection instead of the DTM test. Requirements can change every year.",
+      "selection": "How selection works",
+      "language": "Language requirement",
+      "fee": "Tuition (per year)",
+      "feeUzs": "{{from}} – {{to}} UZS"
+    },
+    "foreign": {
+      "leadSpecific": "Requirements checked for this university. They can differ by programme.",
+      "leadCountry": "Usual requirements for universities in this country. Check the exact numbers on the official website.",
+      "english": "English certificate (minimum)",
+      "exams": "Exams and selection",
+      "documents": "Documents",
+      "deadlines": "Deadlines",
+      "window": "Applications are usually accepted from {{from}} to {{to}}.",
+      "portal": "Apply through {{name}}"
+    },
+    "exam": {
+      "test-math-english": {
+        "name": "Entrance test: maths and English",
+        "text": "The university's own test. A good IELTS score can replace the English part."
+      },
+      "test-math-physics": {
+        "name": "Entrance test: maths and physics",
+        "text": "For engineering programmes, usually held in English."
+      },
+      "test-general": {
+        "name": "General aptitude test",
+        "text": "Questions on maths, logic and English."
+      },
+      "russian-exams": {
+        "name": "Internal exams in Russian",
+        "text": "The university's own exams in core subjects (for example maths and physics)."
+      },
+      "english-test": {
+        "name": "English test",
+        "text": "If you have no IELTS certificate, the university runs its own test."
+      },
+      "interview": {
+        "name": "Interview",
+        "text": "A short conversation about why you chose this programme and your goals."
+      },
+      "essay": {
+        "name": "Essay and personal statement",
+        "text": "You write about yourself, your achievements and your goals."
+      },
+      "foundation": {
+        "name": "Foundation year",
+        "text": "If you do not meet the requirements, you can start with a one-year foundation programme."
+      },
+      "sat": {
+        "name": "SAT",
+        "text": "International test in maths and English, scored out of 1600."
+      },
+      "sat-optional": {
+        "name": "SAT (optional)",
+        "text": "Not required, but a good score strengthens your application."
+      },
+      "act": {
+        "name": "ACT",
+        "text": "Accepted instead of the SAT, scored out of 36."
+      },
+      "a-levels": {
+        "name": "A-levels, IB or a foundation year",
+        "text": "An Uzbek school certificate is usually not enough on its own: A-levels, IB or a foundation year is required."
+      },
+      "studienkolleg": {
+        "name": "Studienkolleg",
+        "text": "You cannot enter directly with a school certificate: a one-year Studienkolleg with a final exam (or 1–2 years of university in Uzbekistan) is needed."
+      },
+      "yos": {
+        "name": "YÖS or SAT",
+        "text": "Entrance exam for international students; many universities also accept the SAT."
+      },
+      "eju": {
+        "name": "EJU",
+        "text": "Japan's common exam for study in Japan (for programmes taught in Japanese)."
+      },
+      "national-exam": {
+        "name": "National entrance exam",
+        "text": "The country's common test or its version for international students."
+      },
+      "entrance-exam": {
+        "name": "University entrance exam",
+        "text": "Many programmes select on documents; some run their own exam."
+      },
+      "imat": {
+        "name": "IMAT (medicine)",
+        "text": "International test for medicine taught in English."
+      },
+      "gre": {
+        "name": "GRE",
+        "text": "General test for graduate study; many programmes require it."
+      },
+      "gre-some": {
+        "name": "GRE (some programmes)",
+        "text": "Usually not required, but some technical and economics programmes ask for it."
+      },
+      "gmat": {
+        "name": "GMAT",
+        "text": "Test for business and MBA programmes."
+      }
+    }
+  },
+  "checker": {
+    "eyebrow": "Based on DTM scores",
+    "title": "Can I get in?",
+    "lead": "Enter your subjects and expected score, and we will show which directions you have a chance at, based on last year's contract scores.",
+    "formTitle": "Your details",
+    "subject1": "1st subject",
+    "subject2": "2nd subject",
+    "choose": "Choose",
+    "score": "Expected score (0–{{max}})",
+    "scorePlaceholder": "For example, 150",
+    "scoreError": "Enter a number from 0 to {{max}}.",
+    "showScheme": "How the score is counted",
+    "howTitle": "How it works",
+    "how1": "Pick the two DTM test subjects: the 1st subject carries the most points.",
+    "how2": "Enter the total score you expect (out of 189).",
+    "how3": "We compare it with last year's contract score of every direction that uses these subjects.",
+    "note": "Contract places only: grant scores are not published and are usually much higher. Scores change every year, so this is not a guarantee.",
+    "groupsLabel": "Chances",
+    "group": {
+      "likely": "Good chance",
+      "borderline": "Borderline",
+      "reach": "Hard"
+    },
+    "groupText": {
+      "likely": "Your score is at least 5 points above last year's contract score.",
+      "borderline": "Your score is close to last year's contract score (±5 points).",
+      "reach": "Your score is 5–15 points lower: hard to get in, but scores change every year."
+    },
+    "searchPlaceholder": "Direction or university name",
+    "allLanguages": "All languages",
+    "passing": "Contract score, {{year}}",
+    "trend": "In {{year}}: {{score}}",
+    "points": "points",
+    "empty": "No directions in this group. Try another group or change the filters."
   }
 }

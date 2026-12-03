@@ -1,5 +1,6 @@
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import {
+  getCheckerData,
   getDataMeta,
   getDirections,
   getFeaturedUniversities,
@@ -14,6 +15,7 @@ import {
   searchDirectory,
   searchPrograms,
 } from '@/services';
+import { fetchFaculties } from '@/services/dataStore';
 import type { FieldId, Section, UniversityFilters } from '@/types';
 
 export const queryKeys = {
@@ -87,6 +89,14 @@ export const useDirections = (id: string, enabled = true) =>
     staleTime: Infinity,
   });
 
+export const useFaculties = (id: string, enabled = true) =>
+  useQuery({
+    queryKey: ['faculties', id],
+    queryFn: () => fetchFaculties(id),
+    enabled,
+    staleTime: Infinity,
+  });
+
 export const useProgramMatches = (fields: FieldId[], q: string) =>
   useQuery({
     queryKey: queryKeys.programs(fields, q),
@@ -105,3 +115,6 @@ export const usePhotoCredit = (id: string, enabled: boolean) =>
     enabled,
     staleTime: Infinity,
   });
+
+export const useCheckerData = () =>
+  useQuery({ queryKey: ['checker'], queryFn: getCheckerData, staleTime: Infinity });

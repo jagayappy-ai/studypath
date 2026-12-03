@@ -11,6 +11,13 @@ const PAGES = [
   { name: 'university-local', path: '/university/tuit?tab=programs' },
   { name: 'compare', path: '/compare' },
   { name: 'about', path: '/about' },
+  { name: 'university-branch', path: '/university/wiut?tab=admission' },
+  { name: 'university-faculties', path: '/university/brown-university' },
+  { name: 'admission-abroad', path: '/university/saint-petersburg-state-university?tab=admission' },
+  { name: 'checker', path: '/checker?s1=Matematika&s2=Fizika&score=150' },
+  { name: 'login', path: '/login' },
+  { name: 'register', path: '/register' },
+  { name: 'forgot-password', path: '/forgot-password' },
 ];
 
 /** Interactive elements smaller than 44 px (inline links inside text are allowed). */

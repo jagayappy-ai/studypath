@@ -7,6 +7,7 @@ import { SourceNote } from '@/components/ui/SourceNote';
 import { usePhotoCredit } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
 import { formatNumber } from '@/lib/format';
+import { FacultyList } from './FacultyList';
 import { Fact, Panel } from './shared';
 
 /** A short description: hand-written, else built from verified facts. */
@@ -88,6 +89,7 @@ export function OverviewTab({ university: u }: { university: University }) {
             </ul>
           </>
         )}
+        {u.section === 'foreign' && <FacultyList university={u} />}
         {(u.phone || u.email || u.address) && (
           <>
             <h3 className="text-muted mt-8 text-sm font-bold">{t('university.contacts')}</h3>

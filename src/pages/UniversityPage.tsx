@@ -95,7 +95,7 @@ export default function UniversityPage() {
           ? ['overview', 'admission', 'documents', 'deadlines', 'costs', 'prepare']
           : u.curated
             ? ['overview', 'programs', 'admission', 'documents', 'deadlines', 'costs', 'prepare']
-            : ['overview', 'documents', 'prepare'],
+            : ['overview', 'admission', 'documents', 'prepare'],
   );
   const tabs = allTabs.filter((x) => available.has(x.id));
   const requested = params.get('tab') as TabId | null;

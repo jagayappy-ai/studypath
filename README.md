@@ -115,10 +115,14 @@ src/
 | Xorijdagi 777 ta universitet (45 davlat): nomlar, shahar, tashkil etilgan yil, talabalar soni, sayt | [Wikidata](https://www.wikidata.org) | Tekshirilgan |
 | Rasmiy logotiplar va kampus suratlari (muallif va litsenziya bilan) | [Wikimedia Commons](https://commons.wikimedia.org) | Tekshirilgan |
 | Soʻm → dollar kursi | [cbu.uz](https://cbu.uz) — Markaziy bank | Rasmiy |
+| Xorijiy universitetlarning fakultetlari va yoʻnalishlari (597 ta universitet) | [Wikidata](https://www.wikidata.org) — fakultet, maktab va kafedralar | Tekshirilgan (yoʻnalishga bogʻlash bizniki) |
 | Wikidata’da yoʻq saytlar, global katalog | [Hipolabs](https://github.com/Hipo/university-domains-list) | Ochiq maʼlumot |
 | Xalqaro filiallar roʻyxati (Westminster, Inha, Turin, MDIS, Amity, Webster va b.) | Qoʻlda, rasmiy saytlar tekshirilgan (`scripts/manual/uz-branches.json`) | Qoʻlda |
+| Oʻz imtihoni bor universitetlar va xorij davlatlarining odatiy kirish talablari (IELTS/TOEFL/Duolingo, SAT, GRE, imtihonlar, muddatlar) | Qoʻlda (`src/data/admissionRules.ts`) | **Taxminiy** |
 | QS reytingi, IELTS/SAT talablari, xorijdagi oʻqish narxi, muddatlar, stipendiyalar (32 ta universitet) | Qoʻlda yigʻilgan (`src/data/foreignUniversities.ts`) | **Taxminiy** |
 
+- Fakulteti Wikidata’da yoʻq universitetlarning yoʻnalishlari nomidan taxmin qilinadi va saytda “taxminiy” deb belgilanadi.
+- DTM test tuzilmasi: 1-fan 30 × 3,1 = 93, 2-fan 30 × 2,1 = 63, majburiy blok 3 × 10 × 1,1 = 33, jami 189 (`src/lib/dtm.ts`).
 - Grant oʻtish ballari manbada eʼlon qilinmaydi, shuning uchun saytda koʻrsatilmaydi (taxmin qilib yozilmaydi).
 - Har bir raqam yonida manba va yangilangan sana yoki “taxminiy” belgisi koʻrsatiladi.
 - **114 ta kasb** oʻzbek, rus va ingliz tilidagi sinonimlari bilan (`src/data/professions.ts`): *kiberxavfsizlik*, *кибербезопасность*, *dasturchi*, *shifokor*, *AI engineer* va h.k.
@@ -129,6 +133,7 @@ src/
 scripts/
 ├── fetch-uzbekistan.mjs  # my.uzbmb.uz: universitetlar, yoʻnalishlar, ballar
 ├── fetch-wikidata.mjs    # Wikidata: xorijiy va oʻzbek universitetlari haqidagi faktlar
+├── fetch-faculties.mjs   # Wikidata: xorijiy universitetlar fakultetlari → yoʻnalishlar
 ├── fetch-hipolabs.mjs    # Hipolabs katalogi
 ├── fetch-rates.mjs       # Markaziy bank kursi
 ├── fetch-media.mjs       # Logotip va suratlar → public/logos, public/photos (WebP)
@@ -155,10 +160,13 @@ Hammasi `Promise` qaytaradi. `VITE_API_BASE_URL` berilsa, ular `src/services/api
 
 ---
 
-## 5. Kelajakdagi backend (login/parol)
+## 5. Kirish, roʻyxatdan oʻtish va backend
 
-- `src/auth/` papkasi login tizimi uchun ajratilgan (rejalashtirilgan fayllar `src/auth/README.md` da).
-- `src/services/apiClient.ts` — umumiy HTTP client: manzil `VITE_API_BASE_URL` dan olinadi, token `setTokenGetter()` orqali har bir soʻrovga avtomatik qoʻshiladi.
+- Sahifalar: `/login`, `/register`, `/forgot-password`, `/reset-password`, `/profile` (faqat kirgan foydalanuvchi uchun).
+- Hamma soʻrovlar `src/services/authService.ts` orqali oʻtadi. Access token faqat xotirada saqlanadi, refresh token — backend qoʻyadigan httpOnly cookie’da. 401 kelsa, bir marta yangilashga urinadi, boʻlmasa hisobdan chiqaradi.
+- `VITE_API_BASE_URL` boʻsh boʻlsa, sinov rejimi ishlaydi: hisoblar brauzer xotirasida (sinov hisobi: `demo@studypath.uz` / `Demo2026`).
+- Backend’ni ulash uchun faqat `VITE_API_BASE_URL` ni `.env` va Vercel sozlamalarida berish kifoya. Backend qanday javob berishi kerakligi: **[docs/API.md](docs/API.md)**.
+- Saqlanganlar va solishtirish roʻyxati mehmonlar uchun localStorage’da, kirgandan keyin hisob bilan sinxronlanadi.
 
 ---
 

@@ -194,16 +194,17 @@ export async function searchPrograms(
   const q = normalize(query);
   const out: Record<string, ProgramMatch[]> = {};
   const push = (id: string, m: ProgramMatch) => (out[id] ??= []).push(m);
-  for (const entry of index) {
+  for (const entry of index.entries) {
     const rel = relevance(entry.fields, entry.name, fields, q);
     if (!rel) continue;
-    for (const [id, master, year, score] of entry.offers) {
+    for (const [id, master, year, score, s1, s2] of entry.offers) {
       push(id, {
         universityId: id,
         name: entry.name,
         degree: master ? 'master' : 'bachelor',
         score,
         scoreYear: year,
+        subjects: s1 >= 0 && s2 >= 0 ? [index.subjects[s1], index.subjects[s2]] : undefined,
         approximate: false,
         relevance: rel,
       });

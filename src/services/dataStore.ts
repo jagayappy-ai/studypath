@@ -22,11 +22,20 @@ type GeneratedUniversity = Omit<
 > &
   Partial<Pick<University, 'degreeLevels' | 'languages'>>;
 
-/** One entry of the direction search index: [universityId, isMaster, year, lowest contract score]. */
+/**
+ * One entry of the direction search index:
+ * [universityId, isMaster, year, lowest contract score, 1st subject, 2nd subject].
+ * Subjects are positions in DirectionIndex.subjects (-1 when unknown).
+ */
 export interface DirectionIndexEntry {
   name: string;
   fields: FieldId[];
-  offers: [string, 0 | 1, number | null, number | null][];
+  offers: [string, 0 | 1, number | null, number | null, number, number][];
+}
+
+export interface DirectionIndex {
+  subjects: string[];
+  entries: DirectionIndexEntry[];
 }
 
 export interface Store {
@@ -140,12 +149,12 @@ export function getStore(): Promise<Store> {
   return storePromise;
 }
 
-let indexPromise: Promise<DirectionIndexEntry[]> | null = null;
+let indexPromise: Promise<DirectionIndex> | null = null;
 
 /** Every direction name taught in Uzbekistan, with the universities offering it. */
-export function getDirectionIndex(): Promise<DirectionIndexEntry[]> {
+export function getDirectionIndex(): Promise<DirectionIndex> {
   indexPromise ??= import('@/data/generated/direction-index.json')
-    .then((m) => m.default as unknown as DirectionIndexEntry[])
+    .then((m) => m.default as unknown as DirectionIndex)
     .catch((error: unknown) => {
       indexPromise = null;
       throw error;
@@ -161,6 +170,21 @@ export async function fetchDirections(id: string): Promise<Direction[]> {
   // An unknown id is answered with the app page itself, not JSON.
   if (!res.headers.get('content-type')?.includes('json')) return [];
   return (await res.json()) as Direction[];
+}
+
+export interface Faculty {
+  name: string;
+  fields: FieldId[];
+  qid: string;
+}
+
+/** Faculties, schools and departments of a foreign university, as listed on Wikidata. */
+export async function fetchFaculties(id: string): Promise<Faculty[]> {
+  const res = await fetch(`/data/faculties/${encodeURIComponent(id)}.json`);
+  if (res.status === 404) return [];
+  if (!res.ok) throw new Error(`Faculties: HTTP ${res.status}`);
+  if (!res.headers.get('content-type')?.includes('json')) return [];
+  return (await res.json()) as Faculty[];
 }
 
 let creditsPromise: Promise<Record<string, PhotoCredit>> | null = null;

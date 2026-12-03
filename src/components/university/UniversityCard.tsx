@@ -2,14 +2,16 @@ import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import type { ProgramMatch, University } from '@/types';
+import type { DegreeLevel, ProgramMatch, University } from '@/types';
 import { buttonClass } from '@/components/ui/buttonStyles';
 import { Flag } from '@/components/ui/Flag';
 import { Photo } from '@/components/ui/Photo';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { UniversityLogo } from '@/components/ui/UniversityLogo';
 import { useLocale } from '@/hooks/useLocale';
+import { useSubject } from '@/hooks/useSubject';
 import { useWhere } from '@/hooks/useWhere';
+import { foreignPlan } from '@/lib/admission';
 import { formatNumber, formatUsd } from '@/lib/format';
 import { CompareButton, SaveButton } from './CollectionButtons';
 import { RankBadge } from './RankBadge';
@@ -67,30 +69,59 @@ function KeyFacts({ university: u }: { university: University }) {
   );
 }
 
-function MatchedPrograms({ matches }: { matches: ProgramMatch[] }) {
+function MatchedPrograms({
+  matches,
+  university,
+}: {
+  matches: ProgramMatch[];
+  university: University;
+}) {
   const { t } = useTranslation();
   const { locale } = useLocale();
+  const subject = useSubject();
   const shown = matches.slice(0, 3);
+  const foreignLine = (degree: DegreeLevel) => {
+    const plan = foreignPlan(university, degree);
+    const parts = [`IELTS ${formatNumber(plan.english.ielts, locale)}+`];
+    if (plan.sat) parts.push(`SAT ${plan.sat}+`);
+    else if (plan.exams.includes('sat')) parts.push('SAT');
+    if (degree === 'master' && plan.exams.includes('gre')) parts.push('GRE');
+    return parts.join(' · ');
+  };
   return (
     <div className="border-line mt-4 border-t pt-3">
       <p className="text-muted text-xs font-semibold">{t('card.matching')}</p>
-      <ul className="mt-1.5 space-y-1.5 text-sm">
+      <ul className="mt-1.5 space-y-2 text-sm">
         {shown.map((m) => (
-          <li key={`${m.name}-${m.degree}`} className="flex items-baseline justify-between gap-3">
-            <span className="text-ink min-w-0">
-              {m.name}
-              {m.degree === 'master' && (
-                <span className="text-muted"> · {t('degrees.master')}</span>
+          <li key={`${m.name}-${m.degree}`}>
+            <span className="flex items-baseline justify-between gap-3">
+              <span className="text-ink min-w-0">
+                {m.name}
+                {m.degree === 'master' && (
+                  <span className="text-muted"> · {t('degrees.master')}</span>
+                )}
+              </span>
+              {m.score != null && (
+                <span
+                  className="text-primary shrink-0 text-xs font-bold tabular-nums"
+                  title={t('card.contractScore', { year: m.scoreYear })}
+                >
+                  {formatNumber(m.score, locale)}
+                </span>
               )}
             </span>
-            {m.score != null && (
-              <span
-                className="text-primary shrink-0 text-xs font-bold tabular-nums"
-                title={t('card.contractScore', { year: m.scoreYear })}
-              >
-                {formatNumber(m.score, locale)}
-              </span>
-            )}
+            <span className="text-muted mt-0.5 block text-xs">
+              {m.subjects
+                ? m.score != null
+                  ? t('card.howToDtm', {
+                      subjects: m.subjects.map(subject).join(' + '),
+                      score: formatNumber(m.score, locale),
+                    })
+                  : m.subjects.map(subject).join(' + ')
+                : university.section === 'foreign'
+                  ? t('card.howToForeign', { summary: foreignLine(m.degree) })
+                  : null}
+            </span>
           </li>
         ))}
       </ul>
@@ -150,7 +181,7 @@ export function UniversityCard({
           </Link>
         </h3>
         {matches?.length ? (
-          <MatchedPrograms matches={matches} />
+          <MatchedPrograms matches={matches} university={university} />
         ) : (
           <KeyFacts university={university} />
         )}

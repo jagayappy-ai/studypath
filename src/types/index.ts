@@ -258,6 +258,8 @@ export interface University {
   scoreRange?: [number, number];
   /** Popularity proxy used for default ordering (Wikidata sitelinks). */
   notability: number;
+  /** Where `fields` came from for foreign universities: faculties on Wikidata, or a guess from the name. */
+  fieldsSource?: 'wikidata' | 'name';
 }
 
 export interface DataMeta {
@@ -273,6 +275,8 @@ export interface ProgramMatch {
   degree: DegreeLevel;
   /** Latest contract passing score (DTM), if published. */
   score?: number | null;
+  /** DTM entrance subjects: 1st and 2nd test subject (Uzbek names). */
+  subjects?: [string, string];
   scoreYear?: number | null;
   approximate: boolean;
   /** Higher is a closer match to the search. */
