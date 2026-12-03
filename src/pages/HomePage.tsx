@@ -19,7 +19,6 @@ import { HeroSearch } from '@/components/search/HeroSearch';
 import { UniversityMiniCard } from '@/components/university/UniversityCard';
 import { useFeaturedUniversities, useSiteStats } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
-import { professions } from '@/data/professions';
 import { POPULAR_QUERIES } from '@/services';
 import type { CountryCode } from '@/types';
 import { useSeo } from '@/hooks/useSeo';
@@ -156,7 +155,7 @@ function Stats() {
     { value: data?.universities, label: t('home.stats.universities') },
     { value: data?.countries, label: t('home.stats.countries') },
     { value: data?.directions, label: t('home.stats.directions') },
-    { value: professions.length, label: t('home.stats.professions') },
+    { value: data?.professions, label: t('home.stats.professions') },
   ];
   return (
     <section aria-label="StudyPath" className="container-page mt-16">

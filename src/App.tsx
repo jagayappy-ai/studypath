@@ -9,8 +9,10 @@ import { ToastProvider } from '@/context/ToastProvider';
 import { AuthLayout } from '@/layouts/AuthLayout';
 import { MainLayout } from '@/layouts/MainLayout';
 import { AuthGate, GuestOnly, RequireAuth } from '@/components/auth/RouteGuards';
+import { LogoutProvider } from '@/context/LogoutProvider';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { OfflineBanner } from '@/components/OfflineBanner';
+import { UpdateBanner } from '@/components/UpdateBanner';
 import { PageLoader } from '@/components/ui/PageLoader';
 
 const HomePage = lazy(() => import('@/pages/HomePage'));
@@ -22,6 +24,7 @@ const FavoritesPage = lazy(() => import('@/pages/FavoritesPage'));
 const AboutPage = lazy(() => import('@/pages/AboutPage'));
 const ProfilePage = lazy(() => import('@/pages/ProfilePage'));
 const CheckerPage = lazy(() => import('@/pages/CheckerPage'));
+const FieldPage = lazy(() => import('@/pages/FieldPage'));
 const TermsPage = lazy(() => import('@/pages/TermsPage'));
 const PrivacyPage = lazy(() => import('@/pages/PrivacyPage'));
 const WelcomePage = lazy(() => import('@/pages/WelcomePage'));
@@ -49,45 +52,49 @@ export default function App() {
             <CollectionsProvider>
               <MotionConfig reducedMotion="user">
                 <BrowserRouter>
-                  <ErrorBoundary>
-                    <Suspense fallback={<PageLoader />}>
-                      <Routes>
-                        <Route element={<AuthGate />}>
-                          <Route element={<GuestOnly />}>
-                            <Route path="welcome" element={<WelcomePage />} />
-                            <Route element={<AuthLayout />}>
-                              <Route path="login" element={<LoginPage />} />
-                              <Route path="register" element={<RegisterPage />} />
+                  <LogoutProvider>
+                    <ErrorBoundary>
+                      <Suspense fallback={<PageLoader />}>
+                        <Routes>
+                          <Route element={<AuthGate />}>
+                            <Route element={<GuestOnly />}>
+                              <Route path="welcome" element={<WelcomePage />} />
+                              <Route element={<AuthLayout />}>
+                                <Route path="login" element={<LoginPage />} />
+                                <Route path="register" element={<RegisterPage />} />
+                              </Route>
+                            </Route>
+                            <Route element={<MainLayout />}>
+                              <Route path="terms" element={<TermsPage />} />
+                              <Route path="privacy" element={<PrivacyPage />} />
+                              <Route element={<RequireAuth />}>
+                                <Route index element={<HomePage />} />
+                                <Route
+                                  path="universities"
+                                  element={<UniversitiesPage section="foreign" />}
+                                />
+                                <Route
+                                  path="uzbekistan"
+                                  element={<UniversitiesPage section="local" />}
+                                />
+                                <Route path="search" element={<SearchPage />} />
+                                <Route path="university/:id" element={<UniversityPage />} />
+                                <Route path="field/:slug" element={<FieldPage />} />
+                                <Route path="compare" element={<ComparePage />} />
+                                <Route path="favorites" element={<FavoritesPage />} />
+                                <Route path="checker" element={<CheckerPage />} />
+                                <Route path="about" element={<AboutPage />} />
+                                <Route path="profile" element={<ProfilePage />} />
+                                <Route path="*" element={<NotFoundPage />} />
+                              </Route>
                             </Route>
                           </Route>
-                          <Route element={<MainLayout />}>
-                            <Route path="terms" element={<TermsPage />} />
-                            <Route path="privacy" element={<PrivacyPage />} />
-                            <Route element={<RequireAuth />}>
-                              <Route index element={<HomePage />} />
-                              <Route
-                                path="universities"
-                                element={<UniversitiesPage section="foreign" />}
-                              />
-                              <Route
-                                path="uzbekistan"
-                                element={<UniversitiesPage section="local" />}
-                              />
-                              <Route path="search" element={<SearchPage />} />
-                              <Route path="university/:id" element={<UniversityPage />} />
-                              <Route path="compare" element={<ComparePage />} />
-                              <Route path="favorites" element={<FavoritesPage />} />
-                              <Route path="checker" element={<CheckerPage />} />
-                              <Route path="about" element={<AboutPage />} />
-                              <Route path="profile" element={<ProfilePage />} />
-                              <Route path="*" element={<NotFoundPage />} />
-                            </Route>
-                          </Route>
-                        </Route>
-                      </Routes>
-                    </Suspense>
-                  </ErrorBoundary>
-                  <OfflineBanner />
+                        </Routes>
+                      </Suspense>
+                    </ErrorBoundary>
+                    <OfflineBanner />
+                    <UpdateBanner />
+                  </LogoutProvider>
                 </BrowserRouter>
               </MotionConfig>
             </CollectionsProvider>

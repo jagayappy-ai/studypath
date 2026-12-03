@@ -3,6 +3,7 @@ import { BookOpen, Briefcase, Search } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { getSuggestions } from '@/services';
 import { useLocale } from '@/hooks/useLocale';
+import { useReference } from '@/hooks/queries';
 import { useDebounce } from '@/hooks/useDebounce';
 import type { SearchSuggestion } from '@/types';
 import { cn } from '@/lib/cn';
@@ -38,7 +39,12 @@ export function SearchAutocomplete({
   const [active, setActive] = useState(-1);
   const blurTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const debounced = useDebounce(value, 120);
-  const suggestions = useMemo(() => getSuggestions(debounced, locale), [debounced, locale]);
+  // Suggestions are ready once fields and professions have loaded.
+  const reference = useReference();
+  const suggestions = useMemo(
+    () => (reference.data ? getSuggestions(debounced, locale) : []),
+    [debounced, locale, reference.data],
+  );
   const showList = open && value.trim().length >= 2;
 
   const pick = (s: SearchSuggestion) => {

@@ -1,5 +1,6 @@
-// Merges the raw downloads in data/sources into the compact JSON files the
-// site loads (src/data/generated). Nothing here calls the network.
+// Merges the raw downloads in data/sources into one list of universities,
+// programmes and faculties. sync-supabase.mjs writes the result to Supabase.
+// Nothing here calls the network.
 import { existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import {
   classifyDirection,
@@ -7,7 +8,7 @@ import {
   isMasters,
   normalize,
 } from './lib/classify.mjs';
-import { GENERATED, RAW, isMain, path, readJson, writeJson } from './lib/io.mjs';
+import { RAW, isMain, path, readJson } from './lib/io.mjs';
 
 const REGIONS = {
   'Toshkent shahri': ['Toshkent shahri', 'г. Ташкент', 'Tashkent city'],
@@ -94,13 +95,13 @@ function slugify(s) {
 const latinShort = (s) => (s && /^[A-Za-z0-9 .&'-]{2,12}$/.test(s) ? s : undefined);
 const count = (q) => (typeof q === 'number' ? q : q?.value) || undefined;
 const textOf = (names) => Object.fromEntries(Object.entries(names ?? {}).filter(([, v]) => v));
-const hasFile = (dir, qid) => qid && existsSync(path(`public/${dir}/${qid}.webp`));
+const hasFile = (dir, qid) => qid && existsSync(path(`data/media/${dir}/${qid}.webp`));
 
 function media(qid, credits) {
   const out = {};
-  if (hasFile('logos', qid)) out.logo = `/logos/${qid}.webp`;
+  if (hasFile('logos', qid)) out.logo = `logos/${qid}.webp`;
   if (hasFile('photos', qid)) {
-    out.photo = `/photos/${qid}.webp`;
+    out.photo = `photos/${qid}.webp`;
     const c = credits[qid]?.photo;
     if (c)
       out.photoCredit = {
@@ -347,119 +348,10 @@ export function build() {
 }
 
 export function run() {
-  const { universities, directions, faculties, meta } = build();
-  const strip = (o) => JSON.parse(JSON.stringify(o));
-  // Photo credits are only needed on the detail page: keep them out of the
-  // main data file. Names equal to the main name are not repeated.
-  const credits = {};
-  const slim = universities.map(({ photoCredit, ...u }) => {
-    if (photoCredit) credits[u.id] = photoCredit;
-    const names = Object.fromEntries(Object.entries(u.names).filter(([, v]) => v !== u.name));
-    return { ...u, names };
-  });
-  let changed = writeJson(`${GENERATED}/universities.json`, { universities: strip(slim) });
-  changed = writeJson(path('public/data/credits.json'), strip(credits)) || changed;
-  changed = writeJson(`${GENERATED}/meta.json`, meta) || changed;
-
-  // Full direction lists are fetched per university by the detail page.
-  const dir = path('public/data/directions');
-  mkdirSync(dir, { recursive: true });
-  for (const [id, list] of Object.entries(directions))
-    changed = writeJson(`${dir}/${id}.json`, strip(list)) || changed;
-  for (const file of readdirSync(dir))
-    if (!directions[file.replace(/\.json$/, '')]) rmSync(`${dir}/${file}`);
-
-  // Faculty lists for the detail page of foreign universities.
-  const facDir = path('public/data/faculties');
-  mkdirSync(facDir, { recursive: true });
-  for (const [id, list] of Object.entries(faculties))
-    changed = writeJson(`${facDir}/${id}.json`, list) || changed;
-  for (const file of readdirSync(facDir))
-    if (!faculties[file.replace(/.json$/, '')]) rmSync(`${facDir}/${file}`);
-
-  // Search index: every distinct direction name with the universities that
-  // offer it, the latest contract passing score there and the two entrance
-  // subjects (as positions in the shared subject list).
-  const subjects = [];
-  const subjectIndex = (name) => {
-    let i = subjects.indexOf(name);
-    if (i < 0) i = subjects.push(name) - 1;
-    return i;
-  };
-  const index = new Map();
-  for (const [id, list] of Object.entries(directions)) {
-    for (const d of list) {
-      const entry = index.get(d.name) ?? { name: d.name, fields: d.fields, offers: new Map() };
-      const latest = d.scores[0];
-      const prev = entry.offers.get(id);
-      const score = latest?.[2] ?? null;
-      const [s1, s2] = d.subjects.map(subjectIndex);
-      if (!prev)
-        entry.offers.set(id, [
-          id,
-          d.degree === 'master' ? 1 : 0,
-          latest?.[0] ?? null,
-          score,
-          s1 ?? -1,
-          s2 ?? -1,
-        ]);
-      else if (score != null && (prev[3] == null || score < prev[3])) {
-        prev[3] = score;
-        prev[4] = s1 ?? -1;
-        prev[5] = s2 ?? -1;
-      }
-      index.set(d.name, entry);
-    }
-  }
-  const directionIndex = {
-    subjects,
-    entries: [...index.values()]
-      .map((e) => ({ name: e.name, fields: e.fields, offers: [...e.offers.values()] }))
-      .sort((a, b) => a.name.localeCompare(b.name, 'uz')),
-  };
-  changed = writeJson(`${GENERATED}/direction-index.json`, directionIndex) || changed;
-
-  // "Can I get in?" checker: every bachelor direction with a published
-  // contract passing score, packed into rows to keep the file small.
-  const FORM_CODES = ['full-time', 'evening', 'part-time', 'distance'];
-  const uniIds = [];
-  const names = [];
-  const rows = [];
-  const pos = (list, v) => {
-    let i = list.indexOf(v);
-    if (i < 0) i = list.push(v) - 1;
-    return i;
-  };
-  for (const [id, list] of Object.entries(directions)) {
-    for (const d of list) {
-      if (d.degree !== 'bachelor' || d.subjects.length < 2) continue;
-      const history = d.scores.filter((r) => r[2] != null).map((r) => [r[0], r[2]]);
-      if (!history.length) continue;
-      rows.push([
-        pos(uniIds, id),
-        pos(names, d.name),
-        subjectIndex(d.subjects[0]),
-        subjectIndex(d.subjects[1]),
-        Math.max(0, FORM_CODES.indexOf(d.form)),
-        d.language,
-        history,
-        d.contractFee ?? null,
-        d.id,
-      ]);
-    }
-  }
-  changed =
-    writeJson(path('public/data/checker.json'), {
-      updated: meta.updated.dtm,
-      forms: FORM_CODES,
-      subjects,
-      universities: uniIds,
-      names,
-      rows,
-    }) || changed;
+  const { universities, directions } = build();
   const f = universities.filter((u) => u.section === 'foreign');
   const l = universities.filter((u) => u.section === 'local');
-  return `${f.length} foreign, ${l.length} in Uzbekistan (${l.filter((u) => u.qid).length} matched to Wikidata), ${universities.filter((u) => u.logo).length} logos, ${universities.filter((u) => u.photo).length} photos${changed ? '' : ' (no changes)'}`;
+  return `${f.length} foreign, ${l.length} in Uzbekistan, ${Object.values(directions).flat().length} directions`;
 }
 
 if (isMain(import.meta.url)) {

@@ -1,6 +1,4 @@
-import { FIELD_IDS } from '@/data/fields';
-import { professions } from '@/data/professions';
-import { resources } from '@/i18n';
+import { supabase } from '@/lib/supabase';
 import { normalize } from '@/lib/format';
 import type {
   FieldId,
@@ -10,25 +8,40 @@ import type {
   SearchResolution,
   SearchSuggestion,
 } from '@/types';
-import { apiFetch, hasBackend, toQuery } from './apiClient';
-import { getDirectionIndex, getStore } from './dataStore';
+import { type Reference, currentReference, getReference, must } from './db';
 
 const LOCALES: Locale[] = ['uz', 'ru', 'en'];
 
-/** Field names in every language, normalised once. */
-const FIELD_TERMS: { id: FieldId; terms: string[] }[] = FIELD_IDS.map((id) => ({
-  id,
-  terms: [id.replace(/-/g, ' '), ...LOCALES.map((l) => resources[l].translation.fields[id])].map(
-    normalize,
-  ),
-}));
+interface Terms {
+  fields: { id: FieldId; names: Record<Locale, string>; terms: string[] }[];
+  professions: {
+    profession: Profession;
+    terms: { locale: Locale; raw: string; norm: string }[];
+  }[];
+}
 
-const PROFESSION_TERMS = professions.map((p) => ({
-  profession: p,
-  terms: LOCALES.flatMap((l) =>
-    p.names[l].map((name) => ({ locale: l, raw: name, norm: normalize(name) })),
-  ),
-}));
+/** Field and profession names in every language, normalised once per reference load. */
+const termsCache = new WeakMap<Reference, Terms>();
+function termsOf(ref: Reference): Terms {
+  let terms = termsCache.get(ref);
+  if (!terms) {
+    terms = {
+      fields: ref.fields.map((f) => ({
+        id: f.id,
+        names: f.name,
+        terms: [f.id.replace(/-/g, ' '), ...LOCALES.map((l) => f.name[l])].map(normalize),
+      })),
+      professions: ref.professions.map((p) => ({
+        profession: p,
+        terms: LOCALES.flatMap((l) =>
+          p.names[l].map((name) => ({ locale: l, raw: name, norm: normalize(name) })),
+        ),
+      })),
+    };
+    termsCache.set(ref, terms);
+  }
+  return terms;
+}
 
 /**
  * Scores how well a term matches the query. Prefix matches on any word rank
@@ -46,20 +59,22 @@ function score(term: string, q: string): number {
   return 0;
 }
 
-function matchFields(q: string): FieldId[] {
-  return FIELD_TERMS.map(({ id, terms }) => ({ id, s: Math.max(...terms.map((t) => score(t, q))) }))
+function matchFields(terms: Terms, q: string): FieldId[] {
+  return terms.fields
+    .map(({ id, terms: t }) => ({ id, s: Math.max(...t.map((x) => score(x, q))) }))
     .filter((m) => m.s > 0)
     .sort((a, b) => b.s - a.s)
     .map((m) => m.id);
 }
 
 function matchProfessions(
+  terms: Terms,
   q: string,
 ): { profession: Profession; s: number; raw: string; locale: Locale }[] {
   const out: { profession: Profession; s: number; raw: string; locale: Locale }[] = [];
-  for (const { profession, terms } of PROFESSION_TERMS) {
+  for (const { profession, terms: list } of terms.professions) {
     let best = { s: 0, raw: '', locale: 'en' as Locale };
-    for (const term of terms) {
+    for (const term of list) {
       const s = score(term.norm, q);
       if (s > best.s) best = { s, raw: term.raw, locale: term.locale };
     }
@@ -70,16 +85,14 @@ function matchProfessions(
 
 /** Fields of study whose name (in any language) matches the query. */
 export async function searchByField(field: string): Promise<FieldId[]> {
-  if (hasBackend) return apiFetch(`/search/fields${toQuery({ q: field })}`);
-  return matchFields(normalize(field));
+  return matchFields(termsOf(await getReference()), normalize(field));
 }
 
 /** Professions matching the query (any language) and the fields that lead to them. */
 export async function searchByProfession(
   query: string,
 ): Promise<{ professions: Profession[]; fields: FieldId[] }> {
-  if (hasBackend) return apiFetch(`/search/professions${toQuery({ q: query })}`);
-  const found = matchProfessions(normalize(query));
+  const found = matchProfessions(termsOf(await getReference()), normalize(query));
   const top = found
     .filter((m) => m.s >= (found[0]?.s ?? 0) - 20)
     .slice(0, 4)
@@ -96,20 +109,26 @@ export async function resolveSearch(query: string): Promise<SearchResolution> {
   return { query: trimmed, professions: prof.professions, fields: [...fieldSet] };
 }
 
-/** Autocomplete suggestions, labelled in the current UI language. */
+/**
+ * Autocomplete suggestions, labelled in the current UI language. Synchronous:
+ * returns nothing until the reference data has loaded (see useReference).
+ */
 export function getSuggestions(query: string, locale: Locale, limit = 7): SearchSuggestion[] {
+  const ref = currentReference();
   const q = normalize(query);
-  if (q.length < 2) return [];
-  const fieldNames = resources[locale].translation.fields;
-  const fields: (SearchSuggestion & { s: number })[] = FIELD_TERMS.map(({ id, terms }) => ({
-    kind: 'field' as const,
-    id,
-    label: fieldNames[id],
-    fields: [id],
-    s: Math.max(...terms.map((t) => score(t, q))) + 5,
-  })).filter((m) => m.s > 5);
-  const profs: (SearchSuggestion & { s: number })[] = matchProfessions(q).map((m) => {
-    const label = m.profession.names[locale][0];
+  if (!ref || q.length < 2) return [];
+  const terms = termsOf(ref);
+  const fields: (SearchSuggestion & { s: number })[] = terms.fields
+    .map(({ id, names, terms: t }) => ({
+      kind: 'field' as const,
+      id,
+      label: names[locale],
+      fields: [id],
+      s: Math.max(...t.map((x) => score(x, q))) + 5,
+    }))
+    .filter((m) => m.s > 5);
+  const profs: (SearchSuggestion & { s: number })[] = matchProfessions(terms, q).map((m) => {
+    const label = m.profession.names[locale][0] ?? m.raw;
     return {
       kind: 'profession' as const,
       id: m.profession.id,
@@ -133,107 +152,34 @@ export const POPULAR_QUERIES: Record<Locale, string[]> = {
 };
 
 /** English keyword used to look up a field in the global directory (matched against names). */
-const DIRECTORY_KEYWORDS: Partial<Record<FieldId, string>> = {
-  medicine: 'Medical',
-  dentistry: 'Medical',
-  pharmacy: 'Pharma',
-  nursing: 'Medical',
-  'computer-science': 'Technology',
-  'software-engineering': 'Technology',
-  'data-science': 'Technology',
-  'electrical-engineering': 'Technical',
-  'mechanical-engineering': 'Technical',
-  'civil-engineering': 'Civil Engineering',
-  architecture: 'Architecture',
-  design: 'Design',
-  law: 'Law',
-  economics: 'Economics',
-  finance: 'Finance',
-  accounting: 'Economics',
-  business: 'Business',
-  marketing: 'Business',
-  education: 'Pedagogical',
-  agriculture: 'Agricultur',
-  tourism: 'Tourism',
-  'international-relations': 'International',
-  linguistics: 'Languages',
-  journalism: 'Journalism',
-  logistics: 'Transport',
-};
-
 export const directoryKeywordFor = (field?: FieldId): string | undefined =>
-  field ? DIRECTORY_KEYWORDS[field] : undefined;
-
-/**
- * How well a programme matches the search. The main field counts most when it
- * is the programme's own main field; related fields count less; a name that
- * contains the query adds a bonus.
- */
-function relevance(programFields: FieldId[], name: string, fields: FieldId[], q: string): number {
-  const nameHit = q.length >= 4 && normalize(name).includes(q) ? 2 : 0;
-  const [main] = programFields;
-  if (main === fields[0]) return 4 + nameHit;
-  if (programFields.includes(fields[0])) return 3 + nameHit;
-  if (fields.includes(main)) return 2 + nameHit;
-  if (programFields.some((f) => fields.includes(f))) return 1 + nameHit;
-  return nameHit;
-}
+  field ? currentReference()?.fields.find((f) => f.id === field)?.directoryKeyword : undefined;
 
 /**
  * Exact programmes that match the selected fields (or the raw query), grouped
  * by university and best match first: official DTM directions in Uzbekistan
- * with their latest contract passing score, and named programmes collected for
- * universities abroad.
+ * with their latest contract passing score, programmes published by College
+ * Scorecard, and named programmes collected by hand (approximate).
  */
 export async function searchPrograms(
   fields: FieldId[],
   query: string,
 ): Promise<Record<string, ProgramMatch[]>> {
-  if (hasBackend) return apiFetch(`/search/programs${toQuery({ fields, q: query })}`);
-  const [index, { all }] = await Promise.all([getDirectionIndex(), getStore()]);
-  const q = normalize(query);
+  const rows = must(
+    await supabase.rpc('search_programs', { match_fields: fields, q: query.trim() }),
+  );
   const out: Record<string, ProgramMatch[]> = {};
-  const push = (id: string, m: ProgramMatch) => (out[id] ??= []).push(m);
-  for (const entry of index.entries) {
-    const rel = relevance(entry.fields, entry.name, fields, q);
-    if (!rel) continue;
-    for (const [id, master, year, score, s1, s2] of entry.offers) {
-      push(id, {
-        universityId: id,
-        name: entry.name,
-        degree: master ? 'master' : 'bachelor',
-        score,
-        scoreYear: year,
-        subjects: s1 >= 0 && s2 >= 0 ? [index.subjects[s1], index.subjects[s2]] : undefined,
-        approximate: false,
-        relevance: rel,
-      });
-    }
-  }
-  for (const u of all) {
-    for (const p of u.programs) {
-      if (!p.name) continue;
-      const rel = relevance([p.field], p.name, fields, q);
-      if (rel)
-        push(u.id, {
-          universityId: u.id,
-          name: p.name,
-          degree: p.degree,
-          approximate: true,
-          relevance: rel,
-        });
-    }
-  }
-  // Best match first, then bachelor before master, then highest passing score;
-  // only the closest matches of each university are kept.
-  for (const [id, list] of Object.entries(out)) {
-    list.sort(
-      (a, b) =>
-        b.relevance - a.relevance ||
-        Number(a.degree === 'master') - Number(b.degree === 'master') ||
-        (b.score ?? -1) - (a.score ?? -1),
-    );
-    out[id] = list.filter((m) => m.relevance === list[0].relevance);
+  for (const r of rows) {
+    (out[r.university_id] ??= []).push({
+      universityId: r.university_id,
+      name: r.name,
+      degree: r.degree as ProgramMatch['degree'],
+      score: r.score === null ? null : Number(r.score),
+      scoreYear: r.score_year,
+      subjects: r.subjects?.length === 2 ? [r.subjects[0], r.subjects[1]] : undefined,
+      approximate: r.approximate,
+      relevance: r.relevance,
+    });
   }
   return out;
 }

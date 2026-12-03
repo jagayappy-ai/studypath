@@ -1,0 +1,9176 @@
+{
+ "exportedAt": "2026-12-03T14:34:29.605Z",
+ "fields": [
+  "computer-science",
+  "software-engineering",
+  "data-science",
+  "artificial-intelligence",
+  "cybersecurity",
+  "electrical-engineering",
+  "mechanical-engineering",
+  "civil-engineering",
+  "aviation",
+  "architecture",
+  "design",
+  "medicine",
+  "dentistry",
+  "pharmacy",
+  "nursing",
+  "biology",
+  "chemistry",
+  "physics",
+  "mathematics",
+  "environmental-science",
+  "geography",
+  "geology-mining",
+  "agriculture",
+  "veterinary",
+  "food-technology",
+  "economics",
+  "business",
+  "finance",
+  "accounting",
+  "marketing",
+  "logistics",
+  "tourism",
+  "law",
+  "international-relations",
+  "political-science",
+  "psychology",
+  "education",
+  "linguistics",
+  "journalism",
+  "history",
+  "philosophy",
+  "sociology",
+  "arts",
+  "sports"
+ ],
+ "professions": [
+  {
+   "id": "doctor",
+   "fields": [
+    "medicine"
+   ],
+   "names": {
+    "uz": [
+     "shifokor",
+     "vrach",
+     "doktor",
+     "tabib"
+    ],
+    "ru": [
+     "врач",
+     "доктор",
+     "терапевт",
+     "медик"
+    ],
+    "en": [
+     "doctor",
+     "physician",
+     "medic",
+     "general practitioner"
+    ]
+   }
+  },
+  {
+   "id": "surgeon",
+   "fields": [
+    "medicine"
+   ],
+   "names": {
+    "uz": [
+     "jarroh",
+     "xirurg"
+    ],
+    "ru": [
+     "хирург"
+    ],
+    "en": [
+     "surgeon"
+    ]
+   }
+  },
+  {
+   "id": "pediatrician",
+   "fields": [
+    "medicine"
+   ],
+   "names": {
+    "uz": [
+     "pediatr",
+     "bolalar shifokori"
+    ],
+    "ru": [
+     "педиатр",
+     "детский врач"
+    ],
+    "en": [
+     "pediatrician",
+     "paediatrician"
+    ]
+   }
+  },
+  {
+   "id": "cardiologist",
+   "fields": [
+    "medicine"
+   ],
+   "names": {
+    "uz": [
+     "kardiolog"
+    ],
+    "ru": [
+     "кардиолог"
+    ],
+    "en": [
+     "cardiologist"
+    ]
+   }
+  },
+  {
+   "id": "dentist",
+   "fields": [
+    "dentistry"
+   ],
+   "names": {
+    "uz": [
+     "stomatolog",
+     "tish shifokori"
+    ],
+    "ru": [
+     "стоматолог",
+     "зубной врач",
+     "дантист"
+    ],
+    "en": [
+     "dentist",
+     "dental surgeon"
+    ]
+   }
+  },
+  {
+   "id": "pharmacist",
+   "fields": [
+    "pharmacy",
+    "chemistry"
+   ],
+   "names": {
+    "uz": [
+     "farmatsevt",
+     "provizor",
+     "dorishunos"
+    ],
+    "ru": [
+     "фармацевт",
+     "провизор"
+    ],
+    "en": [
+     "pharmacist",
+     "chemist"
+    ]
+   }
+  },
+  {
+   "id": "nurse",
+   "fields": [
+    "nursing",
+    "medicine"
+   ],
+   "names": {
+    "uz": [
+     "hamshira",
+     "tibbiyot hamshirasi"
+    ],
+    "ru": [
+     "медсестра",
+     "медбрат",
+     "медицинская сестра"
+    ],
+    "en": [
+     "nurse",
+     "registered nurse"
+    ]
+   }
+  },
+  {
+   "id": "psychologist",
+   "fields": [
+    "psychology"
+   ],
+   "names": {
+    "uz": [
+     "psixolog"
+    ],
+    "ru": [
+     "психолог",
+     "психотерапевт"
+    ],
+    "en": [
+     "psychologist",
+     "therapist",
+     "counsellor"
+    ]
+   }
+  },
+  {
+   "id": "programmer",
+   "fields": [
+    "computer-science",
+    "software-engineering"
+   ],
+   "names": {
+    "uz": [
+     "dasturchi",
+     "programmist",
+     "koder"
+    ],
+    "ru": [
+     "программист",
+     "разработчик",
+     "кодер"
+    ],
+    "en": [
+     "programmer",
+     "developer",
+     "coder",
+     "software developer"
+    ]
+   }
+  },
+  {
+   "id": "web-developer",
+   "fields": [
+    "computer-science",
+    "software-engineering",
+    "design"
+   ],
+   "names": {
+    "uz": [
+     "veb-dasturchi",
+     "frontend dasturchi",
+     "sayt yaratuvchi"
+    ],
+    "ru": [
+     "веб-разработчик",
+     "фронтенд-разработчик"
+    ],
+    "en": [
+     "web developer",
+     "frontend developer",
+     "full-stack developer"
+    ]
+   }
+  },
+  {
+   "id": "mobile-developer",
+   "fields": [
+    "software-engineering",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "mobil dasturchi"
+    ],
+    "ru": [
+     "мобильный разработчик"
+    ],
+    "en": [
+     "mobile developer",
+     "app developer",
+     "ios developer",
+     "android developer"
+    ]
+   }
+  },
+  {
+   "id": "data-scientist",
+   "fields": [
+    "data-science",
+    "artificial-intelligence",
+    "mathematics",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "data scientist",
+     "maʼlumotlar tahlilchisi",
+     "data analitik"
+    ],
+    "ru": [
+     "дата-сайентист",
+     "аналитик данных",
+     "специалист по данным"
+    ],
+    "en": [
+     "data scientist",
+     "data analyst"
+    ]
+   }
+  },
+  {
+   "id": "ai-engineer",
+   "fields": [
+    "artificial-intelligence",
+    "computer-science",
+    "data-science",
+    "mathematics"
+   ],
+   "names": {
+    "uz": [
+     "sunʼiy intellekt muhandisi",
+     "AI muhandis"
+    ],
+    "ru": [
+     "инженер по искусственному интеллекту",
+     "ml-инженер"
+    ],
+    "en": [
+     "ai engineer",
+     "machine learning engineer",
+     "ml engineer"
+    ]
+   }
+  },
+  {
+   "id": "cybersecurity",
+   "fields": [
+    "cybersecurity",
+    "computer-science",
+    "software-engineering"
+   ],
+   "names": {
+    "uz": [
+     "kiberxavfsizlik mutaxassisi",
+     "kiberxavfsizlik",
+     "axborot xavfsizligi",
+     "xaker"
+    ],
+    "ru": [
+     "специалист по кибербезопасности",
+     "кибербезопасность",
+     "информационная безопасность",
+     "пентестер"
+    ],
+    "en": [
+     "cybersecurity specialist",
+     "cybersecurity",
+     "information security",
+     "security analyst",
+     "ethical hacker"
+    ]
+   }
+  },
+  {
+   "id": "game-developer",
+   "fields": [
+    "software-engineering",
+    "computer-science",
+    "design"
+   ],
+   "names": {
+    "uz": [
+     "oʻyin dasturchisi",
+     "geym dizayner"
+    ],
+    "ru": [
+     "разработчик игр",
+     "геймдизайнер"
+    ],
+    "en": [
+     "game developer",
+     "game designer"
+    ]
+   }
+  },
+  {
+   "id": "system-admin",
+   "fields": [
+    "computer-science",
+    "electrical-engineering"
+   ],
+   "names": {
+    "uz": [
+     "tizim administratori",
+     "sisadmin"
+    ],
+    "ru": [
+     "системный администратор",
+     "сисадмин",
+     "devops"
+    ],
+    "en": [
+     "system administrator",
+     "devops engineer",
+     "network engineer"
+    ]
+   }
+  },
+  {
+   "id": "engineer",
+   "fields": [
+    "mechanical-engineering",
+    "electrical-engineering",
+    "civil-engineering"
+   ],
+   "names": {
+    "uz": [
+     "muhandis",
+     "injener"
+    ],
+    "ru": [
+     "инженер"
+    ],
+    "en": [
+     "engineer"
+    ]
+   }
+  },
+  {
+   "id": "mechanical-engineer",
+   "fields": [
+    "mechanical-engineering"
+   ],
+   "names": {
+    "uz": [
+     "mexanik muhandis",
+     "mashinasoz"
+    ],
+    "ru": [
+     "инженер-механик",
+     "машиностроитель"
+    ],
+    "en": [
+     "mechanical engineer"
+    ]
+   }
+  },
+  {
+   "id": "electrical-engineer",
+   "fields": [
+    "electrical-engineering"
+   ],
+   "names": {
+    "uz": [
+     "elektr muhandisi",
+     "elektrik",
+     "energetik"
+    ],
+    "ru": [
+     "инженер-электрик",
+     "электрик",
+     "энергетик"
+    ],
+    "en": [
+     "electrical engineer",
+     "electrician",
+     "power engineer"
+    ]
+   }
+  },
+  {
+   "id": "civil-engineer",
+   "fields": [
+    "civil-engineering"
+   ],
+   "names": {
+    "uz": [
+     "quruvchi muhandis",
+     "quruvchi",
+     "qurilish muhandisi"
+    ],
+    "ru": [
+     "инженер-строитель",
+     "строитель"
+    ],
+    "en": [
+     "civil engineer",
+     "construction engineer",
+     "builder"
+    ]
+   }
+  },
+  {
+   "id": "architect",
+   "fields": [
+    "architecture",
+    "civil-engineering"
+   ],
+   "names": {
+    "uz": [
+     "arxitektor",
+     "meʼmor"
+    ],
+    "ru": [
+     "архитектор"
+    ],
+    "en": [
+     "architect"
+    ]
+   }
+  },
+  {
+   "id": "aerospace-engineer",
+   "fields": [
+    "aviation",
+    "mechanical-engineering",
+    "physics"
+   ],
+   "names": {
+    "uz": [
+     "aviatsiya muhandisi",
+     "kosmik muhandis"
+    ],
+    "ru": [
+     "авиаинженер",
+     "инженер аэрокосмической отрасли"
+    ],
+    "en": [
+     "aerospace engineer",
+     "aeronautical engineer"
+    ]
+   }
+  },
+  {
+   "id": "pilot",
+   "fields": [
+    "aviation",
+    "mechanical-engineering",
+    "physics"
+   ],
+   "names": {
+    "uz": [
+     "uchuvchi",
+     "pilot"
+    ],
+    "ru": [
+     "пилот",
+     "лётчик"
+    ],
+    "en": [
+     "pilot",
+     "aviator"
+    ]
+   }
+  },
+  {
+   "id": "automotive-engineer",
+   "fields": [
+    "mechanical-engineering"
+   ],
+   "names": {
+    "uz": [
+     "avtomobil muhandisi",
+     "avtomexanik"
+    ],
+    "ru": [
+     "автомобильный инженер",
+     "автомеханик"
+    ],
+    "en": [
+     "automotive engineer",
+     "car engineer"
+    ]
+   }
+  },
+  {
+   "id": "robotics-engineer",
+   "fields": [
+    "mechanical-engineering",
+    "electrical-engineering",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "robototexnik",
+     "robot muhandisi"
+    ],
+    "ru": [
+     "робототехник",
+     "инженер-робототехник"
+    ],
+    "en": [
+     "robotics engineer",
+     "roboticist"
+    ]
+   }
+  },
+  {
+   "id": "designer",
+   "fields": [
+    "design",
+    "architecture"
+   ],
+   "names": {
+    "uz": [
+     "dizayner"
+    ],
+    "ru": [
+     "дизайнер"
+    ],
+    "en": [
+     "designer",
+     "graphic designer"
+    ]
+   }
+  },
+  {
+   "id": "ux-designer",
+   "fields": [
+    "design",
+    "psychology",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "UX dizayner",
+     "UI dizayner",
+     "interfeys dizayneri"
+    ],
+    "ru": [
+     "UX-дизайнер",
+     "UI-дизайнер",
+     "дизайнер интерфейсов"
+    ],
+    "en": [
+     "ux designer",
+     "ui designer",
+     "product designer"
+    ]
+   }
+  },
+  {
+   "id": "interior-designer",
+   "fields": [
+    "design",
+    "architecture"
+   ],
+   "names": {
+    "uz": [
+     "interyer dizayneri"
+    ],
+    "ru": [
+     "дизайнер интерьера"
+    ],
+    "en": [
+     "interior designer"
+    ]
+   }
+  },
+  {
+   "id": "economist",
+   "fields": [
+    "economics"
+   ],
+   "names": {
+    "uz": [
+     "iqtisodchi",
+     "ekonomist"
+    ],
+    "ru": [
+     "экономист"
+    ],
+    "en": [
+     "economist"
+    ]
+   }
+  },
+  {
+   "id": "accountant",
+   "fields": [
+    "accounting",
+    "finance"
+   ],
+   "names": {
+    "uz": [
+     "buxgalter",
+     "hisobchi"
+    ],
+    "ru": [
+     "бухгалтер"
+    ],
+    "en": [
+     "accountant",
+     "bookkeeper"
+    ]
+   }
+  },
+  {
+   "id": "auditor",
+   "fields": [
+    "accounting",
+    "finance"
+   ],
+   "names": {
+    "uz": [
+     "auditor",
+     "taftishchi"
+    ],
+    "ru": [
+     "аудитор"
+    ],
+    "en": [
+     "auditor"
+    ]
+   }
+  },
+  {
+   "id": "banker",
+   "fields": [
+    "finance",
+    "economics"
+   ],
+   "names": {
+    "uz": [
+     "bankir",
+     "bank xodimi"
+    ],
+    "ru": [
+     "банкир",
+     "банковский работник"
+    ],
+    "en": [
+     "banker",
+     "bank officer"
+    ]
+   }
+  },
+  {
+   "id": "financial-analyst",
+   "fields": [
+    "finance",
+    "economics",
+    "mathematics"
+   ],
+   "names": {
+    "uz": [
+     "moliyaviy tahlilchi",
+     "moliyachi",
+     "investor"
+    ],
+    "ru": [
+     "финансовый аналитик",
+     "финансист",
+     "инвестор"
+    ],
+    "en": [
+     "financial analyst",
+     "financier",
+     "investment analyst"
+    ]
+   }
+  },
+  {
+   "id": "entrepreneur",
+   "fields": [
+    "business",
+    "economics"
+   ],
+   "names": {
+    "uz": [
+     "tadbirkor",
+     "biznesmen"
+    ],
+    "ru": [
+     "предприниматель",
+     "бизнесмен"
+    ],
+    "en": [
+     "entrepreneur",
+     "business owner",
+     "founder"
+    ]
+   }
+  },
+  {
+   "id": "manager",
+   "fields": [
+    "business"
+   ],
+   "names": {
+    "uz": [
+     "menejer",
+     "boshqaruvchi",
+     "rahbar"
+    ],
+    "ru": [
+     "менеджер",
+     "управляющий",
+     "руководитель"
+    ],
+    "en": [
+     "manager",
+     "business manager"
+    ]
+   }
+  },
+  {
+   "id": "marketer",
+   "fields": [
+    "marketing",
+    "business"
+   ],
+   "names": {
+    "uz": [
+     "marketolog",
+     "SMM mutaxassisi",
+     "reklama mutaxassisi"
+    ],
+    "ru": [
+     "маркетолог",
+     "SMM-специалист",
+     "рекламщик"
+    ],
+    "en": [
+     "marketer",
+     "marketing manager",
+     "smm specialist"
+    ]
+   }
+  },
+  {
+   "id": "hr-manager",
+   "fields": [
+    "business",
+    "psychology"
+   ],
+   "names": {
+    "uz": [
+     "HR menejer",
+     "kadrlar boʻyicha mutaxassis"
+    ],
+    "ru": [
+     "HR-менеджер",
+     "специалист по кадрам",
+     "рекрутер"
+    ],
+    "en": [
+     "hr manager",
+     "recruiter",
+     "human resources specialist"
+    ]
+   }
+  },
+  {
+   "id": "logistician",
+   "fields": [
+    "logistics",
+    "business"
+   ],
+   "names": {
+    "uz": [
+     "logist",
+     "taʼminot mutaxassisi"
+    ],
+    "ru": [
+     "логист",
+     "специалист по логистике"
+    ],
+    "en": [
+     "logistician",
+     "supply chain manager"
+    ]
+   }
+  },
+  {
+   "id": "lawyer",
+   "fields": [
+    "law"
+   ],
+   "names": {
+    "uz": [
+     "yurist",
+     "huquqshunos"
+    ],
+    "ru": [
+     "юрист",
+     "правовед"
+    ],
+    "en": [
+     "lawyer",
+     "legal counsel",
+     "attorney"
+    ]
+   }
+  },
+  {
+   "id": "advocate",
+   "fields": [
+    "law"
+   ],
+   "names": {
+    "uz": [
+     "advokat",
+     "himoyachi"
+    ],
+    "ru": [
+     "адвокат",
+     "защитник"
+    ],
+    "en": [
+     "advocate",
+     "barrister",
+     "defence lawyer"
+    ]
+   }
+  },
+  {
+   "id": "judge",
+   "fields": [
+    "law"
+   ],
+   "names": {
+    "uz": [
+     "sudya",
+     "hakam"
+    ],
+    "ru": [
+     "судья"
+    ],
+    "en": [
+     "judge"
+    ]
+   }
+  },
+  {
+   "id": "prosecutor",
+   "fields": [
+    "law"
+   ],
+   "names": {
+    "uz": [
+     "prokuror"
+    ],
+    "ru": [
+     "прокурор"
+    ],
+    "en": [
+     "prosecutor"
+    ]
+   }
+  },
+  {
+   "id": "diplomat",
+   "fields": [
+    "international-relations",
+    "political-science",
+    "linguistics"
+   ],
+   "names": {
+    "uz": [
+     "diplomat",
+     "elchi"
+    ],
+    "ru": [
+     "дипломат",
+     "посол"
+    ],
+    "en": [
+     "diplomat",
+     "ambassador"
+    ]
+   }
+  },
+  {
+   "id": "politician",
+   "fields": [
+    "political-science",
+    "law"
+   ],
+   "names": {
+    "uz": [
+     "siyosatchi",
+     "siyosatshunos"
+    ],
+    "ru": [
+     "политик",
+     "политолог"
+    ],
+    "en": [
+     "politician",
+     "political scientist"
+    ]
+   }
+  },
+  {
+   "id": "teacher",
+   "fields": [
+    "education"
+   ],
+   "names": {
+    "uz": [
+     "oʻqituvchi",
+     "muallim",
+     "pedagog"
+    ],
+    "ru": [
+     "учитель",
+     "преподаватель",
+     "педагог"
+    ],
+    "en": [
+     "teacher",
+     "educator",
+     "lecturer"
+    ]
+   }
+  },
+  {
+   "id": "english-teacher",
+   "fields": [
+    "linguistics",
+    "education"
+   ],
+   "names": {
+    "uz": [
+     "ingliz tili oʻqituvchisi"
+    ],
+    "ru": [
+     "учитель английского"
+    ],
+    "en": [
+     "english teacher",
+     "esl teacher"
+    ]
+   }
+  },
+  {
+   "id": "translator",
+   "fields": [
+    "linguistics"
+   ],
+   "names": {
+    "uz": [
+     "tarjimon",
+     "tilshunos"
+    ],
+    "ru": [
+     "переводчик",
+     "лингвист"
+    ],
+    "en": [
+     "translator",
+     "interpreter",
+     "linguist"
+    ]
+   }
+  },
+  {
+   "id": "journalist",
+   "fields": [
+    "journalism",
+    "linguistics"
+   ],
+   "names": {
+    "uz": [
+     "jurnalist",
+     "muxbir",
+     "reportyor"
+    ],
+    "ru": [
+     "журналист",
+     "корреспондент",
+     "репортёр"
+    ],
+    "en": [
+     "journalist",
+     "reporter",
+     "correspondent"
+    ]
+   }
+  },
+  {
+   "id": "blogger",
+   "fields": [
+    "journalism",
+    "marketing"
+   ],
+   "names": {
+    "uz": [
+     "bloger",
+     "kontent yaratuvchi"
+    ],
+    "ru": [
+     "блогер",
+     "контент-мейкер"
+    ],
+    "en": [
+     "blogger",
+     "content creator"
+    ]
+   }
+  },
+  {
+   "id": "scientist",
+   "fields": [
+    "physics",
+    "chemistry",
+    "biology"
+   ],
+   "names": {
+    "uz": [
+     "olim",
+     "tadqiqotchi"
+    ],
+    "ru": [
+     "учёный",
+     "исследователь"
+    ],
+    "en": [
+     "scientist",
+     "researcher"
+    ]
+   }
+  },
+  {
+   "id": "physicist",
+   "fields": [
+    "physics",
+    "mathematics"
+   ],
+   "names": {
+    "uz": [
+     "fizik"
+    ],
+    "ru": [
+     "физик"
+    ],
+    "en": [
+     "physicist"
+    ]
+   }
+  },
+  {
+   "id": "chemist",
+   "fields": [
+    "chemistry"
+   ],
+   "names": {
+    "uz": [
+     "kimyogar"
+    ],
+    "ru": [
+     "химик"
+    ],
+    "en": [
+     "chemist"
+    ]
+   }
+  },
+  {
+   "id": "biologist",
+   "fields": [
+    "biology"
+   ],
+   "names": {
+    "uz": [
+     "biolog"
+    ],
+    "ru": [
+     "биолог"
+    ],
+    "en": [
+     "biologist"
+    ]
+   }
+  },
+  {
+   "id": "geneticist",
+   "fields": [
+    "biology",
+    "medicine"
+   ],
+   "names": {
+    "uz": [
+     "genetik",
+     "biotexnolog"
+    ],
+    "ru": [
+     "генетик",
+     "биотехнолог"
+    ],
+    "en": [
+     "geneticist",
+     "biotechnologist"
+    ]
+   }
+  },
+  {
+   "id": "mathematician",
+   "fields": [
+    "mathematics"
+   ],
+   "names": {
+    "uz": [
+     "matematik"
+    ],
+    "ru": [
+     "математик"
+    ],
+    "en": [
+     "mathematician",
+     "statistician"
+    ]
+   }
+  },
+  {
+   "id": "ecologist",
+   "fields": [
+    "environmental-science",
+    "biology"
+   ],
+   "names": {
+    "uz": [
+     "ekolog"
+    ],
+    "ru": [
+     "эколог"
+    ],
+    "en": [
+     "ecologist",
+     "environmental scientist"
+    ]
+   }
+  },
+  {
+   "id": "agronomist",
+   "fields": [
+    "agriculture",
+    "biology"
+   ],
+   "names": {
+    "uz": [
+     "agronom",
+     "fermer"
+    ],
+    "ru": [
+     "агроном",
+     "фермер"
+    ],
+    "en": [
+     "agronomist",
+     "farmer"
+    ]
+   }
+  },
+  {
+   "id": "veterinarian",
+   "fields": [
+    "veterinary",
+    "agriculture",
+    "biology"
+   ],
+   "names": {
+    "uz": [
+     "veterinar",
+     "mol shifokori"
+    ],
+    "ru": [
+     "ветеринар"
+    ],
+    "en": [
+     "veterinarian",
+     "vet"
+    ]
+   }
+  },
+  {
+   "id": "tour-guide",
+   "fields": [
+    "tourism",
+    "linguistics"
+   ],
+   "names": {
+    "uz": [
+     "gid",
+     "ekskursovod",
+     "turizm menejeri"
+    ],
+    "ru": [
+     "гид",
+     "экскурсовод",
+     "менеджер по туризму"
+    ],
+    "en": [
+     "tour guide",
+     "tourism manager"
+    ]
+   }
+  },
+  {
+   "id": "hotel-manager",
+   "fields": [
+    "tourism",
+    "business"
+   ],
+   "names": {
+    "uz": [
+     "mehmonxona menejeri"
+    ],
+    "ru": [
+     "менеджер гостиницы",
+     "отельер"
+    ],
+    "en": [
+     "hotel manager",
+     "hospitality manager"
+    ]
+   }
+  },
+  {
+   "id": "devops-engineer",
+   "fields": [
+    "software-engineering",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "DevOps muhandisi",
+     "bulut muhandisi"
+    ],
+    "ru": [
+     "DevOps-инженер",
+     "облачный инженер"
+    ],
+    "en": [
+     "devops engineer",
+     "cloud engineer",
+     "site reliability engineer"
+    ]
+   }
+  },
+  {
+   "id": "qa-engineer",
+   "fields": [
+    "software-engineering",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "testlovchi",
+     "QA muhandisi",
+     "dastur testeri"
+    ],
+    "ru": [
+     "тестировщик",
+     "QA-инженер"
+    ],
+    "en": [
+     "qa engineer",
+     "software tester"
+    ]
+   }
+  },
+  {
+   "id": "frontend-developer",
+   "fields": [
+    "software-engineering",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "frontend dasturchi",
+     "veb dizayner-dasturchi"
+    ],
+    "ru": [
+     "фронтенд-разработчик",
+     "верстальщик"
+    ],
+    "en": [
+     "frontend developer",
+     "front-end developer"
+    ]
+   }
+  },
+  {
+   "id": "backend-developer",
+   "fields": [
+    "software-engineering",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "backend dasturchi",
+     "server dasturchisi"
+    ],
+    "ru": [
+     "бэкенд-разработчик"
+    ],
+    "en": [
+     "backend developer",
+     "back-end developer"
+    ]
+   }
+  },
+  {
+   "id": "data-analyst",
+   "fields": [
+    "data-science",
+    "mathematics",
+    "economics"
+   ],
+   "names": {
+    "uz": [
+     "maʼlumotlar tahlilchisi",
+     "data analitik",
+     "analitik"
+    ],
+    "ru": [
+     "аналитик данных",
+     "BI-аналитик"
+    ],
+    "en": [
+     "data analyst",
+     "business intelligence analyst"
+    ]
+   }
+  },
+  {
+   "id": "ml-researcher",
+   "fields": [
+    "artificial-intelligence",
+    "data-science",
+    "mathematics"
+   ],
+   "names": {
+    "uz": [
+     "mashinali oʻrganish mutaxassisi",
+     "neyron tarmoqlar"
+    ],
+    "ru": [
+     "специалист по машинному обучению",
+     "исследователь ИИ",
+     "нейросети"
+    ],
+    "en": [
+     "machine learning researcher",
+     "ai researcher",
+     "deep learning"
+    ]
+   }
+  },
+  {
+   "id": "prompt-engineer",
+   "fields": [
+    "artificial-intelligence",
+    "computer-science",
+    "linguistics"
+   ],
+   "names": {
+    "uz": [
+     "AI operatori",
+     "prompt muhandisi"
+    ],
+    "ru": [
+     "промпт-инженер"
+    ],
+    "en": [
+     "prompt engineer"
+    ]
+   }
+  },
+  {
+   "id": "network-engineer",
+   "fields": [
+    "electrical-engineering",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "tarmoq muhandisi",
+     "telekommunikatsiya muhandisi"
+    ],
+    "ru": [
+     "сетевой инженер",
+     "инженер связи"
+    ],
+    "en": [
+     "network engineer",
+     "telecom engineer"
+    ]
+   }
+  },
+  {
+   "id": "soc-analyst",
+   "fields": [
+    "cybersecurity",
+    "computer-science"
+   ],
+   "names": {
+    "uz": [
+     "SOC tahlilchisi",
+     "raqamli kriminalist"
+    ],
+    "ru": [
+     "аналитик SOC",
+     "специалист по цифровой криминалистике"
+    ],
+    "en": [
+     "soc analyst",
+     "digital forensics specialist"
+    ]
+   }
+  },
+  {
+   "id": "blockchain-developer",
+   "fields": [
+    "software-engineering",
+    "computer-science",
+    "finance"
+   ],
+   "names": {
+    "uz": [
+     "blokcheyn dasturchisi"
+    ],
+    "ru": [
+     "блокчейн-разработчик"
+    ],
+    "en": [
+     "blockchain developer"
+    ]
+   }
+  },
+  {
+   "id": "product-manager",
+   "fields": [
+    "business",
+    "software-engineering"
+   ],
+   "names": {
+    "uz": [
+     "mahsulot menejeri",
+     "IT menejer"
+    ],
+    "ru": [
+     "продакт-менеджер",
+     "менеджер продукта"
+    ],
+    "en": [
+     "product manager",
+     "it project manager"
+    ]
+   }
+  },
+  {
+   "id": "it-specialist",
+   "fields": [
+    "computer-science",
+    "software-engineering"
+   ],
+   "names": {
+    "uz": [
+     "IT mutaxassis",
+     "axborot texnologiyalari mutaxassisi",
+     "kompyuterchi"
+    ],
+    "ru": [
+     "IT-специалист",
+     "айтишник"
+    ],
+    "en": [
+     "it specialist",
+     "information technology specialist"
+    ]
+   }
+  },
+  {
+   "id": "electronics-engineer",
+   "fields": [
+    "electrical-engineering",
+    "physics"
+   ],
+   "names": {
+    "uz": [
+     "elektronika muhandisi",
+     "radiotexnik"
+    ],
+    "ru": [
+     "инженер-электронщик",
+     "радиоинженер"
+    ],
+    "en": [
+     "electronics engineer"
+    ]
+   }
+  },
+  {
+   "id": "energy-engineer",
+   "fields": [
+    "electrical-engineering",
+    "environmental-science"
+   ],
+   "names": {
+    "uz": [
+     "energetik",
+     "qayta tiklanuvchi energiya muhandisi"
+    ],
+    "ru": [
+     "энергетик",
+     "инженер-энергетик"
+    ],
+    "en": [
+     "energy engineer",
+     "renewable energy engineer"
+    ]
+   }
+  },
+  {
+   "id": "petroleum-engineer",
+   "fields": [
+    "geology-mining",
+    "chemistry"
+   ],
+   "names": {
+    "uz": [
+     "neft-gaz muhandisi",
+     "neftchi"
+    ],
+    "ru": [
+     "нефтяник",
+     "инженер нефтегазового дела"
+    ],
+    "en": [
+     "petroleum engineer",
+     "oil and gas engineer"
+    ]
+   }
+  },
+  {
+   "id": "geologist",
+   "fields": [
+    "geology-mining",
+    "environmental-science"
+   ],
+   "names": {
+    "uz": [
+     "geolog",
+     "konchi muhandis"
+    ],
+    "ru": [
+     "геолог",
+     "горный инженер"
+    ],
+    "en": [
+     "geologist",
+     "mining engineer"
+    ]
+   }
+  },
+  {
+   "id": "surveyor",
+   "fields": [
+    "geography",
+    "civil-engineering"
+   ],
+   "names": {
+    "uz": [
+     "geodezist",
+     "kadastr mutaxassisi",
+     "kartograf"
+    ],
+    "ru": [
+     "геодезист",
+     "картограф",
+     "кадастровый инженер"
+    ],
+    "en": [
+     "surveyor",
+     "cartographer",
+     "gis specialist"
+    ]
+   }
+  },
+  {
+   "id": "chemical-engineer",
+   "fields": [
+    "chemistry",
+    "mechanical-engineering"
+   ],
+   "names": {
+    "uz": [
+     "kimyo texnologi",
+     "kimyo muhandisi"
+    ],
+    "ru": [
+     "инженер-химик",
+     "химик-технолог"
+    ],
+    "en": [
+     "chemical engineer"
+    ]
+   }
+  },
+  {
+   "id": "textile-engineer",
+   "fields": [
+    "mechanical-engineering",
+    "design"
+   ],
+   "names": {
+    "uz": [
+     "toʻqimachilik muhandisi",
+     "tikuvchilik texnologi"
+    ],
+    "ru": [
+     "инженер текстильной промышленности",
+     "технолог швейного производства"
+    ],
+    "en": [
+     "textile engineer"
+    ]
+   }
+  },
+  {
+   "id": "food-technologist",
+   "fields": [
+    "food-technology",
+    "chemistry"
+   ],
+   "names": {
+    "uz": [
+     "oziq-ovqat texnologi",
+     "texnolog"
+    ],
+    "ru": [
+     "технолог пищевого производства"
+    ],
+    "en": [
+     "food technologist",
+     "food scientist"
+    ]
+   }
+  },
+  {
+   "id": "construction-manager",
+   "fields": [
+    "civil-engineering",
+    "business"
+   ],
+   "names": {
+    "uz": [
+     "quruvchi",
+     "qurilish muhandisi",
+     "prorab"
+    ],
+    "ru": [
+     "строитель",
+     "прораб",
+     "инженер-строитель"
+    ],
+    "en": [
+     "builder",
+     "construction manager"
+    ]
+   }
+  },
+  {
+   "id": "urban-planner",
+   "fields": [
+    "architecture",
+    "geography"
+   ],
+   "names": {
+    "uz": [
+     "shaharsoz",
+     "shahar rejalashtiruvchisi"
+    ],
+    "ru": [
+     "градостроитель",
+     "урбанист"
+    ],
+    "en": [
+     "urban planner"
+    ]
+   }
+  },
+  {
+   "id": "fashion-designer",
+   "fields": [
+    "design",
+    "arts"
+   ],
+   "names": {
+    "uz": [
+     "modelyer",
+     "moda dizayneri"
+    ],
+    "ru": [
+     "модельер",
+     "дизайнер одежды"
+    ],
+    "en": [
+     "fashion designer"
+    ]
+   }
+  },
+  {
+   "id": "graphic-designer",
+   "fields": [
+    "design",
+    "arts"
+   ],
+   "names": {
+    "uz": [
+     "grafik dizayner",
+     "illyustrator"
+    ],
+    "ru": [
+     "графический дизайнер",
+     "иллюстратор"
+    ],
+    "en": [
+     "graphic designer",
+     "illustrator"
+    ]
+   }
+  },
+  {
+   "id": "musician",
+   "fields": [
+    "arts"
+   ],
+   "names": {
+    "uz": [
+     "musiqachi",
+     "sozanda",
+     "xonanda",
+     "bastakor"
+    ],
+    "ru": [
+     "музыкант",
+     "певец",
+     "композитор"
+    ],
+    "en": [
+     "musician",
+     "singer",
+     "composer"
+    ]
+   }
+  },
+  {
+   "id": "actor",
+   "fields": [
+    "arts"
+   ],
+   "names": {
+    "uz": [
+     "aktyor",
+     "rejissyor"
+    ],
+    "ru": [
+     "актёр",
+     "режиссёр"
+    ],
+    "en": [
+     "actor",
+     "film director"
+    ]
+   }
+  },
+  {
+   "id": "artist",
+   "fields": [
+    "arts",
+    "design"
+   ],
+   "names": {
+    "uz": [
+     "rassom",
+     "haykaltarosh"
+    ],
+    "ru": [
+     "художник",
+     "скульптор"
+    ],
+    "en": [
+     "artist",
+     "painter",
+     "sculptor"
+    ]
+   }
+  },
+  {
+   "id": "athlete",
+   "fields": [
+    "sports",
+    "education"
+   ],
+   "names": {
+    "uz": [
+     "sportchi",
+     "murabbiy",
+     "jismoniy tarbiya oʻqituvchisi"
+    ],
+    "ru": [
+     "спортсмен",
+     "тренер",
+     "учитель физкультуры"
+    ],
+    "en": [
+     "athlete",
+     "coach",
+     "pe teacher"
+    ]
+   }
+  },
+  {
+   "id": "historian",
+   "fields": [
+    "history"
+   ],
+   "names": {
+    "uz": [
+     "tarixchi",
+     "arxeolog",
+     "muzey xodimi"
+    ],
+    "ru": [
+     "историк",
+     "археолог"
+    ],
+    "en": [
+     "historian",
+     "archaeologist"
+    ]
+   }
+  },
+  {
+   "id": "philosopher",
+   "fields": [
+    "philosophy"
+   ],
+   "names": {
+    "uz": [
+     "faylasuf",
+     "dinshunos",
+     "islomshunos"
+    ],
+    "ru": [
+     "философ",
+     "религиовед"
+    ],
+    "en": [
+     "philosopher",
+     "religious studies scholar"
+    ]
+   }
+  },
+  {
+   "id": "sociologist",
+   "fields": [
+    "sociology",
+    "psychology"
+   ],
+   "names": {
+    "uz": [
+     "sotsiolog",
+     "ijtimoiy xodim"
+    ],
+    "ru": [
+     "социолог",
+     "социальный работник"
+    ],
+    "en": [
+     "sociologist",
+     "social worker"
+    ]
+   }
+  },
+  {
+   "id": "primary-teacher",
+   "fields": [
+    "education"
+   ],
+   "names": {
+    "uz": [
+     "boshlangʻich sinf oʻqituvchisi",
+     "tarbiyachi"
+    ],
+    "ru": [
+     "учитель начальных классов",
+     "воспитатель"
+    ],
+    "en": [
+     "primary school teacher",
+     "kindergarten teacher"
+    ]
+   }
+  },
+  {
+   "id": "math-teacher",
+   "fields": [
+    "education",
+    "mathematics"
+   ],
+   "names": {
+    "uz": [
+     "matematika oʻqituvchisi"
+    ],
+    "ru": [
+     "учитель математики"
+    ],
+    "en": [
+     "math teacher"
+    ]
+   }
+  },
+  {
+   "id": "speech-therapist",
+   "fields": [
+    "education",
+    "psychology"
+   ],
+   "names": {
+    "uz": [
+     "logoped",
+     "defektolog"
+    ],
+    "ru": [
+     "логопед",
+     "дефектолог"
+    ],
+    "en": [
+     "speech therapist",
+     "special education teacher"
+    ]
+   }
+  },
+  {
+   "id": "midwife",
+   "fields": [
+    "nursing",
+    "medicine"
+   ],
+   "names": {
+    "uz": [
+     "doya",
+     "akusher"
+    ],
+    "ru": [
+     "акушерка",
+     "акушер"
+    ],
+    "en": [
+     "midwife",
+     "obstetrician"
+    ]
+   }
+  },
+  {
+   "id": "neurologist",
+   "fields": [
+    "medicine",
+    "biology"
+   ],
+   "names": {
+    "uz": [
+     "nevrolog",
+     "nevropatolog"
+    ],
+    "ru": [
+     "невролог"
+    ],
+    "en": [
+     "neurologist"
+    ]
+   }
+  },
+  {
+   "id": "radiologist",
+   "fields": [
+    "medicine",
+    "physics"
+   ],
+   "names": {
+    "uz": [
+     "rentgenolog",
+     "radiolog"
+    ],
+    "ru": [
+     "рентгенолог",
+     "радиолог"
+    ],
+    "en": [
+     "radiologist"
+    ]
+   }
+  },
+  {
+   "id": "lab-technician",
+   "fields": [
+    "biology",
+    "chemistry",
+    "medicine"
+   ],
+   "names": {
+    "uz": [
+     "laborant",
+     "tibbiy laborant"
+    ],
+    "ru": [
+     "лаборант"
+    ],
+    "en": [
+     "lab technician",
+     "medical laboratory scientist"
+    ]
+   }
+  },
+  {
+   "id": "biotechnologist",
+   "fields": [
+    "biology",
+    "chemistry"
+   ],
+   "names": {
+    "uz": [
+     "biotexnolog"
+    ],
+    "ru": [
+     "биотехнолог"
+    ],
+    "en": [
+     "biotechnologist"
+    ]
+   }
+  },
+  {
+   "id": "meteorologist",
+   "fields": [
+    "environmental-science",
+    "physics",
+    "geography"
+   ],
+   "names": {
+    "uz": [
+     "meteorolog",
+     "sinoptik",
+     "gidrolog"
+    ],
+    "ru": [
+     "метеоролог",
+     "синоптик",
+     "гидролог"
+    ],
+    "en": [
+     "meteorologist",
+     "hydrologist"
+    ]
+   }
+  },
+  {
+   "id": "farmer",
+   "fields": [
+    "agriculture"
+   ],
+   "names": {
+    "uz": [
+     "fermer",
+     "dehqon",
+     "bogʻbon"
+    ],
+    "ru": [
+     "фермер",
+     "садовод"
+    ],
+    "en": [
+     "farmer",
+     "horticulturist"
+    ]
+   }
+  },
+  {
+   "id": "customs-officer",
+   "fields": [
+    "law",
+    "economics"
+   ],
+   "names": {
+    "uz": [
+     "bojxona xodimi"
+    ],
+    "ru": [
+     "таможенник"
+    ],
+    "en": [
+     "customs officer"
+    ]
+   }
+  },
+  {
+   "id": "police-officer",
+   "fields": [
+    "law"
+   ],
+   "names": {
+    "uz": [
+     "politsiya xodimi",
+     "tergovchi",
+     "huquqni muhofaza qiluvchi"
+    ],
+    "ru": [
+     "полицейский",
+     "следователь"
+    ],
+    "en": [
+     "police officer",
+     "investigator"
+    ]
+   }
+  },
+  {
+   "id": "notary",
+   "fields": [
+    "law"
+   ],
+   "names": {
+    "uz": [
+     "notarius"
+    ],
+    "ru": [
+     "нотариус"
+    ],
+    "en": [
+     "notary"
+    ]
+   }
+  },
+  {
+   "id": "tax-advisor",
+   "fields": [
+    "economics",
+    "accounting",
+    "finance"
+   ],
+   "names": {
+    "uz": [
+     "soliq maslahatchisi",
+     "soliq inspektori"
+    ],
+    "ru": [
+     "налоговый консультант",
+     "налоговый инспектор"
+    ],
+    "en": [
+     "tax advisor",
+     "tax inspector"
+    ]
+   }
+  },
+  {
+   "id": "investment-banker",
+   "fields": [
+    "finance",
+    "economics"
+   ],
+   "names": {
+    "uz": [
+     "investitsion bankir",
+     "broker",
+     "treyder"
+    ],
+    "ru": [
+     "инвестиционный банкир",
+     "брокер",
+     "трейдер"
+    ],
+    "en": [
+     "investment banker",
+     "broker",
+     "trader"
+    ]
+   }
+  },
+  {
+   "id": "actuary",
+   "fields": [
+    "mathematics",
+    "finance"
+   ],
+   "names": {
+    "uz": [
+     "aktuariy",
+     "sugʻurta mutaxassisi"
+    ],
+    "ru": [
+     "актуарий",
+     "страховой специалист"
+    ],
+    "en": [
+     "actuary",
+     "insurance specialist"
+    ]
+   }
+  },
+  {
+   "id": "pr-specialist",
+   "fields": [
+    "marketing",
+    "journalism"
+   ],
+   "names": {
+    "uz": [
+     "PR mutaxassisi",
+     "SMM mutaxassisi"
+    ],
+    "ru": [
+     "PR-специалист",
+     "SMM-специалист"
+    ],
+    "en": [
+     "pr specialist",
+     "smm manager",
+     "social media manager"
+    ]
+   }
+  },
+  {
+   "id": "editor",
+   "fields": [
+    "journalism",
+    "linguistics"
+   ],
+   "names": {
+    "uz": [
+     "muharrir",
+     "kopirayter",
+     "noshir"
+    ],
+    "ru": [
+     "редактор",
+     "копирайтер"
+    ],
+    "en": [
+     "editor",
+     "copywriter"
+    ]
+   }
+  },
+  {
+   "id": "librarian",
+   "fields": [
+    "journalism",
+    "education"
+   ],
+   "names": {
+    "uz": [
+     "kutubxonachi",
+     "arxivchi"
+    ],
+    "ru": [
+     "библиотекарь",
+     "архивист"
+    ],
+    "en": [
+     "librarian",
+     "archivist"
+    ]
+   }
+  },
+  {
+   "id": "flight-attendant",
+   "fields": [
+    "aviation",
+    "tourism"
+   ],
+   "names": {
+    "uz": [
+     "styuardessa",
+     "bortkuzatuvchi"
+    ],
+    "ru": [
+     "бортпроводник",
+     "стюардесса"
+    ],
+    "en": [
+     "flight attendant"
+    ]
+   }
+  },
+  {
+   "id": "air-traffic-controller",
+   "fields": [
+    "aviation"
+   ],
+   "names": {
+    "uz": [
+     "dispetcher",
+     "havo harakati dispetcheri"
+    ],
+    "ru": [
+     "авиадиспетчер"
+    ],
+    "en": [
+     "air traffic controller"
+    ]
+   }
+  },
+  {
+   "id": "railway-engineer",
+   "fields": [
+    "logistics",
+    "mechanical-engineering"
+   ],
+   "names": {
+    "uz": [
+     "temir yoʻl muhandisi"
+    ],
+    "ru": [
+     "инженер железной дороги"
+    ],
+    "en": [
+     "railway engineer"
+    ]
+   }
+  },
+  {
+   "id": "ecommerce-manager",
+   "fields": [
+    "business",
+    "marketing"
+   ],
+   "names": {
+    "uz": [
+     "onlayn savdo menejeri",
+     "savdogar"
+    ],
+    "ru": [
+     "менеджер интернет-магазина",
+     "менеджер по продажам"
+    ],
+    "en": [
+     "e-commerce manager",
+     "sales manager"
+    ]
+   }
+  }
+ ],
+ "scholarships": {
+  "need-based-aid": {
+   "id": "need-based-aid",
+   "name": {
+    "uz": "Ehtiyojga asoslangan moliyaviy yordam",
+    "ru": "Финансовая помощь по потребности",
+    "en": "Need-based financial aid"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Toʻliq ehtiyojgacha",
+    "ru": "До 100% потребности",
+    "en": "Up to 100% of need"
+   },
+   "description": {
+    "uz": "Universitet oilangiz daromadini baholaydi va toʻlay olmaydigan qismni grant sifatida qoplaydi. Xalqaro talabalar uchun ham amal qiladi.",
+    "ru": "Университет оценивает доход семьи и покрывает грантом ту часть, которую вы не можете оплатить. Доступно и иностранным студентам.",
+    "en": "The university assesses your family income and covers what you cannot pay with a grant. Open to international students."
+   }
+  },
+  "need-aware-aid": {
+   "id": "need-aware-aid",
+   "name": {
+    "uz": "Moliyaviy yordam (need-aware)",
+    "ru": "Финансовая помощь (need-aware)",
+    "en": "Financial aid (need-aware)"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "Oilaviy daromadga qarab",
+    "ru": "Зависит от дохода семьи",
+    "en": "Depends on family income"
+   },
+   "description": {
+    "uz": "Yordam berilishi mumkin, lekin moliyaviy ehtiyoj qabul qarorida hisobga olinadi. Arizani erta topshiring.",
+    "ru": "Помощь возможна, но финансовая потребность учитывается при решении о приёме. Подавайте заявку заранее.",
+    "en": "Aid is available, but financial need is considered in the admission decision. Apply early."
+   }
+  },
+  "chevening": {
+   "id": "chevening",
+   "name": {
+    "uz": "Chevening stipendiyasi",
+    "ru": "Стипендия Chevening",
+    "en": "Chevening Scholarship"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Oʻqish, yashash, aviachipta",
+    "ru": "Обучение, проживание, перелёт",
+    "en": "Tuition, living costs, flights"
+   },
+   "description": {
+    "uz": "Buyuk Britaniya hukumatining bir yillik magistratura uchun stipendiyasi. Kamida 2 yil ish tajribasi talab qilinadi.",
+    "ru": "Стипендия правительства Великобритании на годичную магистратуру. Нужен опыт работы не менее 2 лет.",
+    "en": "UK government scholarship for a one-year master’s. Requires at least 2 years of work experience."
+   }
+  },
+  "daad": {
+   "id": "daad",
+   "name": {
+    "uz": "DAAD stipendiyasi",
+    "ru": "Стипендия DAAD",
+    "en": "DAAD Scholarship"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Oyiga 934–1 300 €",
+    "ru": "934–1 300 € в месяц",
+    "en": "€934–1,300 per month"
+   },
+   "description": {
+    "uz": "Germaniya akademik almashinuv xizmati magistratura va doktorantura uchun oylik stipendiya beradi.",
+    "ru": "Германская служба академических обменов выплачивает ежемесячную стипендию магистрантам и аспирантам.",
+    "en": "The German Academic Exchange Service pays a monthly stipend for master’s and doctoral students."
+   }
+  },
+  "mext": {
+   "id": "mext",
+   "name": {
+    "uz": "MEXT (Yaponiya hukumati)",
+    "ru": "MEXT (правительство Японии)",
+    "en": "MEXT (Japanese Government)"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Oʻqish + oyiga ~117 000 ¥",
+    "ru": "Обучение + ~117 000 ¥ в месяц",
+    "en": "Tuition + ~¥117,000 per month"
+   },
+   "description": {
+    "uz": "Yaponiya elchixonasi orqali tanlov. Bakalavr, magistratura va doktorantura uchun toʻliq grant.",
+    "ru": "Конкурс через посольство Японии. Полный грант для бакалавриата, магистратуры и докторантуры.",
+    "en": "Selection through the Japanese embassy. Full award for bachelor’s, master’s and doctoral study."
+   }
+  },
+  "gks": {
+   "id": "gks",
+   "name": {
+    "uz": "GKS (Koreya hukumati)",
+    "ru": "GKS (правительство Кореи)",
+    "en": "Global Korea Scholarship"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Oʻqish + oyiga 1 000 000 ₩",
+    "ru": "Обучение + 1 000 000 ₩ в месяц",
+    "en": "Tuition + ₩1,000,000 per month"
+   },
+   "description": {
+    "uz": "Bir yillik koreys tili kursi va toʻliq oʻqishni qoplaydi. Oʻzbekiston uchun kvota mavjud.",
+    "ru": "Покрывает годичный курс корейского языка и всё обучение. Для Узбекистана есть квота.",
+    "en": "Covers a one-year Korean language course and the full degree. Uzbekistan has a quota."
+   }
+  },
+  "stipendium-hungaricum": {
+   "id": "stipendium-hungaricum",
+   "name": {
+    "uz": "Stipendium Hungaricum",
+    "ru": "Stipendium Hungaricum",
+    "en": "Stipendium Hungaricum"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Oʻqish, yotoqxona, stipendiya",
+    "ru": "Обучение, общежитие, стипендия",
+    "en": "Tuition, housing, stipend"
+   },
+   "description": {
+    "uz": "Vengriya hukumati granti. Oʻzbekiston hamkor davlatlar roʻyxatida, ariza odatda yanvargacha.",
+    "ru": "Грант правительства Венгрии. Узбекистан входит в список стран-партнёров, заявки обычно до января.",
+    "en": "Hungarian government grant. Uzbekistan is a partner country; applications usually close in January."
+   }
+  },
+  "turkiye-burslari": {
+   "id": "turkiye-burslari",
+   "name": {
+    "uz": "Türkiye Bursları",
+    "ru": "Türkiye Bursları",
+    "en": "Türkiye Scholarships"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Oʻqish, yotoqxona, tibbiy sugʻurta",
+    "ru": "Обучение, общежитие, страховка",
+    "en": "Tuition, housing, insurance"
+   },
+   "description": {
+    "uz": "Turkiya hukumati stipendiyasi, bir yillik turk tili kursi bilan. Ariza har yili yanvar–fevralda.",
+    "ru": "Стипендия правительства Турции с годичным курсом турецкого. Приём заявок в январе–феврале.",
+    "en": "Turkish government scholarship with a one-year Turkish course. Applications open in January–February."
+   }
+  },
+  "csc": {
+   "id": "csc",
+   "name": {
+    "uz": "Xitoy hukumati stipendiyasi (CSC)",
+    "ru": "Стипендия правительства Китая (CSC)",
+    "en": "Chinese Government Scholarship (CSC)"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Oyiga 2 500–3 500 ¥",
+    "ru": "2 500–3 500 ¥ в месяц",
+    "en": "¥2,500–3,500 per month"
+   },
+   "description": {
+    "uz": "Oʻqish, yotoqxona va oylik stipendiya. Elchixona yoki universitet orqali ariza beriladi.",
+    "ru": "Обучение, общежитие и ежемесячная стипендия. Заявка через посольство или университет.",
+    "en": "Tuition, housing and a monthly stipend. Apply through the embassy or the university."
+   }
+  },
+  "el-yurt-umidi": {
+   "id": "el-yurt-umidi",
+   "name": {
+    "uz": "“El-yurt umidi” jamgʻarmasi",
+    "ru": "Фонд «Эл-юрт умиди»",
+    "en": "El-Yurt Umidi Foundation"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Toʻliq xarajatlar",
+    "ru": "Все расходы",
+    "en": "All costs"
+   },
+   "description": {
+    "uz": "Oʻzbekiston davlat jamgʻarmasi xorijda magistratura va doktorantura uchun toʻliq moliyalashtiradi. Bitirgach yurtga qaytish sharti bor.",
+    "ru": "Государственный фонд Узбекистана полностью финансирует магистратуру и докторантуру за рубежом. После учёбы нужно вернуться и отработать.",
+    "en": "Uzbekistan’s state foundation fully funds master’s and doctoral study abroad, with a commitment to return and work."
+   }
+  },
+  "state-grant": {
+   "id": "state-grant",
+   "name": {
+    "uz": "Davlat granti",
+    "ru": "Государственный грант",
+    "en": "State grant"
+   },
+   "coverage": "grant",
+   "amount": {
+    "uz": "Toʻliq oʻqish + stipendiya",
+    "ru": "Полное обучение + стипендия",
+    "en": "Full tuition + stipend"
+   },
+   "description": {
+    "uz": "DTM natijasi boʻyicha eng yuqori ball toʻplaganlar bepul oʻqiydi va oylik stipendiya oladi.",
+    "ru": "Абитуриенты с самыми высокими баллами ДТМ учатся бесплатно и получают ежемесячную стипендию.",
+    "en": "Applicants with the highest DTM scores study for free and receive a monthly stipend."
+   }
+  },
+  "presidential": {
+   "id": "presidential",
+   "name": {
+    "uz": "Prezident stipendiyasi",
+    "ru": "Президентская стипендия",
+    "en": "Presidential scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "Oshirilgan oylik stipendiya",
+    "ru": "Повышенная ежемесячная стипендия",
+    "en": "Higher monthly stipend"
+   },
+   "description": {
+    "uz": "Aʼlo oʻqiydigan va ilmiy faol talabalarga 2-kursdan boshlab beriladi.",
+    "ru": "Назначается отличникам с научной активностью начиная со второго курса.",
+    "en": "Given to top students with research activity from the second year onward."
+   }
+  },
+  "imperial-president": {
+   "id": "imperial-president",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "£5 000",
+    "ru": "£5 000",
+    "en": "£5 000"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "reach-oxford": {
+   "id": "reach-oxford",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "Toʻliq / Полностью / Full",
+    "ru": "Toʻliq / Полностью / Full",
+    "en": "Toʻliq / Полностью / Full"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "cambridge-trust": {
+   "id": "cambridge-trust",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "Toʻliq / Полностью / Full",
+    "ru": "Toʻliq / Полностью / Full",
+    "en": "Toʻliq / Полностью / Full"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "eth-excellence": {
+   "id": "eth-excellence",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "CHF 12 000",
+    "ru": "CHF 12 000",
+    "en": "CHF 12 000"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "moe-tuition-grant": {
+   "id": "moe-tuition-grant",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "−60%",
+    "ru": "−60%",
+    "en": "−60%"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "ntu-science": {
+   "id": "ntu-science",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "S$ 6 000",
+    "ru": "S$ 6 000",
+    "en": "S$ 6 000"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "melbourne-international": {
+   "id": "melbourne-international",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "50–100%",
+    "ru": "50–100%",
+    "en": "50–100%"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "mcgill-entrance": {
+   "id": "mcgill-entrance",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "CA$ 3 000–12 000",
+    "ru": "CA$ 3 000–12 000",
+    "en": "CA$ 3 000–12 000"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "lester-pearson": {
+   "id": "lester-pearson",
+   "name": {
+    "uz": "Lester B. Pearson stipendiyasi",
+    "ru": "Стипендия Lester B. Pearson",
+    "en": "Lester B. Pearson Scholarship"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "4 yil toʻliq",
+    "ru": "Полностью на 4 года",
+    "en": "Full, for 4 years"
+   },
+   "description": {
+    "uz": "Maktab tomonidan nomzod sifatida koʻrsatilgan, yetakchilik qobiliyati yuqori xalqaro abituriyentlar uchun.",
+    "ru": "Для иностранных абитуриентов с яркими лидерскими качествами, которых номинирует школа.",
+    "en": "For international applicants with outstanding leadership who are nominated by their school."
+   }
+  },
+  "manchester-global-futures": {
+   "id": "manchester-global-futures",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "£8 000",
+    "ru": "£8 000",
+    "en": "£8 000"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "holland-scholarship": {
+   "id": "holland-scholarship",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "€5 000",
+    "ru": "€5 000",
+    "en": "€5 000"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "kaist-international": {
+   "id": "kaist-international",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "Toʻliq / Полностью / Full",
+    "ru": "Toʻliq / Полностью / Full",
+    "en": "Toʻliq / Полностью / Full"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "amsterdam-merit": {
+   "id": "amsterdam-merit",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "€25 000",
+    "ru": "€25 000",
+    "en": "€25 000"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "malaysia-international": {
+   "id": "malaysia-international",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "Toʻliq / Полностью / Full",
+    "ru": "Toʻliq / Полностью / Full",
+    "en": "Toʻliq / Полностью / Full"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "eiffel": {
+   "id": "eiffel",
+   "name": {
+    "uz": "Eiffel stipendiyasi",
+    "ru": "Стипендия Eiffel",
+    "en": "Eiffel Excellence Scholarship"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Oyiga 1 400 €",
+    "ru": "1 400 € в месяц",
+    "en": "€1,400 per month"
+   },
+   "description": {
+    "uz": "Fransiya hukumatining magistratura va doktorantura uchun stipendiyasi. Nomzodni universitet koʻrsatadi.",
+    "ru": "Стипендия правительства Франции для магистратуры и докторантуры. Кандидата выдвигает университет.",
+    "en": "French government scholarship for master’s and PhD students, nominated by the university."
+   }
+  },
+  "dsu-lombardia": {
+   "id": "dsu-lombardia",
+   "name": {
+    "uz": "DSU stipendiyasi (Lombardiya)",
+    "ru": "Стипендия DSU (Ломбардия)",
+    "en": "DSU Regional Scholarship"
+   },
+   "coverage": "full",
+   "amount": {
+    "uz": "Yiliga 7 000 € gacha",
+    "ru": "До 7 000 € в год",
+    "en": "Up to €7,000 per year"
+   },
+   "description": {
+    "uz": "Oila daromadi past boʻlgan talabalarga mintaqaviy grant: toʻlovdan ozod qilish, yotoqxona va pul yordami.",
+    "ru": "Региональный грант для студентов с невысоким доходом семьи: освобождение от платы, общежитие и денежная выплата.",
+    "en": "A regional grant for students from lower-income families: fee waiver, housing and cash support."
+   }
+  },
+  "new-american-university": {
+   "id": "new-american-university",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "$8 000–15 500",
+    "ru": "$8 000–15 500",
+    "en": "$8 000–15 500"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "nawa": {
+   "id": "nawa",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "PLN 1 500 / oy",
+    "ru": "PLN 1 500 / oy",
+    "en": "PLN 1 500 / oy"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "koc-merit": {
+   "id": "koc-merit",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "50–100%",
+    "ru": "50–100%",
+    "en": "50–100%"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  },
+  "inha-international": {
+   "id": "inha-international",
+   "name": {
+    "uz": "Iqtidorli talabalar granti",
+    "ru": "Грант для отличников",
+    "en": "Merit scholarship"
+   },
+   "coverage": "partial",
+   "amount": {
+    "uz": "30–100%",
+    "ru": "30–100%",
+    "en": "30–100%"
+   },
+   "description": {
+    "uz": "Kuchli akademik natijalarga ega xalqaro abituriyentlarga avtomatik yoki alohida ariza orqali beriladi.",
+    "ru": "Присуждается иностранным абитуриентам с сильными результатами — автоматически или по отдельной заявке.",
+    "en": "Awarded to international applicants with strong results, automatically or through a separate application."
+   }
+  }
+ },
+ "curated": [
+  {
+   "id": "mit",
+   "name": "Massachusetts Institute of Technology",
+   "shortName": "MIT",
+   "country": "US",
+   "city": {
+    "uz": "Kembrij",
+    "ru": "Кембридж",
+    "en": "Cambridge"
+   },
+   "rank": 1,
+   "founded": 1861,
+   "students": 11900,
+   "website": "https://www.mit.edu",
+   "acceptanceRate": 4.5,
+   "tuitionUsd": {
+    "min": 61000,
+    "max": 64000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "physics",
+    "mathematics",
+    "economics",
+    "architecture",
+    "artificial-intelligence"
+   ],
+   "description": {
+    "uz": "Muhandislik, fizika va kompyuter fanlari boʻyicha dunyodagi eng nufuzli universitet. Talabalar birinchi kursdan laboratoriya tadqiqotlarida qatnashadi.",
+    "ru": "Самый престижный в мире университет в области инженерии, физики и компьютерных наук. Студенты участвуют в исследованиях с первого курса.",
+    "en": "The world’s leading university for engineering, physics and computer science. Students join lab research from their first year."
+   },
+   "requirements": {
+    "gpa": 4.9,
+    "ielts": 7,
+    "toefl": 100,
+    "duolingo": 125,
+    "sat": 1520,
+    "act": 34
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-08-01"
+    },
+    {
+     "type": "early",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "regular",
+     "date": "2027-01-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-03-28"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-05-01"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-01"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "need-based-aid"
+   ],
+   "programs": [
+    {
+     "id": "mit-6-4",
+     "name": "Artificial Intelligence and Decision Making (Course 6-4)",
+     "field": "artificial-intelligence",
+     "degree": "bachelor",
+     "durationYears": 4
+    },
+    {
+     "id": "mit-6-3",
+     "name": "Computer Science and Engineering (Course 6-3)",
+     "field": "computer-science",
+     "degree": "bachelor",
+     "durationYears": 4
+    }
+   ]
+  },
+  {
+   "id": "imperial",
+   "name": "Imperial College London",
+   "shortName": "Imperial",
+   "country": "GB",
+   "city": {
+    "uz": "London",
+    "ru": "Лондон",
+    "en": "London"
+   },
+   "rank": 2,
+   "founded": 1907,
+   "students": 22000,
+   "website": "https://www.imperial.ac.uk",
+   "acceptanceRate": 12,
+   "tuitionUsd": {
+    "min": 42000,
+    "max": 52000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    10
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "medicine",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "civil-engineering",
+    "chemistry",
+    "business",
+    "artificial-intelligence"
+   ],
+   "description": {
+    "uz": "Fan, muhandislik, tibbiyot va biznesga ixtisoslashgan London universiteti. Sanoat bilan yaqin hamkorligi va kuchli amaliy taʼlimi bilan mashhur.",
+    "ru": "Лондонский университет, специализирующийся на науке, инженерии, медицине и бизнесе. Известен связями с индустрией и сильной практикой.",
+    "en": "A London university focused on science, engineering, medicine and business, known for close industry ties and hands-on teaching."
+   },
+   "requirements": {
+    "gpa": 4.8,
+    "ielts": 7,
+    "toefl": 100,
+    "sat": 1500
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-09-02"
+    },
+    {
+     "type": "regular",
+     "date": "2027-01-27"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-14"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-30"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-27"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "chevening",
+    "imperial-president"
+   ],
+   "programs": [
+    {
+     "id": "imperial-msc-ai",
+     "name": "MSc Artificial Intelligence",
+     "field": "artificial-intelligence",
+     "degree": "master",
+     "durationYears": 1
+    }
+   ]
+  },
+  {
+   "id": "stanford",
+   "name": "Stanford University",
+   "shortName": "Stanford",
+   "country": "US",
+   "city": {
+    "uz": "Stenford",
+    "ru": "Стэнфорд",
+    "en": "Stanford"
+   },
+   "rank": 3,
+   "founded": 1885,
+   "students": 17500,
+   "website": "https://www.stanford.edu",
+   "acceptanceRate": 3.7,
+   "tuitionUsd": {
+    "min": 62000,
+    "max": 65000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "software-engineering",
+    "data-science",
+    "business",
+    "medicine",
+    "law",
+    "psychology",
+    "artificial-intelligence"
+   ],
+   "description": {
+    "uz": "Silikon vodiysining markazida joylashgan universitet. Startaplar, texnologiya va tadbirkorlik madaniyati bu yerda tugʻilgan.",
+    "ru": "Университет в самом сердце Кремниевой долины, где родилась культура стартапов, технологий и предпринимательства.",
+    "en": "A university in the heart of Silicon Valley and the birthplace of its startup and technology culture."
+   },
+   "requirements": {
+    "gpa": 4.9,
+    "ielts": 7,
+    "toefl": 100,
+    "sat": 1510,
+    "act": 34
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-08-01"
+    },
+    {
+     "type": "early",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "regular",
+     "date": "2027-01-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-03-28"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-05-01"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-01"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "need-aware-aid"
+   ],
+   "programs": [
+    {
+     "id": "stanford-cs-ai",
+     "name": "BS Computer Science, Artificial Intelligence track",
+     "field": "artificial-intelligence",
+     "degree": "bachelor",
+     "durationYears": 4
+    }
+   ]
+  },
+  {
+   "id": "oxford",
+   "name": "University of Oxford",
+   "shortName": "Oxford",
+   "country": "GB",
+   "city": {
+    "uz": "Oksford",
+    "ru": "Оксфорд",
+    "en": "Oxford"
+   },
+   "rank": 4,
+   "founded": 1096,
+   "students": 26000,
+   "website": "https://www.ox.ac.uk",
+   "acceptanceRate": 15,
+   "tuitionUsd": {
+    "min": 38000,
+    "max": 58000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    10
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "law",
+    "medicine",
+    "economics",
+    "political-science",
+    "mathematics",
+    "physics",
+    "linguistics",
+    "psychology",
+    "computer-science"
+   ],
+   "description": {
+    "uz": "Ingliz tilida soʻzlashuvchi dunyodagi eng qadimgi universitet. Taʼlim kichik guruhlardagi individual “tutorial” mashgʻulotlariga asoslangan.",
+    "ru": "Старейший университет англоязычного мира. Обучение строится на индивидуальных занятиях-«туториалах» в маленьких группах.",
+    "en": "The oldest university in the English-speaking world, built around small-group tutorials with leading academics."
+   },
+   "requirements": {
+    "gpa": 4.9,
+    "ielts": 7.5,
+    "toefl": 110,
+    "sat": 1470,
+    "act": 32,
+    "notes": {
+     "uz": "Koʻp yoʻnalishlarda qoʻshimcha imtihon va suhbat bor.",
+     "ru": "На многих направлениях есть дополнительный тест и собеседование.",
+     "en": "Most courses add an admissions test and an interview."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-05-15"
+    },
+    {
+     "type": "early",
+     "date": "2026-10-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-01-20"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-01"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-10-04"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "chevening",
+    "reach-oxford"
+   ],
+   "programs": [
+    {
+     "id": "oxford-cs",
+     "name": "BA Computer Science",
+     "field": "computer-science",
+     "degree": "bachelor",
+     "durationYears": 3
+    },
+    {
+     "id": "oxford-msc-acs",
+     "name": "MSc Advanced Computer Science",
+     "field": "computer-science",
+     "degree": "master",
+     "durationYears": 1
+    }
+   ]
+  },
+  {
+   "id": "harvard",
+   "name": "Harvard University",
+   "shortName": "Harvard",
+   "country": "US",
+   "city": {
+    "uz": "Kembrij",
+    "ru": "Кембридж",
+    "en": "Cambridge"
+   },
+   "rank": 5,
+   "founded": 1636,
+   "students": 23700,
+   "website": "https://www.harvard.edu",
+   "acceptanceRate": 3.6,
+   "tuitionUsd": {
+    "min": 57000,
+    "max": 59000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "law",
+    "medicine",
+    "business",
+    "economics",
+    "political-science",
+    "biology",
+    "international-relations"
+   ],
+   "description": {
+    "uz": "AQShning eng qadimgi universiteti. Huquq, iqtisod va tibbiyot boʻyicha kuchli maktablari hamda keng moliyaviy yordami bilan tanilgan.",
+    "ru": "Старейший университет США с сильнейшими школами права, экономики и медицины и щедрой финансовой помощью.",
+    "en": "The oldest university in the US, with world-class law, economics and medical schools and generous financial aid."
+   },
+   "requirements": {
+    "gpa": 4.9,
+    "ielts": 7.5,
+    "toefl": 105,
+    "sat": 1500,
+    "act": 34
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-08-01"
+    },
+    {
+     "type": "early",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "regular",
+     "date": "2027-01-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-03-28"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-05-01"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-01"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "need-based-aid"
+   ],
+   "programs": []
+  },
+  {
+   "id": "cambridge",
+   "name": "University of Cambridge",
+   "shortName": "Cambridge",
+   "country": "GB",
+   "city": {
+    "uz": "Kembrij",
+    "ru": "Кембридж",
+    "en": "Cambridge"
+   },
+   "rank": 6,
+   "founded": 1209,
+   "students": 24500,
+   "website": "https://www.cam.ac.uk",
+   "acceptanceRate": 18,
+   "tuitionUsd": {
+    "min": 33000,
+    "max": 75000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    10
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "mathematics",
+    "physics",
+    "computer-science",
+    "medicine",
+    "economics",
+    "law",
+    "chemistry",
+    "architecture"
+   ],
+   "description": {
+    "uz": "Kollejlar tizimiga asoslangan tarixiy universitet. Matematika va tabiiy fanlar boʻyicha 120 dan ortiq Nobel mukofoti sohiblari shu yerda oʻqigan yoki ishlagan.",
+    "ru": "Исторический университет с системой колледжей. Здесь учились или работали более 120 нобелевских лауреатов.",
+    "en": "A historic collegiate university where more than 120 Nobel laureates have studied or worked."
+   },
+   "requirements": {
+    "gpa": 4.9,
+    "ielts": 7.5,
+    "toefl": 110,
+    "sat": 1500,
+    "act": 33
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-05-15"
+    },
+    {
+     "type": "early",
+     "date": "2026-10-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-01-20"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-01"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-10-04"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "chevening",
+    "cambridge-trust"
+   ],
+   "programs": [
+    {
+     "id": "cambridge-cst",
+     "name": "Computer Science Tripos",
+     "field": "computer-science",
+     "degree": "bachelor",
+     "durationYears": 3
+    }
+   ]
+  },
+  {
+   "id": "eth-zurich",
+   "name": "ETH Zurich",
+   "shortName": "ETH",
+   "country": "CH",
+   "city": {
+    "uz": "Syurix",
+    "ru": "Цюрих",
+    "en": "Zurich"
+   },
+   "rank": 7,
+   "founded": 1855,
+   "students": 25000,
+   "website": "https://ethz.ch",
+   "acceptanceRate": 27,
+   "tuitionUsd": {
+    "min": 1700,
+    "max": 3000
+   },
+   "languages": [
+    "de",
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "civil-engineering",
+    "architecture",
+    "physics",
+    "mathematics",
+    "environmental-science",
+    "cybersecurity",
+    "data-science"
+   ],
+   "description": {
+    "uz": "Shveysariyaning davlat texnika universiteti: dunyo darajasidagi taʼlim juda past toʻlov evaziga. Bakalavriat asosan nemis tilida.",
+    "ru": "Государственный технический университет Швейцарии: образование мирового уровня за очень низкую плату. Бакалавриат в основном на немецком.",
+    "en": "Switzerland’s public technical university: world-class teaching for a very low fee. Bachelor’s teaching is mostly in German."
+   },
+   "requirements": {
+    "gpa": 4.8,
+    "ielts": 7,
+    "toefl": 100,
+    "notes": {
+     "uz": "Bakalavriat uchun nemis tili C1 va kirish imtihoni kerak.",
+     "ru": "Для бакалавриата нужен немецкий C1 и вступительный экзамен.",
+     "en": "Bachelor’s entry requires German C1 and an entrance exam."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-03-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-20"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "eth-excellence"
+   ],
+   "programs": [
+    {
+     "id": "eth-msc-cyber",
+     "name": "MSc Cyber Security",
+     "field": "cybersecurity",
+     "degree": "master",
+     "durationYears": 2
+    },
+    {
+     "id": "eth-msc-ds",
+     "name": "MSc Data Science",
+     "field": "data-science",
+     "degree": "master",
+     "durationYears": 2
+    }
+   ]
+  },
+  {
+   "id": "nus",
+   "name": "National University of Singapore",
+   "shortName": "NUS",
+   "country": "SG",
+   "city": {
+    "uz": "Singapur",
+    "ru": "Сингапур",
+    "en": "Singapore"
+   },
+   "rank": 8,
+   "founded": 1905,
+   "students": 41000,
+   "website": "https://www.nus.edu.sg",
+   "acceptanceRate": 5,
+   "tuitionUsd": {
+    "min": 13000,
+    "max": 38000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    8
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "data-science",
+    "business",
+    "finance",
+    "medicine",
+    "law",
+    "civil-engineering",
+    "cybersecurity"
+   ],
+   "description": {
+    "uz": "Osiyodagi yetakchi universitet. MOE Tuition Grant bilan xalqaro talabalar toʻlovi sezilarli kamayadi, buning evaziga 3 yil Singapurda ishlash kerak.",
+    "ru": "Ведущий университет Азии. Грант MOE заметно снижает стоимость для иностранцев в обмен на 3 года работы в Сингапуре.",
+    "en": "Asia’s leading university. The MOE Tuition Grant cuts fees significantly in exchange for three years of work in Singapore."
+   },
+   "requirements": {
+    "gpa": 4.8,
+    "ielts": 6.5,
+    "toefl": 92,
+    "sat": 1450,
+    "act": 32
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-10-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "regular",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-08-30"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "moe-tuition-grant"
+   ],
+   "programs": [
+    {
+     "id": "nus-infosec",
+     "name": "Bachelor of Computing in Information Security",
+     "field": "cybersecurity",
+     "degree": "bachelor",
+     "durationYears": 4
+    },
+    {
+     "id": "nus-cs",
+     "name": "Bachelor of Computing in Computer Science",
+     "field": "computer-science",
+     "degree": "bachelor",
+     "durationYears": 4
+    }
+   ]
+  },
+  {
+   "id": "ntu",
+   "name": "Nanyang Technological University",
+   "shortName": "NTU",
+   "country": "SG",
+   "city": {
+    "uz": "Singapur",
+    "ru": "Сингапур",
+    "en": "Singapore"
+   },
+   "rank": 12,
+   "founded": 1991,
+   "students": 33000,
+   "website": "https://www.ntu.edu.sg",
+   "acceptanceRate": 10,
+   "tuitionUsd": {
+    "min": 13000,
+    "max": 35000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    8
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "electrical-engineering",
+    "computer-science",
+    "mechanical-engineering",
+    "business",
+    "journalism",
+    "environmental-science",
+    "cybersecurity"
+   ],
+   "description": {
+    "uz": "Yosh, lekin juda tez rivojlangan texnologik universitet. Yashil kampusi va muhandislik dasturlari bilan mashhur.",
+    "ru": "Молодой и стремительно растущий технологический университет, известный зелёным кампусом и инженерными программами.",
+    "en": "A young, fast-rising technological university known for its green campus and engineering programmes."
+   },
+   "requirements": {
+    "gpa": 4.7,
+    "ielts": 6.5,
+    "toefl": 90,
+    "sat": 1400
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-10-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "regular",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-08-30"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "ntu-science"
+   ],
+   "programs": [
+    {
+     "id": "ntu-msc-cyber",
+     "name": "MSc Cyber Security",
+     "field": "cybersecurity",
+     "degree": "master",
+     "durationYears": 1
+    }
+   ]
+  },
+  {
+   "id": "peking",
+   "name": "Peking University",
+   "shortName": "PKU",
+   "country": "CN",
+   "city": {
+    "uz": "Pekin",
+    "ru": "Пекин",
+    "en": "Beijing"
+   },
+   "rank": 14,
+   "founded": 1898,
+   "students": 46000,
+   "website": "https://english.pku.edu.cn",
+   "acceptanceRate": 15,
+   "tuitionUsd": {
+    "min": 3800,
+    "max": 5500
+   },
+   "languages": [
+    "zh",
+    "en"
+   ],
+   "intakeMonths": [
+    9,
+    2
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "economics",
+    "international-relations",
+    "medicine",
+    "mathematics",
+    "linguistics",
+    "computer-science"
+   ],
+   "description": {
+    "uz": "Xitoyning eng nufuzli universitetlaridan biri. Toʻlov arzon, CSC stipendiyasi esa xarajatlarni toʻliq qoplashi mumkin.",
+    "ru": "Один из самых престижных вузов Китая. Обучение недорогое, а стипендия CSC может покрыть все расходы.",
+    "en": "One of China’s most prestigious universities. Fees are low, and the CSC scholarship can cover everything."
+   },
+   "requirements": {
+    "gpa": 4.6,
+    "ielts": 6.5,
+    "toefl": 90,
+    "notes": {
+     "uz": "Xitoy tilidagi dasturlar uchun HSK 5–6 kerak.",
+     "ru": "Для программ на китайском нужен HSK 5–6.",
+     "en": "Chinese-taught programmes require HSK 5–6."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-10-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "regular",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-08-30"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "csc"
+   ],
+   "programs": []
+  },
+  {
+   "id": "melbourne",
+   "name": "University of Melbourne",
+   "shortName": "Melbourne",
+   "country": "AU",
+   "city": {
+    "uz": "Melburn",
+    "ru": "Мельбурн",
+    "en": "Melbourne"
+   },
+   "rank": 19,
+   "founded": 1853,
+   "students": 54000,
+   "website": "https://www.unimelb.edu.au",
+   "acceptanceRate": 70,
+   "tuitionUsd": {
+    "min": 30000,
+    "max": 38000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    2,
+    7
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "medicine",
+    "law",
+    "business",
+    "psychology",
+    "education",
+    "architecture",
+    "biology"
+   ],
+   "description": {
+    "uz": "Avstraliyaning eng yuqori reytingli universiteti. Oʻqish yili fevralda boshlanadi, iyul oyida ham qabul bor.",
+    "ru": "Университет с самым высоким рейтингом в Австралии. Учебный год начинается в феврале, есть приём и в июле.",
+    "en": "Australia’s top-ranked university. The academic year starts in February, with a second intake in July."
+   },
+   "requirements": {
+    "gpa": 4.5,
+    "ielts": 6.5,
+    "toefl": 79,
+    "sat": 1350
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2027-02-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-04-30"
+    },
+    {
+     "type": "regular",
+     "date": "2027-09-30"
+    },
+    {
+     "type": "decision",
+     "date": "2027-11-30"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-12-20"
+    },
+    {
+     "type": "classes-start",
+     "date": "2028-02-28"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "melbourne-international"
+   ],
+   "programs": []
+  },
+  {
+   "id": "tum",
+   "name": "Technical University of Munich",
+   "shortName": "TUM",
+   "country": "DE",
+   "city": {
+    "uz": "Myunxen",
+    "ru": "Мюнхен",
+    "en": "Munich"
+   },
+   "rank": 22,
+   "founded": 1868,
+   "students": 52000,
+   "website": "https://www.tum.de",
+   "acceptanceRate": 8,
+   "tuitionUsd": {
+    "min": 2200,
+    "max": 6500
+   },
+   "languages": [
+    "en",
+    "de"
+   ],
+   "intakeMonths": [
+    10,
+    4
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "data-science",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "civil-engineering",
+    "architecture",
+    "physics"
+   ],
+   "description": {
+    "uz": "Germaniyaning eng kuchli texnika universiteti. 2024 yildan xalqaro talabalar uchun semestr toʻlovi joriy etilgan, lekin u boshqa davlatlarga nisbatan arzon.",
+    "ru": "Сильнейший технический вуз Германии. С 2024 года для иностранцев введена плата за семестр, но она ниже, чем в других странах.",
+    "en": "Germany’s strongest technical university. Fees for international students were introduced in 2024 but remain moderate."
+   },
+   "requirements": {
+    "gpa": 4.7,
+    "ielts": 6.5,
+    "toefl": 88,
+    "notes": {
+     "uz": "Bakalavriat uchun Studienkolleg yoki 1 yil OTM tajribasi kerak boʻlishi mumkin.",
+     "ru": "Для бакалавриата может понадобиться Studienkolleg или год учёбы в вузе.",
+     "en": "Bachelor’s entry may require a Studienkolleg year or one year of university study."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-12-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2026-10-31"
+    },
+    {
+     "type": "regular",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-07-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-09-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-10-15"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "daad",
+    "el-yurt-umidi"
+   ],
+   "programs": [
+    {
+     "id": "tum-informatics",
+     "name": "BSc Informatics",
+     "field": "computer-science",
+     "degree": "bachelor",
+     "durationYears": 3
+    },
+    {
+     "id": "tum-msc-dea",
+     "name": "MSc Data Engineering and Analytics",
+     "field": "data-science",
+     "degree": "master",
+     "durationYears": 2
+    }
+   ]
+  },
+  {
+   "id": "mcgill",
+   "name": "McGill University",
+   "shortName": "McGill",
+   "country": "CA",
+   "city": {
+    "uz": "Monreal",
+    "ru": "Монреаль",
+    "en": "Montreal"
+   },
+   "rank": 27,
+   "founded": 1821,
+   "students": 40000,
+   "website": "https://www.mcgill.ca",
+   "acceptanceRate": 38,
+   "tuitionUsd": {
+    "min": 22000,
+    "max": 45000
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "medicine",
+    "law",
+    "psychology",
+    "computer-science",
+    "business",
+    "biology"
+   ],
+   "description": {
+    "uz": "Monrealdagi ingliz tilidagi universitet. Tibbiyot va ilmiy tadqiqotlar boʻyicha Kanadadagi eng kuchlilardan biri.",
+    "ru": "Англоязычный университет в Монреале, один из сильнейших в Канаде в медицине и исследованиях.",
+    "en": "An English-language university in Montreal and one of Canada’s strongest in medicine and research."
+   },
+   "requirements": {
+    "gpa": 4.6,
+    "ielts": 6.5,
+    "toefl": 90,
+    "sat": 1400
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-10-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2026-11-07"
+    },
+    {
+     "type": "regular",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-04-30"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-01"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-02"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "mcgill-entrance"
+   ],
+   "programs": []
+  },
+  {
+   "id": "toronto",
+   "name": "University of Toronto",
+   "shortName": "U of T",
+   "country": "CA",
+   "city": {
+    "uz": "Toronto",
+    "ru": "Торонто",
+    "en": "Toronto"
+   },
+   "rank": 29,
+   "founded": 1827,
+   "students": 97000,
+   "website": "https://www.utoronto.ca",
+   "acceptanceRate": 43,
+   "tuitionUsd": {
+    "min": 33000,
+    "max": 50000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "data-science",
+    "civil-engineering",
+    "business",
+    "medicine",
+    "psychology",
+    "economics"
+   ],
+   "description": {
+    "uz": "Kanadaning eng katta va eng yuqori reytingli universiteti. Sunʼiy intellekt tadqiqotlari va Lester B. Pearson stipendiyasi bilan mashhur.",
+    "ru": "Крупнейший и самый рейтинговый университет Канады, известный исследованиями ИИ и стипендией Lester B. Pearson.",
+    "en": "Canada’s largest and highest-ranked university, known for AI research and the Lester B. Pearson scholarship."
+   },
+   "requirements": {
+    "gpa": 4.6,
+    "ielts": 6.5,
+    "toefl": 100,
+    "sat": 1400
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-10-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2026-11-07"
+    },
+    {
+     "type": "regular",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-04-30"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-01"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-02"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "lester-pearson"
+   ],
+   "programs": [
+    {
+     "id": "toronto-cs",
+     "name": "BSc Computer Science (Specialist)",
+     "field": "computer-science",
+     "degree": "bachelor",
+     "durationYears": 4
+    }
+   ]
+  },
+  {
+   "id": "manchester",
+   "name": "University of Manchester",
+   "shortName": "Manchester",
+   "country": "GB",
+   "city": {
+    "uz": "Manchester",
+    "ru": "Манчестер",
+    "en": "Manchester"
+   },
+   "rank": 35,
+   "founded": 1824,
+   "students": 46000,
+   "website": "https://www.manchester.ac.uk",
+   "acceptanceRate": 56,
+   "tuitionUsd": {
+    "min": 32000,
+    "max": 42000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "business",
+    "finance",
+    "accounting",
+    "computer-science",
+    "mechanical-engineering",
+    "pharmacy",
+    "linguistics",
+    "artificial-intelligence"
+   ],
+   "description": {
+    "uz": "Grafen kashf etilgan qizil gʻishtli universitet. Biznes va muhandislik boʻyicha kuchli, London bilan solishtirganda yashash arzonroq.",
+    "ru": "Университет «красного кирпича», где открыли графен. Сильный в бизнесе и инженерии, жизнь дешевле, чем в Лондоне.",
+    "en": "The red-brick university where graphene was discovered. Strong in business and engineering, and cheaper to live in than London."
+   },
+   "requirements": {
+    "gpa": 4.5,
+    "ielts": 6.5,
+    "toefl": 90,
+    "sat": 1350
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-09-02"
+    },
+    {
+     "type": "regular",
+     "date": "2027-01-27"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-14"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-30"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-27"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "chevening",
+    "manchester-global-futures"
+   ],
+   "programs": [
+    {
+     "id": "manchester-bsc-ai",
+     "name": "BSc Artificial Intelligence",
+     "field": "artificial-intelligence",
+     "degree": "bachelor",
+     "durationYears": 3
+    },
+    {
+     "id": "manchester-msc-acs",
+     "name": "MSc Advanced Computer Science",
+     "field": "computer-science",
+     "degree": "master",
+     "durationYears": 1
+    }
+   ]
+  },
+  {
+   "id": "tokyo",
+   "name": "University of Tokyo",
+   "shortName": "UTokyo",
+   "country": "JP",
+   "city": {
+    "uz": "Tokio",
+    "ru": "Токио",
+    "en": "Tokyo"
+   },
+   "rank": 36,
+   "founded": 1877,
+   "students": 28000,
+   "website": "https://www.u-tokyo.ac.jp/en",
+   "acceptanceRate": 30,
+   "tuitionUsd": {
+    "min": 3600,
+    "max": 4200
+   },
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "intakeMonths": [
+    4,
+    10
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "physics",
+    "mechanical-engineering",
+    "electrical-engineering",
+    "computer-science",
+    "economics",
+    "environmental-science"
+   ],
+   "description": {
+    "uz": "Yaponiyaning bosh universiteti. Ingliz tilidagi PEAK dasturi bor, MEXT stipendiyasi bilan esa oʻqish bepul boʻlishi mumkin.",
+    "ru": "Главный университет Японии. Есть англоязычная программа PEAK, а со стипендией MEXT обучение может быть бесплатным.",
+    "en": "Japan’s flagship university. It offers the English-taught PEAK programme, and the MEXT scholarship can make study free."
+   },
+   "requirements": {
+    "gpa": 4.7,
+    "ielts": 7,
+    "toefl": 100,
+    "sat": 1450
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-10-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "regular",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-08-30"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "mext"
+   ],
+   "programs": []
+  },
+  {
+   "id": "snu",
+   "name": "Seoul National University",
+   "shortName": "SNU",
+   "country": "KR",
+   "city": {
+    "uz": "Seul",
+    "ru": "Сеул",
+    "en": "Seoul"
+   },
+   "rank": 38,
+   "founded": 1946,
+   "students": 28000,
+   "website": "https://en.snu.ac.kr",
+   "acceptanceRate": 25,
+   "tuitionUsd": {
+    "min": 4500,
+    "max": 7500
+   },
+   "languages": [
+    "ko",
+    "en"
+   ],
+   "intakeMonths": [
+    3,
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "electrical-engineering",
+    "computer-science",
+    "business",
+    "economics",
+    "medicine",
+    "international-relations"
+   ],
+   "description": {
+    "uz": "Janubiy Koreyaning eng nufuzli universiteti. GKS orqali oʻzbekistonlik talabalar har yili bu yerda grant asosida oʻqiydi.",
+    "ru": "Самый престижный вуз Южной Кореи. По программе GKS студенты из Узбекистана ежегодно учатся здесь на гранте.",
+    "en": "South Korea’s most prestigious university. Students from Uzbekistan study here on GKS grants every year."
+   },
+   "requirements": {
+    "gpa": 4.6,
+    "ielts": 6,
+    "toefl": 88,
+    "notes": {
+     "uz": "Koreys tilidagi dasturlar uchun TOPIK 3+ kerak.",
+     "ru": "Для программ на корейском нужен TOPIK 3+.",
+     "en": "Korean-taught programmes require TOPIK level 3+."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "scholarship",
+     "date": "2027-03-10"
+    },
+    {
+     "type": "application-open",
+     "date": "2027-03-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-04-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-06-30"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-31"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-01"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "gks"
+   ],
+   "programs": []
+  },
+  {
+   "id": "delft",
+   "name": "Delft University of Technology",
+   "shortName": "TU Delft",
+   "country": "NL",
+   "city": {
+    "uz": "Delft",
+    "ru": "Делфт",
+    "en": "Delft"
+   },
+   "rank": 47,
+   "founded": 1842,
+   "students": 27000,
+   "website": "https://www.tudelft.nl",
+   "acceptanceRate": 60,
+   "tuitionUsd": {
+    "min": 18000,
+    "max": 23000
+   },
+   "languages": [
+    "en",
+    "nl"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "civil-engineering",
+    "mechanical-engineering",
+    "architecture",
+    "electrical-engineering",
+    "computer-science",
+    "environmental-science",
+    "cybersecurity"
+   ],
+   "description": {
+    "uz": "Niderlandiyaning eng yirik texnika universiteti. Arxitektura va suv muhandisligi boʻyicha dunyoda yetakchi.",
+    "ru": "Крупнейший технический вуз Нидерландов, мировой лидер в архитектуре и гидротехнике.",
+    "en": "The largest technical university in the Netherlands and a world leader in architecture and water engineering."
+   },
+   "requirements": {
+    "gpa": 4.6,
+    "ielts": 6.5,
+    "toefl": 90
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-03-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-20"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "holland-scholarship"
+   ],
+   "programs": [
+    {
+     "id": "delft-cse",
+     "name": "BSc Computer Science and Engineering",
+     "field": "computer-science",
+     "degree": "bachelor",
+     "durationYears": 3
+    },
+    {
+     "id": "delft-msc-cs-cyber",
+     "name": "MSc Computer Science, Cyber Security specialisation",
+     "field": "cybersecurity",
+     "degree": "master",
+     "durationYears": 2
+    }
+   ]
+  },
+  {
+   "id": "kaist",
+   "name": "KAIST",
+   "shortName": "KAIST",
+   "country": "KR",
+   "city": {
+    "uz": "Tejon",
+    "ru": "Тэджон",
+    "en": "Daejeon"
+   },
+   "rank": 53,
+   "founded": 1971,
+   "students": 11000,
+   "website": "https://www.kaist.ac.kr/en",
+   "acceptanceRate": 20,
+   "tuitionUsd": {
+    "min": 0,
+    "max": 7000
+   },
+   "languages": [
+    "en",
+    "ko"
+   ],
+   "intakeMonths": [
+    9,
+    3
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "physics",
+    "chemistry",
+    "data-science",
+    "artificial-intelligence"
+   ],
+   "description": {
+    "uz": "Koreyaning ilm-fan va texnologiya instituti. Darslar asosan ingliz tilida, xalqaro talabalarning aksariyati toʻliq grant oladi.",
+    "ru": "Корейский институт науки и технологий. Обучение в основном на английском, большинство иностранцев получают полный грант.",
+    "en": "Korea’s institute of science and technology. Teaching is mostly in English and most international students get a full grant."
+   },
+   "requirements": {
+    "gpa": 4.6,
+    "ielts": 6.5,
+    "toefl": 83
+   },
+   "deadlines": [
+    {
+     "type": "scholarship",
+     "date": "2027-03-10"
+    },
+    {
+     "type": "application-open",
+     "date": "2027-03-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-04-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-06-30"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-31"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-01"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "kaist-international",
+    "gks"
+   ],
+   "programs": [
+    {
+     "id": "kaist-ms-ai",
+     "name": "MS in Artificial Intelligence (Kim Jaechul Graduate School of AI)",
+     "field": "artificial-intelligence",
+     "degree": "master",
+     "durationYears": 2
+    }
+   ]
+  },
+  {
+   "id": "amsterdam",
+   "name": "University of Amsterdam",
+   "shortName": "UvA",
+   "country": "NL",
+   "city": {
+    "uz": "Amsterdam",
+    "ru": "Амстердам",
+    "en": "Amsterdam"
+   },
+   "rank": 53,
+   "founded": 1632,
+   "students": 42000,
+   "website": "https://www.uva.nl/en",
+   "acceptanceRate": 45,
+   "tuitionUsd": {
+    "min": 16000,
+    "max": 21000
+   },
+   "languages": [
+    "en",
+    "nl"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "psychology",
+    "economics",
+    "business",
+    "journalism",
+    "law",
+    "political-science",
+    "data-science",
+    "artificial-intelligence"
+   ],
+   "description": {
+    "uz": "Ijtimoiy fanlar, kommunikatsiya va psixologiya boʻyicha Yevropadagi eng kuchli universitetlardan biri.",
+    "ru": "Один из сильнейших университетов Европы в социальных науках, коммуникациях и психологии.",
+    "en": "One of Europe’s strongest universities for social sciences, communication and psychology."
+   },
+   "requirements": {
+    "gpa": 4.5,
+    "ielts": 6.5,
+    "toefl": 92
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-03-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-20"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "amsterdam-merit"
+   ],
+   "programs": [
+    {
+     "id": "uva-msc-ai",
+     "name": "MSc Artificial Intelligence",
+     "field": "artificial-intelligence",
+     "degree": "master",
+     "durationYears": 2
+    }
+   ]
+  },
+  {
+   "id": "lmu",
+   "name": "Ludwig Maximilian University of Munich",
+   "shortName": "LMU",
+   "country": "DE",
+   "city": {
+    "uz": "Myunxen",
+    "ru": "Мюнхен",
+    "en": "Munich"
+   },
+   "rank": 58,
+   "founded": 1472,
+   "students": 52000,
+   "website": "https://www.lmu.de/en",
+   "acceptanceRate": 30,
+   "tuitionUsd": {
+    "min": 300,
+    "max": 400
+   },
+   "languages": [
+    "de",
+    "en"
+   ],
+   "intakeMonths": [
+    10,
+    4
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "medicine",
+    "law",
+    "economics",
+    "psychology",
+    "physics",
+    "biology",
+    "linguistics"
+   ],
+   "description": {
+    "uz": "Germaniyaning qadimiy klassik universiteti. Toʻlov faqat semestr badali — taxminan 150 €. Bakalavriat nemis tilida.",
+    "ru": "Старинный классический университет Германии. Платить нужно только семестровый взнос — около 150 €. Бакалавриат на немецком.",
+    "en": "A historic classical university in Germany. You only pay a semester fee of about €150. Bachelor’s study is in German."
+   },
+   "requirements": {
+    "gpa": 4.5,
+    "ielts": 6.5,
+    "toefl": 90,
+    "notes": {
+     "uz": "Nemis tilidagi dasturlar uchun TestDaF 4×4 yoki DSH-2.",
+     "ru": "Для программ на немецком — TestDaF 4×4 или DSH-2.",
+     "en": "German-taught programmes require TestDaF 4×4 or DSH-2."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-12-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2026-10-31"
+    },
+    {
+     "type": "regular",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-07-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-09-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-10-15"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "daad",
+    "el-yurt-umidi"
+   ],
+   "programs": []
+  },
+  {
+   "id": "malaya",
+   "name": "Universiti Malaya",
+   "shortName": "UM",
+   "country": "MY",
+   "city": {
+    "uz": "Kuala-Lumpur",
+    "ru": "Куала-Лумпур",
+    "en": "Kuala Lumpur"
+   },
+   "rank": 58,
+   "founded": 1905,
+   "students": 28000,
+   "website": "https://www.um.edu.my",
+   "acceptanceRate": 40,
+   "tuitionUsd": {
+    "min": 3500,
+    "max": 9000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9,
+    2
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "business",
+    "accounting",
+    "civil-engineering",
+    "medicine",
+    "economics"
+   ],
+   "description": {
+    "uz": "Malayziyaning eng qadimgi universiteti. Top-100 ichida, lekin oʻqish va yashash xarajatlari ancha past.",
+    "ru": "Старейший университет Малайзии. Входит в топ-100, при этом обучение и жизнь заметно дешевле.",
+    "en": "Malaysia’s oldest university: top-100 quality with much lower tuition and living costs."
+   },
+   "requirements": {
+    "gpa": 4.2,
+    "ielts": 6,
+    "toefl": 80
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-10-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "regular",
+     "date": "2027-02-28"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-06-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-08-30"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "malaysia-international"
+   ],
+   "programs": []
+  },
+  {
+   "id": "sorbonne",
+   "name": "Sorbonne University",
+   "shortName": "Sorbonne",
+   "country": "FR",
+   "city": {
+    "uz": "Parij",
+    "ru": "Париж",
+    "en": "Paris"
+   },
+   "rank": 72,
+   "founded": 1257,
+   "students": 55000,
+   "website": "https://www.sorbonne-universite.fr/en",
+   "acceptanceRate": 35,
+   "tuitionUsd": {
+    "min": 3100,
+    "max": 4300
+   },
+   "languages": [
+    "fr",
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "medicine",
+    "physics",
+    "mathematics",
+    "linguistics",
+    "biology",
+    "chemistry"
+   ],
+   "description": {
+    "uz": "Parij markazidagi tarixiy universitet. Davlat universiteti boʻlgani uchun toʻlov past, lekin koʻp dasturlar frantsuz tilida.",
+    "ru": "Исторический университет в центре Парижа. Как государственный вуз, берёт небольшую плату, но многие программы на французском.",
+    "en": "A historic university in central Paris. As a public university its fees are low, but many programmes are taught in French."
+   },
+   "requirements": {
+    "gpa": 4.4,
+    "ielts": 6.5,
+    "toefl": 85,
+    "notes": {
+     "uz": "Frantsuz tilidagi dasturlar uchun DELF B2.",
+     "ru": "Для программ на французском — DELF B2.",
+     "en": "French-taught programmes require DELF B2."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-03-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-20"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "eiffel"
+   ],
+   "programs": []
+  },
+  {
+   "id": "polimi",
+   "name": "Politecnico di Milano",
+   "shortName": "PoliMi",
+   "country": "IT",
+   "city": {
+    "uz": "Milan",
+    "ru": "Милан",
+    "en": "Milan"
+   },
+   "rank": 111,
+   "founded": 1863,
+   "students": 47000,
+   "website": "https://www.polimi.it/en",
+   "acceptanceRate": 30,
+   "tuitionUsd": {
+    "min": 1000,
+    "max": 4300
+   },
+   "languages": [
+    "en",
+    "it"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "architecture",
+    "design",
+    "mechanical-engineering",
+    "civil-engineering",
+    "computer-science",
+    "electrical-engineering"
+   ],
+   "description": {
+    "uz": "Italiyaning eng yirik texnika universiteti. Dizayn va arxitektura boʻyicha dunyoda top-10 ichida, toʻlov oilaning daromadiga bogʻliq.",
+    "ru": "Крупнейший технический вуз Италии, входит в мировой топ-10 по дизайну и архитектуре. Плата зависит от дохода семьи.",
+    "en": "Italy’s largest technical university, top-10 worldwide in design and architecture, with fees based on family income."
+   },
+   "requirements": {
+    "gpa": 4.3,
+    "ielts": 6,
+    "toefl": 80,
+    "sat": 1250,
+    "notes": {
+     "uz": "Bakalavriat uchun TOLC yoki SAT natijasi.",
+     "ru": "Для бакалавриата нужен TOLC или SAT.",
+     "en": "Bachelor’s entry uses TOLC or SAT results."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-03-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-20"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "dsu-lombardia"
+   ],
+   "programs": [
+    {
+     "id": "polimi-msc-cse",
+     "name": "MSc Computer Science and Engineering",
+     "field": "computer-science",
+     "degree": "master",
+     "durationYears": 2
+    }
+   ]
+  },
+  {
+   "id": "asu",
+   "name": "Arizona State University",
+   "shortName": "ASU",
+   "country": "US",
+   "city": {
+    "uz": "Tempe",
+    "ru": "Темпе",
+    "en": "Tempe"
+   },
+   "rank": 200,
+   "founded": 1885,
+   "students": 80000,
+   "website": "https://www.asu.edu",
+   "acceptanceRate": 90,
+   "tuitionUsd": {
+    "min": 32000,
+    "max": 35000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    8,
+    1
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "software-engineering",
+    "computer-science",
+    "business",
+    "journalism",
+    "environmental-science",
+    "design",
+    "cybersecurity",
+    "artificial-intelligence"
+   ],
+   "description": {
+    "uz": "AQShning eng innovatsion universiteti deb tan olingan. Qabul imkoniyati yuqori, xalqaro talabalar uchun avtomatik grantlar bor.",
+    "ru": "Признан самым инновационным университетом США. Высокие шансы на поступление и автоматические гранты для иностранцев.",
+    "en": "Ranked the most innovative university in the US, with high admission chances and automatic grants for international students."
+   },
+   "requirements": {
+    "gpa": 4,
+    "ielts": 6,
+    "toefl": 61,
+    "duolingo": 105,
+    "notes": {
+     "uz": "SAT ixtiyoriy.",
+     "ru": "SAT по желанию.",
+     "en": "SAT is optional."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-08-01"
+    },
+    {
+     "type": "early",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "regular",
+     "date": "2027-01-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-02-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-03-28"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-05-01"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-01"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "new-american-university"
+   ],
+   "programs": [
+    {
+     "id": "asu-bs-cyber",
+     "name": "BS Cybersecurity",
+     "field": "cybersecurity",
+     "degree": "bachelor",
+     "durationYears": 4
+    },
+    {
+     "id": "asu-bs-ai",
+     "name": "BS Artificial Intelligence",
+     "field": "artificial-intelligence",
+     "degree": "bachelor",
+     "durationYears": 4
+    }
+   ]
+  },
+  {
+   "id": "warsaw",
+   "name": "University of Warsaw",
+   "shortName": "UW",
+   "country": "PL",
+   "city": {
+    "uz": "Varshava",
+    "ru": "Варшава",
+    "en": "Warsaw"
+   },
+   "rank": 258,
+   "founded": 1816,
+   "students": 40000,
+   "website": "https://en.uw.edu.pl",
+   "acceptanceRate": 55,
+   "tuitionUsd": {
+    "min": 2500,
+    "max": 4000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "international-relations",
+    "economics",
+    "computer-science",
+    "mathematics",
+    "psychology",
+    "law"
+   ],
+   "description": {
+    "uz": "Polshaning eng kuchli universiteti. Yevropa diplomi arzon narxda, Oʻzbekistondan kelgan talabalar jamoasi katta.",
+    "ru": "Сильнейший университет Польши: европейский диплом по доступной цене и большое сообщество студентов из Узбекистана.",
+    "en": "Poland’s top university: an EU degree at an affordable price, with a large community of students from Uzbekistan."
+   },
+   "requirements": {
+    "gpa": 4,
+    "ielts": 6,
+    "toefl": 80
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-03-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-20"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "nawa"
+   ],
+   "programs": []
+  },
+  {
+   "id": "metu",
+   "name": "Middle East Technical University",
+   "shortName": "METU",
+   "country": "TR",
+   "city": {
+    "uz": "Anqara",
+    "ru": "Анкара",
+    "en": "Ankara"
+   },
+   "rank": 350,
+   "founded": 1956,
+   "students": 29000,
+   "website": "https://www.metu.edu.tr",
+   "acceptanceRate": 35,
+   "tuitionUsd": {
+    "min": 2000,
+    "max": 3500
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "civil-engineering",
+    "mechanical-engineering",
+    "electrical-engineering",
+    "computer-science",
+    "architecture",
+    "economics",
+    "cybersecurity"
+   ],
+   "description": {
+    "uz": "Turkiyaning eng kuchli texnika universiteti. Barcha darslar ingliz tilida, Türkiye Bursları bilan oʻqish bepul.",
+    "ru": "Сильнейший технический вуз Турции. Все занятия на английском, со стипендией Türkiye Bursları обучение бесплатное.",
+    "en": "Turkey’s strongest technical university. All teaching is in English, and Türkiye Scholarships make it free."
+   },
+   "requirements": {
+    "gpa": 4.3,
+    "ielts": 6.5,
+    "toefl": 79,
+    "sat": 1250
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-08-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-06"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "turkiye-burslari"
+   ],
+   "programs": [
+    {
+     "id": "metu-msc-cyber",
+     "name": "MSc Cyber Security",
+     "field": "cybersecurity",
+     "degree": "master",
+     "durationYears": 2
+    }
+   ]
+  },
+  {
+   "id": "koc",
+   "name": "Koç University",
+   "shortName": "Koç",
+   "country": "TR",
+   "city": {
+    "uz": "Istanbul",
+    "ru": "Стамбул",
+    "en": "Istanbul"
+   },
+   "rank": 412,
+   "founded": 1993,
+   "students": 8000,
+   "website": "https://www.ku.edu.tr/en",
+   "acceptanceRate": 25,
+   "tuitionUsd": {
+    "min": 23000,
+    "max": 26000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "business",
+    "economics",
+    "law",
+    "medicine",
+    "international-relations",
+    "computer-science"
+   ],
+   "description": {
+    "uz": "Istanbuldagi xususiy tadqiqot universiteti. Xalqaro talabalarning katta qismi 50–100% grant oladi.",
+    "ru": "Частный исследовательский университет в Стамбуле. Большинство иностранных студентов получают грант 50–100%.",
+    "en": "A private research university in Istanbul where most international students receive a 50–100% grant."
+   },
+   "requirements": {
+    "gpa": 4.5,
+    "ielts": 6.5,
+    "toefl": 80,
+    "sat": 1300
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-08-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-06"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "test-scores",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "koc-merit"
+   ],
+   "programs": []
+  },
+  {
+   "id": "ctu-prague",
+   "name": "Czech Technical University in Prague",
+   "shortName": "ČVUT",
+   "country": "CZ",
+   "city": {
+    "uz": "Praga",
+    "ru": "Прага",
+    "en": "Prague"
+   },
+   "rank": 431,
+   "founded": 1707,
+   "students": 16000,
+   "website": "https://www.cvut.cz/en",
+   "acceptanceRate": 60,
+   "tuitionUsd": {
+    "min": 0,
+    "max": 6000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "computer-science",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "civil-engineering",
+    "architecture"
+   ],
+   "description": {
+    "uz": "Markaziy Yevropadagi eng qadimgi texnika universitetlaridan biri. Chex tilida oʻqish bepul, ingliz tilida esa arzon.",
+    "ru": "Один из старейших технических вузов Центральной Европы. На чешском учиться бесплатно, на английском — недорого.",
+    "en": "One of Central Europe’s oldest technical universities. Study in Czech is free and English-taught programmes are affordable."
+   },
+   "requirements": {
+    "gpa": 4,
+    "ielts": 5.5,
+    "toefl": 72
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-03-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-20"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [],
+   "programs": []
+  },
+  {
+   "id": "inha",
+   "name": "Inha University",
+   "shortName": "Inha",
+   "country": "KR",
+   "city": {
+    "uz": "Inchxon",
+    "ru": "Инчхон",
+    "en": "Incheon"
+   },
+   "rank": 541,
+   "founded": 1954,
+   "students": 22000,
+   "website": "https://eng.inha.ac.kr",
+   "acceptanceRate": 50,
+   "tuitionUsd": {
+    "min": 4800,
+    "max": 6500
+   },
+   "languages": [
+    "ko",
+    "en"
+   ],
+   "intakeMonths": [
+    3,
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "logistics",
+    "mechanical-engineering",
+    "computer-science",
+    "business",
+    "electrical-engineering"
+   ],
+   "description": {
+    "uz": "Logistika va aviatsiya muhandisligi boʻyicha kuchli Koreya universiteti. Toshkentda filiali bor.",
+    "ru": "Корейский университет, сильный в логистике и авиаинженерии. Имеет филиал в Ташкенте.",
+    "en": "A Korean university strong in logistics and aerospace engineering, with a branch campus in Tashkent."
+   },
+   "requirements": {
+    "gpa": 4,
+    "ielts": 5.5,
+    "toefl": 71
+   },
+   "deadlines": [
+    {
+     "type": "scholarship",
+     "date": "2027-03-10"
+    },
+    {
+     "type": "application-open",
+     "date": "2027-03-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-04-15"
+    },
+    {
+     "type": "decision",
+     "date": "2027-06-30"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-07-31"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-01"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "gks",
+    "inha-international"
+   ],
+   "programs": []
+  },
+  {
+   "id": "bme",
+   "name": "Budapest University of Technology and Economics",
+   "shortName": "BME",
+   "country": "HU",
+   "city": {
+    "uz": "Budapesht",
+    "ru": "Будапешт",
+    "en": "Budapest"
+   },
+   "rank": 621,
+   "founded": 1782,
+   "students": 21000,
+   "website": "https://www.bme.hu/en",
+   "acceptanceRate": 55,
+   "tuitionUsd": {
+    "min": 6000,
+    "max": 8000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "civil-engineering",
+    "mechanical-engineering",
+    "electrical-engineering",
+    "computer-science",
+    "architecture",
+    "chemistry"
+   ],
+   "description": {
+    "uz": "Vengriyaning yetakchi texnika universiteti. Stipendium Hungaricum orqali oʻzbekistonlik talabalar koʻp yillardan beri shu yerda oʻqiydi.",
+    "ru": "Ведущий технический вуз Венгрии. Студенты из Узбекистана много лет учатся здесь по Stipendium Hungaricum.",
+    "en": "Hungary’s leading technical university, where students from Uzbekistan have studied on Stipendium Hungaricum for years."
+   },
+   "requirements": {
+    "gpa": 4,
+    "ielts": 5.5,
+    "toefl": 72
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-08-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-06"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "portfolio",
+     "required": true
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "stipendium-hungaricum"
+   ],
+   "programs": [
+    {
+     "id": "bme-ce",
+     "name": "BSc Computer Engineering",
+     "field": "computer-science",
+     "degree": "bachelor",
+     "durationYears": 3.5
+    }
+   ]
+  },
+  {
+   "id": "debrecen",
+   "name": "University of Debrecen",
+   "shortName": "Debrecen",
+   "country": "HU",
+   "city": {
+    "uz": "Debretsen",
+    "ru": "Дебрецен",
+    "en": "Debrecen"
+   },
+   "rank": 651,
+   "founded": 1912,
+   "students": 28000,
+   "website": "https://edu.unideb.hu",
+   "acceptanceRate": 60,
+   "tuitionUsd": {
+    "min": 6000,
+    "max": 18000
+   },
+   "languages": [
+    "en"
+   ],
+   "intakeMonths": [
+    9
+   ],
+   "degreeLevels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "medicine",
+    "dentistry",
+    "pharmacy",
+    "nursing",
+    "agriculture",
+    "business"
+   ],
+   "description": {
+    "uz": "Ingliz tilidagi tibbiyot dasturlari bilan mashhur. Diplom Yevropa Ittifoqida tan olinadi, xalqaro talabalar ulushi katta.",
+    "ru": "Известен англоязычными медицинскими программами. Диплом признаётся в ЕС, доля иностранных студентов высокая.",
+    "en": "Known for English-taught medical programmes with EU-recognised degrees and a large international community."
+   },
+   "requirements": {
+    "gpa": 4,
+    "ielts": 5.5,
+    "toefl": 72,
+    "notes": {
+     "uz": "Tibbiyot uchun biologiya va kimyo boʻyicha kirish imtihoni.",
+     "ru": "Для медицины — вступительный экзамен по биологии и химии.",
+     "en": "Medicine requires an entrance exam in biology and chemistry."
+    }
+   },
+   "deadlines": [
+    {
+     "type": "application-open",
+     "date": "2026-11-01"
+    },
+    {
+     "type": "scholarship",
+     "date": "2027-01-15"
+    },
+    {
+     "type": "regular",
+     "date": "2027-05-31"
+    },
+    {
+     "type": "decision",
+     "date": "2027-07-15"
+    },
+    {
+     "type": "enrollment",
+     "date": "2027-08-15"
+    },
+    {
+     "type": "classes-start",
+     "date": "2027-09-06"
+    }
+   ],
+   "documents": [
+    {
+     "type": "transcript",
+     "required": true
+    },
+    {
+     "type": "passport",
+     "required": true
+    },
+    {
+     "type": "language-certificate",
+     "required": true
+    },
+    {
+     "type": "motivation-letter",
+     "required": true
+    },
+    {
+     "type": "recommendation-letters",
+     "required": true
+    },
+    {
+     "type": "cv",
+     "required": false
+    },
+    {
+     "type": "diploma",
+     "required": false
+    },
+    {
+     "type": "research-proposal",
+     "required": false
+    },
+    {
+     "type": "financial-proof",
+     "required": false
+    }
+   ],
+   "scholarships": [
+    "stipendium-hungaricum"
+   ],
+   "programs": []
+  }
+ ],
+ "dtmCycle": [
+  {
+   "type": "application-open",
+   "date": "2027-06-01"
+  },
+  {
+   "type": "dtm-registration",
+   "date": "2027-07-05"
+  },
+  {
+   "type": "dtm-exam",
+   "date": "2027-07-20"
+  },
+  {
+   "type": "decision",
+   "date": "2027-08-15"
+  },
+  {
+   "type": "enrollment",
+   "date": "2027-08-25"
+  },
+  {
+   "type": "classes-start",
+   "date": "2027-09-02"
+  }
+ ],
+ "internalCycle": [
+  {
+   "type": "application-open",
+   "date": "2027-03-01"
+  },
+  {
+   "type": "regular",
+   "date": "2027-07-31"
+  },
+  {
+   "type": "decision",
+   "date": "2027-08-15"
+  },
+  {
+   "type": "classes-start",
+   "date": "2027-09-15"
+  }
+ ],
+ "dtmScholarships": [
+  "state-grant",
+  "presidential"
+ ],
+ "branchOverlays": {
+  "wiut": {
+   "tuitionUsd": {
+    "min": 3800,
+    "max": 5200
+   },
+   "requirements": {
+    "gpa": 4,
+    "ielts": 6,
+    "internalExam": true
+   }
+  },
+  "inha-tashkent": {
+   "tuitionUsd": {
+    "min": 3200,
+    "max": 3800
+   },
+   "requirements": {
+    "gpa": 4.2,
+    "ielts": 5.5,
+    "internalExam": true
+   }
+  },
+  "turin": {
+   "tuitionUsd": {
+    "min": 2200,
+    "max": 3000
+   },
+   "requirements": {
+    "gpa": 4,
+    "ielts": 5.5,
+    "internalExam": true
+   }
+  },
+  "mdis": {
+   "tuitionUsd": {
+    "min": 2400,
+    "max": 3200
+   },
+   "requirements": {
+    "gpa": 3.8,
+    "ielts": 5.5,
+    "internalExam": true
+   }
+  }
+ },
+ "branchAdmission": {
+  "wiut": {
+   "exams": [
+    "test-math-english",
+    "foundation"
+   ],
+   "english": {
+    "ielts": 6
+   },
+   "accepts": [
+    "sat"
+   ]
+  },
+  "inha-tashkent": {
+   "exams": [
+    "test-math-english"
+   ],
+   "english": {
+    "ielts": 5.5
+   },
+   "accepts": [
+    "sat"
+   ]
+  },
+  "turin": {
+   "exams": [
+    "test-math-physics",
+    "foundation"
+   ],
+   "english": {
+    "ielts": 5.5
+   }
+  },
+  "mdis": {
+   "exams": [
+    "english-test",
+    "interview",
+    "foundation"
+   ],
+   "english": {
+    "ielts": 5.5
+   }
+  },
+  "amity": {
+   "exams": [
+    "test-general",
+    "interview"
+   ],
+   "english": {
+    "ielts": 5.5
+   }
+  },
+  "webster": {
+   "exams": [
+    "essay",
+    "interview"
+   ],
+   "english": {
+    "ielts": 6,
+    "toefl": 79,
+    "duolingo": 105
+   },
+   "accepts": [
+    "sat-optional"
+   ]
+  },
+  "ajou": {
+   "exams": [
+    "test-math-english"
+   ],
+   "english": {
+    "ielts": 5.5
+   }
+  },
+  "bucheon": {
+   "exams": [
+    "english-test",
+    "interview"
+   ],
+   "english": {
+    "ielts": 5
+   }
+  },
+  "akfa": {
+   "exams": [
+    "test-math-english",
+    "interview"
+   ],
+   "english": {
+    "ielts": 5.5
+   },
+   "accepts": [
+    "sat"
+   ]
+  },
+  "millat-umidi": {
+   "exams": [
+    "test-math-english",
+    "interview"
+   ],
+   "english": {
+    "ielts": 5.5
+   }
+  },
+  "newuu": {
+   "exams": [
+    "test-math-english",
+    "interview"
+   ],
+   "english": {
+    "ielts": 5.5
+   },
+   "accepts": [
+    "sat"
+   ]
+  },
+  "msu-tashkent": {
+   "exams": [
+    "russian-exams"
+   ],
+   "language": "Русский язык"
+  },
+  "gubkin-tashkent": {
+   "exams": [
+    "russian-exams"
+   ],
+   "language": "Русский язык"
+  },
+  "mpei-tashkent": {
+   "exams": [
+    "russian-exams"
+   ],
+   "language": "Русский язык"
+  },
+  "bmu": {
+   "exams": [
+    "english-test",
+    "interview",
+    "foundation"
+   ],
+   "english": {
+    "ielts": 5.5
+   }
+  }
+ },
+ "countryRules": {
+  "US": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 80,
+     "duolingo": 110
+    },
+    "exams": [
+     "sat",
+     "act",
+     "essay"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 7,
+     "toefl": 90,
+     "duolingo": 120
+    },
+    "exams": [
+     "gre",
+     "gmat"
+    ]
+   },
+   "portal": {
+    "name": "Common App",
+    "url": "https://www.commonapp.org"
+   },
+   "window": [
+    9,
+    1
+   ]
+  },
+  "GB": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "a-levels",
+     "foundation"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "portal": {
+    "name": "UCAS",
+    "url": "https://www.ucas.com"
+   },
+   "window": [
+    9,
+    1
+   ]
+  },
+  "CA": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 86,
+     "duolingo": 115
+    },
+    "exams": [
+     "sat-optional"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    10,
+    2
+   ]
+  },
+  "AU": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "foundation"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": []
+   },
+   "window": [
+    6,
+    11
+   ]
+  },
+  "NZ": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "foundation"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": []
+   },
+   "window": [
+    6,
+    11
+   ]
+  },
+  "DE": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "studienkolleg"
+    ],
+    "language": "TestDaF 4×4 / DSH-2"
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "TestDaF 4×4 / DSH-2"
+   },
+   "portal": {
+    "name": "uni-assist",
+    "url": "https://www.uni-assist.de"
+   },
+   "window": [
+    4,
+    7
+   ]
+  },
+  "AT": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "studienkolleg"
+    ],
+    "language": "ÖSD / Goethe B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [],
+    "language": "ÖSD / Goethe B2"
+   },
+   "window": [
+    3,
+    9
+   ]
+  },
+  "CH": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "Deutsch / Français C1"
+   },
+   "master": {
+    "english": {
+     "ielts": 7,
+     "toefl": 100
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    11,
+    4
+   ]
+  },
+  "FR": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "DELF / TCF B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "DELF / TCF B2"
+   },
+   "window": [
+    10,
+    1
+   ],
+   "portal": {
+    "name": "Campus France",
+    "url": "https://www.campusfrance.org"
+   }
+  },
+  "IT": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "entrance-exam",
+     "imat"
+    ],
+    "language": "CILS / CELI B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "portal": {
+    "name": "Universitaly",
+    "url": "https://www.universitaly.it"
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "ES": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "DELE B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "DELE B2"
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "PT": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "CAPLE B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "CAPLE B2"
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "NL": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "foundation"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    10,
+    5
+   ],
+   "portal": {
+    "name": "Studielink",
+    "url": "https://www.studielink.nl"
+   }
+  },
+  "BE": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "Français / Nederlands B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "Français / Nederlands B2"
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "IE": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "SE": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    10,
+    1
+   ],
+   "portal": {
+    "name": "University Admissions",
+    "url": "https://www.universityadmissions.se"
+   }
+  },
+  "FI": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    12,
+    1
+   ],
+   "portal": {
+    "name": "Studyinfo",
+    "url": "https://studyinfo.fi"
+   }
+  },
+  "DK": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "NO": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "PL": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "Polski B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "Polski B2"
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "CZ": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "Čeština B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "Čeština B2"
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "SK": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "Slovenčina B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "Slovenčina B2"
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "HU": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    11,
+    1
+   ],
+   "portal": {
+    "name": "Stipendium Hungaricum",
+    "url": "https://stipendiumhungaricum.hu"
+   }
+  },
+  "RO": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "Română B2"
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "gre-some"
+    ],
+    "language": "Română B2"
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "LV": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "LT": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "EE": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    1,
+    5
+   ]
+  },
+  "TR": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "yos",
+     "sat"
+    ],
+    "language": "TÖMER C1"
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "national-exam"
+    ]
+   },
+   "portal": {
+    "name": "Türkiye Burslari",
+    "url": "https://www.turkiyeburslari.gov.tr"
+   },
+   "window": [
+    1,
+    7
+   ]
+  },
+  "KR": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "essay",
+     "interview"
+    ],
+    "language": "TOPIK 3+"
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "interview"
+    ],
+    "language": "TOPIK 4+"
+   },
+   "portal": {
+    "name": "Study in Korea",
+    "url": "https://www.studyinkorea.go.kr"
+   },
+   "window": [
+    9,
+    11
+   ]
+  },
+  "JP": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "eju",
+     "sat-optional"
+    ],
+    "language": "JLPT N2"
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam",
+     "gre-some"
+    ]
+   },
+   "portal": {
+    "name": "Study in Japan",
+    "url": "https://www.studyinjapan.go.jp"
+   },
+   "window": [
+    10,
+    1
+   ]
+  },
+  "CN": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "entrance-exam",
+     "interview"
+    ],
+    "language": "HSK 4–5"
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "interview"
+    ],
+    "language": "HSK 5"
+   },
+   "portal": {
+    "name": "Study in China",
+    "url": "https://www.campuschina.org"
+   },
+   "window": [
+    11,
+    4
+   ]
+  },
+  "TW": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "essay"
+    ],
+    "language": "TOCFL B1"
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": []
+   },
+   "window": [
+    12,
+    3
+   ]
+  },
+  "HK": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "sat",
+     "a-levels"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    10,
+    1
+   ]
+  },
+  "SG": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "sat",
+     "a-levels"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    10,
+    3
+   ]
+  },
+  "MY": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "foundation"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": []
+   },
+   "window": [
+    1,
+    8
+   ]
+  },
+  "IN": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "window": [
+    1,
+    6
+   ]
+  },
+  "AE": {
+   "bachelor": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "sat-optional"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some",
+     "gmat"
+    ]
+   },
+   "window": [
+    10,
+    5
+   ]
+  },
+  "QA": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "sat"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    10,
+    2
+   ]
+  },
+  "SA": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "national-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6,
+     "toefl": 80,
+     "duolingo": 105
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    1,
+    4
+   ]
+  },
+  "IL": {
+   "bachelor": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 6.5,
+     "toefl": 90,
+     "duolingo": 115
+    },
+    "exams": [
+     "gre-some"
+    ]
+   },
+   "window": [
+    11,
+    3
+   ]
+  },
+  "RU": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "russian-exams"
+    ],
+    "language": "ТРКИ-1 (B1)"
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ],
+    "language": "ТРКИ-1 (B1)"
+   },
+   "portal": {
+    "name": "Education in Russia",
+    "url": "https://education-in-russia.com"
+   },
+   "window": [
+    6,
+    7
+   ]
+  },
+  "KZ": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "national-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "window": [
+    6,
+    8
+   ]
+  },
+  "KG": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "national-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "window": [
+    6,
+    8
+   ]
+  },
+  "AZ": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "window": [
+    5,
+    8
+   ]
+  },
+  "GE": {
+   "bachelor": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "master": {
+    "english": {
+     "ielts": 5.5,
+     "toefl": 72,
+     "duolingo": 95
+    },
+    "exams": [
+     "entrance-exam"
+    ]
+   },
+   "window": [
+    5,
+    8
+   ]
+  }
+ },
+ "defaultRules": {
+  "bachelor": {
+   "english": {
+    "ielts": 6,
+    "toefl": 80,
+    "duolingo": 105
+   },
+   "exams": [
+    "entrance-exam"
+   ]
+  },
+  "master": {
+   "english": {
+    "ielts": 6.5,
+    "toefl": 90,
+    "duolingo": 115
+   },
+   "exams": [
+    "gre-some"
+   ]
+  },
+  "window": [
+   1,
+   5
+  ]
+ },
+ "localDocuments": {
+  "dtm": [
+   {
+    "type": "passport",
+    "required": true
+   },
+   {
+    "type": "diploma",
+    "required": true
+   },
+   {
+    "type": "photo",
+    "required": true
+   },
+   {
+    "type": "dtm-certificate",
+    "required": true
+   },
+   {
+    "type": "medical-certificate",
+    "required": true
+   },
+   {
+    "type": "military-id",
+    "required": false
+   }
+  ],
+  "exam": [
+   {
+    "type": "passport",
+    "required": true
+   },
+   {
+    "type": "diploma",
+    "required": true
+   },
+   {
+    "type": "photo",
+    "required": true
+   },
+   {
+    "type": "medical-certificate",
+    "required": true
+   },
+   {
+    "type": "language-certificate",
+    "required": true
+   },
+   {
+    "type": "motivation-letter",
+    "required": false
+   },
+   {
+    "type": "military-id",
+    "required": false
+   }
+  ]
+ },
+ "prep": [
+  {
+   "track": "foreign",
+   "condition": null,
+   "monthsBefore": 18,
+   "position": 0,
+   "title": {
+    "uz": "Yoʻnalish va universitetlarni tanlang",
+    "ru": "Выберите направление и вузы",
+    "en": "Choose your field and shortlist"
+   },
+   "description": {
+    "uz": "Qiziqishlaringizga mos 5–8 ta universitet roʻyxatini tuzing, har birining talablari va muddatlarini yozib boring.",
+    "ru": "Составьте список из 5–8 вузов, подходящих вашим интересам, и выпишите требования и сроки каждого.",
+    "en": "Build a list of 5–8 universities that fit your interests and write down each one’s requirements and deadlines."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": "ielts",
+   "monthsBefore": 15,
+   "position": 1,
+   "title": {
+    "uz": "IELTS ga tayyorlanishni boshlang",
+    "ru": "Начните подготовку к IELTS",
+    "en": "Start preparing for IELTS"
+   },
+   "description": {
+    "uz": "Haftasiga kamida 6 soat ajrating: reading va listening uchun rasmiy testlar, writing uchun haftalik insho. Maqsad — universitet talab qilgan balldan 0.5 yuqori.",
+    "ru": "Выделяйте не меньше 6 часов в неделю: официальные тесты по reading и listening, еженедельное эссе для writing. Цель — на 0.5 выше балла, который требует вуз.",
+    "en": "Set aside at least 6 hours a week: official reading and listening tests, one essay a week for writing. Aim 0.5 above the score the university asks for."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": "sat",
+   "monthsBefore": 12,
+   "position": 2,
+   "title": {
+    "uz": "SAT uchun tayyorgarlik",
+    "ru": "Подготовка к SAT",
+    "en": "Prepare for SAT"
+   },
+   "description": {
+    "uz": "Bluebook ilovasidagi rasmiy mashq testlarini oyiga ikki marta ishlang, xatolar daftarini yuriting va matematikani mustahkamlang.",
+    "ru": "Проходите официальные пробные тесты в приложении Bluebook дважды в месяц, ведите тетрадь ошибок и подтяните математику.",
+    "en": "Take official practice tests in the Bluebook app twice a month, keep an error log and strengthen your math."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": null,
+   "monthsBefore": 10,
+   "position": 3,
+   "title": {
+    "uz": "Baholar va faollikni kuchaytiring",
+    "ru": "Укрепите оценки и активности",
+    "en": "Strengthen grades and activities"
+   },
+   "description": {
+    "uz": "Oʻrtacha bahongizni iloji boricha yuqori ushlang. Olimpiada, loyiha, volontyorlik yoki tadqiqot kabi 2–3 ta chuqur faollikni tanlang.",
+    "ru": "Держите средний балл как можно выше. Выберите 2–3 глубоких направления: олимпиады, проекты, волонтёрство или исследования.",
+    "en": "Keep your average grade as high as you can. Pick 2–3 meaningful activities: olympiads, projects, volunteering or research."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": null,
+   "monthsBefore": 8,
+   "position": 4,
+   "title": {
+    "uz": "Rasmiy imtihonlarni topshiring",
+    "ru": "Сдайте официальные экзамены",
+    "en": "Sit the official tests"
+   },
+   "description": {
+    "uz": "Til va standart testlarni muddatdan kamida 3 oy oldin topshiring— kerak boʻlsa qayta topshirishga vaqt qoladi.",
+    "ru": "Сдайте языковой и стандартизированный тесты минимум за 3 месяца до дедлайна, чтобы успеть пересдать.",
+    "en": "Take language and standardized tests at least 3 months before the deadline so there is time for a retake."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": null,
+   "monthsBefore": 6,
+   "position": 5,
+   "title": {
+    "uz": "Motivatsion xat va tavsiyanomalar",
+    "ru": "Мотивационное письмо и рекомендации",
+    "en": "Personal statement and references"
+   },
+   "description": {
+    "uz": "Motivatsion xatning birinchi qoralamasini yozing va 2 ta oʻqituvchidan tavsiyanoma soʻrang. Ularga kamida 1 oy vaqt bering.",
+    "ru": "Напишите первый черновик мотивационного письма и попросите рекомендации у двух учителей. Дайте им минимум месяц.",
+    "en": "Write a first draft of your personal statement and ask two teachers for references. Give them at least a month."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": "portfolio",
+   "monthsBefore": 5,
+   "position": 6,
+   "title": {
+    "uz": "Portfolio tayyorlang",
+    "ru": "Соберите портфолио",
+    "en": "Build your portfolio"
+   },
+   "description": {
+    "uz": "10–20 ta eng yaxshi ishingizni tanlang, har biriga qisqa izoh yozing va PDF koʻrinishida tayyorlang.",
+    "ru": "Отберите 10–20 лучших работ, добавьте короткое описание к каждой и соберите PDF.",
+    "en": "Select your 10–20 strongest pieces, add a short note to each and export a PDF."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": null,
+   "monthsBefore": 4,
+   "position": 7,
+   "title": {
+    "uz": "Hujjatlarni tarjima qiling",
+    "ru": "Переведите документы",
+    "en": "Translate your documents"
+   },
+   "description": {
+    "uz": "Attestat va transkriptni ingliz tiliga tarjima qilib, notarial tasdiqlating. Pasport muddatini tekshiring.",
+    "ru": "Переведите аттестат и транскрипт на английский и заверьте у нотариуса. Проверьте срок действия паспорта.",
+    "en": "Translate your school certificate and transcript into English and have them notarized. Check your passport’s expiry date."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": null,
+   "monthsBefore": 2,
+   "position": 8,
+   "title": {
+    "uz": "Arizani yuboring",
+    "ru": "Подайте заявку",
+    "en": "Submit the application"
+   },
+   "description": {
+    "uz": "Onlayn arizani toʻldiring, toʻlovni amalga oshiring va grant/stipendiya arizalarini ham shu vaqtda yuboring.",
+    "ru": "Заполните онлайн-заявку, оплатите сбор и одновременно подайте заявки на гранты и стипендии.",
+    "en": "Complete the online form, pay the fee and send scholarship applications at the same time."
+   }
+  },
+  {
+   "track": "foreign",
+   "condition": null,
+   "monthsBefore": 0,
+   "position": 9,
+   "title": {
+    "uz": "Taklifdan keyin: viza va moliya",
+    "ru": "После оффера: виза и финансы",
+    "en": "After the offer: visa and finances"
+   },
+   "description": {
+    "uz": "Taklifni qabul qiling, depozitni toʻlang, yotoqxonaga ariza bering va viza hujjatlarini yigʻishni boshlang.",
+    "ru": "Примите оффер, внесите депозит, подайте заявку на общежитие и начните собирать документы на визу.",
+    "en": "Accept the offer, pay the deposit, apply for housing and start gathering your visa documents."
+   }
+  },
+  {
+   "track": "local-dtm",
+   "condition": null,
+   "monthsBefore": 12,
+   "position": 0,
+   "title": {
+    "uz": "Yoʻnalish va fan blokini aniqlang",
+    "ru": "Определите направление и блок предметов",
+    "en": "Pick your programme and subject block"
+   },
+   "description": {
+    "uz": "Tanlangan yoʻnalish uchun DTM test fanlarini aniqlang va har biriga alohida reja tuzing.",
+    "ru": "Узнайте, какие предметы ДТМ сдаются на выбранное направление, и составьте план по каждому.",
+    "en": "Find out which DTM test subjects your programme requires and make a plan for each one."
+   }
+  },
+  {
+   "track": "local-dtm",
+   "condition": null,
+   "monthsBefore": 10,
+   "position": 1,
+   "title": {
+    "uz": "Oʻtish ballaridan yuqori maqsad qoʻying",
+    "ru": "Цельтесь выше проходного балла",
+    "en": "Aim above the passing score"
+   },
+   "description": {
+    "uz": "Yoʻnalishlar jadvalidagi oʻtgan yillar ballarini koʻrib chiqing va ulardan yuqori maqsad qoʻying. Har kuni 30–40 ta test yeching.",
+    "ru": "Посмотрите баллы прошлых лет в таблице направлений и ставьте цель выше них. Решайте 30–40 тестов в день.",
+    "en": "Check past passing scores in the directions table and aim above them. Solve 30–40 test questions a day."
+   }
+  },
+  {
+   "track": "local-dtm",
+   "condition": null,
+   "monthsBefore": 7,
+   "position": 2,
+   "title": {
+    "uz": "Chet tili sertifikati",
+    "ru": "Сертификат по иностранному языку",
+    "en": "Foreign language certificate"
+   },
+   "description": {
+    "uz": "IELTS yoki milliy sertifikat (CEFR B2 va yuqori) chet tili bloki uchun maksimal ball sifatida hisoblanishi mumkin. Joriy qoidalarni tekshiring.",
+    "ru": "IELTS или национальный сертификат (CEFR B2 и выше) может засчитываться как максимальный балл за блок иностранного языка. Проверьте актуальные правила.",
+    "en": "An IELTS or national certificate (CEFR B2 or higher) can count as full marks for the foreign-language block. Check the current rules."
+   }
+  },
+  {
+   "track": "local-dtm",
+   "condition": null,
+   "monthsBefore": 5,
+   "position": 3,
+   "title": {
+    "uz": "Har oy sinov testi",
+    "ru": "Пробный тест каждый месяц",
+    "en": "A mock test every month"
+   },
+   "description": {
+    "uz": "Haqiqiy vaqt sharoitida toʻliq sinov testini ishlang va natijalarni jadvalga yozib boring.",
+    "ru": "Решайте полный пробный тест в реальном времени и записывайте результаты в таблицу.",
+    "en": "Sit a full mock test under real timing and track your results in a table."
+   }
+  },
+  {
+   "track": "local-dtm",
+   "condition": null,
+   "monthsBefore": 2,
+   "position": 4,
+   "title": {
+    "uz": "my.uzbmb.uz da roʻyxatdan oʻting",
+    "ru": "Регистрация на my.uzbmb.uz",
+    "en": "Register on my.uzbmb.uz"
+   },
+   "description": {
+    "uz": "Roʻyxatdan oʻtish odatda iyun oyida ochiladi. 5 tagacha yoʻnalishni ustuvorlik tartibida tanlang.",
+    "ru": "Регистрация обычно открывается в июне. Выберите до 5 направлений в порядке приоритета.",
+    "en": "Registration usually opens in June. Choose up to 5 programmes in order of priority."
+   }
+  },
+  {
+   "track": "local-dtm",
+   "condition": null,
+   "monthsBefore": 0,
+   "position": 5,
+   "title": {
+    "uz": "Imtihon va natijalar",
+    "ru": "Экзамен и результаты",
+    "en": "Exam and results"
+   },
+   "description": {
+    "uz": "Imtihon kuni pasport va ruxsatnomani olib boring. Natijalar chiqqach, tavsiya etilganlar roʻyxatini kuzating.",
+    "ru": "В день экзамена возьмите паспорт и пропуск. После результатов следите за списками рекомендованных.",
+    "en": "Bring your passport and exam pass on test day. After results, watch the lists of recommended applicants."
+   }
+  },
+  {
+   "track": "local-exam",
+   "condition": null,
+   "monthsBefore": 12,
+   "position": 0,
+   "title": {
+    "uz": "Yoʻnalishni tanlang",
+    "ru": "Выберите направление",
+    "en": "Choose your programme"
+   },
+   "description": {
+    "uz": "Universitet saytidagi yoʻnalishlar va kirish imtihoni formatini oʻrganing, ochiq eshiklar kuniga boring.",
+    "ru": "Изучите направления и формат вступительного экзамена на сайте вуза, сходите на день открытых дверей.",
+    "en": "Study the programmes and entrance exam format on the university website and attend an open day."
+   }
+  },
+  {
+   "track": "local-exam",
+   "condition": "ielts",
+   "monthsBefore": 10,
+   "position": 1,
+   "title": {
+    "uz": "IELTS ga tayyorlaning",
+    "ru": "Готовьтесь к IELTS",
+    "en": "Prepare for IELTS"
+   },
+   "description": {
+    "uz": "Oʻqish ingliz tilida boʻladi: har kuni 1 soat ingliz tili, haftada bitta toʻliq mashq testi.",
+    "ru": "Обучение идёт на английском: по часу английского в день и один полный пробный тест в неделю.",
+    "en": "Teaching is in English: one hour of English a day and one full practice test a week."
+   }
+  },
+  {
+   "track": "local-exam",
+   "condition": null,
+   "monthsBefore": 6,
+   "position": 2,
+   "title": {
+    "uz": "Matematika va ichki testga tayyorgarlik",
+    "ru": "Математика и внутренний тест",
+    "en": "Maths and the internal test"
+   },
+   "description": {
+    "uz": "Universitetning namunaviy testlarini ishlang, matematik mantiq va esse yozishni mashq qiling.",
+    "ru": "Решайте образцы тестов университета, тренируйте математическую логику и написание эссе.",
+    "en": "Work through the university’s sample tests and practise mathematical reasoning and essay writing."
+   }
+  },
+  {
+   "track": "local-exam",
+   "condition": null,
+   "monthsBefore": 3,
+   "position": 3,
+   "title": {
+    "uz": "Onlayn ariza va imtihon",
+    "ru": "Онлайн-заявка и экзамен",
+    "en": "Online application and exam"
+   },
+   "description": {
+    "uz": "Sayt orqali roʻyxatdan oʻting, hujjatlarni yuklang va imtihon sanasini tanlang.",
+    "ru": "Зарегистрируйтесь на сайте, загрузите документы и выберите дату экзамена.",
+    "en": "Register on the website, upload your documents and book an exam date."
+   }
+  },
+  {
+   "track": "local-exam",
+   "condition": null,
+   "monthsBefore": 0,
+   "position": 4,
+   "title": {
+    "uz": "Shartnoma va toʻlov",
+    "ru": "Контракт и оплата",
+    "en": "Contract and payment"
+   },
+   "description": {
+    "uz": "Natijadan soʻng shartnomani imzolang va birinchi semestr toʻlovini amalga oshiring. Chegirmalar haqida soʻrang.",
+    "ru": "После результатов подпишите договор и оплатите первый семестр. Уточните возможные скидки.",
+    "en": "Once results are out, sign the contract and pay for the first semester. Ask about available discounts."
+   }
+  }
+ ]
+}

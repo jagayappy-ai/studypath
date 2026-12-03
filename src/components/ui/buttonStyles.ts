@@ -1,6 +1,6 @@
 import { cn } from '@/lib/cn';
 
-export type Variant = 'primary' | 'secondary' | 'ghost' | 'accent' | 'outline';
+export type Variant = 'primary' | 'secondary' | 'ghost' | 'accent' | 'outline' | 'danger';
 export type Size = 'sm' | 'md' | 'lg';
 
 const base =
@@ -12,6 +12,7 @@ const variants: Record<Variant, string> = {
   secondary: 'bg-primary-soft text-primary hover:bg-primary-soft/70',
   outline: 'border border-line bg-surface text-ink hover:border-muted/60',
   ghost: 'text-ink hover:bg-surface-2',
+  danger: 'bg-danger text-on-primary shadow-[var(--shadow-soft)] hover:brightness-95',
 };
 
 const sizes: Record<Size, string> = {

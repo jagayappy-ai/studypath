@@ -1,203 +1,226 @@
+import { supabase } from '@/lib/supabase';
 import type {
   CountryCode,
   DataMeta,
   Direction,
+  FieldId,
   FilterOptions,
+  NameSuggestion,
   Paginated,
   PhotoCredit,
+  ScoreRow,
   Section,
-  SortKey,
+  StudyForm,
   University,
   UniversityFilters,
 } from '@/types';
-import { normalize } from '@/lib/format';
-import { apiFetch, hasBackend, toQuery } from './apiClient';
-import { fetchDirections, fetchPhotoCredits, getStore } from './dataStore';
-import { searchRelevance } from './searchService';
+import {
+  type CardRow,
+  type RequirementLite,
+  type UniversityRow,
+  getReference,
+  must,
+  selectAll,
+  toProgram,
+  toScholarship,
+  toUniversity,
+} from './db';
 
 export const DEFAULT_PAGE_SIZE = 12;
 
-/** Text searched by the name filter: every known name, short name and city. */
-const haystack = new WeakMap<University, string>();
-function textOf(u: University): string {
-  let s = haystack.get(u);
-  if (!s) {
-    s = normalize(
-      [
-        u.name,
-        ...Object.values(u.names),
-        u.shortName,
-        u.city?.uz,
-        u.city?.ru,
-        u.city?.en,
-        u.partner?.name,
-      ]
-        .filter(Boolean)
-        .join(' '),
-    );
-    haystack.set(u, s);
-  }
-  return s;
-}
-
-function matches(u: University, f: UniversityFilters): boolean {
-  if (f.section && u.section !== f.section) return false;
-  if (f.query) {
-    const words = normalize(f.query).split(' ').filter(Boolean);
-    const hay = textOf(u);
-    if (!words.every((w) => hay.includes(w))) return false;
-  }
-  if (f.countries?.length && !f.countries.includes(u.country)) return false;
-  if (f.cities?.length && !(u.city && f.cities.includes(u.city.en))) return false;
-  // Unknown degree levels are not excluded: every university awards degrees.
-  if (f.degree && u.degreeLevels.length && !u.degreeLevels.includes(f.degree)) return false;
-  if (f.fields?.length && !f.fields.some((field) => u.fields.includes(field))) return false;
-  if (f.tuitionMin !== undefined && !(u.tuitionUsd && u.tuitionUsd.max >= f.tuitionMin))
-    return false;
-  if (f.tuitionMax !== undefined && !(u.tuitionUsd && u.tuitionUsd.min <= f.tuitionMax))
-    return false;
-  if (f.scholarship && !u.hasScholarship) return false;
-  if (f.intakeMonth && !u.intakeMonths.includes(f.intakeMonth)) return false;
-  if (f.language && !u.languages.includes(f.language)) return false;
-  if (f.rankMin !== undefined && !(u.rank !== undefined && u.rank >= f.rankMin)) return false;
-  if (f.rankMax !== undefined && !(u.rank !== undefined && u.rank <= f.rankMax)) return false;
-  if (f.ownership && u.ownership !== f.ownership) return false;
-  return true;
-}
-
-/** Compares optional numbers, always putting missing values last. */
-const by =
-  (get: (u: University) => number | undefined, dir: 1 | -1) => (a: University, b: University) => {
-    const x = get(a);
-    const y = get(b);
-    if (x === undefined && y === undefined) return 0;
-    if (x === undefined) return 1;
-    if (y === undefined) return -1;
-    return (x - y) * dir;
-  };
-
-const recommended = (a: University, b: University) =>
-  by((u) => u.rank, 1)(a, b) ||
-  by((u) => u.scoreRange?.[1], -1)(a, b) ||
-  b.notability - a.notability ||
-  a.name.localeCompare(b.name);
-
-const SORTERS: Record<SortKey, (a: University, b: University) => number> = {
-  rank: recommended,
-  name: (a, b) => a.name.localeCompare(b.name),
-  'tuition-asc': (a, b) => by((u) => u.tuitionUsd?.min, 1)(a, b) || recommended(a, b),
-  'tuition-desc': (a, b) => by((u) => u.tuitionUsd?.max, -1)(a, b) || recommended(a, b),
-  'acceptance-desc': (a, b) => by((u) => u.acceptanceRate, -1)(a, b) || recommended(a, b),
-  'acceptance-asc': (a, b) => by((u) => u.acceptanceRate, 1)(a, b) || recommended(a, b),
-  'score-desc': (a, b) => by((u) => u.scoreRange?.[1], -1)(a, b) || recommended(a, b),
-  'score-asc': (a, b) => by((u) => u.scoreRange?.[0], 1)(a, b) || recommended(a, b),
-};
-
-/** Filtered, sorted and paginated list of universities. */
+/** Filtered, sorted and paginated list of universities (filtered in the database). */
 export async function getUniversities(
   filters: UniversityFilters = {},
 ): Promise<Paginated<University>> {
-  if (hasBackend) return apiFetch(`/universities${toQuery({ ...filters })}`);
-  const { all } = await getStore();
-  const pageSize = filters.pageSize ?? DEFAULT_PAGE_SIZE;
-  let sorter = SORTERS[filters.sort ?? 'rank'];
-  if (filters.matchFields?.length && !filters.sort) {
-    // Search results: closest programme match first.
-    const rel = await searchRelevance(filters.matchFields, filters.matchQuery ?? '');
-    sorter = (a, b) => (rel.get(b.id) ?? 0) - (rel.get(a.id) ?? 0) || recommended(a, b);
-  }
-  const sorted = all.filter((u) => matches(u, filters)).sort(sorter);
-  const pageCount = Math.max(1, Math.ceil(sorted.length / pageSize));
-  const page = Math.min(Math.max(1, filters.page ?? 1), pageCount);
-  return {
-    items: sorted.slice((page - 1) * pageSize, page * pageSize),
-    total: sorted.length,
-    page,
-    pageSize,
-    pageCount,
-  };
+  const [ref, page] = await Promise.all([
+    getReference(),
+    supabase.rpc('browse_universities', {
+      f: { ...filters, pageSize: filters.pageSize ?? DEFAULT_PAGE_SIZE } as never,
+    }),
+  ]);
+  const data = must(page) as unknown as Paginated<CardRow>;
+  return { ...data, items: data.items.map((row) => toUniversity(row, ref)) };
+}
+
+const REQUIREMENT_COLUMNS =
+  'gpa, ielts, toefl, duolingo, sat_min, sat_25, sat_75, act_min, act_25, act_75, dtm_grant, dtm_contract, internal_exam, notes, details, application_fee_usd, source_name, source_url, fetched_at, verified, documents, deadlines, scope';
+
+const DETAIL_SELECT = `*,
+  city:cities(key, uz:name_uz, ru:name_ru, en:name_en),
+  reqs:admission_requirements(${REQUIREMENT_COLUMNS}),
+  links:university_scholarships(scholarship:scholarships(*)),
+  programs(id, name, fields, degree, duration_years, language, tuition_usd, verified, source_url, dtm_id)`;
+
+/** Full universities with requirements, scholarships and named programmes. */
+async function loadDetails(ids: string[]): Promise<University[]> {
+  if (!ids.length) return [];
+  const [ref, result] = await Promise.all([
+    getReference(),
+    supabase
+      .from('universities')
+      .select(DETAIL_SELECT)
+      .in('id', ids)
+      .is('programs.dtm_id', null)
+      .eq('reqs.scope', 'university'),
+  ]);
+  const rows = must(result) as unknown as (CardRow & {
+    reqs: RequirementLite[];
+    links: { scholarship: Parameters<typeof toScholarship>[0] | null }[];
+    programs: Parameters<typeof toProgram>[0][];
+  })[];
+  const byId = new Map(
+    rows.map((row) => [
+      row.id,
+      toUniversity(row, ref, {
+        scholarships: row.links.flatMap((l) =>
+          l.scholarship ? [toScholarship(l.scholarship)] : [],
+        ),
+        programs: row.programs
+          .map(toProgram)
+          .sort((a, b) => (a.name ?? '').localeCompare(b.name ?? '')),
+      }),
+    ]),
+  );
+  return ids.map((id) => byId.get(id)).filter((u): u is University => !!u);
 }
 
 export async function getUniversityById(id: string): Promise<University | null> {
-  if (hasBackend) return apiFetch(`/universities/${encodeURIComponent(id)}`);
-  const { byId } = await getStore();
-  return byId.get(id) ?? null;
+  const [u] = await loadDetails([id]);
+  return u ?? null;
 }
 
 export async function getUniversitiesByIds(ids: string[]): Promise<University[]> {
-  if (hasBackend) return apiFetch(`/universities${toQuery({ ids })}`);
-  const { byId } = await getStore();
-  return ids.map((id) => byId.get(id)).filter((u): u is University => !!u);
+  return loadDetails(ids);
 }
 
 /** Directions (programmes) with passing scores, for universities in Uzbekistan. */
 export async function getDirections(id: string): Promise<Direction[]> {
-  if (hasBackend) return apiFetch(`/universities/${encodeURIComponent(id)}/directions`);
-  return fetchDirections(id);
+  const rows = must(
+    await supabase
+      .from('programs')
+      .select(
+        'dtm_id, name, degree, form, language, subjects, fields, contract_fee_uzs, grant_quota, contract_quota, scores:passing_scores(year, grant_score, contract_score)',
+      )
+      .eq('university_id', id)
+      .not('dtm_id', 'is', null)
+      .order('name'),
+  );
+  return rows.map((p) => ({
+    id: p.dtm_id!,
+    name: p.name,
+    degree: p.degree as Direction['degree'],
+    form: (p.form ?? 'full-time') as StudyForm,
+    language: (p.language ?? 'uz') as Direction['language'],
+    subjects: p.subjects,
+    fields: p.fields as FieldId[],
+    contractFee: p.contract_fee_uzs ?? undefined,
+    grantQuota: p.grant_quota ?? undefined,
+    contractQuota: p.contract_quota ?? undefined,
+    scores: p.scores
+      .map((s): ScoreRow => [
+        s.year,
+        s.grant_score === null ? null : Number(s.grant_score),
+        s.contract_score === null ? null : Number(s.contract_score),
+      ])
+      .sort((a, b) => b[0] - a[0]),
+  }));
+}
+
+export interface Faculty {
+  name: string;
+  fields: FieldId[];
+  qid: string;
+}
+
+/** Faculties, schools and departments of a foreign university, as listed on Wikidata. */
+export async function fetchFaculties(id: string): Promise<Faculty[]> {
+  const rows = must(
+    await supabase
+      .from('faculties')
+      .select('name, fields, qid')
+      .eq('university_id', id)
+      .order('name'),
+  );
+  return rows.map((f) => ({ name: f.name, fields: f.fields as FieldId[], qid: f.qid ?? '' }));
 }
 
 export type UniversityIndexEntry = Pick<
   University,
-  'id' | 'name' | 'names' | 'section' | 'shortName' | 'country'
+  'id' | 'name' | 'names' | 'section' | 'shortName' | 'country' | 'website'
 >;
+
+const indexEntry = (
+  u: Pick<
+    UniversityRow,
+    | 'id'
+    | 'name'
+    | 'name_uz'
+    | 'name_ru'
+    | 'name_en'
+    | 'section'
+    | 'short_name'
+    | 'country_code'
+    | 'website'
+  >,
+): UniversityIndexEntry => ({
+  id: u.id,
+  name: u.name,
+  names: {
+    ...(u.name_uz ? { uz: u.name_uz } : {}),
+    ...(u.name_ru ? { ru: u.name_ru } : {}),
+    ...(u.name_en ? { en: u.name_en } : {}),
+  },
+  section: u.section as Section,
+  shortName: u.short_name ?? undefined,
+  country: u.country_code,
+  website: u.website ?? undefined,
+});
 
 /** Lightweight list for pickers such as the compare page. */
 export async function getUniversityIndex(): Promise<UniversityIndexEntry[]> {
-  if (hasBackend) return apiFetch('/universities/index');
-  const { all } = await getStore();
-  return all
-    .map(({ id, name, names, section, shortName, country }) => ({
-      id,
-      name,
-      names,
-      section,
-      shortName,
-      country,
-    }))
-    .sort((a, b) => a.name.localeCompare(b.name));
+  const rows = await selectAll((from, to) =>
+    supabase
+      .from('universities')
+      .select('id, name, name_uz, name_ru, name_en, section, short_name, country_code, website')
+      .order('name')
+      .range(from, to),
+  );
+  return rows.map(indexEntry);
+}
+
+/** Instant suggestions by university name, in any language ("Inha", "MIT", "Toshkent davlat"). */
+export async function searchUniversityNames(query: string, limit = 8): Promise<NameSuggestion[]> {
+  const q = query.trim();
+  if (q.length < 2) return [];
+  const rows = must(await supabase.rpc('search_university_names', { q, max_rows: limit }));
+  return rows.map((u) => ({
+    id: u.id,
+    name: u.name,
+    names: {
+      ...(u.name_uz ? { uz: u.name_uz } : {}),
+      ...(u.name_ru ? { ru: u.name_ru } : {}),
+      ...(u.name_en ? { en: u.name_en } : {}),
+    },
+    shortName: u.short_name ?? undefined,
+    section: u.section as Section,
+    country: u.country_code,
+    logo: u.logo_url ?? undefined,
+  }));
 }
 
 /** Values that can be picked in the filter sidebar for a section (or for everything). */
 export async function getFilterOptions(section?: Section): Promise<FilterOptions> {
-  if (hasBackend) return apiFetch(`/universities/filters${toQuery({ section })}`);
-  const { all } = await getStore();
-  const pool = section ? all.filter((u) => u.section === section) : all;
-  const countries = new Map<CountryCode, number>();
-  const cities = new Map<string, FilterOptions['cities'][number]>();
-  const fields = new Set<University['fields'][number]>();
-  const languages = new Set<University['languages'][number]>();
-  for (const u of pool) {
-    countries.set(u.country, (countries.get(u.country) ?? 0) + 1);
-    if (u.city) {
-      const city = cities.get(u.city.en);
-      if (city) city.count += 1;
-      else cities.set(u.city.en, { id: u.city.en, name: u.city, count: 1 });
-    }
-    u.fields.forEach((f) => fields.add(f));
-    u.languages.forEach((l) => languages.add(l));
-  }
-  const tuitions = pool.flatMap((u) => (u.tuitionUsd ? [u.tuitionUsd] : []));
-  const ranks = pool.flatMap((u) => (u.rank !== undefined ? [u.rank] : []));
-  return {
-    countries: [...countries.entries()]
-      .map(([code, count]) => ({ code, count }))
-      .sort((a, b) => b.count - a.count),
-    // Cities that appear only once would make the list endless abroad.
-    cities: [...cities.values()]
-      .filter((c) => section === 'local' || c.count > 1)
-      .sort((a, b) => b.count - a.count),
-    fields: [...fields],
-    languages: [...languages],
-    tuition: {
-      min: tuitions.length ? Math.min(...tuitions.map((t) => t.min)) : 0,
-      max: tuitions.length ? Math.max(...tuitions.map((t) => t.max)) : 0,
-    },
-    rank: {
-      min: ranks.length ? Math.min(...ranks) : 0,
-      max: ranks.length ? Math.max(...ranks) : 0,
-    },
-    hasOwnership: pool.some((u) => u.ownership),
-  };
+  const [ref, result] = await Promise.all([
+    getReference(),
+    supabase.rpc('university_filter_options', section ? { p_section: section } : {}),
+  ]);
+  const options = must(result) as unknown as FilterOptions;
+  // Same order as the field list in the database.
+  const order = new Map(ref.fields.map((f, i) => [f.id, i]));
+  options.fields = [...options.fields].sort(
+    (a, b) => (order.get(a) ?? 999) - (order.get(b) ?? 999),
+  );
+  return options;
 }
 
 export interface SiteStats {
@@ -207,38 +230,29 @@ export interface SiteStats {
   countries: number;
   directions: number;
   scholarships: number;
+  professions: number;
   logos: number;
   byCountry: { code: CountryCode; count: number }[];
   meta: DataMeta;
 }
 
 export async function getSiteStats(): Promise<SiteStats> {
-  if (hasBackend) return apiFetch('/stats');
-  const { all, meta } = await getStore();
-  const byCountry = new Map<CountryCode, number>();
-  all.forEach((u) => byCountry.set(u.country, (byCountry.get(u.country) ?? 0) + 1));
-  return {
-    universities: all.length,
-    foreign: all.filter((u) => u.section === 'foreign').length,
-    local: all.filter((u) => u.section === 'local').length,
-    countries: byCountry.size,
-    directions: all.reduce((n, u) => n + (u.directionCount ?? 0), 0),
-    scholarships: new Set(all.flatMap((u) => u.scholarships.map((s) => s.id))).size,
-    logos: all.filter((u) => u.logo).length,
-    byCountry: [...byCountry.entries()]
-      .map(([code, count]) => ({ code, count }))
-      .sort((a, b) => b.count - a.count),
-    meta,
-  };
+  const [ref, result] = await Promise.all([getReference(), supabase.rpc('site_stats')]);
+  return { ...(must(result) as unknown as Omit<SiteStats, 'meta'>), meta: ref.meta };
 }
 
 export async function getPhotoCredit(id: string): Promise<PhotoCredit | null> {
-  if (hasBackend) return apiFetch(`/universities/${encodeURIComponent(id)}/photo-credit`);
-  return (await fetchPhotoCredits())[id] ?? null;
+  const { data, error } = await supabase
+    .from('universities')
+    .select('photo_credit')
+    .eq('id', id)
+    .maybeSingle();
+  if (error) throw new Error(error.message);
+  return (data?.photo_credit as PhotoCredit | null) ?? null;
 }
 
 export async function getDataMeta(): Promise<DataMeta> {
-  return (await getStore()).meta;
+  return (await getReference()).meta;
 }
 
 const FEATURED = [

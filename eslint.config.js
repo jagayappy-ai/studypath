@@ -24,4 +24,27 @@ export default tseslint.config(
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
     },
   },
+  {
+    // University data lives only in Supabase: the app may import JSON for
+    // interface texts (src/i18n) and nothing else.
+    files: ['src/**/*.{ts,tsx}'],
+    ignores: ['src/i18n/**'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              regex: '\\.json$',
+              message: 'Data must come from Supabase through src/services, not from JSON files.',
+            },
+            {
+              regex: '^(@/|\\.{1,2}/)+data(/|$)',
+              message: 'Data must come from Supabase through src/services.',
+            },
+          ],
+        },
+      ],
+    },
+  },
 );

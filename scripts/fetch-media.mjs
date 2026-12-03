@@ -1,15 +1,16 @@
 // Downloads official logos (Wikidata P154) and campus photos (P18) from
-// Wikimedia Commons, converts them to small WebP files in public/logos and
-// public/photos, and records the author and licence of every photo.
+// Wikimedia Commons, converts them to small WebP files in data/media/logos and
+// data/media/photos (uploaded to Supabase Storage by sync-supabase.mjs), and records the author and licence of every photo.
 import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import sharp from 'sharp';
 import { getBuffer, getJson, mapLimit, sleep } from './lib/http.mjs';
-import { GENERATED, RAW, isMain, path, readJson, writeJson } from './lib/io.mjs';
+import { build } from './build-data.mjs';
+import { RAW, isMain, path, readJson, writeJson } from './lib/io.mjs';
 
 const OUT = `${RAW}/media.json`;
 const COMMONS = 'https://commons.wikimedia.org/w/api.php';
-const LOGO_DIR = path('public/logos');
-const PHOTO_DIR = path('public/photos');
+const LOGO_DIR = path('data/media/logos');
+const PHOTO_DIR = path('data/media/photos');
 
 const stripHtml = (s) =>
   (s ?? '')
@@ -67,9 +68,7 @@ async function convert(kind, qid, url) {
 }
 
 export async function run() {
-  const site = readJson(`${GENERATED}/universities.json`);
-  if (!site)
-    throw new Error('Run build-data first: src/data/generated/universities.json is missing.');
+  const site = build();
   const wd = [
     readJson(`${RAW}/wikidata-foreign.json`),
     readJson(`${RAW}/wikidata-uz.json`),

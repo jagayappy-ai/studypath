@@ -3,7 +3,6 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
-export const GENERATED = resolve(ROOT, 'src/data/generated');
 /** Raw downloads from each source (input of build-data). */
 export const RAW = resolve(ROOT, 'data/sources');
 export const path = (...parts) => resolve(ROOT, ...parts);

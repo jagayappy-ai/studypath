@@ -1,0 +1,46 @@
+name: Sync requests
+
+# An admin presses "Run sync" in the admin panel, which adds a sync_runs row
+# with status 'requested'. This job looks for such rows and starts the
+# "Update data" workflow for the oldest one.
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: sync-requests
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Start the update for a requested run
+        run: |
+          row=$(curl -sf "$SUPABASE_URL/rest/v1/sync_runs?status=eq.requested&order=id.asc&limit=1&select=id" \
+            -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY")
+          id=$(echo "$row" | jq -r '.[0].id // empty')
+          if [ -z "$id" ]; then
+            echo "Nothing requested."
+            exit 0
+          fi
+          running=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow update-data.yml --status in_progress --json databaseId --jq 'length')
+          queued=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow update-data.yml --status queued --json databaseId --jq 'length')
+          if [ "$running" != "0" ] || [ "$queued" != "0" ]; then
+            echo "An update is already running; run $id waits for the next check."
+            exit 0
+          fi
+          curl -sf -X PATCH "$SUPABASE_URL/rest/v1/sync_runs?id=eq.$id" \
+            -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" \
+            -H "Content-Type: application/json" -d '{"status":"running","log":"Started by GitHub Actions"}'
+          gh workflow run update-data.yml --repo "$GITHUB_REPOSITORY" -f run_id="$id"
+          echo "Started the update for run $id."

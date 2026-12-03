@@ -259,7 +259,10 @@
       "notes": "Izoh",
       "dtmContractMin": "Eng past kontrakt bali, {{year}}",
       "dtmContractMax": "Eng yuqori kontrakt bali, {{year}}",
-      "dtmHint": "Har bir yoʻnalishning oʻz bali bor. Toʻliq jadval “Yoʻnalishlar va ballar” boʻlimida."
+      "dtmHint": "Har bir yoʻnalishning oʻz bali bor. Toʻliq jadval “Yoʻnalishlar va ballar” boʻlimida.",
+      "satRange": "SAT (qabul qilinganlarning oʻrta 50%)",
+      "actRange": "ACT (qabul qilinganlarning oʻrta 50%)",
+      "applicationFee": "Ariza toʻlovi"
     },
     "quotas": {
       "title": "Oʻrinlar va narx",
@@ -296,7 +299,8 @@
       "degree": "Daraja",
       "duration": "Muddat",
       "language": "Til",
-      "tuition": "Narx / yil"
+      "tuition": "Narx / yil",
+      "source": "Dasturlar roʻyxati manbasi"
     },
     "prepare": {
       "title": "Tayyorgarlik rejangiz",
@@ -595,9 +599,10 @@
       "wikidata": "Nomlar, shahar, tashkil etilgan yil, talabalar soni va rasmiy sayt.",
       "media": "Rasmiy logotiplar va kampus suratlari, muallif va litsenziya bilan.",
       "rates": "Soʻmni dollarga aylantirish uchun Markaziy bank kursi.",
-      "hipolabs": "Wikidata'da sayti boʻlmagan universitetlar uchun sayt manzili va global katalog."
+      "hipolabs": "Wikidata'da sayti boʻlmagan universitetlar uchun sayt manzili va global katalog.",
+      "scorecard": "AQShdagi universitetlar: qabul foizi, SAT/ACT oraligʻi, oʻqish narxi va dasturlar roʻyxati."
     },
-    "approxText": "Taxminiy deb belgilangan qiymatlar: xorijiy universitetlarning reytingi, IELTS/SAT talablari, oʻqish narxi, qabul ehtimoli, muddatlar va stipendiyalar, xalqaro filiallarning talablari. Ular qoʻlda yigʻilgan — topshirishdan oldin rasmiy saytda tekshiring. Grant oʻtish ballari manbada eʼlon qilinmaydi, shuning uchun koʻrsatilmaydi."
+    "approxText": "Rasmiy manbasi yoʻq qiymatlar “tekshirilmagan” deb belgilangan: xorijiy universitetlarning IELTS talablari, AQShdan tashqaridagi oʻqish narxi va qabul foizi, muddatlar va stipendiyalar, xalqaro filiallarning talablari. Ular qoʻlda yigʻilgan — topshirishdan oldin rasmiy saytda tekshiring. Reyting koʻrsatilmaydi, chunki uning ochiq rasmiy manbasi yoʻq. Grant oʻtish ballari manbada eʼlon qilinmaydi, shuning uchun koʻrsatilmaydi."
   },
   "notFound": {
     "title": "Bunday sahifa yoʻq",
@@ -643,8 +648,14 @@
       "wikidata": "Wikidata",
       "hipolabs": "Hipolabs universitetlar roʻyxati",
       "rates": "Markaziy bank kursi (cbu.uz)",
-      "media": "Wikimedia Commons"
-    }
+      "media": "Wikimedia Commons",
+      "scorecard": "College Scorecard (AQSh Taʼlim vazirligi)"
+    },
+    "official": "Rasmiy manba",
+    "unverified": "Tekshirilmagan",
+    "unverifiedText": "Bu qiymat rasmiy manbadan olinmagan va hali tasdiqlanmagan.",
+    "checkOfficialSite": "Rasmiy saytdan tekshiring",
+    "unknown": "Maʼlum emas"
   },
   "forms": {
     "full-time": "Kunduzgi",
@@ -1081,6 +1092,179 @@
     "notFound": {
       "title": "Sahifa topilmadi",
       "description": "Bunday sahifa yoʻq."
+    },
+    "field": {
+      "title": "Taʼlim yoʻnalishi",
+      "description": "Nimani oʻqiysiz, qaysi kasblar, qaysi fanlar va oʻtish ballari."
     }
+  },
+  "fieldPage": {
+    "eyebrow": "Taʼlim yoʻnalishi",
+    "study": "Nimani oʻqiysiz",
+    "careers": "Qaysi kasblarga olib boradi",
+    "schoolSubjects": "Maktabda qaysi fanlar muhim",
+    "abroadExams": "Xorijda odatda soʻraladigan imtihonlar",
+    "dtmSubjects": "DTM test fanlari",
+    "dtmSubjectsLead": "Shu yoʻnalishdagi bakalavr yoʻnalishlarida eng koʻp uchraydigan fanlar juftligi.",
+    "directionsCount_one": "{{count}} ta yoʻnalish",
+    "directionsCount_other": "{{count}} ta yoʻnalish",
+    "noDtm": "Bu yoʻnalish boʻyicha DTM orqali qabul qilinadigan yoʻnalishlar topilmadi.",
+    "scores": "Haqiqiy oʻtish ballari",
+    "scoresLead": "{{year}}-yil, kontrakt asosida, {{count}} ta yoʻnalish boʻyicha (189 balldan).",
+    "min": "Eng past",
+    "median": "Oʻrtacha (mediana)",
+    "max": "Eng yuqori",
+    "grantNote": "Grant oʻtish ballari manbada eʼlon qilinmaydi, shuning uchun koʻrsatilmaydi.",
+    "noScores": "Bu yoʻnalish boʻyicha oʻtish ballari eʼlon qilinmagan.",
+    "universities": "Universitetlar",
+    "inUzbekistan": "Oʻzbekistonda ({{count}})",
+    "abroad": "Xorijda ({{count}})",
+    "notFound": "Bunday yoʻnalish topilmadi",
+    "notFoundText": "Havola eskirgan boʻlishi mumkin. Qidiruvdan foydalaning.",
+    "noAbout": "Tavsif hali qoʻshilmagan.",
+    "aboutFields": "Yoʻnalish haqida",
+    "subjects": {
+      "math": "Matematika",
+      "physics": "Fizika",
+      "chemistry": "Kimyo",
+      "biology": "Biologiya",
+      "informatics": "Informatika",
+      "english": "Ingliz tili",
+      "native": "Ona tili",
+      "literature": "Adabiyot",
+      "history": "Tarix",
+      "geography": "Geografiya",
+      "art": "Tasviriy sanʼat",
+      "sport": "Jismoniy tarbiya"
+    },
+    "exams": {
+      "ielts": {
+        "name": "IELTS / TOEFL",
+        "text": "Ingliz tilida oʻqish uchun til sertifikati."
+      },
+      "sat": {
+        "name": "SAT / ACT",
+        "text": "AQSh va baʼzi boshqa davlatlarda bakalavrga kirish testi."
+      },
+      "portfolio": {
+        "name": "Portfolio",
+        "text": "Oʻz ishlaringiz toʻplami: chizmalar, loyihalar, ijodiy ishlar."
+      },
+      "interview": {
+        "name": "Suhbat",
+        "text": "Universitet vakillari bilan onlayn yoki yuzma-yuz suhbat."
+      },
+      "gmat": {
+        "name": "GMAT / GRE",
+        "text": "Magistraturaga (ayniqsa biznes) kirish uchun test."
+      }
+    }
+  },
+  "need": {
+    "title": "Nima kerak: bosqichma-bosqich",
+    "lead": "Imtihonlar, hujjatlar, muddat, toʻlov, stipendiyalar va bugundan boshlab tayyorgarlik rejasi.",
+    "english": "Ingliz tili sertifikati",
+    "countryUsual": "Bu davlat universitetlari uchun odatiy talab.",
+    "exams": "Imtihonlar va tanlov",
+    "satRange": "Qabul qilinganlarning oʻrta 50%: SAT {{from}}–{{to}}",
+    "actRange": "Qabul qilinganlarning oʻrta 50%: ACT {{from}}–{{to}}",
+    "documents": "Hujjatlar",
+    "deadline": "Ariza muddati",
+    "fee": "Ariza toʻlovi",
+    "scholarships": "Stipendiyalar",
+    "noScholarships": "Bu universitet uchun stipendiya maʼlumoti yoʻq.",
+    "timeline": "Tayyorgarlik rejasi (bugundan)",
+    "countFrom": "Sanalar {{date}} muddatiga qarab hisoblangan.",
+    "countFromWindow": "Aniq muddat maʼlum emas: sanalar odatiy ariza oynasining oxiri ({{date}}) boʻyicha hisoblangan.",
+    "now": "Hoziroq"
+  },
+  "nameSearch": {
+    "label": "Universitetni nomi boʻyicha toping",
+    "orByName": "Yoki universitetni nomi boʻyicha toping",
+    "placeholder": "Masalan: Inha, MIT, Toshkent davlat",
+    "searching": "Qidirilmoqda…",
+    "noResults": "Bunday nomli universitet topilmadi.",
+    "open": "Universitetni nomi boʻyicha qidirish",
+    "close": "Qidiruvni yopish"
+  },
+  "abroad": {
+    "tabLocal": "Oʻzbekistonda (DTM)",
+    "tabAbroad": "Xorijga",
+    "lead": "Bahoingiz, til sertifikatingiz, SAT/ACT, yoʻnalish va byudjetingizni kiriting: qaysi xorijiy universitetlarga mos kelishingiz va nima yetishmasligini koʻrasiz.",
+    "formTitle": "Maʼlumotlaringiz",
+    "gpa": "Maktab oʻrtacha bahosi (5 ballik)",
+    "english": "Ingliz tili sertifikati",
+    "test": "SAT yoki ACT",
+    "score": "Ball",
+    "noCertificate": "Hali yoʻq",
+    "notTaken": "Topshirilmagan",
+    "budget": "Yillik byudjet (USD)",
+    "noLimit": "Cheklovsiz",
+    "submit": "Tekshirish",
+    "savedNote": "Har bir tekshiruv profilingizda saqlanadi.",
+    "rangeError": "{{min}} dan {{max}} gacha boʻlgan son kiriting.",
+    "history": "Oxirgi tekshiruvlar",
+    "restore": "Shu tekshiruvni qayta ochish",
+    "anyField": "Istalgan yoʻnalish",
+    "summary": "{{match}} mos · {{reach}} yaqin · {{no}} mos emas",
+    "howTitle": "Qanday ishlaydi",
+    "how1": "Bahoingiz, til sertifikatingiz va (bakalavr uchun) SAT/ACT ballingizni kiriting.",
+    "how2": "Yoʻnalish, davlat va yillik byudjetni tanlang.",
+    "how3": "Mos keladigan, ozgina yetishmaydigan va mos kelmaydigan universitetlarni hamda nima yetishmasligini koʻring.",
+    "note": "Faqat haqiqiy maʼlumotlar bilan solishtiriladi. Rasmiy manbadan olinmagan raqamlar “tekshirilmagan” deb belgilangan, nomaʼlumlari uchun rasmiy sayt havolasi beriladi. Natija kafolat emas.",
+    "groupsLabel": "Natijalar guruhlari",
+    "group": {
+      "match": "Mos keladi",
+      "reach": "Ozgina yetishmaydi",
+      "no": "Mos kelmaydi"
+    },
+    "groupText": {
+      "match": "Maʼlum boʻlgan barcha talablarga javob berasiz.",
+      "reach": "Bir oz yetishmaydi yoki sertifikat kerak: tayyorgarlik bilan kirish mumkin.",
+      "no": "Hozircha talablardan ancha past yoki byudjetdan ancha qimmat."
+    },
+    "verdict": {
+      "match": "Mos",
+      "reach": "Yaqin",
+      "no": "Mos emas"
+    },
+    "empty": "Bu guruhda universitet yoʻq.",
+    "tuition": "yiliga {{amount}} dan",
+    "usual": "davlat boʻyicha odatiy",
+    "whatYouNeed": "Nima kerak: bosqichma-bosqich",
+    "gap": {
+      "english": "{{test}}: sizda {{have}}, kerak {{need}}+",
+      "englishMissing": "{{test}} sertifikati kerak: kamida {{need}}",
+      "sat": "{{test}}: sizda {{have}}, kerak {{need}} atrofida yoki undan yuqori",
+      "act": "{{test}}: sizda {{have}}, kerak {{need}} atrofida yoki undan yuqori",
+      "testMissing": "{{test}} natijasi soʻraladi (qabul qilinganlarning pastki chegarasi: {{need}})",
+      "gpa": "Oʻrtacha baho: sizda {{have}}, kerak {{need}}",
+      "budget": "Oʻqish narxi yiliga {{need}} dan, byudjetingiz {{have}}"
+    },
+    "met": {
+      "english": "{{test}} {{need}}+ talabiga javob berasiz",
+      "sat": "{{test}} {{need}} talabiga javob berasiz",
+      "act": "{{test}} {{need}} talabiga javob berasiz",
+      "gpa": "Baho talabi ({{need}}) bajarilgan",
+      "budget": "Narx byudjetingizga mos ({{need}} dan)"
+    },
+    "unknown": {
+      "english": "Til talabi maʼlum emas.",
+      "tuition": "Oʻqish narxi maʼlum emas.",
+      "gpa": "Baho talabi bor: oʻrtacha bahongizni kiriting.",
+      "test": "Test talabi maʼlum emas."
+    }
+  },
+  "logout": {
+    "title": "Hisobdan chiqasizmi?",
+    "text": "Saqlangan roʻyxatlaringiz hisobingizda qoladi. Qaytish uchun yana kirishingiz kerak boʻladi.",
+    "confirm": "Chiqish",
+    "stay": "Qolish",
+    "leaving": "Chiqilmoqda…"
+  },
+  "update": {
+    "title": "Yangi versiya",
+    "text": "Sayt yangilandi. Yangi versiyani koʻrish uchun sahifani qayta yuklang.",
+    "reload": "Qayta yuklash"
   }
 }

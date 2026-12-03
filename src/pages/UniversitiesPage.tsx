@@ -8,6 +8,7 @@ import { EmptyState } from '@/components/ui/StateMessage';
 import { FilterSidebar } from '@/components/filters/FilterSidebar';
 import { FiltersLayout } from '@/components/filters/FiltersLayout';
 import { SortSelect } from '@/components/filters/SortSelect';
+import { NameSearch } from '@/components/search/NameSearch';
 import { UniversityGrid } from '@/components/university/UniversityGrid';
 import { useUniversities } from '@/hooks/queries';
 import { useFilterParams } from '@/hooks/useFilterParams';
@@ -45,6 +46,7 @@ export default function UniversitiesPage({ section }: { section: Section }) {
         }
         title={t(`sections.${section}.title`)}
         subtitle={t(`sections.${section}.subtitle`)}
+        aside={<NameSearch className="w-full md:w-96" />}
       />
       <div className="container-page py-8">
         <FiltersLayout

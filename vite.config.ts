@@ -10,6 +10,9 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
+      // The app registers the service worker itself (src/components/UpdateBanner.tsx)
+      // so it can offer a reload when a new version takes over.
+      injectRegister: false,
       includeAssets: ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'],
       manifest: {
         name: 'StudyPath',
@@ -35,12 +38,26 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // App shell and code are precached; images and data are cached as they are used.
-        globPatterns: ['**/*.{js,css,html}', 'favicon.svg', 'icons/*.png'],
+        // A new version takes over at once and old caches are removed.
+        skipWaiting: true,
+        clientsClaim: true,
+        cleanupOutdatedCaches: true,
+        // Code is precached. index.html is not: pages always come from the
+        // network first, so a new deploy is seen on the next visit.
+        globPatterns: ['**/*.{js,css}', 'favicon.svg', 'icons/*.png'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
-        navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//, /^\/data\//, /\.(xml|txt|png)$/],
+        navigateFallback: null,
         runtimeCaching: [
+          {
+            urlPattern: ({ request, url }) =>
+              request.mode === 'navigate' || url.pathname === '/index.html',
+            handler: 'NetworkFirst',
+            options: {
+              cacheName: 'pages',
+              networkTimeoutSeconds: 4,
+              expiration: { maxEntries: 30 },
+            },
+          },
           {
             // Fonts are split by alphabet; cache only the ones the browser asks for.
             urlPattern: ({ url }) => url.pathname.endsWith('.woff2'),
@@ -48,17 +65,17 @@ export default defineConfig({
             options: { cacheName: 'fonts', expiration: { maxEntries: 20 } },
           },
           {
-            urlPattern: ({ url }) => /^\/(logos|photos|flags)\//.test(url.pathname),
+            // Flags and page photos of the site, and logos and campus photos from
+            // the public Storage bucket. University data is never cached here.
+            urlPattern: ({ url }) =>
+              /^\/(photos|flags)\//.test(url.pathname) ||
+              url.pathname.includes('/storage/v1/object/public/media/'),
             handler: 'CacheFirst',
             options: {
               cacheName: 'images',
               expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 30 },
+              cacheableResponse: { statuses: [0, 200] },
             },
-          },
-          {
-            urlPattern: ({ url }) => url.pathname.startsWith('/data/'),
-            handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'data', expiration: { maxEntries: 200 } },
           },
         ],
       },
@@ -78,7 +95,6 @@ export default defineConfig({
     },
   },
   build: {
-    // The university data is one lazily loaded chunk (about 100 kB gzipped).
     chunkSizeWarningLimit: 700,
     rolldownOptions: {
       output: {

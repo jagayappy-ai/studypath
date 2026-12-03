@@ -9,7 +9,6 @@ import type {
 import type { FilterPatch } from '@/hooks/useFilterParams';
 import { useFilterOptions } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
-import { FIELD_IDS } from '@/data/fields';
 import { Checkbox } from '@/components/ui/Checkbox';
 import { Flag } from '@/components/ui/Flag';
 import { Select } from '@/components/ui/Select';
@@ -59,7 +58,8 @@ export function FilterSidebar({ section, filters, update, hide = [] }: FilterSid
     );
   }
 
-  const fields = FIELD_IDS.filter((f) => options.fields.includes(f));
+  // Already in the order of the field list in the database.
+  const fields = options.fields;
 
   return (
     <div>

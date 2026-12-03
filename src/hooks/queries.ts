@@ -1,10 +1,14 @@
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import {
+  fetchFaculties,
   getCheckerData,
   getDataMeta,
   getDirections,
   getFeaturedUniversities,
   getPhotoCredit,
+  getReference,
+  getField,
+  getFieldOverview,
   getFilterOptions,
   getSiteStats,
   getUniversities,
@@ -15,7 +19,6 @@ import {
   searchDirectory,
   searchPrograms,
 } from '@/services';
-import { fetchFaculties } from '@/services/dataStore';
 import type { FieldId, Section, UniversityFilters } from '@/types';
 
 export const queryKeys = {
@@ -33,6 +36,10 @@ export const queryKeys = {
   meta: ['meta'] as const,
   credit: (id: string) => ['credit', id] as const,
 };
+
+/** Fields, professions, country rules and sources: small and loaded once. */
+export const useReference = () =>
+  useQuery({ queryKey: ['reference'], queryFn: getReference, staleTime: Infinity });
 
 export const useUniversities = (filters: UniversityFilters, enabled = true) =>
   useQuery({
@@ -116,5 +123,15 @@ export const usePhotoCredit = (id: string, enabled: boolean) =>
     staleTime: Infinity,
   });
 
-export const useCheckerData = () =>
-  useQuery({ queryKey: ['checker'], queryFn: getCheckerData, staleTime: Infinity });
+export const useField = (id: string) =>
+  useQuery({ queryKey: ['field', id], queryFn: () => getField(id), staleTime: Infinity });
+
+export const useFieldOverview = (id: string) =>
+  useQuery({
+    queryKey: ['fieldOverview', id],
+    queryFn: () => getFieldOverview(id),
+    staleTime: 10 * 60 * 1000,
+  });
+
+export const useCheckerData = (enabled = true) =>
+  useQuery({ queryKey: ['checker'], queryFn: getCheckerData, staleTime: Infinity, enabled });

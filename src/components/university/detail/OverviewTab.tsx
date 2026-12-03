@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react';
+import { Link } from 'react-router-dom';
 import { Mail, MapPin, Phone } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { Badge } from '@/components/ui/Badge';
+import { DataSource } from '@/components/ui/DataSource';
 import { SourceNote } from '@/components/ui/SourceNote';
 import { usePhotoCredit } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
@@ -45,8 +47,12 @@ export function OverviewTab({ university: u }: { university: University }) {
   const about = useAbout(u);
   const { data: credit } = usePhotoCredit(u.id, !!u.photo);
   const facts: { label: string; value: ReactNode }[] = [];
+  const factsVerified = !!u.factsSource?.verified;
   if (u.rank !== undefined)
-    facts.push({ label: t('common.worldRank'), value: `#${u.rank} QS (${t('common.approx')})` });
+    facts.push({
+      label: t('common.worldRank'),
+      value: factsVerified ? `#${u.rank}` : `#${u.rank} (${t('common.approx')})`,
+    });
   if (u.ownership)
     facts.push({ label: t('filters.ownership'), value: t(`ownership.${u.ownership}`) });
   if (u.partner) facts.push({ label: t('university.partner'), value: u.partner.name });
@@ -56,7 +62,9 @@ export function OverviewTab({ university: u }: { university: University }) {
   if (u.acceptanceRate !== undefined)
     facts.push({
       label: t('common.acceptance'),
-      value: `${u.acceptanceRate}% (${t('common.approx')})`,
+      value: factsVerified
+        ? `${u.acceptanceRate}%`
+        : `${u.acceptanceRate}% (${t('common.approx')})`,
     });
   if (u.directionCount) facts.push({ label: t('card.directions'), value: u.directionCount });
   if (u.languages.length)
@@ -81,9 +89,14 @@ export function OverviewTab({ university: u }: { university: University }) {
             <ul className="mt-3 flex flex-wrap gap-2">
               {u.fields.map((f) => (
                 <li key={f}>
-                  <Badge tone="primary" className="px-2.5 py-1 text-sm">
-                    {t(`fields.${f}`)}
-                  </Badge>
+                  <Link
+                    to={`/field/${f}`}
+                    className="focus-visible:ring-primary inline-flex min-h-11 items-center rounded-md hover:opacity-80"
+                  >
+                    <Badge tone="primary" className="px-2.5 py-1 text-sm">
+                      {t(`fields.${f}`)}
+                    </Badge>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -132,7 +145,16 @@ export function OverviewTab({ university: u }: { university: University }) {
           <p className="text-muted text-sm">{t('common.noData')}</p>
         )}
         {u.qid && <SourceNote source="wikidata" href={wikidataUrl} className="mt-4" />}
-        {u.curated && <SourceNote approximate website={u.website} className="mt-3" />}
+        {u.factsSource && (u.acceptanceRate !== undefined || u.tuitionUsd) && (
+          <DataSource
+            source={u.factsSource}
+            officialUrl={u.admissionsUrl ?? u.website}
+            className="mt-3"
+          />
+        )}
+        {u.curated && !u.factsSource && (
+          <SourceNote approximate website={u.website} className="mt-3" />
+        )}
         {credit && (
           <p className="text-muted mt-4 text-xs leading-relaxed">
             {t('university.photoCredit')}:{' '}

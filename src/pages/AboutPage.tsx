@@ -16,7 +16,7 @@ import type { DataMeta } from '@/types';
 import { useSeo } from '@/hooks/useSeo';
 
 type SourceKey = keyof DataMeta['sources'];
-const SOURCES: SourceKey[] = ['dtm', 'wikidata', 'media', 'rates', 'hipolabs'];
+const SOURCES: SourceKey[] = ['dtm', 'scorecard', 'wikidata', 'media', 'rates', 'hipolabs'];
 
 function DataSources() {
   const { t } = useTranslation();

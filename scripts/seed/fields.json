@@ -1,0 +1,425 @@
+{
+  "computer-science": {
+    "about": {
+      "uz": "Algoritmlar, dasturlash, maʼlumotlar tuzilmalari, kompyuter arxitekturasi va tarmoqlarni oʻrganasiz. Nazariya amaliy loyihalar bilan birga oʻtiladi.",
+      "ru": "Вы изучаете алгоритмы, программирование, структуры данных, архитектуру компьютеров и сети. Теория идёт вместе с практическими проектами.",
+      "en": "You study algorithms, programming, data structures, computer architecture and networks. Theory goes hand in hand with practical projects."
+    },
+    "schoolSubjects": ["math", "informatics", "physics", "english"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Technology"
+  },
+  "software-engineering": {
+    "about": {
+      "uz": "Katta dasturiy tizimlarni loyihalash, yozish, sinash va qoʻllab-quvvatlashni oʻrganasiz. Jamoada ishlash va loyiha boshqaruvi muhim oʻrin tutadi.",
+      "ru": "Вы учитесь проектировать, писать, тестировать и сопровождать большие программные системы. Важное место занимают командная работа и управление проектами.",
+      "en": "You learn to design, build, test and maintain large software systems. Teamwork and project management play a big part."
+    },
+    "schoolSubjects": ["math", "informatics", "english"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Technology"
+  },
+  "data-science": {
+    "about": {
+      "uz": "Statistika, ehtimollar nazariyasi, dasturlash va mashinali oʻqitish yordamida maʼlumotlardan xulosa chiqarishni oʻrganasiz.",
+      "ru": "Вы учитесь делать выводы из данных с помощью статистики, теории вероятностей, программирования и машинного обучения.",
+      "en": "You learn to draw conclusions from data using statistics, probability, programming and machine learning."
+    },
+    "schoolSubjects": ["math", "informatics", "english"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Technology"
+  },
+  "electrical-engineering": {
+    "about": {
+      "uz": "Elektr zanjirlari, elektronika, energetika tizimlari va boshqaruv nazariyasini oʻrganasiz. Laboratoriya ishlari koʻp boʻladi.",
+      "ru": "Вы изучаете электрические цепи, электронику, энергосистемы и теорию управления. Много лабораторных работ.",
+      "en": "You study electric circuits, electronics, power systems and control theory, with a lot of lab work."
+    },
+    "schoolSubjects": ["math", "physics", "informatics"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Technical"
+  },
+  "mechanical-engineering": {
+    "about": {
+      "uz": "Mexanika, materiallar, termodinamika va mashinalarni loyihalashni oʻrganasiz. Chizmachilik va kompyuterda modellashtirish asosiy koʻnikmalardir.",
+      "ru": "Вы изучаете механику, материалы, термодинамику и проектирование машин. Черчение и компьютерное моделирование — основные навыки.",
+      "en": "You study mechanics, materials, thermodynamics and machine design. Technical drawing and computer modelling are core skills."
+    },
+    "schoolSubjects": ["math", "physics"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Technical"
+  },
+  "civil-engineering": {
+    "about": {
+      "uz": "Binolar, koʻpriklar, yoʻllar va suv inshootlarini loyihalash va qurishni oʻrganasiz. Qurilish mexanikasi va materiallari asosiy fanlardir.",
+      "ru": "Вы учитесь проектировать и строить здания, мосты, дороги и гидросооружения. Основные предметы — строительная механика и материалы.",
+      "en": "You learn to design and build buildings, bridges, roads and water structures. Structural mechanics and materials are the core subjects."
+    },
+    "schoolSubjects": ["math", "physics"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Civil Engineering"
+  },
+  "architecture": {
+    "about": {
+      "uz": "Bino va shaharlarni loyihalash, chizish, maket yasash va arxitektura tarixini oʻrganasiz. Ijodiy portfolio katta ahamiyatga ega.",
+      "ru": "Вы учитесь проектировать здания и города, рисовать, делать макеты и изучаете историю архитектуры. Большое значение имеет творческое портфолио.",
+      "en": "You learn to design buildings and cities, draw, make models and study architectural history. A creative portfolio matters a lot."
+    },
+    "schoolSubjects": ["math", "art", "physics"],
+    "abroadExams": ["ielts", "portfolio"],
+    "directoryKeyword": "Architecture"
+  },
+  "medicine": {
+    "about": {
+      "uz": "Inson anatomiyasi, fiziologiyasi, kasalliklar va ularni davolashni oʻrganasiz. Oʻqish uzoq davom etadi va klinik amaliyot bilan yakunlanadi.",
+      "ru": "Вы изучаете анатомию и физиологию человека, болезни и их лечение. Учёба длится долго и завершается клинической практикой.",
+      "en": "You study human anatomy, physiology, diseases and their treatment. The course is long and ends with clinical practice."
+    },
+    "schoolSubjects": ["biology", "chemistry", "physics"],
+    "abroadExams": ["ielts", "interview"],
+    "directoryKeyword": "Medical"
+  },
+  "dentistry": {
+    "about": {
+      "uz": "Tish va ogʻiz boʻshligʻi kasalliklarini tashxislash, davolash va oldini olishni oʻrganasiz. Qoʻl bilan ishlash koʻnikmasi muhim.",
+      "ru": "Вы учитесь диагностировать, лечить и предупреждать болезни зубов и полости рта. Важны точные навыки работы руками.",
+      "en": "You learn to diagnose, treat and prevent diseases of the teeth and mouth. Precise manual skills are important."
+    },
+    "schoolSubjects": ["biology", "chemistry"],
+    "abroadExams": ["ielts", "interview"],
+    "directoryKeyword": "Medical"
+  },
+  "pharmacy": {
+    "about": {
+      "uz": "Dori vositalarining tarkibi, tayyorlanishi, taʼsiri va xavfsiz qoʻllanishini oʻrganasiz.",
+      "ru": "Вы изучаете состав, производство, действие и безопасное применение лекарств.",
+      "en": "You study how medicines are made, how they work and how to use them safely."
+    },
+    "schoolSubjects": ["chemistry", "biology"],
+    "abroadExams": ["ielts"],
+    "directoryKeyword": "Pharma"
+  },
+  "nursing": {
+    "about": {
+      "uz": "Bemorlarni parvarish qilish, tibbiy muolajalar va sogʻliqni saqlash tizimida ishlashni oʻrganasiz. Shifoxonada amaliyot koʻp.",
+      "ru": "Вы учитесь уходу за пациентами, медицинским процедурам и работе в системе здравоохранения. Много практики в больнице.",
+      "en": "You learn patient care, medical procedures and how healthcare works, with a lot of hospital practice."
+    },
+    "schoolSubjects": ["biology", "chemistry"],
+    "abroadExams": ["ielts"],
+    "directoryKeyword": "Medical"
+  },
+  "biology": {
+    "about": {
+      "uz": "Tirik organizmlar, hujayra, genetika, ekologiya va evolyutsiyani oʻrganasiz. Laboratoriya va dala ishlari bor.",
+      "ru": "Вы изучаете живые организмы, клетку, генетику, экологию и эволюцию. Есть лабораторные и полевые работы.",
+      "en": "You study living organisms, cells, genetics, ecology and evolution, with lab and field work."
+    },
+    "schoolSubjects": ["biology", "chemistry"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "chemistry": {
+    "about": {
+      "uz": "Moddalarning tuzilishi, xossalari va reaksiyalarini oʻrganasiz: organik, noorganik, fizik va analitik kimyo.",
+      "ru": "Вы изучаете строение, свойства и реакции веществ: органическую, неорганическую, физическую и аналитическую химию.",
+      "en": "You study the structure, properties and reactions of substances: organic, inorganic, physical and analytical chemistry."
+    },
+    "schoolSubjects": ["chemistry", "math", "biology"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "physics": {
+    "about": {
+      "uz": "Tabiat qonunlarini matematik usullar bilan oʻrganasiz: mexanika, elektromagnetizm, kvant fizikasi va astrofizika.",
+      "ru": "Вы изучаете законы природы математическими методами: механику, электромагнетизм, квантовую физику и астрофизику.",
+      "en": "You study the laws of nature with mathematics: mechanics, electromagnetism, quantum physics and astrophysics."
+    },
+    "schoolSubjects": ["physics", "math"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "mathematics": {
+    "about": {
+      "uz": "Algebra, analiz, geometriya, ehtimollar nazariyasi va ularning qoʻllanishini oʻrganasiz. Mantiqiy fikrlash asosiy koʻnikma.",
+      "ru": "Вы изучаете алгебру, анализ, геометрию, теорию вероятностей и их применение. Главный навык — логическое мышление.",
+      "en": "You study algebra, analysis, geometry, probability and their applications. Logical thinking is the key skill."
+    },
+    "schoolSubjects": ["math", "physics", "informatics"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "economics": {
+    "about": {
+      "uz": "Bozorlar, narxlar, davlat siyosati va iqtisodiy oʻsishni oʻrganasiz. Statistika va matematika koʻp ishlatiladi.",
+      "ru": "Вы изучаете рынки, цены, государственную политику и экономический рост. Много статистики и математики.",
+      "en": "You study markets, prices, public policy and economic growth, using a lot of statistics and mathematics."
+    },
+    "schoolSubjects": ["math", "english", "geography"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Economics"
+  },
+  "business": {
+    "about": {
+      "uz": "Kompaniyani boshqarish, marketing, moliya, buxgalteriya va tadbirkorlikni oʻrganasiz. Amaliy keyslar bilan ishlaysiz.",
+      "ru": "Вы изучаете управление компанией, маркетинг, финансы, бухгалтерию и предпринимательство на практических кейсах.",
+      "en": "You study management, marketing, finance, accounting and entrepreneurship through practical case studies."
+    },
+    "schoolSubjects": ["math", "english"],
+    "abroadExams": ["ielts", "sat", "gmat"],
+    "directoryKeyword": "Business"
+  },
+  "finance": {
+    "about": {
+      "uz": "Pul oqimlari, investitsiyalar, banklar va moliya bozorlarini oʻrganasiz. Raqamlar bilan aniq ishlash muhim.",
+      "ru": "Вы изучаете денежные потоки, инвестиции, банки и финансовые рынки. Важно точно работать с цифрами.",
+      "en": "You study cash flows, investments, banks and financial markets. Working precisely with numbers is important."
+    },
+    "schoolSubjects": ["math", "english"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Finance"
+  },
+  "accounting": {
+    "about": {
+      "uz": "Buxgalteriya hisobi, audit, soliqlar va moliyaviy hisobotlarni tuzishni oʻrganasiz.",
+      "ru": "Вы изучаете бухгалтерский учёт, аудит, налоги и составление финансовой отчётности.",
+      "en": "You study bookkeeping, auditing, taxes and how to prepare financial statements."
+    },
+    "schoolSubjects": ["math", "english"],
+    "abroadExams": ["ielts"],
+    "directoryKeyword": "Economics"
+  },
+  "marketing": {
+    "about": {
+      "uz": "Mijozlar ehtiyojini oʻrganish, brend, reklama va raqamli marketingni oʻrganasiz.",
+      "ru": "Вы изучаете потребности клиентов, бренд, рекламу и цифровой маркетинг.",
+      "en": "You study customer needs, branding, advertising and digital marketing."
+    },
+    "schoolSubjects": ["math", "english", "native"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Business"
+  },
+  "law": {
+    "about": {
+      "uz": "Davlat va huquq nazariyasi, fuqarolik, jinoyat, xalqaro huquq va sud jarayonini oʻrganasiz. Matn bilan koʻp ishlaysiz.",
+      "ru": "Вы изучаете теорию государства и права, гражданское, уголовное, международное право и судебный процесс. Много работы с текстами.",
+      "en": "You study legal theory, civil, criminal and international law and court procedure, with a lot of reading and writing."
+    },
+    "schoolSubjects": ["history", "native", "english"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Law"
+  },
+  "international-relations": {
+    "about": {
+      "uz": "Davlatlararo munosabatlar, diplomatiya, xalqaro tashkilotlar va global siyosatni oʻrganasiz. Chet tillari juda muhim.",
+      "ru": "Вы изучаете отношения между государствами, дипломатию, международные организации и мировую политику. Очень важны иностранные языки.",
+      "en": "You study relations between states, diplomacy, international organisations and global politics. Foreign languages are essential."
+    },
+    "schoolSubjects": ["history", "english", "geography"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "International"
+  },
+  "political-science": {
+    "about": {
+      "uz": "Davlat boshqaruvi, siyosiy tizimlar, saylovlar va siyosiy gʻoyalarni oʻrganasiz.",
+      "ru": "Вы изучаете государственное управление, политические системы, выборы и политические идеи.",
+      "en": "You study government, political systems, elections and political ideas."
+    },
+    "schoolSubjects": ["history", "english"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "psychology": {
+    "about": {
+      "uz": "Inson xulq-atvori, ong, his-tuygʻular va ularni ilmiy tadqiq qilish usullarini oʻrganasiz.",
+      "ru": "Вы изучаете поведение человека, сознание, эмоции и научные методы их исследования.",
+      "en": "You study human behaviour, the mind and emotions, and scientific methods to research them."
+    },
+    "schoolSubjects": ["biology", "math", "native"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "education": {
+    "about": {
+      "uz": "Oʻqitish usullari, pedagogika, bolalar psixologiyasi va oʻz faningizni chuqur oʻrganasiz. Maktabda amaliyot oʻtaysiz.",
+      "ru": "Вы изучаете методы преподавания, педагогику, детскую психологию и глубоко — свой предмет. Проходите практику в школе.",
+      "en": "You study teaching methods, pedagogy, child psychology and your own subject in depth, with practice in schools."
+    },
+    "schoolSubjects": ["native", "math", "history"],
+    "abroadExams": ["ielts"],
+    "directoryKeyword": "Pedagogical"
+  },
+  "linguistics": {
+    "about": {
+      "uz": "Til qanday tuzilgani, chet tillar, tarjima nazariyasi va adabiyotni oʻrganasiz.",
+      "ru": "Вы изучаете устройство языка, иностранные языки, теорию перевода и литературу.",
+      "en": "You study how language works, foreign languages, translation theory and literature."
+    },
+    "schoolSubjects": ["english", "native", "literature"],
+    "abroadExams": ["ielts"],
+    "directoryKeyword": "Languages"
+  },
+  "journalism": {
+    "about": {
+      "uz": "Yangilik yozish, intervyu olish, foto-video tayyorlash va media etikasini oʻrganasiz.",
+      "ru": "Вы учитесь писать новости, брать интервью, снимать фото и видео и изучаете этику СМИ.",
+      "en": "You learn to write news, interview people, produce photo and video, and study media ethics."
+    },
+    "schoolSubjects": ["native", "literature", "english"],
+    "abroadExams": ["ielts", "portfolio"],
+    "directoryKeyword": "Journalism"
+  },
+  "design": {
+    "about": {
+      "uz": "Grafik, interyer, moda yoki mahsulot dizaynini oʻrganasiz: rang, kompozitsiya va kompyuter dasturlari.",
+      "ru": "Вы изучаете графический дизайн, дизайн интерьера, моды или продукта: цвет, композицию и компьютерные программы.",
+      "en": "You study graphic, interior, fashion or product design: colour, composition and design software."
+    },
+    "schoolSubjects": ["art", "informatics"],
+    "abroadExams": ["ielts", "portfolio"],
+    "directoryKeyword": "Design"
+  },
+  "agriculture": {
+    "about": {
+      "uz": "Oʻsimlik va hayvonlarni yetishtirish, tuproq, sugʻorish va qishloq xoʻjaligi texnologiyalarini oʻrganasiz.",
+      "ru": "Вы изучаете выращивание растений и животных, почвы, орошение и аграрные технологии.",
+      "en": "You study crop and livestock farming, soils, irrigation and agricultural technology."
+    },
+    "schoolSubjects": ["biology", "chemistry", "geography"],
+    "abroadExams": ["ielts"],
+    "directoryKeyword": "Agricultur"
+  },
+  "environmental-science": {
+    "about": {
+      "uz": "Tabiat va inson faoliyati oʻrtasidagi bogʻliqlik, ifloslanish, iqlim va tabiatni muhofaza qilishni oʻrganasiz.",
+      "ru": "Вы изучаете связь природы и деятельности человека, загрязнение, климат и охрану природы.",
+      "en": "You study how nature and human activity interact, pollution, climate and conservation."
+    },
+    "schoolSubjects": ["biology", "chemistry", "geography"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "tourism": {
+    "about": {
+      "uz": "Turizm va mehmonxona biznesini boshqarish, xizmat koʻrsatish va sayohatlarni tashkil etishni oʻrganasiz.",
+      "ru": "Вы изучаете управление туризмом и гостиничным бизнесом, сервис и организацию путешествий.",
+      "en": "You study tourism and hotel management, service and how to organise travel."
+    },
+    "schoolSubjects": ["geography", "english", "history"],
+    "abroadExams": ["ielts"],
+    "directoryKeyword": "Tourism"
+  },
+  "logistics": {
+    "about": {
+      "uz": "Yuk tashish, omborlar, taʼminot zanjiri va transport tizimlarini boshqarishni oʻrganasiz.",
+      "ru": "Вы изучаете грузоперевозки, склады, цепочки поставок и управление транспортными системами.",
+      "en": "You study freight, warehousing, supply chains and how transport systems are managed."
+    },
+    "schoolSubjects": ["math", "geography", "english"],
+    "abroadExams": ["ielts"],
+    "directoryKeyword": "Transport"
+  },
+  "cybersecurity": {
+    "about": {
+      "uz": "Kompyuter tizimlari va tarmoqlarni hujumlardan himoya qilish, kriptografiya va xavfsizlik auditini oʻrganasiz.",
+      "ru": "Вы учитесь защищать компьютерные системы и сети от атак, изучаете криптографию и аудит безопасности.",
+      "en": "You learn to protect computer systems and networks from attacks, and study cryptography and security audits."
+    },
+    "schoolSubjects": ["math", "informatics", "english"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Technology"
+  },
+  "artificial-intelligence": {
+    "about": {
+      "uz": "Mashinali oʻqitish, neyron tarmoqlar, kompyuter koʻrishi va tabiiy tilni qayta ishlashni oʻrganasiz. Matematika kuchli boʻlishi kerak.",
+      "ru": "Вы изучаете машинное обучение, нейросети, компьютерное зрение и обработку естественного языка. Нужна сильная математика.",
+      "en": "You study machine learning, neural networks, computer vision and natural language processing. Strong mathematics is needed."
+    },
+    "schoolSubjects": ["math", "informatics", "english"],
+    "abroadExams": ["ielts", "sat"],
+    "directoryKeyword": "Technology"
+  },
+  "geography": {
+    "about": {
+      "uz": "Yer yuzasi, iqlim, aholi va xaritalar bilan ishlash (GIS) usullarini oʻrganasiz.",
+      "ru": "Вы изучаете поверхность Земли, климат, население и работу с картами (ГИС).",
+      "en": "You study the Earth's surface, climate, population and mapping tools (GIS)."
+    },
+    "schoolSubjects": ["geography", "math", "biology"],
+    "abroadExams": ["ielts"]
+  },
+  "geology-mining": {
+    "about": {
+      "uz": "Yer qaʼri, foydali qazilmalarni qidirish va qazib olish texnologiyalarini oʻrganasiz.",
+      "ru": "Вы изучаете недра Земли, поиск и добычу полезных ископаемых.",
+      "en": "You study the Earth's interior and how minerals are found and extracted."
+    },
+    "schoolSubjects": ["physics", "chemistry", "geography", "math"],
+    "abroadExams": ["ielts"]
+  },
+  "aviation": {
+    "about": {
+      "uz": "Samolyot va raketalar tuzilishi, aerodinamika, aviatsiya texnikasi va parvozlarni boshqarishni oʻrganasiz.",
+      "ru": "Вы изучаете устройство самолётов и ракет, аэродинамику, авиатехнику и управление полётами.",
+      "en": "You study aircraft and rocket design, aerodynamics, aviation technology and flight operations."
+    },
+    "schoolSubjects": ["physics", "math", "english"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "veterinary": {
+    "about": {
+      "uz": "Hayvonlar anatomiyasi, kasalliklari va ularni davolashni oʻrganasiz. Fermalar va klinikalarda amaliyot boʻladi.",
+      "ru": "Вы изучаете анатомию животных, их болезни и лечение. Практика проходит на фермах и в клиниках.",
+      "en": "You study animal anatomy, diseases and treatment, with practice on farms and in clinics."
+    },
+    "schoolSubjects": ["biology", "chemistry"],
+    "abroadExams": ["ielts", "interview"]
+  },
+  "food-technology": {
+    "about": {
+      "uz": "Oziq-ovqat mahsulotlarini ishlab chiqarish, saqlash, sifat nazorati va xavfsizligini oʻrganasiz.",
+      "ru": "Вы изучаете производство, хранение, контроль качества и безопасность пищевых продуктов.",
+      "en": "You study how food is produced, stored, quality-checked and kept safe."
+    },
+    "schoolSubjects": ["chemistry", "biology"],
+    "abroadExams": ["ielts"]
+  },
+  "history": {
+    "about": {
+      "uz": "Oʻtmish voqealari, tarixiy manbalar, arxeologiya va madaniyat tarixini oʻrganasiz.",
+      "ru": "Вы изучаете события прошлого, исторические источники, археологию и историю культуры.",
+      "en": "You study past events, historical sources, archaeology and cultural history."
+    },
+    "schoolSubjects": ["history", "native", "geography"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "philosophy": {
+    "about": {
+      "uz": "Mantiq, axloq, bilish nazariyasi va dinlar tarixini oʻrganasiz. Fikrni aniq ifodalash muhim.",
+      "ru": "Вы изучаете логику, этику, теорию познания и историю религий. Важно ясно излагать мысли.",
+      "en": "You study logic, ethics, theory of knowledge and the history of religions. Expressing ideas clearly is key."
+    },
+    "schoolSubjects": ["history", "native", "literature"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "sociology": {
+    "about": {
+      "uz": "Jamiyat, ijtimoiy guruhlar va muammolarni hamda ijtimoiy ish usullarini oʻrganasiz. Soʻrovnoma va tadqiqot oʻtkazishni oʻrganasiz.",
+      "ru": "Вы изучаете общество, социальные группы и проблемы, а также методы социальной работы. Учитесь проводить опросы и исследования.",
+      "en": "You study society, social groups and problems, and methods of social work, including surveys and research."
+    },
+    "schoolSubjects": ["history", "math", "native"],
+    "abroadExams": ["ielts", "sat"]
+  },
+  "sports": {
+    "about": {
+      "uz": "Sport turlari, murabbiylik, sport fiziologiyasi va jismoniy tarbiya metodikasini oʻrganasiz. Amaliy sinov boʻladi.",
+      "ru": "Вы изучаете виды спорта, тренерскую работу, физиологию спорта и методику физвоспитания. Есть практический экзамен.",
+      "en": "You study sports, coaching, exercise physiology and physical education methods. There is a practical test."
+    },
+    "schoolSubjects": ["biology", "sport"],
+    "abroadExams": ["ielts"]
+  },
+  "arts": {
+    "about": {
+      "uz": "Tasviriy sanʼat, musiqa, teatr yoki kino ijodini va sanʼat tarixini oʻrganasiz. Ijodiy imtihon yoki portfolio talab qilinadi.",
+      "ru": "Вы изучаете изобразительное искусство, музыку, театр или кино и историю искусства. Нужен творческий экзамен или портфолио.",
+      "en": "You study fine art, music, theatre or film and art history. A creative exam or portfolio is required."
+    },
+    "schoolSubjects": ["art", "literature"],
+    "abroadExams": ["ielts", "portfolio"]
+  }
+}

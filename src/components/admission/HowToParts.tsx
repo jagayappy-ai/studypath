@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import type { EnglishMin, ExamCode } from '@/data/admissionRules';
+import type { EnglishMin, ExamCode } from '@/types';
 import { useLocale } from '@/hooks/useLocale';
 import { formatNumber } from '@/lib/format';
 

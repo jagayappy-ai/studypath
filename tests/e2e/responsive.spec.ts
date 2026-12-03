@@ -37,6 +37,10 @@ function watchErrors(page: Page) {
     if (msg.type() === 'error') errors.push(msg.text());
   });
   page.on('pageerror', (err) => errors.push(err.message));
+  // Name the request when the server fails, so a failure is easy to trace.
+  page.on('response', (res) => {
+    if (res.status() >= 500) errors.push(`HTTP ${res.status()} ${res.url().split('?')[0]}`);
+  });
   return errors;
 }
 

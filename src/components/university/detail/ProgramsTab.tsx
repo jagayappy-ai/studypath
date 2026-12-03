@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { useLocale } from '@/hooks/useLocale';
@@ -38,19 +39,28 @@ export function ProgramsTab({ university: u }: { university: University }) {
               <tr key={p.id} className="border-line hover:bg-bg border-b last:border-b-0">
                 <th scope="row" className="text-ink px-5 py-3 font-semibold sm:px-7">
                   {p.name ?? t(`fields.${p.field}`)}
-                  {p.name && (
-                    <span className="text-muted block text-xs font-normal">
+                  {p.name && p.field && (
+                    <Link
+                      to={`/field/${p.field}`}
+                      className="text-muted hover:text-primary block text-xs font-normal underline-offset-2 hover:underline"
+                    >
                       {t(`fields.${p.field}`)}
-                    </span>
+                    </Link>
                   )}
                 </th>
                 <td className="text-muted px-3 py-3">{t(`degrees.${p.degree}`)}</td>
                 <td className="text-muted px-3 py-3">
-                  {t('common.years', { count: p.durationYears })}
+                  {p.durationYears ? t('common.years', { count: p.durationYears }) : '—'}
                 </td>
-                <td className="text-muted px-3 py-3">{t(`instructionLanguages.${p.language}`)}</td>
+                <td className="text-muted px-3 py-3">
+                  {p.language ? t(`instructionLanguages.${p.language}`) : '—'}
+                </td>
                 <td className="px-5 py-3 text-right font-semibold tabular-nums sm:px-7">
-                  {p.tuitionUsd === 0 ? t('common.free') : formatUsd(p.tuitionUsd, locale)}
+                  {p.tuitionUsd === undefined
+                    ? '—'
+                    : p.tuitionUsd === 0
+                      ? t('common.free')
+                      : formatUsd(p.tuitionUsd, locale)}
                 </td>
               </tr>
             ))}

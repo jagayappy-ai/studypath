@@ -259,7 +259,10 @@
       "notes": "Note",
       "dtmContractMin": "Lowest contract score, {{year}}",
       "dtmContractMax": "Highest contract score, {{year}}",
-      "dtmHint": "Every programme has its own score. See the full table in the “Programmes and scores” tab."
+      "dtmHint": "Every programme has its own score. See the full table in the “Programmes and scores” tab.",
+      "satRange": "SAT (middle 50% of admitted students)",
+      "actRange": "ACT (middle 50% of admitted students)",
+      "applicationFee": "Application fee"
     },
     "quotas": {
       "title": "Places and fees",
@@ -296,7 +299,8 @@
       "degree": "Degree",
       "duration": "Duration",
       "language": "Language",
-      "tuition": "Tuition / year"
+      "tuition": "Tuition / year",
+      "source": "Source of the programme list"
     },
     "prepare": {
       "title": "Your preparation plan",
@@ -595,9 +599,10 @@
       "wikidata": "Names, city, founding year, number of students and official website.",
       "media": "Official logos and campus photos, with author and licence.",
       "rates": "Central Bank exchange rate used to convert so'm to dollars.",
-      "hipolabs": "Websites for universities missing one in Wikidata, and the global directory."
+      "hipolabs": "Websites for universities missing one in Wikidata, and the global directory.",
+      "scorecard": "Universities in the USA: acceptance rate, SAT/ACT range, tuition and the list of programmes."
     },
-    "approxText": "Marked as approximate: world rankings of universities abroad, IELTS/SAT requirements, tuition, acceptance rates, deadlines and scholarships, and requirements of international branch campuses. They are collected by hand, so check the official website before applying. Grant passing scores are not published by the source, so the site does not show them."
+    "approxText": "Values without an official source are marked “unverified”: IELTS requirements of universities abroad, tuition and acceptance rate outside the USA, deadlines and scholarships, requirements of international branches. They were collected by hand — check the official website before you apply. No ranking is shown, because there is no open official source for it. Grant passing scores are not published by the source, so they are not shown."
   },
   "notFound": {
     "title": "This page doesn't exist",
@@ -643,8 +648,14 @@
       "wikidata": "Wikidata",
       "hipolabs": "Hipolabs university list",
       "rates": "Central Bank rate (cbu.uz)",
-      "media": "Wikimedia Commons"
-    }
+      "media": "Wikimedia Commons",
+      "scorecard": "College Scorecard (U.S. Department of Education)"
+    },
+    "official": "Official source",
+    "unverified": "Unverified",
+    "unverifiedText": "This value is not from an official source and has not been confirmed yet.",
+    "checkOfficialSite": "Check on the official website",
+    "unknown": "Unknown"
   },
   "forms": {
     "full-time": "Full-time",
@@ -1081,6 +1092,179 @@
     "notFound": {
       "title": "Page not found",
       "description": "This page does not exist."
+    },
+    "field": {
+      "title": "Field of study",
+      "description": "What you study, which careers, which subjects and real passing scores."
     }
+  },
+  "fieldPage": {
+    "eyebrow": "Field of study",
+    "study": "What you study",
+    "careers": "Careers it leads to",
+    "schoolSubjects": "School subjects that matter",
+    "abroadExams": "Exams usually asked abroad",
+    "dtmSubjects": "DTM test subjects",
+    "dtmSubjectsLead": "The subject pairs most often used for bachelor directions in this field.",
+    "directionsCount_one": "{{count}} direction",
+    "directionsCount_other": "{{count}} directions",
+    "noDtm": "No directions admitted through DTM were found for this field.",
+    "scores": "Real passing scores",
+    "scoresLead": "{{year}}, paid (contract) places, across {{count}} directions (out of 189).",
+    "min": "Lowest",
+    "median": "Typical (median)",
+    "max": "Highest",
+    "grantNote": "Grant passing scores are not published by the source, so they are not shown.",
+    "noScores": "No passing scores have been published for this field.",
+    "universities": "Universities",
+    "inUzbekistan": "In Uzbekistan ({{count}})",
+    "abroad": "Abroad ({{count}})",
+    "notFound": "Field not found",
+    "notFoundText": "The link may be out of date. Try the search instead.",
+    "noAbout": "No description yet.",
+    "aboutFields": "About the field",
+    "subjects": {
+      "math": "Mathematics",
+      "physics": "Physics",
+      "chemistry": "Chemistry",
+      "biology": "Biology",
+      "informatics": "Computer science",
+      "english": "English",
+      "native": "Native language",
+      "literature": "Literature",
+      "history": "History",
+      "geography": "Geography",
+      "art": "Art",
+      "sport": "Physical education"
+    },
+    "exams": {
+      "ielts": {
+        "name": "IELTS / TOEFL",
+        "text": "Language certificate for studying in English."
+      },
+      "sat": {
+        "name": "SAT / ACT",
+        "text": "Bachelor's admission test in the USA and some other countries."
+      },
+      "portfolio": {
+        "name": "Portfolio",
+        "text": "A collection of your work: drawings, projects, creative pieces."
+      },
+      "interview": {
+        "name": "Interview",
+        "text": "An online or in-person talk with the university."
+      },
+      "gmat": {
+        "name": "GMAT / GRE",
+        "text": "Test for master's admission (especially business)."
+      }
+    }
+  },
+  "need": {
+    "title": "What you need, step by step",
+    "lead": "Exams, documents, deadline, fee, scholarships and a preparation plan starting today.",
+    "english": "English certificate",
+    "countryUsual": "The usual requirement for universities in this country.",
+    "exams": "Exams and selection",
+    "satRange": "Middle 50% of admitted students: SAT {{from}}–{{to}}",
+    "actRange": "Middle 50% of admitted students: ACT {{from}}–{{to}}",
+    "documents": "Documents",
+    "deadline": "Application deadline",
+    "fee": "Application fee",
+    "scholarships": "Scholarships",
+    "noScholarships": "No scholarship information for this university.",
+    "timeline": "Preparation plan (from today)",
+    "countFrom": "Dates count back from the {{date}} deadline.",
+    "countFromWindow": "The exact deadline is not known: dates count back from the end of the usual application window ({{date}}).",
+    "now": "Now"
+  },
+  "nameSearch": {
+    "label": "Find a university by name",
+    "orByName": "Or find a university by name",
+    "placeholder": "For example: Inha, MIT, Toshkent davlat",
+    "searching": "Searching…",
+    "noResults": "No university with that name.",
+    "open": "Search universities by name",
+    "close": "Close search"
+  },
+  "abroad": {
+    "tabLocal": "In Uzbekistan (DTM)",
+    "tabAbroad": "Abroad",
+    "lead": "Enter your grades, language certificate, SAT/ACT, field and budget: see which universities abroad you match and exactly what is missing.",
+    "formTitle": "Your details",
+    "gpa": "School average (5-point scale)",
+    "english": "English certificate",
+    "test": "SAT or ACT",
+    "score": "Score",
+    "noCertificate": "Not yet",
+    "notTaken": "Not taken",
+    "budget": "Budget per year (USD)",
+    "noLimit": "No limit",
+    "submit": "Check",
+    "savedNote": "Every check is saved to your profile.",
+    "rangeError": "Enter a number from {{min}} to {{max}}.",
+    "history": "Recent checks",
+    "restore": "Open this check again",
+    "anyField": "Any field",
+    "summary": "{{match}} match · {{reach}} close · {{no}} no match",
+    "howTitle": "How it works",
+    "how1": "Enter your school average, English certificate and (for bachelor's) SAT/ACT score.",
+    "how2": "Pick a field, a country and your yearly budget.",
+    "how3": "See the universities you match, nearly match and do not match, and exactly what is missing.",
+    "note": "Only real data is compared. Numbers that are not from an official source are marked “unverified”, and unknown ones link to the official website. The result is not a guarantee.",
+    "groupsLabel": "Result groups",
+    "group": {
+      "match": "Matching",
+      "reach": "Nearly there",
+      "no": "Not matching"
+    },
+    "groupText": {
+      "match": "You meet every requirement that is known.",
+      "reach": "A little short or a certificate is needed: reachable with preparation.",
+      "no": "For now clearly below the requirements or well over budget."
+    },
+    "verdict": {
+      "match": "Match",
+      "reach": "Close",
+      "no": "No match"
+    },
+    "empty": "No universities in this group.",
+    "tuition": "from {{amount}} a year",
+    "usual": "usual for the country",
+    "whatYouNeed": "What you need, step by step",
+    "gap": {
+      "english": "{{test}}: you have {{have}}, needed {{need}}+",
+      "englishMissing": "{{test}} certificate needed: at least {{need}}",
+      "sat": "{{test}}: you have {{have}}, needed about {{need}} or higher",
+      "act": "{{test}}: you have {{have}}, needed about {{need}} or higher",
+      "testMissing": "{{test}} score asked for (lower end of admitted students: {{need}})",
+      "gpa": "School average: you have {{have}}, needed {{need}}",
+      "budget": "Tuition from {{need}} a year, your budget is {{have}}"
+    },
+    "met": {
+      "english": "You meet {{test}} {{need}}+",
+      "sat": "You meet {{test}} {{need}}",
+      "act": "You meet {{test}} {{need}}",
+      "gpa": "Grade requirement ({{need}}) met",
+      "budget": "Tuition fits your budget (from {{need}})"
+    },
+    "unknown": {
+      "english": "Language requirement not known.",
+      "tuition": "Tuition not known.",
+      "gpa": "There is a grade requirement: enter your school average.",
+      "test": "Test requirement not known."
+    }
+  },
+  "logout": {
+    "title": "Sign out of your account?",
+    "text": "Your saved lists stay in your account. You will need to sign in again to come back.",
+    "confirm": "Sign out",
+    "stay": "Stay",
+    "leaving": "Signing out…"
+  },
+  "update": {
+    "title": "New version",
+    "text": "The site has been updated. Reload the page to see the new version.",
+    "reload": "Reload"
   }
 }

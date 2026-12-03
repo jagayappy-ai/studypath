@@ -20,6 +20,7 @@ import { EmptyState } from '@/components/ui/StateMessage';
 import { FilterSidebar } from '@/components/filters/FilterSidebar';
 import { FiltersLayout } from '@/components/filters/FiltersLayout';
 import { SortSelect } from '@/components/filters/SortSelect';
+import { NameSearch } from '@/components/search/NameSearch';
 import { SearchAutocomplete } from '@/components/search/SearchAutocomplete';
 import { UniversityGrid } from '@/components/university/UniversityGrid';
 import {
@@ -132,7 +133,10 @@ function Directory({ term }: { term: string }) {
       ) : q.data?.items.length ? (
         <ul className="grid gap-3 sm:grid-cols-2">
           {q.data.items.map((d) => (
-            <li key={`${d.name}-${d.country}`} className="card flex items-center gap-3 px-4 py-3">
+            <li
+              key={`${d.name}-${d.country}`}
+              className="card flex min-w-0 items-center gap-3 px-4 py-3"
+            >
               {hasFlag(d.countryCode) ? (
                 <Flag code={d.countryCode} />
               ) : (
@@ -280,6 +284,7 @@ export default function SearchPage() {
               {t('search.submit')}
             </Button>
           </form>
+          <NameSearch className="mt-5 max-w-3xl" label={t('nameSearch.orByName')} />
           {q && (
             <Button
               variant="outline"
@@ -378,6 +383,18 @@ export default function SearchPage() {
                   })}
                 </div>
                 <p className="text-muted mt-3 text-xs">{t('search.leadsToHint')}</p>
+                <p className="mt-2 flex flex-wrap items-center gap-x-3 text-sm">
+                  <span className="text-muted">{t('fieldPage.aboutFields')}:</span>
+                  {resolvedFields.map((f) => (
+                    <Link
+                      key={f}
+                      to={`/field/${f}`}
+                      className="text-primary inline-flex min-h-11 items-center font-semibold underline-offset-2 hover:underline"
+                    >
+                      {t(`fields.${f}`)}
+                    </Link>
+                  ))}
+                </p>
               </section>
             )}
 

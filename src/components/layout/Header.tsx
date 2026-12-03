@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { useAuth } from '@/context/auth';
 import { useCollections } from '@/context/collections';
 import { cn } from '@/lib/cn';
+import { HeaderSearch } from './HeaderSearch';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { Logo } from './Logo';
 import { ThemeToggle } from './ThemeToggle';
@@ -82,6 +83,7 @@ export function Header() {
           </nav>
         )}
         <div className="ml-auto flex items-center gap-2">
+          {signedIn && <HeaderSearch />}
           {signedIn && (
             <div className="hidden items-center gap-1 md:flex">
               <NavLink to="/compare" className={iconLink}>

@@ -8,6 +8,47 @@ export type Database = {
   };
   public: {
     Tables: {
+      abroad_checks: {
+        Row: {
+          created_at: string;
+          id: string;
+          input: NonNullable<Json>;
+          summary: NonNullable<Json>;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          id?: string;
+          input: NonNullable<Json>;
+          summary?: NonNullable<Json>;
+          user_id?: string;
+        };
+        Update: {
+          created_at?: string;
+          id?: string;
+          input?: NonNullable<Json>;
+          summary?: NonNullable<Json>;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      admins: {
+        Row: {
+          created_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          user_id: string;
+        };
+        Update: {
+          created_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       admission_checks: {
         Row: {
           created_at: string;
@@ -33,6 +74,191 @@ export type Database = {
         };
         Relationships: [];
       };
+      admission_requirements: {
+        Row: {
+          accepts: string[];
+          act_25: number | null;
+          act_75: number | null;
+          act_min: number | null;
+          application_fee_note: Json | null;
+          application_fee_usd: number | null;
+          country_code: string | null;
+          deadlines: NonNullable<Json>;
+          details: Json | null;
+          documents: NonNullable<Json>;
+          dtm_contract: number | null;
+          dtm_grant: number | null;
+          dtm_subjects: string[];
+          duolingo: number | null;
+          english: Json | null;
+          exams: string[];
+          fetched_at: string | null;
+          gpa: number | null;
+          id: number;
+          ielts: number | null;
+          internal_exam: boolean | null;
+          language_test: string | null;
+          notes: Json | null;
+          program_id: string | null;
+          sat_25: number | null;
+          sat_75: number | null;
+          sat_min: number | null;
+          scope: string;
+          source_name: string;
+          source_url: string | null;
+          toefl: number | null;
+          university_id: string | null;
+          updated_at: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          accepts?: string[];
+          act_25?: number | null;
+          act_75?: number | null;
+          act_min?: number | null;
+          application_fee_note?: Json | null;
+          application_fee_usd?: number | null;
+          country_code?: string | null;
+          deadlines?: NonNullable<Json>;
+          details?: Json | null;
+          documents?: NonNullable<Json>;
+          dtm_contract?: number | null;
+          dtm_grant?: number | null;
+          dtm_subjects?: string[];
+          duolingo?: number | null;
+          english?: Json | null;
+          exams?: string[];
+          fetched_at?: string | null;
+          gpa?: number | null;
+          id?: never;
+          ielts?: number | null;
+          internal_exam?: boolean | null;
+          language_test?: string | null;
+          notes?: Json | null;
+          program_id?: string | null;
+          sat_25?: number | null;
+          sat_75?: number | null;
+          sat_min?: number | null;
+          scope: string;
+          source_name: string;
+          source_url?: string | null;
+          toefl?: number | null;
+          university_id?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Update: {
+          accepts?: string[];
+          act_25?: number | null;
+          act_75?: number | null;
+          act_min?: number | null;
+          application_fee_note?: Json | null;
+          application_fee_usd?: number | null;
+          country_code?: string | null;
+          deadlines?: NonNullable<Json>;
+          details?: Json | null;
+          documents?: NonNullable<Json>;
+          dtm_contract?: number | null;
+          dtm_grant?: number | null;
+          dtm_subjects?: string[];
+          duolingo?: number | null;
+          english?: Json | null;
+          exams?: string[];
+          fetched_at?: string | null;
+          gpa?: number | null;
+          id?: never;
+          ielts?: number | null;
+          internal_exam?: boolean | null;
+          language_test?: string | null;
+          notes?: Json | null;
+          program_id?: string | null;
+          sat_25?: number | null;
+          sat_75?: number | null;
+          sat_min?: number | null;
+          scope?: string;
+          source_name?: string;
+          source_url?: string | null;
+          toefl?: number | null;
+          university_id?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'admission_requirements_country_code_fkey';
+            columns: ['country_code'];
+            isOneToOne: false;
+            referencedRelation: 'countries';
+            referencedColumns: ['code'];
+          },
+          {
+            foreignKeyName: 'admission_requirements_program_id_fkey';
+            columns: ['program_id'];
+            isOneToOne: false;
+            referencedRelation: 'programs';
+            referencedColumns: ['id'];
+          },
+          {
+            foreignKeyName: 'admission_requirements_university_id_fkey';
+            columns: ['university_id'];
+            isOneToOne: false;
+            referencedRelation: 'universities';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
+      cities: {
+        Row: {
+          country_code: string;
+          fetched_at: string | null;
+          id: number;
+          key: string;
+          name_en: string;
+          name_ru: string | null;
+          name_uz: string | null;
+          source_name: string | null;
+          source_url: string | null;
+          updated_at: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          country_code: string;
+          fetched_at?: string | null;
+          id?: never;
+          key: string;
+          name_en: string;
+          name_ru?: string | null;
+          name_uz?: string | null;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Update: {
+          country_code?: string;
+          fetched_at?: string | null;
+          id?: never;
+          key?: string;
+          name_en?: string;
+          name_ru?: string | null;
+          name_uz?: string | null;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'cities_country_code_fkey';
+            columns: ['country_code'];
+            isOneToOne: false;
+            referencedRelation: 'countries';
+            referencedColumns: ['code'];
+          },
+        ];
+      };
       compare_items: {
         Row: {
           created_at: string;
@@ -55,6 +281,162 @@ export type Database = {
         };
         Relationships: [];
       };
+      countries: {
+        Row: {
+          admissions_note: Json | null;
+          code: string;
+          fetched_at: string | null;
+          flag_url: string | null;
+          name_en: string;
+          name_ru: string | null;
+          name_uz: string | null;
+          source_name: string | null;
+          source_url: string | null;
+          updated_at: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          admissions_note?: Json | null;
+          code: string;
+          fetched_at?: string | null;
+          flag_url?: string | null;
+          name_en: string;
+          name_ru?: string | null;
+          name_uz?: string | null;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Update: {
+          admissions_note?: Json | null;
+          code?: string;
+          fetched_at?: string | null;
+          flag_url?: string | null;
+          name_en?: string;
+          name_ru?: string | null;
+          name_uz?: string | null;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Relationships: [];
+      };
+      data_sources: {
+        Row: {
+          description: NonNullable<Json>;
+          fetched_at: string | null;
+          id: string;
+          license: string | null;
+          name: string;
+          official: boolean;
+          updated_at: string;
+          url: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          description?: NonNullable<Json>;
+          fetched_at?: string | null;
+          id: string;
+          license?: string | null;
+          name: string;
+          official?: boolean;
+          updated_at?: string;
+          url: string;
+        };
+        Update: {
+          description?: NonNullable<Json>;
+          fetched_at?: string | null;
+          id?: string;
+          license?: string | null;
+          name?: string;
+          official?: boolean;
+          updated_at?: string;
+          url?: string;
+        };
+        Relationships: [];
+      };
+      exchange_rates: {
+        Row: {
+          code: string;
+          fetched_at: string;
+          rate_date: string;
+          rate_uzs: number;
+          source_name: string;
+          source_url: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          code: string;
+          fetched_at?: string;
+          rate_date: string;
+          rate_uzs: number;
+          source_name: string;
+          source_url: string;
+          verified?: boolean;
+        };
+        Update: {
+          code?: string;
+          fetched_at?: string;
+          rate_date?: string;
+          rate_uzs?: number;
+          source_name?: string;
+          source_url?: string;
+          verified?: boolean;
+        };
+        Relationships: [];
+      };
+      faculties: {
+        Row: {
+          fetched_at: string | null;
+          fields: string[];
+          id: number;
+          name: string;
+          qid: string | null;
+          source_name: string | null;
+          source_url: string | null;
+          university_id: string;
+          updated_at: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          fetched_at?: string | null;
+          fields?: string[];
+          id?: never;
+          name: string;
+          qid?: string | null;
+          source_name?: string | null;
+          source_url?: string | null;
+          university_id: string;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Update: {
+          fetched_at?: string | null;
+          fields?: string[];
+          id?: never;
+          name?: string;
+          qid?: string | null;
+          source_name?: string | null;
+          source_url?: string | null;
+          university_id?: string;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'faculties_university_id_fkey';
+            columns: ['university_id'];
+            isOneToOne: false;
+            referencedRelation: 'universities';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
       favorites: {
         Row: {
           created_at: string;
@@ -71,6 +453,211 @@ export type Database = {
           created_at?: string;
           university_id?: string;
           user_id?: string;
+        };
+        Relationships: [];
+      };
+      fields: {
+        Row: {
+          about: NonNullable<Json>;
+          abroad_exams: string[];
+          directory_keyword: string | null;
+          fetched_at: string | null;
+          id: string;
+          name_en: string;
+          name_ru: string;
+          name_uz: string;
+          school_subjects: string[];
+          sort: number;
+          source_name: string | null;
+          source_url: string | null;
+          updated_at: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          about?: NonNullable<Json>;
+          abroad_exams?: string[];
+          directory_keyword?: string | null;
+          fetched_at?: string | null;
+          id: string;
+          name_en: string;
+          name_ru: string;
+          name_uz: string;
+          school_subjects?: string[];
+          sort?: number;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Update: {
+          about?: NonNullable<Json>;
+          abroad_exams?: string[];
+          directory_keyword?: string | null;
+          fetched_at?: string | null;
+          id?: string;
+          name_en?: string;
+          name_ru?: string;
+          name_uz?: string;
+          school_subjects?: string[];
+          sort?: number;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Relationships: [];
+      };
+      passing_scores: {
+        Row: {
+          contract_score: number | null;
+          fetched_at: string | null;
+          grant_score: number | null;
+          program_id: string;
+          source_name: string | null;
+          source_url: string | null;
+          verified: boolean;
+          year: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          contract_score?: number | null;
+          fetched_at?: string | null;
+          grant_score?: number | null;
+          program_id: string;
+          source_name?: string | null;
+          source_url?: string | null;
+          verified?: boolean;
+          year: number;
+        };
+        Update: {
+          contract_score?: number | null;
+          fetched_at?: string | null;
+          grant_score?: number | null;
+          program_id?: string;
+          source_name?: string | null;
+          source_url?: string | null;
+          verified?: boolean;
+          year?: number;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'passing_scores_program_id_fkey';
+            columns: ['program_id'];
+            isOneToOne: false;
+            referencedRelation: 'programs';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
+      preparation_steps: {
+        Row: {
+          condition: string | null;
+          description: NonNullable<Json>;
+          id: number;
+          months_before: number;
+          position: number;
+          source_name: string | null;
+          source_url: string | null;
+          title: NonNullable<Json>;
+          track: string;
+          updated_at: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          condition?: string | null;
+          description: NonNullable<Json>;
+          id?: never;
+          months_before: number;
+          position?: number;
+          source_name?: string | null;
+          source_url?: string | null;
+          title: NonNullable<Json>;
+          track: string;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Update: {
+          condition?: string | null;
+          description?: NonNullable<Json>;
+          id?: never;
+          months_before?: number;
+          position?: number;
+          source_name?: string | null;
+          source_url?: string | null;
+          title?: NonNullable<Json>;
+          track?: string;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Relationships: [];
+      };
+      profession_fields: {
+        Row: {
+          field_id: string;
+          position: number;
+          profession_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          field_id: string;
+          position?: number;
+          profession_id: string;
+        };
+        Update: {
+          field_id?: string;
+          position?: number;
+          profession_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'profession_fields_field_id_fkey';
+            columns: ['field_id'];
+            isOneToOne: false;
+            referencedRelation: 'fields';
+            referencedColumns: ['id'];
+          },
+          {
+            foreignKeyName: 'profession_fields_profession_id_fkey';
+            columns: ['profession_id'];
+            isOneToOne: false;
+            referencedRelation: 'professions';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
+      professions: {
+        Row: {
+          fetched_at: string | null;
+          id: string;
+          names: NonNullable<Json>;
+          search_text: string;
+          source_name: string | null;
+          source_url: string | null;
+          updated_at: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          fetched_at?: string | null;
+          id: string;
+          names: NonNullable<Json>;
+          search_text?: string;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Update: {
+          fetched_at?: string | null;
+          id?: string;
+          names?: NonNullable<Json>;
+          search_text?: string;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          verified?: boolean;
         };
         Relationships: [];
       };
@@ -105,6 +692,90 @@ export type Database = {
         };
         Relationships: [];
       };
+      programs: {
+        Row: {
+          contract_fee_uzs: number | null;
+          contract_quota: number | null;
+          degree: string;
+          dtm_id: number | null;
+          duration_years: number | null;
+          fetched_at: string | null;
+          fields: string[];
+          form: string | null;
+          grant_quota: number | null;
+          id: string;
+          language: string | null;
+          name: string;
+          name_en: string | null;
+          name_ru: string | null;
+          search_text: string | null;
+          source_name: string | null;
+          source_url: string | null;
+          subjects: string[];
+          tuition_usd: number | null;
+          university_id: string;
+          updated_at: string;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          contract_fee_uzs?: number | null;
+          contract_quota?: number | null;
+          degree: string;
+          dtm_id?: number | null;
+          duration_years?: number | null;
+          fetched_at?: string | null;
+          fields?: string[];
+          form?: string | null;
+          grant_quota?: number | null;
+          id: string;
+          language?: string | null;
+          name: string;
+          name_en?: string | null;
+          name_ru?: string | null;
+          search_text?: never;
+          source_name?: string | null;
+          source_url?: string | null;
+          subjects?: string[];
+          tuition_usd?: number | null;
+          university_id: string;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Update: {
+          contract_fee_uzs?: number | null;
+          contract_quota?: number | null;
+          degree?: string;
+          dtm_id?: number | null;
+          duration_years?: number | null;
+          fetched_at?: string | null;
+          fields?: string[];
+          form?: string | null;
+          grant_quota?: number | null;
+          id?: string;
+          language?: string | null;
+          name?: string;
+          name_en?: string | null;
+          name_ru?: string | null;
+          search_text?: never;
+          source_name?: string | null;
+          source_url?: string | null;
+          subjects?: string[];
+          tuition_usd?: number | null;
+          university_id?: string;
+          updated_at?: string;
+          verified?: boolean;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'programs_university_id_fkey';
+            columns: ['university_id'];
+            isOneToOne: false;
+            referencedRelation: 'universities';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
       saved_searches: {
         Row: {
           created_at: string;
@@ -130,13 +801,467 @@ export type Database = {
         };
         Relationships: [];
       };
+      scholarships: {
+        Row: {
+          amount: Json | null;
+          country_code: string | null;
+          coverage: string;
+          description: NonNullable<Json>;
+          fetched_at: string | null;
+          id: string;
+          name: NonNullable<Json>;
+          source_name: string | null;
+          source_url: string | null;
+          updated_at: string;
+          url: string | null;
+          verified: boolean;
+        };
+        ComputedFields: never;
+        Insert: {
+          amount?: Json | null;
+          country_code?: string | null;
+          coverage: string;
+          description?: NonNullable<Json>;
+          fetched_at?: string | null;
+          id: string;
+          name: NonNullable<Json>;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          url?: string | null;
+          verified?: boolean;
+        };
+        Update: {
+          amount?: Json | null;
+          country_code?: string | null;
+          coverage?: string;
+          description?: NonNullable<Json>;
+          fetched_at?: string | null;
+          id?: string;
+          name?: NonNullable<Json>;
+          source_name?: string | null;
+          source_url?: string | null;
+          updated_at?: string;
+          url?: string | null;
+          verified?: boolean;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'scholarships_country_code_fkey';
+            columns: ['country_code'];
+            isOneToOne: false;
+            referencedRelation: 'countries';
+            referencedColumns: ['code'];
+          },
+        ];
+      };
+      sync_runs: {
+        Row: {
+          counts: NonNullable<Json>;
+          finished_at: string | null;
+          id: number;
+          log: string;
+          source: string;
+          started_at: string;
+          status: string;
+          trigger: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          counts?: NonNullable<Json>;
+          finished_at?: string | null;
+          id?: never;
+          log?: string;
+          source: string;
+          started_at?: string;
+          status?: string;
+          trigger?: string;
+        };
+        Update: {
+          counts?: NonNullable<Json>;
+          finished_at?: string | null;
+          id?: never;
+          log?: string;
+          source?: string;
+          started_at?: string;
+          status?: string;
+          trigger?: string;
+        };
+        Relationships: [];
+      };
+      universities: {
+        Row: {
+          acceptance_rate: number | null;
+          address: string | null;
+          admissions_url: string | null;
+          city_id: number | null;
+          country_code: string;
+          degree_levels: string[];
+          description: Json | null;
+          direction_count: number | null;
+          dtm_id: number | null;
+          edited_by_admin: boolean;
+          email: string | null;
+          facts_source_name: string | null;
+          facts_source_url: string | null;
+          facts_verified: boolean;
+          fee_max_uzs: number | null;
+          fee_min_uzs: number | null;
+          fetched_at: string | null;
+          fields: string[];
+          fields_source: string | null;
+          founded: number | null;
+          has_scholarship: boolean;
+          id: string;
+          intake_months: number[];
+          ipeds_id: number | null;
+          kind: string | null;
+          languages: string[];
+          logo_url: string | null;
+          name: string;
+          name_en: string | null;
+          name_ru: string | null;
+          name_uz: string | null;
+          notability: number;
+          ownership: string | null;
+          partner_country: string | null;
+          partner_name: string | null;
+          phone: string | null;
+          photo_credit: Json | null;
+          photo_url: string | null;
+          qid: string | null;
+          rank: number | null;
+          region: string | null;
+          score_max: number | null;
+          score_min: number | null;
+          score_year: number | null;
+          search_text: string;
+          section: string;
+          short_name: string | null;
+          source_name: string | null;
+          source_url: string | null;
+          students: number | null;
+          tests: string[];
+          tuition_max_usd: number | null;
+          tuition_min_usd: number | null;
+          updated_at: string;
+          verified: boolean;
+          website: string | null;
+          website_source: string | null;
+          wiki_description: Json | null;
+          university_card: Json | null;
+        };
+        ComputedFields: 'university_card';
+        Insert: {
+          acceptance_rate?: number | null;
+          address?: string | null;
+          admissions_url?: string | null;
+          city_id?: number | null;
+          country_code: string;
+          degree_levels?: string[];
+          description?: Json | null;
+          direction_count?: number | null;
+          dtm_id?: number | null;
+          edited_by_admin?: boolean;
+          email?: string | null;
+          facts_source_name?: string | null;
+          facts_source_url?: string | null;
+          facts_verified?: boolean;
+          fee_max_uzs?: number | null;
+          fee_min_uzs?: number | null;
+          fetched_at?: string | null;
+          fields?: string[];
+          fields_source?: string | null;
+          founded?: number | null;
+          has_scholarship?: boolean;
+          id: string;
+          intake_months?: number[];
+          ipeds_id?: number | null;
+          kind?: string | null;
+          languages?: string[];
+          logo_url?: string | null;
+          name: string;
+          name_en?: string | null;
+          name_ru?: string | null;
+          name_uz?: string | null;
+          notability?: number;
+          ownership?: string | null;
+          partner_country?: string | null;
+          partner_name?: string | null;
+          phone?: string | null;
+          photo_credit?: Json | null;
+          photo_url?: string | null;
+          qid?: string | null;
+          rank?: number | null;
+          region?: string | null;
+          score_max?: number | null;
+          score_min?: number | null;
+          score_year?: number | null;
+          search_text?: string;
+          section: string;
+          short_name?: string | null;
+          source_name?: string | null;
+          source_url?: string | null;
+          students?: number | null;
+          tests?: string[];
+          tuition_max_usd?: number | null;
+          tuition_min_usd?: number | null;
+          updated_at?: string;
+          verified?: boolean;
+          website?: string | null;
+          website_source?: string | null;
+          wiki_description?: Json | null;
+        };
+        Update: {
+          acceptance_rate?: number | null;
+          address?: string | null;
+          admissions_url?: string | null;
+          city_id?: number | null;
+          country_code?: string;
+          degree_levels?: string[];
+          description?: Json | null;
+          direction_count?: number | null;
+          dtm_id?: number | null;
+          edited_by_admin?: boolean;
+          email?: string | null;
+          facts_source_name?: string | null;
+          facts_source_url?: string | null;
+          facts_verified?: boolean;
+          fee_max_uzs?: number | null;
+          fee_min_uzs?: number | null;
+          fetched_at?: string | null;
+          fields?: string[];
+          fields_source?: string | null;
+          founded?: number | null;
+          has_scholarship?: boolean;
+          id?: string;
+          intake_months?: number[];
+          ipeds_id?: number | null;
+          kind?: string | null;
+          languages?: string[];
+          logo_url?: string | null;
+          name?: string;
+          name_en?: string | null;
+          name_ru?: string | null;
+          name_uz?: string | null;
+          notability?: number;
+          ownership?: string | null;
+          partner_country?: string | null;
+          partner_name?: string | null;
+          phone?: string | null;
+          photo_credit?: Json | null;
+          photo_url?: string | null;
+          qid?: string | null;
+          rank?: number | null;
+          region?: string | null;
+          score_max?: number | null;
+          score_min?: number | null;
+          score_year?: number | null;
+          search_text?: string;
+          section?: string;
+          short_name?: string | null;
+          source_name?: string | null;
+          source_url?: string | null;
+          students?: number | null;
+          tests?: string[];
+          tuition_max_usd?: number | null;
+          tuition_min_usd?: number | null;
+          updated_at?: string;
+          verified?: boolean;
+          website?: string | null;
+          website_source?: string | null;
+          wiki_description?: Json | null;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'universities_city_id_fkey';
+            columns: ['city_id'];
+            isOneToOne: false;
+            referencedRelation: 'cities';
+            referencedColumns: ['id'];
+          },
+          {
+            foreignKeyName: 'universities_country_code_fkey';
+            columns: ['country_code'];
+            isOneToOne: false;
+            referencedRelation: 'countries';
+            referencedColumns: ['code'];
+          },
+        ];
+      };
+      university_scholarships: {
+        Row: {
+          scholarship_id: string;
+          university_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          scholarship_id: string;
+          university_id: string;
+        };
+        Update: {
+          scholarship_id?: string;
+          university_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'university_scholarships_scholarship_id_fkey';
+            columns: ['scholarship_id'];
+            isOneToOne: false;
+            referencedRelation: 'scholarships';
+            referencedColumns: ['id'];
+          },
+          {
+            foreignKeyName: 'university_scholarships_university_id_fkey';
+            columns: ['university_id'];
+            isOneToOne: false;
+            referencedRelation: 'universities';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
     };
     Views: {
-      [_ in never]: never;
+      checker_pairs: {
+        Row: {
+          programs: number | null;
+          subject1: string | null;
+          subject2: string | null;
+        };
+        ComputedFields: never;
+        Relationships: [];
+      };
     };
     Functions: {
+      admin_list_users: {
+        Args: Record<PropertyKey, never>;
+        Returns: {
+          created_at: string;
+          email: string;
+          favorites: number;
+          full_name: string;
+          id: string;
+          is_admin: boolean;
+          last_sign_in_at: string;
+        }[];
+      };
+      browse_universities: { Args: { f: Json }; Returns: Json };
+      checker_rows: { Args: Record<PropertyKey, never>; Returns: Json };
       delete_account: { Args: Record<PropertyKey, never>; Returns: undefined };
+      field_overview: { Args: { p_field: string }; Returns: Json };
+      filter_universities: {
+        Args: { f: Json };
+        Returns: {
+          acceptance_rate: number | null;
+          address: string | null;
+          admissions_url: string | null;
+          city_id: number | null;
+          country_code: string;
+          degree_levels: string[];
+          description: Json | null;
+          direction_count: number | null;
+          dtm_id: number | null;
+          edited_by_admin: boolean;
+          email: string | null;
+          facts_source_name: string | null;
+          facts_source_url: string | null;
+          facts_verified: boolean;
+          fee_max_uzs: number | null;
+          fee_min_uzs: number | null;
+          fetched_at: string | null;
+          fields: string[];
+          fields_source: string | null;
+          founded: number | null;
+          has_scholarship: boolean;
+          id: string;
+          intake_months: number[];
+          ipeds_id: number | null;
+          kind: string | null;
+          languages: string[];
+          logo_url: string | null;
+          name: string;
+          name_en: string | null;
+          name_ru: string | null;
+          name_uz: string | null;
+          notability: number;
+          ownership: string | null;
+          partner_country: string | null;
+          partner_name: string | null;
+          phone: string | null;
+          photo_credit: Json | null;
+          photo_url: string | null;
+          qid: string | null;
+          rank: number | null;
+          region: string | null;
+          score_max: number | null;
+          score_min: number | null;
+          score_year: number | null;
+          search_text: string;
+          section: string;
+          short_name: string | null;
+          source_name: string | null;
+          source_url: string | null;
+          students: number | null;
+          tests: string[];
+          tuition_max_usd: number | null;
+          tuition_min_usd: number | null;
+          updated_at: string;
+          verified: boolean;
+          website: string | null;
+          website_source: string | null;
+          wiki_description: Json | null;
+        }[];
+        SetofOptions: {
+          from: '*';
+          to: 'universities';
+          isOneToOne: false;
+          isSetofReturn: true;
+        };
+      };
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean };
       keepalive: { Args: Record<PropertyKey, never>; Returns: string };
+      request_sync: { Args: Record<PropertyKey, never>; Returns: number };
+      search_programs: {
+        Args: { match_fields: string[]; q: string };
+        Returns: {
+          approximate: boolean;
+          degree: string;
+          name: string;
+          relevance: number;
+          score: number;
+          score_year: number;
+          subjects: string[];
+          university_id: string;
+        }[];
+      };
+      search_university_names: {
+        Args: { max_rows?: number; q: string };
+        Returns: {
+          country_code: string;
+          id: string;
+          logo_url: string;
+          name: string;
+          name_en: string;
+          name_ru: string;
+          name_uz: string;
+          score: number;
+          section: string;
+          short_name: string;
+        }[];
+      };
+      site_stats: { Args: Record<PropertyKey, never>; Returns: Json };
+      sp_normalize: { Args: { value: string }; Returns: string };
+      sp_text_array: { Args: { v: Json }; Returns: string[] };
+      university_card: {
+        Args: {
+          u: Omit<
+            Database['public']['Tables']['universities']['Row'],
+            Database['public']['Tables']['universities']['ComputedFields']
+          >;
+        };
+        Returns: Json;
+      };
+      university_filter_options: { Args: { p_section?: string }; Returns: Json };
     };
     Enums: {
       [_ in never]: never;

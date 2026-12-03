@@ -14,6 +14,7 @@ export type SeoPage =
   | 'local'
   | 'search'
   | 'university'
+  | 'field'
   | 'compare'
   | 'favorites'
   | 'checker'

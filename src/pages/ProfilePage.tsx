@@ -21,6 +21,7 @@ import { FormAlert, SubmitButton } from '@/components/auth/FormParts';
 import { PasswordStrength } from '@/components/auth/PasswordStrength';
 import { Button } from '@/components/ui/Button';
 import { useAuth } from '@/context/auth';
+import { useLogout } from '@/context/logout';
 import { useCollections } from '@/context/collections';
 import { useUniversitiesByIds } from '@/hooks/queries';
 import { useLocale } from '@/hooks/useLocale';
@@ -483,17 +484,10 @@ export default function ProfilePage() {
   useSeo({ page: 'profile', path: '/profile' });
   const { t } = useTranslation();
   const { locale } = useLocale();
-  const { user, displayName, signOut } = useAuth();
+  const { user, displayName } = useAuth();
+  const { requestLogout } = useLogout();
   const { favorites, compare } = useCollections();
-  const navigate = useNavigate();
-  const [leaving, setLeaving] = useState(false);
   if (!user) return null;
-
-  const onLogout = async () => {
-    setLeaving(true);
-    await signOut().catch(() => {});
-    navigate('/login', { replace: true });
-  };
 
   const links = [
     { to: '/favorites', icon: Bookmark, label: t('nav.favorites'), count: favorites.length },
@@ -531,12 +525,7 @@ export default function ProfilePage() {
             ))}
           </ul>
           <p className="text-muted mt-3 text-xs leading-relaxed">{t('profile.syncNote')}</p>
-          <Button
-            variant="outline"
-            className="mt-5 w-full"
-            onClick={() => void onLogout()}
-            disabled={leaving}
-          >
+          <Button variant="outline" className="mt-5 w-full" onClick={requestLogout}>
             <LogOut className="size-4" aria-hidden />
             {t('nav.logout')}
           </Button>

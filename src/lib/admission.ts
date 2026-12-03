@@ -1,11 +1,11 @@
-import {
-  BRANCH_ADMISSION,
-  COUNTRY_RULES,
-  DEFAULT_RULES,
-  type EnglishMin,
-  type ExamCode,
-} from '@/data/admissionRules';
-import type { DegreeLevel, University } from '@/types';
+import type {
+  BranchAdmission,
+  CountryRules,
+  DegreeLevel,
+  EnglishMin,
+  ExamCode,
+  University,
+} from '@/types';
 
 export interface ForeignPlan {
   english: EnglishMin;
@@ -20,9 +20,16 @@ export interface ForeignPlan {
   specific: boolean;
 }
 
+/** Used only when no rules are stored for a country: nothing is assumed. */
+const NO_RULES: CountryRules = {
+  bachelor: { english: { ielts: 0 }, exams: [] },
+  master: { english: { ielts: 0 }, exams: [] },
+  window: [1, 12],
+};
+
 /** What a university abroad asks for: its own requirements if known, else the country's usual rules. */
 export function foreignPlan(u: University, degree: DegreeLevel): ForeignPlan {
-  const rules = COUNTRY_RULES[u.country] ?? DEFAULT_RULES;
+  const rules = u.countryRules ?? NO_RULES;
   const base = degree === 'master' ? rules.master : rules.bachelor;
   const r = u.requirements;
   const specific = Boolean(r && (r.ielts || r.toefl || r.sat || r.act));
@@ -32,14 +39,14 @@ export function foreignPlan(u: University, degree: DegreeLevel): ForeignPlan {
     duolingo: r?.duolingo ?? base.english.duolingo,
   };
   let exams = base.exams;
-  if (degree === 'bachelor' && (r?.sat || r?.act))
+  if (degree === 'bachelor' && (r?.sat || r?.act || r?.satRange))
     exams = [...new Set<ExamCode>(['sat', ...exams])];
   return {
     english,
     exams,
     language: base.language,
-    sat: degree === 'bachelor' ? r?.sat : undefined,
-    act: degree === 'bachelor' ? r?.act : undefined,
+    sat: degree === 'bachelor' ? (r?.sat ?? r?.satRange?.[0]) : undefined,
+    act: degree === 'bachelor' ? (r?.act ?? r?.actRange?.[0]) : undefined,
     gpa: r?.gpa,
     portal: rules.portal,
     window: rules.window,
@@ -47,4 +54,4 @@ export function foreignPlan(u: University, degree: DegreeLevel): ForeignPlan {
   };
 }
 
-export const branchPlan = (u: University) => BRANCH_ADMISSION[u.id];
+export const branchPlan = (u: University): BranchAdmission | undefined => u.branchAdmission;

@@ -5,6 +5,7 @@ import { Bookmark, GitCompareArrows, LogIn, LogOut, UserRound } from 'lucide-rea
 import { useTranslation } from 'react-i18next';
 import { buttonClass } from '@/components/ui/buttonStyles';
 import { useAuth } from '@/context/auth';
+import { useLogout } from '@/context/logout';
 import { cn } from '@/lib/cn';
 import { userInitials } from '@/lib/userInitials';
 
@@ -14,7 +15,8 @@ const itemClass =
 /** "Kirish" button for guests, avatar with a small menu for signed-in users. */
 export function UserMenu() {
   const { t } = useTranslation();
-  const { status, user, displayName, signOut } = useAuth();
+  const { status, user, displayName } = useAuth();
+  const { requestLogout } = useLogout();
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const menuId = useId();
@@ -60,10 +62,9 @@ export function UserMenu() {
       </Link>
     );
 
-  const onLogout = async () => {
+  const onLogout = () => {
     setOpen(false);
-    // The route guard then sends the visitor to /welcome (home page) or /login.
-    await signOut().catch(() => {});
+    requestLogout();
   };
 
   const onMenuKey = (e: KeyboardEvent<HTMLDivElement>) => {
@@ -127,7 +128,7 @@ export function UserMenu() {
             <button
               role="menuitem"
               type="button"
-              onClick={() => void onLogout()}
+              onClick={onLogout}
               className={cn(itemClass, 'text-danger')}
             >
               <LogOut className="size-4" aria-hidden />

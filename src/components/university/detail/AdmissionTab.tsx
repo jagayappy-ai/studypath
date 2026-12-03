@@ -3,6 +3,8 @@ import { ArrowRight, ClipboardList, Info } from 'lucide-react';
 import { BranchHowTo } from '@/components/admission/BranchHowTo';
 import { DtmTestScheme } from '@/components/admission/DtmTestScheme';
 import { ForeignHowTo } from '@/components/admission/ForeignHowTo';
+import { WhatYouNeed } from '@/components/admission/WhatYouNeed';
+import { DataSource } from '@/components/ui/DataSource';
 import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { SourceNote } from '@/components/ui/SourceNote';
@@ -36,7 +38,13 @@ function DtmOverview() {
 export function AdmissionTab({ university: u }: { university: University }) {
   const { t } = useTranslation();
   const { l } = useLocale();
-  if (u.section === 'foreign') return <ForeignHowTo university={u} />;
+  if (u.section === 'foreign')
+    return (
+      <div className="space-y-6">
+        <ForeignHowTo university={u} />
+        <WhatYouNeed university={u} />
+      </div>
+    );
   if (u.kind === 'branch') return <BranchHowTo university={u} />;
   const r = u.requirements ?? {};
   const tiles: { label: string; value?: number; suffix?: string; highlight?: boolean }[] = [
@@ -106,7 +114,11 @@ export function AdmissionTab({ university: u }: { university: University }) {
         {u.kind === 'dtm' ? (
           <SourceNote source="dtm" href={u.sourceUrl} className="mt-5" />
         ) : (
-          <SourceNote approximate website={u.website} className="mt-5" />
+          <DataSource
+            source={u.requirementSource}
+            officialUrl={u.admissionsUrl ?? u.website}
+            className="mt-5"
+          />
         )}
       </Panel>
     </div>

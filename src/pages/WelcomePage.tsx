@@ -19,16 +19,24 @@ export default function WelcomePage() {
   useSeo({ page: 'welcome', path: '/welcome' });
   return (
     <div className="relative flex min-h-dvh flex-col bg-[#0c1128] text-white">
-      <picture>
-        <source media="(min-width: 64rem)" srcSet="/photos/auth/campus-1920.webp" />
-        <img
-          src="/photos/auth/campus-960.webp"
-          alt=""
-          className="absolute inset-0 size-full object-cover object-[50%_60%]"
-          fetchPriority="high"
-        />
-      </picture>
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0c1128]/80 via-[#0c1128]/65 to-[#0c1128]/90 lg:bg-gradient-to-r lg:from-[#0c1128]/90 lg:via-[#0c1128]/70 lg:to-[#0c1128]/35" />
+      {/* A fixed layer (not background-attachment, which iOS Safari ignores):
+          the photo stays in place while the content scrolls over it. */}
+      <div
+        aria-hidden
+        data-testid="fixed-background"
+        className="pointer-events-none fixed inset-x-0 top-0 h-lvh overflow-hidden"
+      >
+        <picture>
+          <source media="(min-width: 64rem)" srcSet="/photos/auth/campus-1920.webp" />
+          <img
+            src="/photos/auth/campus-960.webp"
+            alt=""
+            className="size-full object-cover object-[50%_60%]"
+            fetchPriority="high"
+          />
+        </picture>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0c1128]/80 via-[#0c1128]/65 to-[#0c1128]/90 lg:bg-gradient-to-r lg:from-[#0c1128]/90 lg:via-[#0c1128]/70 lg:to-[#0c1128]/35" />
+      </div>
 
       <header className="relative z-10 pt-[env(safe-area-inset-top)]">
         <div className="container-page flex h-16 items-center justify-between gap-3 sm:h-20">

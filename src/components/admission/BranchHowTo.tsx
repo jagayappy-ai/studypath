@@ -1,7 +1,6 @@
 import { ExternalLink } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import type { University } from '@/types';
-import type { BranchAdmission } from '@/data/admissionRules';
+import type { BranchAdmission, University } from '@/types';
 import { SourceNote } from '@/components/ui/SourceNote';
 import { useLocale } from '@/hooks/useLocale';
 import { branchPlan } from '@/lib/admission';

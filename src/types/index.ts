@@ -80,11 +80,15 @@ export interface Program {
   /** Exact programme name, when known. */
   name?: string;
   field: FieldId;
+  fields?: FieldId[];
   degree: DegreeLevel;
-  durationYears: number;
-  language: InstructionLanguage;
-  /** Tuition per year in USD. */
-  tuitionUsd: number;
+  durationYears?: number;
+  language?: InstructionLanguage;
+  /** Tuition per year in USD, when published. */
+  tuitionUsd?: number;
+  /** True when it comes from an official source. */
+  verified?: boolean;
+  sourceUrl?: string;
 }
 
 export interface Requirement {
@@ -102,6 +106,68 @@ export interface Requirement {
   /** University runs its own entrance test instead of / in addition to DTM. */
   internalExam?: boolean;
   notes?: LocalizedText;
+  /** Middle 50% of admitted students (College Scorecard). */
+  satRange?: [number, number];
+  actRange?: [number, number];
+  applicationFeeUsd?: number;
+}
+
+/** Where a group of values comes from. verified is true only for an official source. */
+export interface SourceInfo {
+  name: string;
+  url?: string;
+  date?: string;
+  verified: boolean;
+}
+
+/** Ways of being selected, explained in `howto.exam.<code>`. */
+export type ExamCode =
+  | 'test-math-english'
+  | 'test-math-physics'
+  | 'test-general'
+  | 'russian-exams'
+  | 'english-test'
+  | 'interview'
+  | 'essay'
+  | 'foundation'
+  | 'sat'
+  | 'sat-optional'
+  | 'act'
+  | 'a-levels'
+  | 'studienkolleg'
+  | 'yos'
+  | 'eju'
+  | 'national-exam'
+  | 'entrance-exam'
+  | 'imat'
+  | 'gre'
+  | 'gre-some'
+  | 'gmat';
+
+export interface EnglishMin {
+  ielts: number;
+  toefl?: number;
+  duolingo?: number;
+}
+
+/** Selection of a branch or private university in Uzbekistan with its own exams. */
+export interface BranchAdmission {
+  exams: ExamCode[];
+  english?: EnglishMin;
+  /** Other language test when teaching is not in English (shown as is). */
+  language?: string;
+  /** Extra tests accepted instead of the entrance test. */
+  accepts?: ExamCode[];
+}
+
+/** Usual admission rules of a country (hand-collected, approximate). */
+export interface CountryRules {
+  bachelor: { english: EnglishMin; exams: ExamCode[]; language?: string };
+  master: { english: EnglishMin; exams: ExamCode[]; language?: string };
+  /** Where applications are usually sent (shown as a link). */
+  portal?: { name: string; url: string };
+  /** Usual application window, as month numbers (start, end). */
+  window: [number, number];
 }
 
 export type DocumentType =
@@ -153,6 +219,8 @@ export interface Scholarship {
   /** Short human-readable amount, already localized where needed. */
   amount?: LocalizedText;
   description: LocalizedText;
+  url?: string;
+  verified?: boolean;
 }
 
 export interface PrepStep {
@@ -214,7 +282,7 @@ export interface University {
   ownership?: Ownership;
   /** Partner university of a branch campus. */
   partner?: { country: CountryCode; name: string };
-  /** QS world rank (hand-collected, approximate). */
+  /** World rank, only when an admin confirmed it from an official source. */
   rank?: number;
   founded?: number;
   website?: string;
@@ -228,7 +296,7 @@ export interface University {
   photo?: string;
   photoCredit?: PhotoCredit;
   students?: number;
-  /** 0..100, hand-collected, approximate. */
+  /** 0..100; see factsSource for where it comes from. */
   acceptanceRate?: number;
   tuitionUsd?: { min: number; max: number };
   /** Contract fee range in so'm (DTM). */
@@ -250,6 +318,16 @@ export interface University {
   prepPlan: PrepStep[];
   /** True when admission details were collected by hand (approximate). */
   curated: boolean;
+  /** Source of rank, tuition and acceptance rate. */
+  factsSource?: SourceInfo;
+  /** Source of the requirements, documents and deadlines. */
+  requirementSource?: SourceInfo;
+  /** Official admissions page, when known. */
+  admissionsUrl?: string;
+  /** Usual rules of the university's country (abroad). */
+  countryRules?: CountryRules;
+  /** How a branch or private university in Uzbekistan selects students. */
+  branchAdmission?: BranchAdmission;
   tests?: ('internal' | 'ielts')[];
   directionCount?: number;
   /** Year of the newest published passing scores. */
@@ -262,10 +340,12 @@ export interface University {
   fieldsSource?: 'wikidata' | 'name';
 }
 
+export type SourceKey = 'dtm' | 'wikidata' | 'hipolabs' | 'rates' | 'media' | 'scorecard';
+
 export interface DataMeta {
-  updated: Partial<Record<'dtm' | 'wikidata' | 'hipolabs' | 'rates' | 'media', string>>;
+  updated: Partial<Record<SourceKey, string>>;
   usdUzs?: number;
-  sources: Record<'dtm' | 'wikidata' | 'hipolabs' | 'rates' | 'media', string>;
+  sources: Record<SourceKey, string>;
 }
 
 /** A matching programme for a search (exact name). */
@@ -329,6 +409,40 @@ export interface Paginated<T> {
   page: number;
   pageSize: number;
   pageCount: number;
+}
+
+/** A field of study as stored in the database. */
+export interface FieldInfo {
+  id: FieldId;
+  name: LocalizedText;
+  about: Partial<LocalizedText>;
+  schoolSubjects: string[];
+  abroadExams: string[];
+  directoryKeyword?: string;
+  source?: SourceInfo;
+}
+
+/** Numbers for a field page, from the published DTM directions. */
+export interface FieldOverview {
+  dtmSubjects: { subjects: [string, string]; programs: number }[];
+  directions: number;
+  scoreYear: number | null;
+  contract: { min: number; max: number; median: number; count: number } | null;
+  grant: { min: number; max: number; median: number; count: number } | null;
+  local: number;
+  foreign: number;
+  professions: Record<Locale, string[]>[];
+}
+
+/** A quick name-search suggestion. */
+export interface NameSuggestion {
+  id: string;
+  name: string;
+  names: Partial<LocalizedText>;
+  shortName?: string;
+  section: Section;
+  country: CountryCode;
+  logo?: string;
 }
 
 export interface FilterOptions {

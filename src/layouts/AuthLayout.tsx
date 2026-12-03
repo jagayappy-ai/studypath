@@ -44,7 +44,12 @@ export function AuthLayout() {
 
   return (
     <div className="bg-bg relative min-h-dvh lg:bg-[#0c1128]">
-      <div className="relative h-[calc(11.5rem+env(safe-area-inset-top))] overflow-hidden sm:h-64 lg:fixed lg:inset-0 lg:h-auto">
+      {/* A fixed layer (not background-attachment, which iOS Safari ignores):
+          the photo stays in place and the form card scrolls over it. */}
+      <div
+        data-testid="fixed-background"
+        className="fixed inset-x-0 top-0 h-[calc(11.5rem+env(safe-area-inset-top))] overflow-hidden sm:h-64 lg:inset-0 lg:h-auto"
+      >
         <picture>
           <source media="(min-width: 64rem)" srcSet="/photos/auth/campus-1920.webp" />
           <img
@@ -89,6 +94,8 @@ export function AuthLayout() {
         </p>
         <PhotoCredit className="pointer-events-auto mt-8 text-xs text-white/60" />
       </div>
+
+      <div aria-hidden className="h-[calc(11.5rem+env(safe-area-inset-top))] sm:h-64 lg:hidden" />
 
       <main
         id="main"

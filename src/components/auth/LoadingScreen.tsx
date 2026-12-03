@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 
-/** Shown for a moment while the saved session is read. */
-export function LoadingScreen() {
+/** Shown for a moment while the saved session is read (or while signing out). */
+export function LoadingScreen({ label }: { label?: string }) {
   const { t } = useTranslation();
   return (
     <div className="bg-bg grid min-h-dvh place-items-center" role="status" aria-live="polite">
@@ -21,7 +21,11 @@ export function LoadingScreen() {
         <span className="bg-surface-2 relative h-1 w-28 overflow-hidden rounded-full">
           <span className="bg-primary absolute inset-y-0 left-0 w-1/3 animate-[loading_1.1s_ease-in-out_infinite] rounded-full" />
         </span>
-        <span className="sr-only">{t('common.loading')}</span>
+        {label ? (
+          <span className="text-muted text-sm font-medium">{label}</span>
+        ) : (
+          <span className="sr-only">{t('common.loading')}</span>
+        )}
       </div>
     </div>
   );

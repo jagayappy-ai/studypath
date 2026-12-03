@@ -1,6 +1,10 @@
 import { normalize } from '@/lib/format';
-import type { DirectoryEntry, University } from '@/types';
-import { getStore } from './dataStore';
+import type { DirectoryEntry } from '@/types';
+import {
+  type UniversityIndexEntry,
+  getUniversityIndex,
+  searchUniversityNames,
+} from './universityService';
 
 /**
  * Global university directory from the free Hipolabs API
@@ -29,7 +33,14 @@ const domainOf = (url?: string) =>
     .replace(/^www\./, '')
     .replace(/\/.*$/, '');
 
-function linkOwn(own: University[], entry: DirectoryEntry): DirectoryEntry {
+let indexPromise: Promise<UniversityIndexEntry[]> | null = null;
+const ownIndex = () =>
+  (indexPromise ??= getUniversityIndex().catch((error: unknown) => {
+    indexPromise = null;
+    throw error;
+  }));
+
+function linkOwn(own: UniversityIndexEntry[], entry: DirectoryEntry): DirectoryEntry {
   const n = normalize(entry.name);
   const d = domainOf(entry.website);
   const match = own.find(
@@ -40,29 +51,28 @@ function linkOwn(own: University[], entry: DirectoryEntry): DirectoryEntry {
   return match ? { ...entry, universityId: match.id } : entry;
 }
 
-function fallback(own: University[], query: string): DirectoryEntry[] {
-  const q = normalize(query);
+async function fallback(query: string, limit: number): Promise<DirectoryEntry[]> {
   const regionNames =
     typeof Intl.DisplayNames === 'function'
       ? new Intl.DisplayNames(['en'], { type: 'region' })
       : null;
-  return own
-    .filter((u) => normalize(`${u.name} ${u.shortName ?? ''}`).includes(q))
-    .map((u) => ({
-      name: u.name,
-      country: regionNames?.of(u.country) ?? u.country,
-      countryCode: u.country,
-      website: u.website,
-      universityId: u.id,
-    }));
+  const [found, own] = await Promise.all([searchUniversityNames(query, limit), ownIndex()]);
+  const website = new Map(own.map((u) => [u.id, u.website]));
+  return found.map((u) => ({
+    name: u.name,
+    country: regionNames?.of(u.country) ?? u.country,
+    countryCode: u.country,
+    website: website.get(u.id),
+    universityId: u.id,
+  }));
 }
 
 /** Searches the global directory by name; falls back to local data on any failure. */
 export async function searchDirectory(query: string, limit = 12): Promise<DirectoryResult> {
   const q = query.trim();
   if (q.length < 3) return { source: 'live', items: [] };
-  const { all } = await getStore();
   try {
+    const all = await ownIndex();
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 6000);
     const res = await fetch(`${HIPOLABS_URL}/search?name=${encodeURIComponent(q)}`, {
@@ -91,6 +101,6 @@ export async function searchDirectory(query: string, limit = 12): Promise<Direct
       );
     return { source: 'live', items };
   } catch {
-    return { source: 'fallback', items: fallback(all, q).slice(0, limit) };
+    return { source: 'fallback', items: await fallback(q, limit).catch(() => []) };
   }
 }
