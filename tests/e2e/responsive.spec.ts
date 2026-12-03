@@ -1,4 +1,6 @@
+import path from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
+import { AUTH_DIR } from './support/accounts';
 
 const WIDTHS = [360, 375, 390, 414, 768, 1024, 1440];
 const THEMES = ['light', 'dark'] as const;
@@ -15,10 +17,42 @@ const PAGES = [
   { name: 'university-faculties', path: '/university/brown-university' },
   { name: 'admission-abroad', path: '/university/saint-petersburg-state-university?tab=admission' },
   { name: 'checker', path: '/checker?s1=Matematika&s2=Fizika&score=150' },
+  { name: 'favorites', path: '/favorites' },
+  { name: 'profile', path: '/profile' },
+  { name: 'privacy', path: '/privacy' },
+];
+
+/** Pages for visitors who are not signed in. */
+const PUBLIC_PAGES = [
+  { name: 'welcome', path: '/welcome' },
   { name: 'login', path: '/login' },
   { name: 'register', path: '/register' },
-  { name: 'forgot-password', path: '/forgot-password' },
+  { name: 'terms-guest', path: '/terms' },
 ];
+
+/** Collects console errors and failed page scripts. */
+function watchErrors(page: Page) {
+  const errors: string[] = [];
+  page.on('console', (msg) => {
+    if (msg.type() === 'error') errors.push(msg.text());
+  });
+  page.on('pageerror', (err) => errors.push(err.message));
+  return errors;
+}
+
+async function checkPage(page: Page, name: string, theme: string, width: number) {
+  await page.waitForLoadState('networkidle');
+  await expect(page.locator('main')).toBeVisible();
+
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - window.innerWidth,
+  );
+  expect(overflow, 'page must not scroll sideways').toBeLessThanOrEqual(0);
+
+  expect(await smallTargets(page), 'tap targets must be at least 44 px').toEqual([]);
+
+  await page.screenshot({ path: `screenshots/${theme}-${width}-${name}.png`, fullPage: false });
+}
 
 /** Interactive elements smaller than 44 px (inline links inside text are allowed). */
 async function smallTargets(page: Page) {
@@ -51,66 +85,71 @@ for (const theme of THEMES) {
     test.describe(`${width}px ${theme}`, () => {
       test.use({ viewport: { width, height: width < 768 ? 800 : 900 } });
 
-      test.beforeEach(async ({ page }) => {
-        await page.addInitScript((t) => {
-          localStorage.setItem('studypath.theme', t);
-          localStorage.setItem('studypath.compare', JSON.stringify(['mit', 'tuit']));
-        }, theme);
+      test.describe('signed in', () => {
+        test.use({ storageState: path.join(AUTH_DIR, `${theme}.json`) });
+        for (const p of PAGES) {
+          test(p.name, async ({ page }) => {
+            const errors = watchErrors(page);
+            await page.goto(p.path);
+            // Signed in, so the page opens instead of redirecting to /login.
+            await expect.poll(() => new URL(page.url()).pathname).toBe(p.path.split('?')[0]);
+            await checkPage(page, p.name, theme, width);
+            expect(errors, 'no console errors').toEqual([]);
+          });
+        }
       });
 
-      for (const p of PAGES) {
-        test(p.name, async ({ page }) => {
-          await page.goto(p.path);
-          await page.waitForLoadState('networkidle');
-          await expect(page.locator('main')).toBeVisible();
-
-          const overflow = await page.evaluate(
-            () => document.documentElement.scrollWidth - window.innerWidth,
-          );
-          expect(overflow, 'page must not scroll sideways').toBeLessThanOrEqual(0);
-
-          expect(await smallTargets(page), 'tap targets must be at least 44 px').toEqual([]);
-
-          await page.screenshot({
-            path: `screenshots/${theme}-${width}-${p.name}.png`,
-            fullPage: false,
-          });
+      test.describe('guest', () => {
+        test.beforeEach(async ({ page }) => {
+          await page.addInitScript((t) => localStorage.setItem('studypath.theme', t), theme);
         });
-      }
+        for (const p of PUBLIC_PAGES) {
+          test(p.name, async ({ page }) => {
+            const errors = watchErrors(page);
+            await page.goto(p.path);
+            await checkPage(page, p.name, theme, width);
+            expect(errors, 'no console errors').toEqual([]);
+          });
+        }
+      });
     });
   }
 }
 
-test('mobile filters open as a bottom sheet', async ({ page }) => {
-  await page.setViewportSize({ width: 375, height: 800 });
-  await page.goto('/universities');
-  await page
-    .getByRole('button', { name: /filtr|фильтр|filter/i })
-    .first()
-    .click();
-  const sheet = page.getByRole('dialog');
-  await expect(sheet).toBeVisible();
-  // The sheet slides up from the bottom edge and ends attached to it.
-  await expect
-    .poll(async () => {
-      const box = await sheet.locator('> div').last().boundingBox();
-      return box && Math.round(box.y + box.height);
-    })
-    .toBe(800);
-});
+test.describe('signed in', () => {
+  test.use({ storageState: path.join(AUTH_DIR, 'light.json') });
 
-test('search finds programmes at home and abroad', async ({ page }) => {
-  for (const q of [
-    'kiberxavfsizlik',
-    'кибербезопасность',
-    'cybersecurity',
-    'dasturchi',
-    'shifokor',
-  ]) {
-    await page.goto(`/search?q=${encodeURIComponent(q)}`);
-    await expect(
-      page.locator('#group-foreign ~ * li, section[aria-labelledby="group-foreign"] li').first(),
-    ).toBeVisible();
-    await expect(page.locator('section[aria-labelledby="group-local"] li').first()).toBeVisible();
-  }
+  test('mobile filters open as a bottom sheet', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 800 });
+    await page.goto('/universities');
+    await page
+      .getByRole('button', { name: /filtr|фильтр|filter/i })
+      .first()
+      .click();
+    const sheet = page.getByRole('dialog');
+    await expect(sheet).toBeVisible();
+    // The sheet slides up from the bottom edge and ends attached to it.
+    await expect
+      .poll(async () => {
+        const box = await sheet.locator('> div').last().boundingBox();
+        return box && Math.round(box.y + box.height);
+      })
+      .toBe(800);
+  });
+
+  test('search finds programmes at home and abroad', async ({ page }) => {
+    for (const q of [
+      'kiberxavfsizlik',
+      'кибербезопасность',
+      'cybersecurity',
+      'dasturchi',
+      'shifokor',
+    ]) {
+      await page.goto(`/search?q=${encodeURIComponent(q)}`);
+      await expect(
+        page.locator('#group-foreign ~ * li, section[aria-labelledby="group-foreign"] li').first(),
+      ).toBeVisible();
+      await expect(page.locator('section[aria-labelledby="group-local"] li').first()).toBeVisible();
+    }
+  });
 });

@@ -6,7 +6,9 @@ Sayt uch tilda ishlaydi: **oʻzbekcha (lotin, asosiy til)**, **ruscha** va **ing
 
 Saytdagi maʼlumotlar **haqiqiy manbalardan** olinadi va **oʻzi yangilanadi** (pastdagi “Maʼlumotlar” boʻlimiga qarang). Sayt telefonga ilova sifatida oʻrnatiladi (PWA) va 320 px dan katta ekranlargacha toʻgʻri ishlaydi.
 
-> Hozircha backend va login yoʻq. Maʼlumotlar `src/services` orqali beriladi, shuning uchun keyinchalik ularni haqiqiy API bilan oson almashtirish mumkin.
+> Saytdan foydalanish uchun hisob kerak. Hisobga kirmagan mehmon faqat `/welcome`, `/login`, `/register`, `/privacy` va `/terms` sahifalarini koʻradi. Hisoblar va foydalanuvchi maʼlumotlari **Supabase**da saqlanadi.
+
+Jonli sayt: **https://studypath-uz.vercel.app**
 
 ---
 
@@ -15,8 +17,9 @@ Saytdagi maʼlumotlar **haqiqiy manbalardan** olinadi va **oʻzi yangilanadi** (
 Kerakli dastur: **Node.js 20 yoki undan yangi** ([nodejs.org](https://nodejs.org) dan yuklab oling).
 
 ```bash
-npm install      # kutubxonalarni oʻrnatish (faqat birinchi marta)
-npm run dev      # saytni ishga tushirish
+npm install            # kutubxonalarni oʻrnatish (faqat birinchi marta)
+cp .env.example .env   # soʻng .env ichiga Supabase manzili va kalitini yozing (3-boʻlim)
+npm run dev            # saytni ishga tushirish
 ```
 
 Soʻng brauzerda **http://localhost:5173** manzilini oching.
@@ -34,6 +37,8 @@ Boshqa buyruqlar:
 | `npm run data:build`   | Yuklangan maʼlumotlardan sayt fayllarini yigʻish        |
 | `npm run icons`        | Logotipdan favicon va ilova ikonkalarini yaratish       |
 | `npm run test:e2e`     | Playwright testlari (7 xil ekran, kunduzgi/tungi rejim) |
+| `npm run db:push`      | Yangi migratsiyalarni Supabase bazasiga yuborish        |
+| `npm run db:types`     | Bazadan TypeScript turlarini qayta yaratish             |
 
 ---
 
@@ -76,8 +81,25 @@ vercel --prod   # asosiy manzilga joylash
 
 `.env.example` faylidan nusxa olib, `.env` deb nomlang:
 
-| Oʻzgaruvchi          | Maʼnosi                                                                                   |
-| -------------------- | ----------------------------------------------------------------------------------------- |
+| Oʻzgaruvchi                     | Maʼnosi                                                                                     |
+| ------------------------------- | ------------------------------------------------------------------------------------------- |
+| `VITE_SUPABASE_URL`             | Supabase loyiha manzili (Supabase → Project Settings → API)                                 |
+| `VITE_SUPABASE_PUBLISHABLE_KEY` | Supabase’ning **publishable** (ochiq) kaliti. U brauzerga beriladi, shuning uchun xavfsiz   |
+| `VITE_API_BASE_URL`             | Universitetlar uchun alohida API manzili. Boʻsh boʻlsa, sayt `public/data` fayllarini oladi |
+| `VITE_HIPOLABS_URL`             | Jahon universitetlari katalogi manzili (standart: `/api/hipolabs` proksi)                    |
+
+`.env` fayli git’ga tushmaydi (`.gitignore` da). **Hech qachon `service_role` yoki boshqa maxfiy kalitni saytga yoki repozitoriyga qoʻymang**: sayt faqat publishable kalit bilan ishlaydi, maʼlumotlarni esa bazadagi RLS qoidalari himoya qiladi.
+
+Vercel’da bu oʻzgaruvchilar **Project → Settings → Environment Variables** boʻlimida (Production, Preview, Development) qoʻshiladi. CLI bilan:
+
+```bash
+vercel env add VITE_SUPABASE_URL production
+vercel env add VITE_SUPABASE_PUBLISHABLE_KEY production
+```
+
+Oʻzgaruvchi qoʻshilgandan keyin saytni qayta joylang (`git push` yoki `vercel --prod`).
+
+-------------------- | ----------------------------------------------------------------------------------------- |
 | `VITE_API_BASE_URL`  | Kelajakdagi backend manzili. Boʻsh boʻlsa, sayt `src/data` dagi maʼlumotlardan foydalanadi |
 | `VITE_HIPOLABS_URL`  | Jahon universitetlari katalogi manzili (standart: `/api/hipolabs` proksi)                  |
 
@@ -89,22 +111,25 @@ Vercel’da bu oʻzgaruvchilar **Project → Settings → Environment Variables*
 
 ```
 src/
-├── auth/          # Kelajakdagi login/parol tizimi uchun (hozircha boʻsh)
 ├── components/
 │   ├── filters/   # Filtrlar paneli, saralash
 │   ├── layout/    # Header, Footer, til va rejim tugmalari
 │   ├── search/    # Qidiruv va avtomatik takliflar
 │   ├── ui/        # Umumiy komponentlar: Button, Badge, Skeleton, Tabs...
 │   └── university/ # Universitet kartasi va batafsil sahifa boʻlimlari
-├── context/       # Mavzu (tema), saqlanganlar/solishtirish, xabarlar
+├── context/       # Hisob (AuthProvider), mavzu, saqlanganlar/solishtirish, xabarlar
 ├── data/          # Kasblar, qoʻlda yigʻilgan maʼlumotlar va generated/ (avtomatik)
 ├── hooks/         # TanStack Query hooklari, URL filtrlari va boshqalar
 ├── i18n/          # uz.json, ru.json, en.json tarjimalar
 ├── layouts/       # Sahifa karkasi
 ├── lib/           # Formatlash va yordamchi funksiyalar
 ├── pages/         # Sahifalar
-├── services/      # Maʼlumotlarga kirish qatlami (API client shu yerda)
-└── types/         # TypeScript turlari
+├── services/      # Maʼlumotlarga kirish qatlami (API client va Supabase soʻrovlari)
+└── types/         # TypeScript turlari (database.ts Supabase’dan yaratiladi)
+
+supabase/
+├── config.jsonc   # Auth sozlamalari (Site URL, parol uzunligi, tasdiqlashsiz kirish)
+└── migrations/    # Jadvallar, RLS qoidalari va funksiyalar (SQL)
 ```
 
 ### Maʼlumotlar va ularning manbalari
@@ -160,16 +185,61 @@ Hammasi `Promise` qaytaradi. `VITE_API_BASE_URL` berilsa, ular `src/services/api
 
 ---
 
-## 5. Kirish, roʻyxatdan oʻtish va backend
+## 5. Supabase: hisoblar va maʼlumotlar bazasi
 
-- Sahifalar: `/login`, `/register`, `/forgot-password`, `/reset-password`, `/profile` (faqat kirgan foydalanuvchi uchun).
-- Hamma soʻrovlar `src/services/authService.ts` orqali oʻtadi. Access token faqat xotirada saqlanadi, refresh token — backend qoʻyadigan httpOnly cookie’da. 401 kelsa, bir marta yangilashga urinadi, boʻlmasa hisobdan chiqaradi.
-- `VITE_API_BASE_URL` boʻsh boʻlsa, sinov rejimi ishlaydi: hisoblar brauzer xotirasida (sinov hisobi: `demo@studypath.uz` / `Demo2026`).
-- Backend’ni ulash uchun faqat `VITE_API_BASE_URL` ni `.env` va Vercel sozlamalarida berish kifoya. Backend qanday javob berishi kerakligi: **[docs/API.md](docs/API.md)**.
-- Saqlanganlar va solishtirish roʻyxati mehmonlar uchun localStorage’da, kirgandan keyin hisob bilan sinxronlanadi.
+### Hisob qanday ishlaydi
+
+- Roʻyxatdan oʻtish: ism, elektron pochta va parol (kamida 8 belgi, harf va raqam). Elektron pochtani tasdiqlash **oʻchirilgan**, shuning uchun foydalanuvchi roʻyxatdan oʻtishi bilan darhol hisobga kiradi va bosh sahifaga (yoki ochmoqchi boʻlgan sahifasiga) oʻtadi.
+- Kirish: elektron pochta va parol. Xatolar (notoʻgʻri parol, juda koʻp urinish, internet yoʻq) uch tilda tushunarli qilib koʻrsatiladi.
+- Sessiya brauzerda saqlanadi: sahifa yangilansa yoki yangi oyna ochilsa ham foydalanuvchi hisobda qoladi. «Meni eslab qol» belgilanmasa, brauzer yopilganda sessiya oʻchadi. «Chiqish» sessiyani butunlay oʻchiradi.
+- Hisobga kirmagan mehmon faqat `/welcome`, `/login`, `/register`, `/privacy` va `/terms` ni koʻradi. Boshqa har qanday sahifa (masalan `/university/mit`) `/login` ga yoʻnaltiradi, kirgandan keyin esa oʻsha sahifaga qaytaradi. Sessiya tekshirilguncha kichik yuklanish ekrani chiqadi.
+- `/profile`: ismni oʻzgartirish, parolni almashtirish (avval joriy parol tekshiriladi), saqlangan universitetlar, solishtirish roʻyxati, saqlangan qidiruvlar, «Kira olamanmi?» tekshiruvlari, chiqish va hisobni oʻchirish.
+- Tanlangan til va mavzu (kunduzgi/tungi) profilga saqlanadi va boshqa qurilmada kirganda ham tiklanadi.
+
+Kod: `src/lib/supabase.ts` (yagona Supabase mijozi), `src/context/AuthProvider.tsx` (sessiya, `useAuth()`), `src/components/auth/RouteGuards.tsx` (sahifalarni himoyalash), `src/services/userData.ts` (bazaga soʻrovlar).
+
+### Jadvallar
+
+| Jadval             | Nima saqlanadi                                                   |
+| ------------------ | ---------------------------------------------------------------- |
+| `profiles`         | Ism, tanlangan til va mavzu. Roʻyxatdan oʻtganda oʻzi yaratiladi |
+| `favorites`        | Saqlangan universitetlar                                         |
+| `compare_items`    | Solishtirish roʻyxati (koʻpi bilan 3 ta)                         |
+| `saved_searches`   | Saqlangan qidiruvlar (soʻz va filtrlar)                          |
+| `admission_checks` | «Kira olamanmi?» sahifasidagi tekshiruvlar (fanlar va ball)      |
+
+Har bir jadvalda **RLS (Row Level Security)** yoqilgan: foydalanuvchi faqat oʻz qatorlarini oʻqiy, qoʻsha, oʻzgartira va oʻchira oladi. Hisobni oʻchirish `delete_account()` funksiyasi orqali boʻladi: u faqat chaqirgan foydalanuvchining oʻzini oʻchiradi, uning barcha qatorlari ham birga oʻchadi.
+
+### Migratsiyalar
+
+Bazadagi hamma oʻzgarishlar `supabase/migrations/` papkasidagi SQL fayllarda. Supabase CLI loyihaga oʻrnatilgan (`npx supabase ...`).
+
+```bash
+npx supabase login                                     # bir marta: brauzerda tasdiqlang
+npx supabase link --project-ref mzitjslrctmbizncywmi   # bir marta: loyihani ulash
+npm run db:push                                        # yangi migratsiyalarni bazaga yuborish
+npx supabase config push                               # supabase/config.jsonc dagi Auth sozlamalarini yuborish
+npm run db:types                                       # src/types/database.ts ni yangilash
+```
+
+Yangi oʻzgarish kerak boʻlsa: `npx supabase migration new <nom>` bilan fayl yarating, SQL yozing va `npm run db:push` qiling.
+
+Auth sozlamalari (`supabase/config.jsonc`): Site URL — `https://studypath-uz.vercel.app`, qayta yoʻnaltirish manzillari — jonli sayt va `http://localhost:5173`, parol kamida 8 belgi, elektron pochtani tasdiqlash oʻchiq.
+
+### Supabase uxlab qolmasligi uchun
+
+Bepul Supabase loyihasi bir hafta soʻrov boʻlmasa toʻxtab qoladi. `.github/workflows/keep-supabase-awake.yml` haftada ikki marta (dushanba va payshanba) bazaga kichik soʻrov yuboradi. U GitHub’dagi `SUPABASE_URL` va `SUPABASE_PUBLISHABLE_KEY` repozitoriy oʻzgaruvchilaridan (**Settings → Secrets and variables → Actions → Variables**) foydalanadi.
+
+### Parolni tiklash haqida
+
+Supabase’ning standart pochta xizmati faqat loyiha jamoasi aʼzolariga xat yuboradi, shuning uchun «Parolni unutdingizmi?» funksiyasi hozircha yoʻq. Uni yoqish uchun Supabase’da oʻz SMTP xizmatingizni ulang (**Authentication → Emails → SMTP Settings**).
+
+### Testlar
+
+`npm run test:e2e` testlari haqiqiy Supabase loyihasida vaqtinchalik hisoblar yaratadi va oxirida ularni oʻchiradi. Ular roʻyxatdan oʻtish, kirish, chiqish, notoʻgʻri parol, himoyalangan sahifalar, saqlanganlar, profil, til va mavzu, hamda RLS (bir foydalanuvchi boshqasining maʼlumotini koʻra olmasligi)ni tekshiradi.
 
 ---
 
 ## Texnologiyalar
 
-React 19 · Vite · TypeScript · Tailwind CSS 4 · React Router · react-i18next · TanStack Query · framer-motion · lucide-react · vite-plugin-pwa · sharp · Playwright · ESLint · Prettier
+React 19 · Vite · TypeScript · Tailwind CSS 4 · React Router · react-i18next · TanStack Query · framer-motion · lucide-react · Supabase · vite-plugin-pwa · sharp · Playwright · ESLint · Prettier
