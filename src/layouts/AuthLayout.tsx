@@ -42,7 +42,6 @@ export function AuthLayout() {
     window.scrollTo({ top: 0 });
   }, [location.pathname]);
 
-
   return (
     <div className="bg-bg relative min-h-dvh lg:bg-[#0c1128]">
       <div className="relative h-[calc(11.5rem+env(safe-area-inset-top))] overflow-hidden sm:h-64 lg:fixed lg:inset-0 lg:h-auto">

@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Bookmark, GitCompareArrows, LogIn, LogOut, UserRound } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -18,7 +18,6 @@ export function UserMenu() {
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const menuId = useId();
-  const navigate = useNavigate();
   const location = useLocation();
 
   const [path, setPath] = useState(location.pathname);
@@ -63,9 +62,8 @@ export function UserMenu() {
 
   const onLogout = async () => {
     setOpen(false);
+    // The route guard then sends the visitor to /welcome (home page) or /login.
     await signOut().catch(() => {});
-    // Every page needs an account, so the guard now shows the login page.
-    navigate('/login', { replace: true });
   };
 
   const onMenuKey = (e: KeyboardEvent<HTMLDivElement>) => {

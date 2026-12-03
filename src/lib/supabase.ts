@@ -26,7 +26,7 @@ export function setRemember(remember: boolean): void {
   }
 }
 
-const safe = <T,>(fn: () => T, fallback: T): T => {
+const safe = <T>(fn: () => T, fallback: T): T => {
   try {
     return fn();
   } catch {
@@ -39,8 +39,7 @@ const safe = <T,>(fn: () => T, fallback: T): T => {
  * otherwise in sessionStorage, which is cleared when the tab closes.
  */
 const storage: SupportedStorage = {
-  getItem: (name) =>
-    safe(() => (remembered() ? localStorage : sessionStorage).getItem(name), null),
+  getItem: (name) => safe(() => (remembered() ? localStorage : sessionStorage).getItem(name), null),
   setItem: (name, value) =>
     safe(() => {
       const [target, other] = remembered()

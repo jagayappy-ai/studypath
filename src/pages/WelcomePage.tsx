@@ -68,7 +68,10 @@ export default function WelcomePage() {
             </div>
             <ul className="mt-12 grid gap-4 sm:grid-cols-3">
               {FEATURES.map(({ icon: Icon, key }) => (
-                <li key={key} className="rounded-2xl border border-white/15 bg-white/5 p-4 backdrop-blur">
+                <li
+                  key={key}
+                  className="rounded-2xl border border-white/15 bg-white/5 p-4 backdrop-blur"
+                >
                   <Icon className="text-accent size-5" aria-hidden />
                   <p className="mt-3 text-sm leading-snug font-semibold">
                     {t(`welcome.features.${key}`)}

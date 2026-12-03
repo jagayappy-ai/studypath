@@ -43,7 +43,9 @@ test('live site: accounts work end to end', async ({ page }) => {
   // Log out: access is blocked again.
   await page.getByRole('button', { name: /^Hisob:/ }).click();
   await page.getByRole('menuitem', { name: 'Chiqish' }).click();
-  await expect(page).toHaveURL(/\/login$/);
+  // Logged out on the home page, so the site root shows the welcome page.
+  await expect(page).toHaveURL(/\/welcome$/);
+  await expect(page.getByRole('button', { name: /^Hisob:/ })).toHaveCount(0);
   await page.goto('/universities');
   await expect(page).toHaveURL(/\/login$/);
 
