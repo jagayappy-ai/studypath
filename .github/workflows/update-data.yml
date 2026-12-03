@@ -1,0 +1,59 @@
+name: Update data
+
+on:
+  schedule:
+    # 1st of every month
+    - cron: '0 3 1 * *'
+    # every day during the admission season (July to September)
+    - cron: '0 4 * 7-9 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Each source is refreshed separately. If one fails, its old data is
+      # kept and the step is marked as failed after the others have run.
+      - name: Refresh data
+        id: refresh
+        continue-on-error: true
+        run: npm run data:update
+
+      - name: Check the site still builds
+        run: npm run build
+
+      - name: Commit changes
+        run: |
+          git add data/sources src/data/generated public/data public/logos public/photos
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update university data"
+          git push
+
+      # Fail the run (GitHub sends an email) when a source could not be refreshed.
+      - name: Report failed sources
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          echo "::error::Some data sources failed to update. Old data was kept. See the 'Refresh data' step."
+          exit 1

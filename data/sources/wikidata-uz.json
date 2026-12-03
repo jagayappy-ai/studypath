@@ -1,0 +1,3275 @@
+{
+ "source": {
+  "name": "Wikidata",
+  "url": "https://www.wikidata.org"
+ },
+ "universities": [
+  {
+   "qid": "Q32393",
+   "names": {
+    "en": "Namangan State University",
+    "ru": "Наманганский государственный университет",
+    "uz": "Namangan Davlat Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Namangan, Uzbekistan"
+   },
+   "founded": 1942,
+   "website": "http://www.namdu.uz",
+   "domain": "namdu.uz",
+   "city": {
+    "qid": "Q492552",
+    "names": {
+     "en": "Namangan",
+     "ru": "Наманган",
+     "uz": "Namangan"
+    }
+   },
+   "sitelinks": 10,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q52223",
+   "names": {
+    "en": "Tashkent Higher All-Arms Command School",
+    "ru": "Ташкентское высшее общевойсковое командное училище",
+    "uz": "Toshkent oliy umumqoʻshin qoʻmondonlik bilim yurti"
+   },
+   "descriptions": {
+    "en": "a military academy of the Ministry of Defense of Uzbekistan",
+    "ru": "военное учебное заведение Министерства обороны СССР и Министерства обороны Республики Узбекистан"
+   },
+   "founded": 1918,
+   "imageFile": "Uzbekistan Armed Forces (Latin script).svg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q651133",
+   "names": {
+    "en": "National University of Uzbekistan named after Mirzo Ulugbek",
+    "ru": "Национальный университет Узбекистана",
+    "uz": "Oʻzbekiston milliy universiteti"
+   },
+   "descriptions": {
+    "en": "private university in Tashkent, Uzbekistan",
+    "ru": "университет в Ташкенте, Узбекистан",
+    "uz": "Oʻzbekistondagi universitet"
+   },
+   "shortName": "ТашГУ",
+   "founded": 1918,
+   "students": {
+    "value": 11000
+   },
+   "website": "http://www.nuu.uz/",
+   "domain": "nuu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 28,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q1348615",
+   "names": {
+    "en": "Tashkent University of Information Technologies",
+    "ru": "Ташкентский университет информационных технологий",
+    "uz": "Toshkent Axborot Texnologiyalari Universiteti"
+   },
+   "descriptions": {
+    "en": "university",
+    "ru": "университет в Ташкенте"
+   },
+   "shortName": "ТЭИС",
+   "founded": 1955,
+   "website": "http://www.tuit.uz/",
+   "domain": "tuit.uz",
+   "imageFile": "Tashkent University of Information Technology.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 10,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q1552065",
+   "names": {
+    "en": "Westminster International University in Tashkent",
+    "ru": "Международный Вестминстерский университет в городе Ташкенте",
+    "uz": "Toshkent xalqaro Vestminster universiteti"
+   },
+   "descriptions": {
+    "en": "international university in Tashkent, Uzbekistan",
+    "ru": "университет в Ташкенте, Узбекистан",
+    "uz": "Oʻzbekistonning Toshkent shahridagi universitet"
+   },
+   "shortName": "WIUT",
+   "founded": 2002,
+   "website": "http://www.wiut.uz",
+   "domain": "wiut.uz",
+   "imageFile": "Westminster International University in Tashkent.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 5,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q1822284",
+   "names": {
+    "en": "Tashkent State Transport University",
+    "ru": "Ташкентский Государственный Транспортный Университет",
+    "uz": "Toshkent Davlat Transport Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent",
+    "ru": "университет в Ташкенте",
+    "uz": "universitet Toshkentda"
+   },
+   "shortName": "САЗИИТ",
+   "founded": 1931,
+   "website": "http://www.tstu.uz/",
+   "domain": "tstu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q2428356",
+   "names": {
+    "en": "Tashkent State University of Economics",
+    "ru": "Ташкентский государственный экономический университет",
+    "uz": "Toshkent davlat iqtisodiyot universiteti"
+   },
+   "descriptions": {
+    "en": "major university in Uzbekistan",
+    "ru": "один из самых престижных университетов Узбекистана",
+    "uz": "O‘zbekistonning eng nufuzli universitetlaridan biri"
+   },
+   "founded": 1931,
+   "website": "https://www.tsue.uz",
+   "domain": "tsue.uz",
+   "imageFile": "Tashkent State University of Economics 2026-04-28.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 13,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q2637170",
+   "names": {
+    "en": "Academy of Sciences of Uzbekistan",
+    "ru": "Академия наук Узбекистана",
+    "uz": "Oʻzbekiston Respublikasi Fanlar Akademiyasi"
+   },
+   "descriptions": {
+    "en": "science academy",
+    "ru": "академия наук"
+   },
+   "founded": 1943,
+   "website": "http://www.academy.uz/",
+   "domain": "academy.uz",
+   "logoFile": "Academy of Sciences of Uzbekistan logo.png",
+   "imageFile": "Uzbek Academy of Sciences, entrance.JPG",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 14,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q3162985",
+   "names": {
+    "en": "Tashkent State Technical University",
+    "ru": "Ташкентский государственный технический университет",
+    "uz": "Toshkent Davlat Texnika Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan",
+    "ru": "университет в Ташкенте, Узбекистан",
+    "uz": "Oʻzbekistondagi universitetlardan biri"
+   },
+   "shortName": "ТГТУ",
+   "founded": 1920,
+   "students": {
+    "value": 12000
+   },
+   "website": "http://tdtu.uz/",
+   "domain": "tdtu.uz",
+   "imageFile": "TDTU.png",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 7,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q3551706",
+   "names": {
+    "en": "University of World Economy and Diplomacy",
+    "ru": "Университет мировой экономики и дипломатии",
+    "uz": "Jahon Iqtisodiyoti va Diplomatiya Universiteti"
+   },
+   "descriptions": {
+    "en": "organization",
+    "ru": "университет в Ташкенте"
+   },
+   "founded": 1992,
+   "website": "http://www.uwed.uz",
+   "domain": "uwed.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 8,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4146801",
+   "names": {
+    "en": "Uzbekistan State Institute of Arts and Culture",
+    "ru": "Государственный институт искусств Узбекистана",
+    "uz": "Sanʼat instituti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Tashkent, Uzbekistan",
+    "ru": "упразднённый институт в Узбекистане",
+    "uz": "Kamoliddin Behzod nomidagi Milliy Rassomlik va Dizayn Instituti"
+   },
+   "shortName": "O'zDSI",
+   "founded": 1945,
+   "website": "http://www.dsmi.uz/",
+   "domain": "dsmi.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 8,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4406337",
+   "names": {
+    "en": "Samarkand State University",
+    "ru": "Самаркандский государственный университет",
+    "uz": "SamDU"
+   },
+   "descriptions": {
+    "en": "university in Samarkand, Uzbekistan",
+    "ru": "университет в Узбекистане"
+   },
+   "founded": 1927,
+   "students": {
+    "value": 6000
+   },
+   "website": "http://www.samdu.uz",
+   "domain": "samdu.uz",
+   "imageFile": "Samarqand university.jpg",
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 11,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4452982",
+   "names": {
+    "en": "Tashkent Medical Academy",
+    "ru": "Ташкентская медицинская академия",
+    "uz": "Toshkent tibbiyot akademiyasi"
+   },
+   "descriptions": {
+    "en": "Medical University at Central Asia",
+    "ru": "Медицинское высшее учебное заведение",
+    "uz": "Tibbiy oliy o'quv yurti"
+   },
+   "founded": 1920,
+   "website": "https://tma.uz/",
+   "domain": "tma.uz",
+   "imageFile": "Ректорат ТМА.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4452988",
+   "names": {
+    "en": "Tashkent Pediatric Medical Institute",
+    "ru": "Ташкентский педиатрический медицинский институт",
+    "uz": "Pediatriya instituti"
+   },
+   "descriptions": {
+    "en": "medical higher education institution in Tashkent, Uzbekistan",
+    "ru": "вуз в Узбекистане",
+    "uz": "O'zbekistondagi oliy o'quv yurti"
+   },
+   "founded": 1972,
+   "website": "https://tashpmi.uz",
+   "domain": "tashpmi.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4452997",
+   "names": {
+    "en": "Tashkent branch of Moscow State University",
+    "ru": "Ташкентский филиал Московского государственного университета им. М. В. Ломоносова",
+    "uz": "Moskva davlat universiteti Toshkent shahar filiali"
+   },
+   "descriptions": {
+    "en": "University in Tashkent"
+   },
+   "founded": 2006,
+   "website": "http://www.msu.uz/",
+   "domain": "msu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4452998",
+   "names": {
+    "en": "Tashkent Pharmaceutical Institute",
+    "ru": "Ташкентский фармацевтический институт",
+    "uz": "Toshkent farmatsevtika instituti"
+   },
+   "descriptions": {
+    "en": "organization in Tashkent, Uzbekistan"
+   },
+   "website": "https://pharmi.uz/",
+   "domain": "pharmi.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4452999",
+   "names": {
+    "en": "Tashkent Institute of Chemical Technology",
+    "ru": "Ташкентский химико-технологический институт",
+    "uz": "Toshkent kimyo-texnologiya instituti"
+   },
+   "descriptions": {
+    "en": "institute in Tashkent, Uzbekistan",
+    "ru": "высшее учебное заведение в Ташкенте, Узбекистан"
+   },
+   "shortName": "ТХТИ",
+   "founded": 1991,
+   "website": "http://tkti.uz/",
+   "domain": "tkti.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4453002",
+   "names": {
+    "ru": "Ташкентское высшее военно-техническое училище МВД Республики Узбекистан",
+    "uz": "Toshkent oliy harbiy-texnik instituti"
+   },
+   "descriptions": {},
+   "website": "http://mgjxu.uz/",
+   "domain": "mgjxu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q4469711",
+   "names": {
+    "en": "Uzbek State World Language University",
+    "ru": "Узбекский государственный университет мировых языков",
+    "uz": "Oʻzbekiston jahon tillari universiteti"
+   },
+   "descriptions": {
+    "en": "Public university in Uzbekistan",
+    "uz": "Oʻzbekistondagi xorijiy tillar taʼlimi boʻyicha mutaxassislar tayyorlovchi oliy taʼlim dargohi"
+   },
+   "founded": 1992,
+   "students": {
+    "value": 30000
+   },
+   "website": "http://www.uzswlu.uz",
+   "domain": "uzswlu.uz",
+   "imageFile": "OʻzDJTU.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 9,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q7687220",
+   "names": {
+    "en": "Tashkent Institute of Architecture and Civil Engineering",
+    "ru": "Ташкентский архитектурно-строительный институт",
+    "uz": "Toshkent arxitektura va qurilish instituti"
+   },
+   "descriptions": {
+    "en": "other organization in Tashkent, Uzbekistan",
+    "ru": "университет в Ташкенте"
+   },
+   "founded": 1991,
+   "website": "http://taqu.uz/",
+   "domain": "taqu.uz",
+   "logoFile": "Yangi logotip.png",
+   "imageFile": "Arxitektura universiteti.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 4,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q7687227",
+   "names": {
+    "en": "Tashkent State University of Law",
+    "ru": "Ташкентский государственный юридический университет",
+    "uz": "Toshkent davlat yuridik universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan",
+    "ru": "университет в Ташкенте, Узбекистан",
+    "uz": "kirish"
+   },
+   "founded": 2013,
+   "website": "https://tsul.uz/",
+   "domain": "tsul.uz",
+   "logoFile": "TSUL.png",
+   "imageFile": "Ташкентский государственный юридический университет 3.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q12821132",
+   "names": {
+    "en": "Academy of Public Policy and Administration",
+    "uz": "Davlat va jamiyat qurilishi akademiyasi"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "founded": 1995,
+   "website": "https://dsba.uz/",
+   "domain": "dsba.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q12822800",
+   "names": {
+    "en": "Gulistan University",
+    "uz": "Guliston universiteti"
+   },
+   "descriptions": {
+    "en": "university in Gulistan, Uzbekistan"
+   },
+   "city": {
+    "qid": "Q609649",
+    "names": {
+     "en": "Guliston",
+     "ru": "Гулистан",
+     "uz": "Guliston"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q12824054",
+   "names": {
+    "en": "Jizzakh Higher Military Aviation School",
+    "uz": "Jizzax aviatsiya oliy harbiy bilim yurti"
+   },
+   "descriptions": {
+    "en": "military unit"
+   },
+   "city": {
+    "qid": "Q572380",
+    "names": {
+     "en": "Jizzakh",
+     "ru": "Джизак",
+     "uz": "Jizzax"
+    }
+   },
+   "sitelinks": 4,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q12824058",
+   "names": {
+    "en": "Jizzakh Polytechnic Institute",
+    "ru": "Джизакский политехнический институт",
+    "uz": "Jizzax politexnika instituti"
+   },
+   "descriptions": {
+    "en": "educational organization in Jizzakh, Uzbekistan"
+   },
+   "imageFile": "Jizzax politexnika instituti.jpg",
+   "city": {
+    "qid": "Q572380",
+    "names": {
+     "en": "Jizzakh",
+     "ru": "Джизак",
+     "uz": "Jizzax"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q12826385",
+   "names": {
+    "en": "State Institute of Arts and Culture of Uzbekistan",
+    "ru": "Государственный институт искусств и культуры Узбекистана",
+    "uz": "Madaniyat instituti"
+   },
+   "descriptions": {
+    "uz": "Oʻzbekistondagi oliy oʻquv yurti"
+   },
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q12828800",
+   "names": {
+    "en": "Nukus State Pedagogical Institute",
+    "ru": "Нукусский государственный педагогический институт",
+    "uz": "Nukus davlat pedagogika instituti"
+   },
+   "descriptions": {
+    "en": "Higher education institution in Nukus, Uzbekistan",
+    "ru": "вуз в городе Нукус, Узбекистан"
+   },
+   "website": "http://ndpi.uz/",
+   "domain": "ndpi.uz",
+   "imageFile": "Yangi.jpg",
+   "city": {
+    "qid": "Q489898",
+    "names": {
+     "en": "Nukus",
+     "ru": "Нукус",
+     "uz": "Nukus"
+    }
+   },
+   "sitelinks": 5,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q12829082",
+   "names": {
+    "en": "Higher Military Customs Institute (Tashkent)",
+    "uz": "Oliy harbiy bojxona instituti"
+   },
+   "descriptions": {},
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q15739366",
+   "names": {
+    "en": "TPCIT",
+    "ru": "ТПКИТ",
+    "uz": "Toshkent axborot texnologiyalari kasb-hunar kolleji"
+   },
+   "descriptions": {
+    "en": "Uzbekistan educational institution"
+   },
+   "founded": 1940,
+   "website": "http://www.tpkit.uz",
+   "domain": "tpkit.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q15924726",
+   "names": {
+    "en": "Urgench State University",
+    "ru": "Ургенчский государственный университет имени Аль-Бируни",
+    "uz": "Urganch Davlat Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Urgench, Uzbekistan",
+    "ru": "Университет в Ургенче"
+   },
+   "shortName": "UrDU",
+   "founded": 1942,
+   "website": "http://www.urdu.uz/",
+   "domain": "urdu.uz",
+   "imageFile": "Urgench State University 2.jpg",
+   "city": {
+    "qid": "Q472925",
+    "names": {
+     "en": "Urgench",
+     "ru": "Ургенч",
+     "uz": "Urganch"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q16705025",
+   "names": {
+    "en": "Tashkent State Agrarian University",
+    "ru": "Ташкентский государственный аграрный университет",
+    "uz": "Toshkent agrar universiteti"
+   },
+   "descriptions": {
+    "en": "Agricultural school in Tashkent, Uzbekistan",
+    "uz": "Hozirda Toshkent Davlat Agrar Universitetining Germaniya,Polsha,Afg'oniston va boshqa davlatlar bilan shartnomalari mavjud"
+   },
+   "founded": 1930,
+   "students": {
+    "value": 14000
+   },
+   "website": "http://tdau.uz",
+   "domain": "tdau.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q16705028",
+   "names": {
+    "en": "International Islamic Academy of Uzbekistan",
+    "ru": "Международная исламская академия Узбекистана",
+    "uz": "Oʻzbekiston xalqaro islomshunoslik akademiyasi"
+   },
+   "descriptions": {
+    "en": "Islamic educational institution in Uzbekistan",
+    "uz": "Toshkent shahridagi oliy oʻquv yurti"
+   },
+   "founded": 2018,
+   "website": "https://www.iiau.uz",
+   "domain": "iiau.uz",
+   "imageFile": "Oʻzbekiston xalqaro islom akademiyasi 2.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 5,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q16711550",
+   "names": {
+    "en": "Fergana State University",
+    "ru": "Ферганский государственный университет",
+    "uz": "Fargʻona davlat universiteti"
+   },
+   "descriptions": {
+    "en": "university in Fergana, Uzbekistan",
+    "ru": "университет в Фергану, Узбекистан",
+    "uz": "Farg'onadagi universitetlar, O'zbekiston"
+   },
+   "founded": 1930,
+   "students": {
+    "value": 10585,
+    "asOf": "2019"
+   },
+   "website": "http://www.fdu.uz",
+   "domain": "fdu.uz",
+   "imageFile": "Ferghana State University 03.jpg",
+   "city": {
+    "qid": "Q486329",
+    "names": {
+     "en": "Fergana",
+     "ru": "Фергана",
+     "uz": "Fargʻona"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q17372833",
+   "names": {
+    "en": "Tashkent Institute of Irrigation and Melioration",
+    "ru": "Ташкентский институт инженеров ирригации и механизации сельского хозяйства",
+    "uz": "Toshkent irrigatsiya va qishloq xo'jaligi mexanizatsiyalash muhandislari instituti"
+   },
+   "descriptions": {
+    "en": "higher education body in Tashkent, Uzbekistan",
+    "ru": "высшее учебное заведение в Ташкенте",
+    "uz": "Toshkentdagi oliy ta'lim muassasasi"
+   },
+   "founded": 1934,
+   "website": "http://tiiame.uz/",
+   "domain": "tiiame.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 4,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q18351500",
+   "names": {
+    "en": "Inha University Tashkent",
+    "ru": "Университет Инха",
+    "uz": "Toshkent shahridagi Inha universiteti"
+   },
+   "descriptions": {},
+   "founded": 2014,
+   "students": {
+    "value": 700,
+    "asOf": "2017"
+   },
+   "website": "http://www.inha.uz/",
+   "domain": "inha.uz",
+   "logoFile": "Signature-IUT.png",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 10,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q18399739",
+   "names": {
+    "en": "Samarkand State Medical University",
+    "ru": "Самаркандский государственный медицинский университет",
+    "uz": "Samarqand davlat tibbiyot universiteti"
+   },
+   "descriptions": {
+    "en": "medical educational university in Uzbekistan",
+    "ru": "медицинское учебное заведение в Узбекистане",
+    "uz": "Samarqand davlat tibbiyot universiteti- O'zbekistondagi tibbiy o'quv muassasasi."
+   },
+   "founded": 1930,
+   "students": {
+    "value": 8300
+   },
+   "website": "https://sammu.uz",
+   "domain": "sammu.uz",
+   "imageFile": "Fuqarolik inshooti (Samarqand Tibbiyot instituti bosh oʻquv binosi)2.jpg",
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 13,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q19521631",
+   "names": {
+    "ru": "Самаркандский государственный институт иностранных языков",
+    "uz": "Samarqand davlat chet tillar instituti"
+   },
+   "descriptions": {
+    "ru": "высшее учебное заведение в Узбекистане"
+   },
+   "founded": 1994,
+   "website": "http://www.samdchti.uz",
+   "domain": "samdchti.uz",
+   "imageFile": "Samarkand State Institute of Foreign languages.jpg",
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q19818745",
+   "names": {
+    "en": "Andijan State University",
+    "ru": "Андижанский государственный университет имени З.М. Бабура",
+    "uz": "Andijon davlat universiteti"
+   },
+   "descriptions": {
+    "en": "university in Andijan, Uzbekistan",
+    "ru": "университет в городе Андижан, Узбекистан"
+   },
+   "founded": 1939,
+   "website": "http://www.adu.uz",
+   "domain": "adu.uz",
+   "city": {
+    "qid": "Q487656",
+    "names": {
+     "en": "Andijan",
+     "ru": "Андижан",
+     "uz": "Andijon"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q20533248",
+   "names": {
+    "en": "Andijan State Medical Institute",
+    "ru": "Андижанский государственный медицинский институт",
+    "uz": "Andijon tibbiyot instituti"
+   },
+   "descriptions": {
+    "en": "medical higher education institution in Andijan, Uzbekistan"
+   },
+   "founded": 1955,
+   "city": {
+    "qid": "Q487656",
+    "names": {
+     "en": "Andijan",
+     "ru": "Андижан",
+     "uz": "Andijon"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q20536168",
+   "names": {
+    "en": "Bukhara State University",
+    "ru": "Бухарский государственный университет",
+    "uz": "Buxoro davlat universiteti"
+   },
+   "descriptions": {
+    "en": "Bukhara State University, Uzbekistan",
+    "ru": "Бухарский государственный университет, Узбекистан",
+    "uz": "Buxoro davlat universiteti, Buxoro shahar"
+   },
+   "founded": 1930,
+   "website": "http://www.buxdu.uz/",
+   "domain": "buxdu.uz",
+   "logoFile": "Loguz buxdu.png",
+   "imageFile": "Buxdu.jpg",
+   "city": {
+    "qid": "Q5764",
+    "names": {
+     "en": "Bukhara",
+     "ru": "Бухара",
+     "uz": "Buxoro"
+    }
+   },
+   "sitelinks": 9,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q20536381",
+   "names": {
+    "en": "Qarshi davlat universiteti",
+    "uz": "Qarshi Davlat Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Qarshi, Uzbekistan"
+   },
+   "website": "http://www.qarshidu.uz/uz",
+   "domain": "qarshidu.uz",
+   "city": {
+    "qid": "Q644008",
+    "names": {
+     "en": "Qarshi",
+     "ru": "Карши",
+     "uz": "Qarshi"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q20536396",
+   "names": {
+    "en": "Karakalpak State University",
+    "ru": "Каракалпакский государственный университет",
+    "uz": "Qoraqalpoq universiteti"
+   },
+   "descriptions": {
+    "en": "university in Nukus city, the Republic of Karakalpakstan, Uzbekistan",
+    "ru": "вуз в городе Нукус, Республика Каракалпакстан, Узбекистан"
+   },
+   "founded": 1976,
+   "website": "http://www.karsu.uz/",
+   "domain": "karsu.uz",
+   "logoFile": "Karakalpak state university logo.jpg",
+   "imageFile": "Qaraqalpaqstan Mamleketlik Universiteti imarati.jpg",
+   "city": {
+    "qid": "Q489898",
+    "names": {
+     "en": "Nukus",
+     "ru": "Нукус",
+     "uz": "Nukus"
+    }
+   },
+   "sitelinks": 7,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q20631438",
+   "names": {
+    "en": "Tashkent Islamic Institute",
+    "ru": "Ташкентский исламский институт",
+    "uz": "Toshkent islom instituti"
+   },
+   "descriptions": {
+    "en": "institute in Tashkent, Uzbekistan",
+    "ru": "институт в Ташкенте, Узбекистан"
+   },
+   "founded": 1971,
+   "website": "http://oliymahad.uz/",
+   "domain": "oliymahad.uz",
+   "imageFile": "Tashkent Islamic Institute named after Imam Bukhari.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 8,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q21600575",
+   "names": {
+    "en": "Tashkent state institute of Oriental studies",
+    "ru": "Ташкентский государственный институт востоковедения",
+    "uz": "Toshkent sharqshunoslik instituti"
+   },
+   "descriptions": {
+    "en": "public university in Tashkent, Uzbekistan"
+   },
+   "founded": 1918,
+   "website": "http://tashgiv.uz",
+   "domain": "tashgiv.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q21674834",
+   "names": {
+    "en": "State Conservatory of Uzbekistan",
+    "ru": "Государственная консерватория Узбекистана",
+    "uz": "Oʻzbekiston konservatoriyasi"
+   },
+   "descriptions": {
+    "en": "educational institution",
+    "ru": "государственное учреждение высшего музыкального образования Республики Узбекистан",
+    "uz": "Ta’lim muassasi"
+   },
+   "founded": 1936,
+   "website": "http://konservatoriya.uz/?lang=uz",
+   "domain": "konservatoriya.uz",
+   "imageFile": "Здание Консерватории Ташкент.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 4,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q23638994",
+   "names": {
+    "en": "Tashkent Automobile and Road Construction Institute",
+    "uz": "Toshkent avtomobil yoʻllar instituti"
+   },
+   "descriptions": {
+    "en": "organization in Tashkent, Uzbekistan"
+   },
+   "founded": 1972,
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25511308",
+   "names": {
+    "en": "National Institute of Art and Design (Tashkent)",
+    "uz": "Milliy rassomlik va dizayn instituti"
+   },
+   "descriptions": {
+    "uz": "Oʻzbekistondagi oliy taʼlim muassasasi"
+   },
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25512478",
+   "names": {
+    "en": "Navoi State Mining Institute",
+    "uz": "Navoiy konchilik instituti"
+   },
+   "descriptions": {
+    "en": "educational organization in Navoiy, Uzbekistan"
+   },
+   "city": {
+    "qid": "Q763015",
+    "names": {
+     "en": "Navoiy",
+     "ru": "Навои",
+     "uz": "Navoiy"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25512487",
+   "names": {
+    "en": "Navoi State Pedagogical Institute",
+    "uz": "Navoiy pedagogika instituti"
+   },
+   "descriptions": {
+    "en": "organization in Navoiy, Uzbekistan"
+   },
+   "city": {
+    "qid": "Q763015",
+    "names": {
+     "en": "Navoiy",
+     "ru": "Навои",
+     "uz": "Navoiy"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25512565",
+   "names": {
+    "en": "Namangan Engineering-Construction Institute",
+    "ru": "Наманганский инженерно-строительный институт",
+    "uz": "Namangan muhandislik-qurilish instituti"
+   },
+   "descriptions": {
+    "en": "Governmental organization in Namangan, Uzbekistan",
+    "uz": "Namangandagi OTM"
+   },
+   "founded": 1991,
+   "students": {
+    "value": 4000
+   },
+   "website": "https://nammqi.uz/",
+   "domain": "nammqi.uz",
+   "city": {
+    "qid": "Q492552",
+    "names": {
+     "en": "Namangan",
+     "ru": "Наманган",
+     "uz": "Namangan"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25514525",
+   "names": {
+    "en": "Samarkand State Architecture and Construction University",
+    "uz": "Samarqand davlat arxitektura  qurilish universiteti"
+   },
+   "descriptions": {
+    "en": "organization in Samarkand, Uzbekistan"
+   },
+   "website": "https://samdaqu.edu.uz",
+   "domain": "samdaqu.edu.uz",
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25514536",
+   "names": {
+    "en": "Zarmed university",
+    "ru": "Зармед университет",
+    "uz": "Samarqand veterinariya meditsinasi instituti"
+   },
+   "descriptions": {
+    "en": "organization in Samarkand, Uzbekistan",
+    "ru": "вуз в Узбекистане"
+   },
+   "founded": 1929,
+   "website": "https://ssuv.uz/",
+   "domain": "ssuv.uz",
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25518475",
+   "names": {
+    "uz": "Soliq akademiyasi"
+   },
+   "descriptions": {},
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25521053",
+   "names": {
+    "en": "Termez State university",
+    "ru": "Термезский государственный университет",
+    "uz": "Termiz davlat pedagogika instituti"
+   },
+   "descriptions": {},
+   "city": {
+    "qid": "Q491879",
+    "names": {
+     "en": "Termez",
+     "ru": "Термез",
+     "uz": "Termiz"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25521955",
+   "names": {
+    "en": "Tashkent State Technical University Faculty of Aviation",
+    "uz": "Toshkent aviatsiya instituti"
+   },
+   "descriptions": {
+    "en": "campus"
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25521970",
+   "names": {
+    "uz": "Toshkent viloyat pedagogika instituti"
+   },
+   "descriptions": {},
+   "founded": 1967,
+   "city": {
+    "qid": "Q542966",
+    "names": {
+     "en": "Angren",
+     "ru": "Ангрен",
+     "uz": "Angren"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25521981",
+   "names": {
+    "en": "Tashkent Institute Of Postgraduate Medical Education",
+    "uz": "Toshkent vrachlar malakasini oshirish instituti"
+   },
+   "descriptions": {
+    "en": "higher education institution for medical training in Tashkent, Uzbekistan"
+   },
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25522012",
+   "names": {
+    "en": "State Academy of Choreography of Uzbekistan",
+    "ru": "Государственная академия хореографии Узбекистана",
+    "uz": "Özbekiston davlat xoreografiya akademiyasi"
+   },
+   "descriptions": {
+    "en": "public higher education institution in Tashkent, Uzbekistan"
+   },
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25522033",
+   "names": {
+    "en": "National Pedagogical University of Uzbekistan named after Nizami",
+    "ru": "Национальный педагогический университет Узбекистана имени Низами",
+    "uz": "Nizomiy nomidagi O'zbekiston Milliy pedagogika universiteti"
+   },
+   "descriptions": {
+    "en": "University in Tashkent, Uzbekistan",
+    "ru": "Университет в Ташкенте"
+   },
+   "shortName": "NPUU",
+   "founded": 1935,
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 5,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25522068",
+   "names": {
+    "en": "Tashkent institute of textile and light industry",
+    "ru": "Ташкентский институт текстильной и лёгкой промышленности",
+    "uz": "Toshkent toʻqimachilik va yengil sanoat instituti"
+   },
+   "descriptions": {
+    "en": "educational institution",
+    "ru": "образовательное учреждение",
+    "uz": "ta’lim muassasasi"
+   },
+   "website": "https://web.ttyesi.uz/",
+   "domain": "web.ttyesi.uz",
+   "imageFile": "Главное здание ТИТЛП.png",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25527783",
+   "names": {
+    "en": "Uzbek State University of Physical Culture and Sport",
+    "ru": "Узбекский институт физической культуры",
+    "uz": "Oʻzbekiston jismoniy tarbiya instituti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan",
+    "ru": "вуз в городе Чирчик"
+   },
+   "founded": 1955,
+   "students": {
+    "value": 4205,
+    "asOf": "2017"
+   },
+   "website": "https://jtsu.uz/",
+   "domain": "jtsu.uz",
+   "city": {
+    "qid": "Q913406",
+    "names": {
+     "en": "Chirchiq",
+     "ru": "Чирчик",
+     "uz": "Chirchiq"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25527819",
+   "names": {
+    "en": "Academy of the Armed Forces of Uzbekistan",
+    "ru": "Академия Вооружённых сил Республики Узбекистан",
+    "uz": "Oʻzbekiston respublikasi qurolli kuchlari akademiyasi"
+   },
+   "descriptions": {
+    "en": "Military academy in Tashkent, Uzbekistan"
+   },
+   "founded": 1994,
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25528138",
+   "names": {
+    "en": "Karshi State Technical University",
+    "uz": "Qarshi davlat texnika universiteti"
+   },
+   "descriptions": {
+    "en": "educational institution in Uzbekistan",
+    "uz": "Qarshi Muxandislik Iqtisodiyot Instituti"
+   },
+   "website": "https://kstu.uz/",
+   "domain": "kstu.uz",
+   "imageFile": "Karshi State Technical University.jpg",
+   "city": {
+    "qid": "Q644008",
+    "names": {
+     "en": "Qarshi",
+     "ru": "Карши",
+     "uz": "Qarshi"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25529326",
+   "names": {
+    "en": "Management Development Institute of Singapore in Tashkent",
+    "uz": "Toshkent shahridagi Singapur menejmentni rivojlantirish instituti"
+   },
+   "descriptions": {},
+   "founded": 2007,
+   "website": "http://mdis.uz/",
+   "domain": "mdis.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25529328",
+   "names": {
+    "en": "Turin Polytechnic University in Tashkent",
+    "ru": "Туринский политехнический университет в городе Ташкенте",
+    "uz": "Turin politexnika universiteti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan"
+   },
+   "founded": 2009,
+   "website": "https://polito.uz/index.php?lang=en",
+   "domain": "polito.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 5,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25529331",
+   "names": {
+    "en": "Tashkent State Dental Institute",
+    "ru": "Ташкентский государственный стоматологический институт",
+    "uz": "Toshkent davlat stomatologiya instituti"
+   },
+   "descriptions": {
+    "en": "Higher education institution in Tashkent",
+    "ru": "вуз в Ташкенте"
+   },
+   "founded": 2014,
+   "website": "http://tsdi.uz/",
+   "domain": "tsdi.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25531159",
+   "names": {
+    "en": "Samarkand Institute of Economics and Services",
+    "ru": "Самаркандский институт экономики и сервиса",
+    "uz": "Samarqand iqtisodiyot va servis instituti"
+   },
+   "descriptions": {
+    "en": "educational institution in Samarkand, Uzbekistan",
+    "ru": "вуз в Узбекистане"
+   },
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25531268",
+   "names": {
+    "ru": "Банковско-финансовая академия",
+    "uz": "Bank-moliya akademiyasi"
+   },
+   "descriptions": {},
+   "founded": 1996,
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25531810",
+   "names": {
+    "en": "Bukhara State Medical Institute named after Abu Ali ibn Sino",
+    "ru": "Бухарский государственный медицинский институт имени Абу Али ибн Сино",
+    "uz": "Abu Ali ibn Sino nomidagi Buxoro tibbiyot instituti"
+   },
+   "descriptions": {
+    "en": "medical higher education institution in Bukhara, Uzbekistan",
+    "ru": "медицинский институт в Бухаре, Узбекистан",
+    "uz": "tibbiy oliy ta'lim muassasasi, Buxoro, O'zbekiston"
+   },
+   "website": "https://www.bsmi.uz",
+   "domain": "bsmi.uz",
+   "city": {
+    "qid": "Q5764",
+    "names": {
+     "en": "Bukhara",
+     "ru": "Бухара",
+     "uz": "Buxoro"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25531811",
+   "names": {
+    "en": "Bukhara State Technical University",
+    "ru": "Бухарский инженерно-технологический институт",
+    "uz": "Buxoro oziq-ovqat va yengil sanoat texnologiyasi instituti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan",
+    "ru": "вуз в Бухаре, Узбекистан"
+   },
+   "website": "https://www.bstu.uz/",
+   "domain": "bstu.uz",
+   "city": {
+    "qid": "Q5764",
+    "names": {
+     "en": "Bukhara",
+     "ru": "Бухара",
+     "uz": "Buxoro"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25532246",
+   "names": {
+    "en": "Andijan Machine-building Institute",
+    "ru": "Андижанский машиностроительный институт",
+    "uz": "Andijon muhandislik-iqtisodiyot instituti"
+   },
+   "descriptions": {
+    "en": "educational institution in Uzbekistan"
+   },
+   "website": "https://web.andmiedu.uz/",
+   "domain": "web.andmiedu.uz",
+   "city": {
+    "qid": "Q487656",
+    "names": {
+     "en": "Andijan",
+     "ru": "Андижан",
+     "uz": "Andijon"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q25533701",
+   "names": {
+    "en": "Jizzakh State Pedagogical University named after Abdulla Qadiri",
+    "ru": "Джизакский государственный педагогический университет имени Абдуллы Кадыри",
+    "uz": "Abdulla Qodiriy nomli Jizzax davlat pedagogika universiteti"
+   },
+   "descriptions": {
+    "en": "The largest higher education institution in Jizzakh region",
+    "ru": "Крупнейшее высшее учебное заведение в Джизакской области",
+    "uz": "Jizzax viloyatidagi eng yirik oliy taʼlim muassasasi"
+   },
+   "city": {
+    "qid": "Q572380",
+    "names": {
+     "en": "Jizzakh",
+     "ru": "Джизак",
+     "uz": "Jizzax"
+    }
+   },
+   "sitelinks": 5,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q28006255",
+   "names": {
+    "en": "Alisher Navo'i Tashkent State University of Uzbek Language and Literature",
+    "ru": "Ташкентский государственный университет узбекского языка и литературы имени Алишера Навои",
+    "uz": "Alisher Navoiy nominagi Toshkent davlat oʻzbek tili va adabiyoti universiteti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan",
+    "ru": "институт, регулирующий развитие узбекского языка"
+   },
+   "founded": 2016,
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 4,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q28364225",
+   "names": {
+    "en": "Samarkand Higher Military Automobile Command School",
+    "ru": "Самаркандское высшее военное автомобильное командное училище",
+    "uz": "Samarqand avtomobilchi komandir-muhandislar oliy harbiy bilim yurti"
+   },
+   "descriptions": {
+    "en": "military unit"
+   },
+   "shortName": "СВВАКУ",
+   "founded": 1969,
+   "imageFile": "Uzbekistan Armed Forces (Latin script).svg",
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 4,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q28666102",
+   "names": {
+    "en": "Tashkent Higher Tank Command School",
+    "ru": "Ташкентское высшее танковое командное училище",
+    "uz": "Chirchiq oliy tank komandir-muhandislik bilim yurti"
+   },
+   "descriptions": {
+    "en": "training school for tank commanders",
+    "ru": "военное учебное заведение для подготовки командного состава"
+   },
+   "founded": 1918,
+   "imageFile": "Uzbekistan Armed Forces (Latin script).svg",
+   "city": {
+    "qid": "Q913406",
+    "names": {
+     "en": "Chirchiq",
+     "ru": "Чирчик",
+     "uz": "Chirchiq"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q28771449",
+   "names": {
+    "en": "Academy of the Ministry of Internal Affairs of Uzbekistan",
+    "ru": "Академия МВД Республики Узбекистан",
+    "uz": "Oʻzbekiston Respublikasi Ichki ishlar vazirligi akademiyasi"
+   },
+   "descriptions": {
+    "ru": "университет в Узбекистане",
+    "uz": "O'zbekistondagi universitet"
+   },
+   "founded": 1938,
+   "website": "http://akadmvd.uz/",
+   "domain": "akadmvd.uz",
+   "imageFile": "Академия МВД Узбекистана.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q30294772",
+   "names": {
+    "en": "Andijan Institute of Agricultural",
+    "ru": "Андижанский институт сельского хозяйства и агротехнологий",
+    "uz": "Andijon qishloq xoʻjaligi va agrotexnologiyalar instituti"
+   },
+   "descriptions": {
+    "en": "organization in Andijan, Uzbekistan"
+   },
+   "founded": 1964,
+   "city": {
+    "qid": "Q487656",
+    "names": {
+     "en": "Andijan",
+     "ru": "Андижан",
+     "uz": "Andijon"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q65283573",
+   "names": {
+    "en": "«Silk Road» International University of Tourism and Cultural Heritage",
+    "ru": "Международный университет туризма и культурного наследия «Шелковый путь»",
+    "uz": "\"Ipak yoʻli\" turizm va madaniy meros xalqaro universiteti"
+   },
+   "descriptions": {
+    "en": "In English language",
+    "uz": "O'zbek tilida"
+   },
+   "website": "https://www.univ-silkroad.uz/",
+   "domain": "univ-silkroad.uz",
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q65283674",
+   "names": {
+    "uz": "Oʻzbekiston jurnalistika va ommaviy kommunikatsiyalar universiteti"
+   },
+   "descriptions": {},
+   "website": "https://uzjoku.uz",
+   "domain": "uzjoku.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q65283740",
+   "names": {
+    "en": "Kokand branch of Tashkent State Technical University named after Islam Karimov",
+    "ru": "Кокандский филиал Ташкентского государственного технического университета имени Ислама Каримова",
+    "uz": "Toshkent davlat texnika universiteti Qoʻqon filiali"
+   },
+   "descriptions": {
+    "en": "University",
+    "ru": "Университет",
+    "uz": "Oliy ta'lim muassasasi"
+   },
+   "website": "https://www.tdtukokand.uz/",
+   "domain": "tdtukokand.uz",
+   "city": {
+    "qid": "Q489890",
+    "names": {
+     "en": "Qoʻqon",
+     "ru": "Коканд",
+     "uz": "Qoʻqon"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q66807370",
+   "names": {
+    "ru": "Алмалыкский филиал Ташкентского государственного технического университета имени Ислама Каримова",
+    "uz": "Toshkent davlat texnika universitetining Olmaliq filiali"
+   },
+   "descriptions": {
+    "ru": "филиал высшего учебного заведения",
+    "uz": "Oʻzbekiston oliy oʻquv yurtlarining filiallaridan biri"
+   },
+   "city": {
+    "qid": "Q986429",
+    "names": {
+     "en": "Olmaliq",
+     "ru": "Алмалык",
+     "uz": "Olmaliq"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q67080757",
+   "names": {
+    "en": "Military Institute of Information and Communication Technologies and Communications",
+    "uz": "Oʻzbekiston Respublikasi Mudofaa vazirligi axborot-kommunikatsiya texnologiyalari va aloqa harbiy instituti"
+   },
+   "descriptions": {
+    "en": "Military-technical higher educational institution in Uzbekistan",
+    "uz": "Oʻzbekistondagi harbiy-texnik oliy oʻquv yurti"
+   },
+   "city": {
+    "qid": "Q3711623",
+    "names": {
+     "en": "Zangiata District",
+     "ru": "Зангиатинский район",
+     "uz": "Zangiota tumani"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q72083411",
+   "names": {
+    "en": "Kokand University",
+    "uz": "Qoʻqon universiteti"
+   },
+   "descriptions": {
+    "uz": "Qoʻqondagi OTM"
+   },
+   "website": "https://live.kokanduni.uz/uz",
+   "domain": "live.kokanduni.uz",
+   "city": {
+    "qid": "Q489890",
+    "names": {
+     "en": "Qoʻqon",
+     "ru": "Коканд",
+     "uz": "Qoʻqon"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q72084150",
+   "names": {
+    "en": "Shahrisabz branch of Tashkent Institute of Chemical Technology",
+    "uz": "Toshkent kimyo-texnologiya institutining Shahrisabz filiali"
+   },
+   "descriptions": {
+    "uz": "Shahrisabzdagi OTM"
+   },
+   "city": {
+    "qid": "Q569766",
+    "names": {
+     "en": "Shahrisabz",
+     "ru": "Шахрисабз",
+     "uz": "Shahrisabz"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q72171746",
+   "names": {
+    "uz": "Termiz davlat muhandislik va agrotexnologiyalar universiteti"
+   },
+   "descriptions": {
+    "uz": "Termiz shahridagi OTM"
+   },
+   "city": {
+    "qid": "Q491879",
+    "names": {
+     "en": "Termez",
+     "ru": "Термез",
+     "uz": "Termiz"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q72342707",
+   "names": {
+    "en": "Jizzakh branch of the National University of Uzbekistan",
+    "ru": "Джизакский филиал Национального университета Узбекистана имени Мирзо Улугбека",
+    "uz": "Oʻzbekiston milliy universitetining Jizzax filiali"
+   },
+   "descriptions": {
+    "uz": "Jizzax shahridagi OTM"
+   },
+   "website": "https://jbnuu.uz/",
+   "domain": "jbnuu.uz",
+   "city": {
+    "qid": "Q572380",
+    "names": {
+     "en": "Jizzakh",
+     "ru": "Джизак",
+     "uz": "Jizzax"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q73011341",
+   "names": {
+    "en": "Karshi branch of Tashkent University of Information Technologies",
+    "uz": "Toshkent axborot texnologiyalari universitetining Qarshi filiali"
+   },
+   "descriptions": {
+    "uz": "Qarshidagi OTM"
+   },
+   "city": {
+    "qid": "Q644008",
+    "names": {
+     "en": "Qarshi",
+     "ru": "Карши",
+     "uz": "Qarshi"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q74500993",
+   "names": {
+    "en": "Termez State University of Engineering and Agricultural Technologies",
+    "ru": "Термезский государственный инженерно-агротехнологический университет",
+    "uz": "Termiz davlat muhandislik va agrotexnologiyalar universiteti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "http://tdmau.uz/",
+   "domain": "tdmau.uz",
+   "city": {
+    "qid": "Q491879",
+    "names": {
+     "en": "Termez",
+     "ru": "Термез",
+     "uz": "Termiz"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q76342388",
+   "names": {
+    "en": "Council of Young Scientists (at the Women Scientist Association of Uzbekistan)"
+   },
+   "descriptions": {
+    "en": "young academy in Uzbekistan"
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q96633545",
+   "names": {
+    "en": "Yangiyer branch of the Tashkent Institute of Chemical Technology",
+    "uz": "Toshkent kimyo-texnologiya institutining Yangiyer filiali"
+   },
+   "descriptions": {},
+   "city": {
+    "qid": "Q1658420",
+    "names": {
+     "en": "Yangiyer",
+     "ru": "Янгиер",
+     "uz": "Yangiyer"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q97145097",
+   "names": {
+    "en": "Chirchik State Pedagogical University",
+    "uz": "Toshkent viloyati Chirchiq davlat pedagogika instituti"
+   },
+   "descriptions": {
+    "en": "university",
+    "uz": "Chirchiqdagi OTM"
+   },
+   "founded": 2017,
+   "website": "https://www.cspu.uz",
+   "domain": "cspu.uz",
+   "city": {
+    "qid": "Q913406",
+    "names": {
+     "en": "Chirchiq",
+     "ru": "Чирчик",
+     "uz": "Chirchiq"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q97236526",
+   "names": {
+    "uz": "Toshkent tibbiyot pediatriya institutining Nukus filiali"
+   },
+   "descriptions": {},
+   "city": {
+    "qid": "Q489898",
+    "names": {
+     "en": "Nukus",
+     "ru": "Нукус",
+     "uz": "Nukus"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q97292760",
+   "names": {
+    "uz": "Samarqand veterinariya meditsinasi institutining Nukus filiali"
+   },
+   "descriptions": {},
+   "city": {
+    "qid": "Q489898",
+    "names": {
+     "en": "Nukus",
+     "ru": "Нукус",
+     "uz": "Nukus"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q97391940",
+   "names": {
+    "en": "Fergana Medical Institute of Public Health",
+    "ru": "Ферганский филиал Ташкентской медицинской академии",
+    "uz": "Toshkent tibbiyot akademiyasi Farg‘ona filiali"
+   },
+   "descriptions": {
+    "en": "medical school in Uzbekistan"
+   },
+   "founded": 1998,
+   "website": "https://fjsti.uz/",
+   "domain": "fjsti.uz",
+   "imageFile": "Ффтма.jpg",
+   "city": {
+    "qid": "Q486329",
+    "names": {
+     "en": "Fergana",
+     "ru": "Фергана",
+     "uz": "Fargʻona"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q101000182",
+   "names": {
+    "en": "Andijan State Institute of Foreign Languages",
+    "uz": "Andijon davlat chet tillari instituti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "city": {
+    "qid": "Q487656",
+    "names": {
+     "en": "Andijan",
+     "ru": "Андижан",
+     "uz": "Andijon"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q104869141",
+   "names": {
+    "en": "TEAM University Tashkent",
+    "ru": "TEAM University Tashkent",
+    "uz": "TEAM University"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan",
+    "ru": "университет в Ташкенте, Узбекистан"
+   },
+   "founded": 2020,
+   "website": "https://www.teamuni.uz/",
+   "domain": "teamuni.uz",
+   "logoFile": "Shield logo red.png",
+   "imageFile": "FASAD View01-edit.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 3,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q106485444",
+   "names": {
+    "en": "Central Asian University",
+    "uz": "Akfa universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan"
+   },
+   "founded": 2019,
+   "website": "https://centralasian.uz/",
+   "domain": "centralasian.uz",
+   "imageFile": "Central Asian University.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 5,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q111694614",
+   "names": {
+    "en": "Tashkent International University of Education",
+    "uz": "Toshkent Xalqaro Ta'lim Universiteti"
+   },
+   "descriptions": {},
+   "founded": 2020,
+   "website": "https://tiue.uz/",
+   "domain": "tiue.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q111939454",
+   "names": {
+    "uz": "MMFI Toshkent filiali"
+   },
+   "descriptions": {
+    "en": "university",
+    "uz": "Toshkentdagi OTM"
+   },
+   "founded": 2018,
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q114076881",
+   "names": {
+    "en": "Nordic International University",
+    "ru": "Международный университет Нордик",
+    "uz": "Xalqaro Nordik Universiteti (XNU, NIU)"
+   },
+   "descriptions": {
+    "en": "university in Tashkent"
+   },
+   "founded": 2022,
+   "website": "https://nordicuniversity.org/",
+   "domain": "nordicuniversity.org",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q114568254",
+   "names": {
+    "en": "Bukhara State University Pedagogical Institute",
+    "uz": "Buxoro davlat universitetining Pedagogika instituti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan",
+    "uz": "Oʻzbekistondagi oliy oʻquv yurti"
+   },
+   "imageFile": "Buxoro davlat pedagogika instituti.jpg",
+   "city": {
+    "qid": "Q5764",
+    "names": {
+     "en": "Bukhara",
+     "ru": "Бухара",
+     "uz": "Buxoro"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q116120180",
+   "names": {
+    "en": "Webster University in Tashkent",
+    "uz": "Toshkentdagi Webster universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan"
+   },
+   "founded": 2019,
+   "website": "https://www.webster.uz/index.php",
+   "domain": "webster.uz",
+   "logoFile": "Webster University Tashkent.png",
+   "imageFile": "Toshkent shahridagi Vebster universiteti.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 4,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q116959484",
+   "names": {
+    "en": "New Uzbekistan University",
+    "uz": "Yangi O'zbekiston Universiteti"
+   },
+   "descriptions": {
+    "en": "education organization in Tashkent, Uzbekistan"
+   },
+   "founded": 2021,
+   "website": "https://newuu.uz",
+   "domain": "newuu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 6,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q122284945",
+   "names": {
+    "en": "Namangan State Institute of Foreign Languages",
+    "uz": "Namangan davlat chet tillari instituti"
+   },
+   "descriptions": {
+    "en": "higher Institution in Namangan, Uzbekistan"
+   },
+   "founded": 2022,
+   "website": "https://namsifl.uz/",
+   "domain": "namsifl.uz",
+   "city": {
+    "qid": "Q492552",
+    "names": {
+     "en": "Namangan",
+     "ru": "Наманган",
+     "uz": "Namangan"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q122676021",
+   "names": {
+    "en": "Kokand pedagogical institute buildings",
+    "ru": "комплекс зданий Кокандского педагогического института",
+    "uz": "Qoʻqon Pedagogika instituti binosi"
+   },
+   "descriptions": {
+    "en": "historical buildings in Kokand, Uzbekistan",
+    "ru": "комплекс исторических зданий в Коканде, Узбекистан"
+   },
+   "founded": 1911,
+   "imageFile": "Узбекистан, Коканд, Турон ул, 23 (1).jpg",
+   "city": {
+    "qid": "Q489890",
+    "names": {
+     "en": "Qoʻqon",
+     "ru": "Коканд",
+     "uz": "Qoʻqon"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q124358666",
+   "names": {
+    "en": "Japan Digital University",
+    "ru": "Japan Digital University",
+    "uz": "Japan Digital University"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan",
+    "ru": "университет в Ташкенте",
+    "uz": "Toshkentdagi universitet"
+   },
+   "founded": 2020,
+   "website": "https://www.jdu.uz/",
+   "domain": "jdu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q124665484",
+   "names": {
+    "en": "Tashkent Medical Academy Termez Branch",
+    "uz": "Toshkent tibbiyot akademiyasi Termiz filiali"
+   },
+   "descriptions": {
+    "en": "medical school in Termez, Uzbekistan"
+   },
+   "founded": 2018,
+   "city": {
+    "qid": "Q491879",
+    "names": {
+     "en": "Termez",
+     "ru": "Термез",
+     "uz": "Termiz"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q124844869",
+   "names": {
+    "en": "Andijan State Pedagogical Institute",
+    "uz": "Andijon davlat pedagogika instituti"
+   },
+   "descriptions": {
+    "en": "Uzbek educational institution"
+   },
+   "founded": 2021,
+   "website": "https://adpi.uz",
+   "domain": "adpi.uz",
+   "city": {
+    "qid": "Q487656",
+    "names": {
+     "en": "Andijan",
+     "ru": "Андижан",
+     "uz": "Andijon"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q125446883",
+   "names": {
+    "en": "Zarmed University",
+    "uz": "Zarmed University"
+   },
+   "descriptions": {
+    "en": "university in Bukhara, Uzbekistan"
+   },
+   "founded": 2022,
+   "website": "https://zarmeduniver.com/",
+   "domain": "zarmeduniver.com",
+   "city": {
+    "qid": "Q5764",
+    "names": {
+     "en": "Bukhara",
+     "ru": "Бухара",
+     "uz": "Buxoro"
+    }
+   },
+   "sitelinks": 4,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q125516651",
+   "names": {
+    "en": "Tashkent University of Information Technologies, Nukus Branch",
+    "uz": "Toshkent axborot texnologiyalari universitetining Nukus filiali"
+   },
+   "descriptions": {
+    "en": "higher education insitution in Uzbekistan"
+   },
+   "city": {
+    "qid": "Q489898",
+    "names": {
+     "en": "Nukus",
+     "ru": "Нукус",
+     "uz": "Nukus"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q125886260",
+   "names": {
+    "en": "Technical College of Public Health named after Siyab Abu Ali Ibn Sina",
+    "uz": "Siyob Abu Ali Ibn Sino nomidagi jamoat salomatligi texnikumi"
+   },
+   "descriptions": {
+    "en": "Medical college in Samarkand, Uzbekistan"
+   },
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q126903050",
+   "names": {
+    "en": "University of Tashkent for Applied Sciences",
+    "ru": "Ташкентский университет прикладных наук",
+    "uz": "Toshkent amaliy fanlar universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan"
+   },
+   "website": "https://www.utas.uz/",
+   "domain": "utas.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q127272707",
+   "names": {
+    "en": "Uzbekistan National Institute of Musical Art",
+    "uz": "Oʻzbek milliy musiqa sanʼati instituti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Tashkent",
+    "uz": "Institut"
+   },
+   "founded": 2020,
+   "website": "https://uzmmsi.uz/",
+   "domain": "uzmmsi.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q130285340",
+   "names": {
+    "en": "Shahrisabz State Pedagogical Institute",
+    "uz": "Shahrisabz davlat pedagogika instituti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan"
+   },
+   "founded": 2019,
+   "website": "https://shdpi.uz",
+   "domain": "shdpi.uz",
+   "city": {
+    "qid": "Q569766",
+    "names": {
+     "en": "Shahrisabz",
+     "ru": "Шахрисабз",
+     "uz": "Shahrisabz"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q130473792",
+   "names": {
+    "en": "Tashkent Metropolitan University"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "https://tmuni.org/",
+   "domain": "tmuni.org",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q130533008",
+   "names": {
+    "en": "Nukus Innovation Institute"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "https://nukusii.uz/",
+   "domain": "nukusii.uz",
+   "city": {
+    "qid": "Q489898",
+    "names": {
+     "en": "Nukus",
+     "ru": "Нукус",
+     "uz": "Nukus"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q131293755",
+   "names": {
+    "en": "Tashkent International University",
+    "ru": "Ташкентский международный университет",
+    "uz": "Toshkent xalqaro universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan",
+    "ru": "университет в Ташкенте, Узбекистан"
+   },
+   "website": "https://www.tiu.uz/",
+   "domain": "tiu.uz",
+   "logoFile": "Logo tashiun.png",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q131560724",
+   "names": {
+    "en": "Academy of the Ministry of Internal Affairs of the Republic of Uzbekistan",
+    "ru": "Академия Министерства внутренних дел Республики Узбекистан",
+    "uz": "O‘zbekiston Respublikasi Ichki ishlar vazirligi Akademiyasi"
+   },
+   "descriptions": {
+    "en": "state organization in Uzbekistan"
+   },
+   "website": "https://akadmvd.uz",
+   "domain": "akadmvd.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q132526910",
+   "names": {
+    "en": "University of Geological Sciences",
+    "ru": "Университет геологических наук",
+    "uz": "Geologiya fanlari universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan"
+   },
+   "shortName": "GFU",
+   "founded": 2020,
+   "website": "https://uzgeouniver.uz/",
+   "domain": "uzgeouniver.uz",
+   "logoFile": "LOGO OF THE UNIVERSITY OF GEOLOGICAL SCIENCES.png",
+   "imageFile": "Geologiya fanlari universiteti.jpg",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q132858669",
+   "names": {
+    "en": "Termez State Pedagogical Institute",
+    "uz": "Termiz davlat pedagogika instituti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "https://terdpi.uz/",
+   "domain": "terdpi.uz",
+   "city": {
+    "qid": "Q491879",
+    "names": {
+     "en": "Termez",
+     "ru": "Термез",
+     "uz": "Termiz"
+    }
+   },
+   "sitelinks": 2,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q133998743",
+   "names": {
+    "en": "Namangan state pedagogical institute",
+    "uz": "Namangan davlat pedagogika instituti"
+   },
+   "descriptions": {
+    "uz": "Oʻzbekistondagi institutlar"
+   },
+   "shortName": "NamDPI",
+   "city": {
+    "qid": "Q492552",
+    "names": {
+     "en": "Namangan",
+     "ru": "Наманган",
+     "uz": "Namangan"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q134760855",
+   "names": {
+    "en": "Renaissance University of Education",
+    "ru": "Образовательный университет Ренессанс",
+    "uz": "Renessans Ta'lim Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan"
+   },
+   "founded": 2023,
+   "website": "https://renessans-edu.uz/",
+   "domain": "renessans-edu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q135702534",
+   "names": {
+    "uz": "Andijon shahridagi Sharda universiteti"
+   },
+   "descriptions": {},
+   "founded": 2019,
+   "city": {
+    "qid": "Q487656",
+    "names": {
+     "en": "Andijan",
+     "ru": "Андижан",
+     "uz": "Andijon"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q135948175",
+   "names": {
+    "en": "Nukus State Technical University",
+    "uz": "Nukus davlat texnika universiteti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "https://nukusstu.uz/",
+   "domain": "nukusstu.uz",
+   "city": {
+    "qid": "Q489898",
+    "names": {
+     "en": "Nukus",
+     "ru": "Нукус",
+     "uz": "Nukus"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q136564987",
+   "names": {
+    "en": "Diplomat University"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "https://apply.diplomat.university/",
+   "domain": "apply.diplomat.university",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q136565002",
+   "names": {
+    "en": "Namangan State Technical University",
+    "uz": "Namangan davlat texnika universiteti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "founded": 2025,
+   "website": "https://namdtu.uz/",
+   "domain": "namdtu.uz",
+   "city": {
+    "qid": "Q492552",
+    "names": {
+     "en": "Namangan",
+     "ru": "Наманган",
+     "uz": "Namangan"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q136565003",
+   "names": {
+    "en": "Navoi State University of Mining and Technologies"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "https://www.nsumt.uz/",
+   "domain": "nsumt.uz",
+   "city": {
+    "qid": "Q763015",
+    "names": {
+     "en": "Navoiy",
+     "ru": "Навои",
+     "uz": "Navoiy"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q136565006",
+   "names": {
+    "en": "Tashkent International University of Financial Management and Technology"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "https://tift.uz/",
+   "domain": "tift.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q136649140",
+   "names": {
+    "en": "American University of Technology",
+    "uz": "Amerika Texnologiya Universiteti"
+   },
+   "descriptions": {
+    "en": "private university in Tashkent, Uzbekistan"
+   },
+   "founded": 2024,
+   "website": "https://aut-edu.uz/",
+   "domain": "aut-edu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q137397370",
+   "names": {
+    "en": "Al-Khwarizmi University",
+    "ru": "Университет Аль-Хорезми",
+    "uz": "Al-Xorazmiy universiteti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan"
+   },
+   "founded": 2025,
+   "website": "https://akhu.uz",
+   "domain": "akhu.uz",
+   "city": {
+    "qid": "Q472925",
+    "names": {
+     "en": "Urgench",
+     "ru": "Ургенч",
+     "uz": "Urganch"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q138335385",
+   "names": {
+    "en": "Central Asian University of Environmental and Climate Change Studies (Green University)",
+    "uz": "Markaziy Osiyo atrof-muhit va iqlim o‘zgarishini o‘rganish universiteti (Green University)"
+   },
+   "descriptions": {
+    "en": "Public university in Tashkent, Uzbekistan- focused on environmental and climate change studies",
+    "uz": "Toshkent tumanida joylashgan, atrof-muhit va iqlim o‘zgarishi yo‘nalishiga ixtisoslashgan davlat universiteti"
+   },
+   "founded": 2023,
+   "website": "https://greenuniversity.uz/",
+   "domain": "greenuniversity.uz",
+   "city": {
+    "qid": "Q487585",
+    "names": {
+     "en": "Tashkent Region",
+     "ru": "Ташкентская область",
+     "uz": "Toshkent viloyati"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q138662656",
+   "names": {
+    "en": "University of Business and Science",
+    "uz": "UBS universiteti"
+   },
+   "descriptions": {
+    "en": "private university in Namangan, Uzbekistan"
+   },
+   "founded": 2025,
+   "website": "https://ubsu.uz/",
+   "domain": "ubsu.uz",
+   "city": {
+    "qid": "Q492552",
+    "names": {
+     "en": "Namangan",
+     "ru": "Наманган",
+     "uz": "Namangan"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q138684299",
+   "names": {
+    "en": "Tashkent Perfect University",
+    "uz": "Tashkent Perfect Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan"
+   },
+   "founded": 2022,
+   "website": "https://tpu.uz/",
+   "domain": "tpu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q138794764",
+   "names": {
+    "en": "Sharq University",
+    "uz": "Sharq Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Navoiy, Uzbekistan"
+   },
+   "founded": 2025,
+   "website": "https://sharqedu.uz/",
+   "domain": "sharqedu.uz",
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q139033490",
+   "names": {
+    "en": "Sarbon University",
+    "uz": "Sarbon Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan"
+   },
+   "founded": 2024,
+   "website": "https://sarbon.university",
+   "domain": "sarbon.university",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q139988490",
+   "names": {
+    "en": "Bukhara University of Innovation",
+    "uz": "Buxoro innovatsiyalar universiteti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan"
+   },
+   "website": "https://bui.uz/",
+   "domain": "bui.uz",
+   "city": {
+    "qid": "Q5764",
+    "names": {
+     "en": "Bukhara",
+     "ru": "Бухара",
+     "uz": "Buxoro"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q139989104",
+   "names": {
+    "en": "Cyber University",
+    "uz": "„Cyber university“ davlat universiteti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan",
+    "uz": "Nurafshon shahridagi davlat universiteti"
+   },
+   "website": "https://csu.uz/",
+   "domain": "csu.uz",
+   "city": {
+    "qid": "Q891949",
+    "names": {
+     "en": "Nurafshon",
+     "ru": "Нурафшан",
+     "uz": "Nurafshon"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q140366450",
+   "names": {
+    "en": "Bukhara Innovative Education and Medical University",
+    "ru": "Бухарский инновационный университет образования и медицины",
+    "uz": "Buxoro Innovatsion Ta'lim va Tibbiyot Universiteti"
+   },
+   "descriptions": {
+    "en": "university in Uzbekistan",
+    "uz": "Buxoro Innovatsion Ta'lim va Tibbiyot Universiteti (BITU)"
+   },
+   "founded": 2022,
+   "website": "https://bitu.uz",
+   "domain": "bitu.uz",
+   "city": {
+    "qid": "Q5764",
+    "names": {
+     "en": "Bukhara",
+     "ru": "Бухара",
+     "uz": "Buxoro"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q141606220",
+   "names": {
+    "en": "Samarkand State Pedagogical Institute",
+    "uz": "Samarqand davlat pedagogika instituti"
+   },
+   "descriptions": {
+    "en": "higher education institution in Uzbekistan"
+   },
+   "website": "https://samdpi.uz/",
+   "domain": "samdpi.uz",
+   "city": {
+    "qid": "Q5753",
+    "names": {
+     "en": "Samarkand",
+     "ru": "Самарканд",
+     "uz": "Samarqand"
+    }
+   },
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q142199918",
+   "names": {
+    "en": "Tashkent University of Technology",
+    "uz": "\"Tosh Tech\" texnika universiteti"
+   },
+   "descriptions": {
+    "en": "university in Tashkent, Uzbekistan"
+   },
+   "founded": 2026,
+   "website": "https://tashkenttech-edu.uz/",
+   "domain": "tashkenttech-edu.uz",
+   "sitelinks": 0,
+   "country": "UZ"
+  },
+  {
+   "qid": "Q142347108",
+   "names": {
+    "en": "Higher School of Integrated Programmes",
+    "ru": "Высшая школа интегрированных программ",
+    "uz": "Integratsiyalashgan dasturlar oliy maktabi"
+   },
+   "descriptions": {
+    "en": "higher education institution in Tashkent, Uzbekistan",
+    "ru": "высшее учебное заведение в Ташкенте",
+    "uz": "Toshkentdagi oliy taʼlim muassasasi"
+   },
+   "founded": 2026,
+   "website": "https://sipedu.uz",
+   "domain": "sipedu.uz",
+   "city": {
+    "qid": "Q269",
+    "names": {
+     "en": "Tashkent",
+     "ru": "Ташкент",
+     "uz": "Toshkent"
+    }
+   },
+   "sitelinks": 1,
+   "country": "UZ"
+  }
+ ],
+ "fetchedAt": "2026-12-03"
+}

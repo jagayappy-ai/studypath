@@ -1,0 +1,286 @@
+{
+  "note": "Foreign branch campuses and international universities in Uzbekistan that admit students with their own entrance tests (not through the DTM portal). Websites were checked by hand. Programme fields are taken from the official websites; requirements change every year, so the site always marks them as approximate.",
+  "universities": [
+    {
+      "id": "wiut",
+      "wikidataKey": "wiut",
+      "name": {
+        "uz": "Toshkentdagi Vestminster xalqaro universiteti",
+        "ru": "Международный Вестминстерский университет в Ташкенте",
+        "en": "Westminster International University in Tashkent"
+      },
+      "short": "WIUT",
+      "partner": { "country": "GB", "name": "University of Westminster" },
+      "city": "Tashkent",
+      "website": "https://wiut.uz",
+      "ownership": "private",
+      "fields": [
+        "business",
+        "economics",
+        "finance",
+        "accounting",
+        "law",
+        "computer-science",
+        "marketing",
+        "logistics"
+      ],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "inha-tashkent",
+      "name": {
+        "uz": "Toshkent shahridagi Inha universiteti",
+        "ru": "Университет Инха в Ташкенте",
+        "en": "Inha University in Tashkent"
+      },
+      "short": "IUT",
+      "partner": { "country": "KR", "name": "Inha University" },
+      "city": "Tashkent",
+      "website": "https://inha.uz",
+      "ownership": "state",
+      "fields": [
+        "computer-science",
+        "software-engineering",
+        "electrical-engineering",
+        "business",
+        "logistics"
+      ],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "turin",
+      "wikidataKey": "turin",
+      "name": {
+        "uz": "Toshkent shahridagi Turin politexnika universiteti",
+        "ru": "Туринский политехнический университет в Ташкенте",
+        "en": "Turin Polytechnic University in Tashkent"
+      },
+      "short": "TTPU",
+      "partner": { "country": "IT", "name": "Politecnico di Torino" },
+      "city": "Tashkent",
+      "website": "https://polito.uz",
+      "ownership": "state",
+      "fields": [
+        "mechanical-engineering",
+        "civil-engineering",
+        "architecture",
+        "computer-science",
+        "software-engineering",
+        "aviation",
+        "design"
+      ],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "mdis",
+      "wikidataKey": "mdis",
+      "name": {
+        "uz": "Toshkent shahridagi Singapur menejmentni rivojlantirish instituti",
+        "ru": "Сингапурский институт развития менеджмента в Ташкенте",
+        "en": "Management Development Institute of Singapore in Tashkent"
+      },
+      "short": "MDIST",
+      "partner": { "country": "SG", "name": "Management Development Institute of Singapore" },
+      "city": "Tashkent",
+      "website": "https://mdis.uz",
+      "ownership": "private",
+      "fields": ["business", "finance", "marketing", "computer-science", "tourism"],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "amity",
+      "name": {
+        "uz": "Toshkent shahridagi Amity universiteti",
+        "ru": "Университет Амити в Ташкенте",
+        "en": "Amity University in Tashkent"
+      },
+      "short": "Amity",
+      "partner": { "country": "IN", "name": "Amity University" },
+      "city": "Tashkent",
+      "website": "https://amity.uz",
+      "ownership": "private",
+      "fields": ["computer-science", "business", "economics", "law", "biology", "journalism"],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "webster",
+      "name": {
+        "uz": "Toshkentdagi Vebster universiteti",
+        "ru": "Университет Вебстера в Ташкенте",
+        "en": "Webster University in Tashkent"
+      },
+      "short": "Webster",
+      "partner": { "country": "US", "name": "Webster University" },
+      "city": "Tashkent",
+      "website": "https://webster.uz",
+      "ownership": "private",
+      "fields": [
+        "business",
+        "computer-science",
+        "international-relations",
+        "journalism",
+        "marketing"
+      ],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "ajou",
+      "name": {
+        "uz": "Toshkent shahridagi Ajou universiteti",
+        "ru": "Университет Аджу в Ташкенте",
+        "en": "Ajou University in Tashkent"
+      },
+      "short": "AUT",
+      "partner": { "country": "KR", "name": "Ajou University" },
+      "city": "Tashkent",
+      "website": "https://ajou.uz",
+      "ownership": "private",
+      "fields": ["computer-science", "electrical-engineering", "business", "logistics"],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "bucheon",
+      "name": {
+        "uz": "Toshkent shahridagi Puchon universiteti",
+        "ru": "Университет Пучон в Ташкенте",
+        "en": "Bucheon University in Tashkent"
+      },
+      "short": "BUT",
+      "partner": { "country": "KR", "name": "Bucheon University" },
+      "city": "Tashkent",
+      "website": "https://bucheon.uz",
+      "ownership": "private",
+      "fields": ["education", "computer-science", "business", "nursing", "linguistics"],
+      "languages": ["en", "uz", "ru"],
+      "tests": ["internal"]
+    },
+    {
+      "id": "akfa",
+      "name": { "uz": "AKFA universiteti", "ru": "Университет AKFA", "en": "AKFA University" },
+      "short": "AKFA",
+      "city": "Tashkent",
+      "website": "https://akfauniversity.org",
+      "ownership": "private",
+      "fields": [
+        "medicine",
+        "computer-science",
+        "software-engineering",
+        "artificial-intelligence",
+        "business",
+        "architecture"
+      ],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "millat-umidi",
+      "name": {
+        "uz": "Millat Umidi universiteti",
+        "ru": "Университет Millat Umidi",
+        "en": "Millat Umidi University"
+      },
+      "short": "MU",
+      "city": "Tashkent",
+      "website": "https://millatumidi.uz",
+      "ownership": "private",
+      "fields": ["business", "computer-science", "education", "linguistics", "economics"],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "newuu",
+      "name": {
+        "uz": "Yangi O'zbekiston universiteti",
+        "ru": "Университет Новый Узбекистан",
+        "en": "New Uzbekistan University"
+      },
+      "short": "NewUU",
+      "city": "Tashkent",
+      "website": "https://newuu.uz",
+      "ownership": "state",
+      "fields": [
+        "computer-science",
+        "software-engineering",
+        "artificial-intelligence",
+        "data-science",
+        "mechanical-engineering",
+        "electrical-engineering",
+        "economics",
+        "business",
+        "education"
+      ],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    },
+    {
+      "id": "msu-tashkent",
+      "name": {
+        "uz": "M.V. Lomonosov nomidagi Moskva davlat universitetining Toshkent filiali",
+        "ru": "Филиал МГУ имени М.В. Ломоносова в Ташкенте",
+        "en": "Lomonosov Moscow State University, Tashkent Branch"
+      },
+      "short": "MSU Tashkent",
+      "partner": { "country": "RU", "name": "Lomonosov Moscow State University" },
+      "city": "Tashkent",
+      "website": "https://msu.uz",
+      "ownership": "state",
+      "fields": ["mathematics", "computer-science", "psychology", "economics"],
+      "languages": ["ru"],
+      "tests": ["internal"]
+    },
+    {
+      "id": "gubkin-tashkent",
+      "name": {
+        "uz": "I.M. Gubkin nomidagi Rossiya davlat neft va gaz universitetining Toshkent filiali",
+        "ru": "Филиал РГУ нефти и газа имени И.М. Губкина в Ташкенте",
+        "en": "Gubkin Russian State University of Oil and Gas, Tashkent Branch"
+      },
+      "short": "Gubkin Tashkent",
+      "partner": { "country": "RU", "name": "Gubkin University" },
+      "city": "Tashkent",
+      "website": "https://gubkin.uz",
+      "ownership": "state",
+      "fields": ["geology-mining", "chemistry", "mechanical-engineering", "economics"],
+      "languages": ["ru"],
+      "tests": ["internal"]
+    },
+    {
+      "id": "mpei-tashkent",
+      "name": {
+        "uz": "Moskva energetika institutining Toshkent filiali",
+        "ru": "Филиал НИУ «МЭИ» в Ташкенте",
+        "en": "Moscow Power Engineering Institute, Tashkent Branch"
+      },
+      "short": "MPEI Tashkent",
+      "partner": { "country": "RU", "name": "Moscow Power Engineering Institute" },
+      "city": "Tashkent",
+      "website": "https://mpei.uz",
+      "ownership": "state",
+      "fields": ["electrical-engineering", "computer-science", "mechanical-engineering"],
+      "languages": ["ru"],
+      "tests": ["internal"]
+    },
+    {
+      "id": "bmu",
+      "name": {
+        "uz": "Toshkentdagi Britaniya menejment universiteti",
+        "ru": "Британский университет менеджмента в Ташкенте",
+        "en": "British Management University in Tashkent"
+      },
+      "short": "BMU",
+      "city": "Tashkent",
+      "website": "https://bmu-edu.uz",
+      "ownership": "private",
+      "fields": ["business", "finance", "marketing", "computer-science"],
+      "languages": ["en"],
+      "tests": ["internal", "ielts"]
+    }
+  ]
+}
