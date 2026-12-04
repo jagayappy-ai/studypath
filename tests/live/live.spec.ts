@@ -12,7 +12,7 @@ test.afterAll(async () => {
 test('live site: accounts work end to end', async ({ page }) => {
   // A fresh visitor never sees the old test mode and cannot open the site.
   await page.goto('/');
-  await expect(page).toHaveURL(/\/welcome$/);
+  await expect(page).toHaveURL(/\/login$/);
   await expect(page.locator('body')).not.toContainText('Sinov rejimi');
   for (const path of [
     '/universities',
@@ -69,7 +69,7 @@ test('live site: accounts work end to end', async ({ page }) => {
   await page.getByRole('menuitem', { name: 'Chiqish' }).click();
   const dialog = page.getByRole('alertdialog', { name: 'Hisobdan chiqasizmi?' });
   await dialog.getByRole('button', { name: 'Chiqish' }).click();
-  await expect(page).toHaveURL(/\/welcome$/);
+  await expect(page).toHaveURL(/\/login$/);
   await expect(page.getByRole('button', { name: /^Hisob:/ })).toHaveCount(0);
   await page.goto('/universities');
   await expect(page).toHaveURL(/\/login$/);

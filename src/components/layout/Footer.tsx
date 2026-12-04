@@ -74,7 +74,6 @@ export function Footer() {
           <Column
             title={t('footer.account')}
             links={[
-              { to: '/welcome', label: t('footer.welcome') },
               { to: '/login', label: t('nav.login') },
               { to: '/register', label: t('auth.register.submit') },
             ]}

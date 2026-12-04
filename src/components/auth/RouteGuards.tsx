@@ -11,14 +11,13 @@ export function AuthGate() {
 }
 
 /**
- * Pages that need an account. Guests opening the root see the welcome page;
- * any other page sends them to /login and back here afterwards.
+ * Pages that need an account. Guests are sent to /login and come back here
+ * after signing in.
  */
 export function RequireAuth() {
   const { status } = useAuth();
   const location = useLocation();
   if (status === 'authenticated') return <Outlet />;
-  if (location.pathname === '/') return <Navigate to="/welcome" replace />;
   return <Navigate to="/login" replace state={{ from: location }} />;
 }
 

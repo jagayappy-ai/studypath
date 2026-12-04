@@ -128,7 +128,7 @@ test.describe('logout', () => {
     const again = await openDialog();
     await again.getByRole('button', { name: 'Chiqish' }).click();
     await expect(page.getByTestId('logout-loader')).toBeVisible();
-    await expect(page).toHaveURL(/\/welcome$/);
+    await expect(page).toHaveURL(/\/login$/);
     await page.goto('/profile');
     await expect(page).toHaveURL(/\/login$/);
     await context.close();

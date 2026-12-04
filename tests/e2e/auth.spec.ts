@@ -42,7 +42,7 @@ async function logout(page: Page) {
   const dialog = page.getByRole('alertdialog', { name: 'Hisobdan chiqasizmi?' });
   await expect(dialog).toBeVisible();
   await dialog.getByRole('button', { name: 'Chiqish' }).click();
-  await expect(page).toHaveURL(/\/welcome$/);
+  await expect(page).toHaveURL(/\/login$/);
 }
 
 async function login(page: Page, user: TestUser) {
@@ -72,11 +72,33 @@ for (const size of SIZES) {
   test.describe(`accounts on ${size.name}`, () => {
     test.use({ viewport: size.viewport });
 
-    test('guests only see the welcome, sign-in and legal pages', async ({ page }) => {
-      await page.goto('/');
+    test('guests go straight to login; welcome only by its own link', async ({ page }) => {
+      // Every address the app shows, to prove the welcome page never flashes.
+      await page.addInitScript(() => {
+        const seen: string[] = [location.pathname];
+        (window as unknown as { seen: string[] }).seen = seen;
+        for (const name of ['pushState', 'replaceState'] as const) {
+          const original = history[name].bind(history);
+          history[name] = (...args: Parameters<History['pushState']>) => {
+            original(...args);
+            seen.push(location.pathname);
+          };
+        }
+      });
+      for (const path of ['/', '/universities']) {
+        await page.goto(path);
+        await expect(page).toHaveURL(/\/login$/);
+        await expect(page.getByRole('heading', { name: 'Xush kelibsiz' })).toBeVisible();
+        const seen = await page.evaluate(() => (window as unknown as { seen: string[] }).seen);
+        expect(seen.filter((p) => p !== path && p !== '/login')).toEqual([]);
+      }
+      await expect(page.getByRole('link', { name: 'Roʻyxatdan oʻting' })).toBeVisible();
+      await expect(page.locator('a[href="/welcome"]')).toHaveCount(0);
+
+      // The welcome page still opens from its direct link.
+      await page.goto('/welcome');
       await expect(page).toHaveURL(/\/welcome$/);
       await expect(page.getByRole('link', { name: 'Roʻyxatdan oʻtish' })).toBeVisible();
-      await expect(page.getByRole('link', { name: 'Kirish' }).first()).toBeVisible();
 
       for (const path of ['/privacy', '/terms']) {
         await page.goto(path);
@@ -118,7 +140,8 @@ for (const size of SIZES) {
       page,
     }) => {
       const user = await createUser(`login-${size.name}`);
-      await page.goto('/login');
+      await page.goto('/');
+      await expect(page).toHaveURL(/\/login$/);
       await login(page, user);
 
       await expect(page).toHaveURL(/\/$/);

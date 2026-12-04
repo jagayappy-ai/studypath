@@ -141,7 +141,7 @@ export function Header() {
                     { to: '/profile', key: 'nav.profile' } as const,
                   ]
                 : [
-                    { to: '/welcome', key: 'footer.welcome' } as const,
+                    { to: '/login', key: 'nav.login' } as const,
                     { to: '/register', key: 'auth.register.submit' } as const,
                     { to: '/privacy', key: 'footer.privacy' } as const,
                     { to: '/terms', key: 'footer.terms' } as const,
