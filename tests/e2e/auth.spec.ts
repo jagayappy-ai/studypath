@@ -244,7 +244,7 @@ for (const size of SIZES) {
 test('language and theme are saved to the profile', async ({ browser }) => {
   const user = await signUp('prefs');
   const context = await browser.newContext({
-    viewport: { width: 1280, height: 860 },
+    viewport: { width: 1920, height: 860 },
     storageState: storageState(user.session),
   });
   const page = await context.newPage();
@@ -267,7 +267,7 @@ test('language and theme are saved to the profile', async ({ browser }) => {
   await context.close();
 
   // A new device (empty browser) gets the same language and theme after login.
-  const fresh = await browser.newContext({ viewport: { width: 1280, height: 860 } });
+  const fresh = await browser.newContext({ viewport: { width: 1920, height: 860 } });
   const page2 = await fresh.newPage();
   await page2.goto('/login');
   await login(page2, user);

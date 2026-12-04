@@ -102,7 +102,7 @@ export function Header() {
               </NavLink>
             </div>
           )}
-          <div className="hidden sm:block">
+          <div className="hidden shrink-0 sm:block">
             <LanguageSwitcher />
           </div>
           <div className="hidden sm:block">

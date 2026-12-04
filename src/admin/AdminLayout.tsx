@@ -82,7 +82,7 @@ export function AdminLayout() {
             <span className="text-muted hidden max-w-48 truncate text-sm xl:inline">
               {user?.email}
             </span>
-            <div className="hidden sm:block">
+            <div className="hidden shrink-0 sm:block">
               <LanguageSwitcher />
             </div>
             <div className="hidden sm:block">

@@ -27,33 +27,38 @@ import { useSeo } from '@/hooks/useSeo';
 function Headline() {
   const { t } = useTranslation();
   const title = t('home.title');
-  const accent = t('home.titleAccent');
-  const idx = title.indexOf(accent);
+  const full = t('home.titleAccent');
+  const idx = title.indexOf(full);
+  // The underline goes under the words only; the final period stays next to
+  // the last word (never alone on a new line).
+  const accent = full.replace(/[.!?…]+$/, '');
   const before = idx >= 0 ? title.slice(0, idx) : title;
   const after = idx >= 0 ? title.slice(idx + accent.length) : '';
   return (
     <h1 className="text-[2.35rem] leading-[1.08] font-extrabold sm:text-5xl lg:text-[3.6rem]">
       {before}
       {idx >= 0 && (
-        <span className="text-primary relative inline-block">
-          {accent}
-          <svg
-            viewBox="0 0 300 14"
-            preserveAspectRatio="none"
-            className="absolute -bottom-1.5 left-0 h-3 w-full"
-            aria-hidden
-          >
-            <path
-              d="M3 9c60-6 140-8 294-3"
-              fill="none"
-              stroke="var(--accent)"
-              strokeWidth="5"
-              strokeLinecap="round"
-            />
-          </svg>
+        <span className="whitespace-nowrap">
+          <span className="text-primary relative inline-block whitespace-normal">
+            {accent}
+            <svg
+              viewBox="0 0 300 14"
+              preserveAspectRatio="none"
+              className="absolute -bottom-1.5 left-0 h-3 w-full"
+              aria-hidden
+            >
+              <path
+                d="M3 9c60-6 140-8 294-3"
+                fill="none"
+                stroke="var(--accent)"
+                strokeWidth="5"
+                strokeLinecap="round"
+              />
+            </svg>
+          </span>
+          {after}
         </span>
       )}
-      {after}
     </h1>
   );
 }

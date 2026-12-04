@@ -31,20 +31,35 @@ function RoundFlag({ lng, className }: { lng: Locale; className?: string }) {
 
 const pill = (active: boolean) =>
   cn(
-    'inline-flex h-10 items-center gap-2 rounded-full border px-3 text-sm font-semibold whitespace-nowrap transition-colors',
+    'inline-flex h-11 shrink-0 items-center gap-2 rounded-full border px-3 text-sm font-semibold whitespace-nowrap transition-colors',
     active
       ? 'border-accent bg-accent text-[#1f1300]'
       : 'border-line bg-surface text-ink hover:border-accent/60',
   );
 
-/** Pills with flag and name. `short` shows the code instead of the name. */
-function Pills({ short, className }: { short?: boolean; className?: string }) {
+type Label = 'name' | 'code' | 'auto';
+
+/**
+ * Pills with flag and name, always in one row (wrap only where asked).
+ * `auto` shows the code on medium screens and the name on wide ones.
+ */
+function Pills({
+  label,
+  display = 'flex',
+  wrap = false,
+}: {
+  label: Label;
+  /** Display classes, e.g. "hidden lg:flex". */
+  display?: string;
+  wrap?: boolean;
+}) {
   const { t, i18n } = useTranslation();
   return (
     <div
       role="group"
       aria-label={t('language.label')}
-      className={cn('flex flex-wrap gap-1.5', className)}
+      data-testid="language-pills"
+      className={cn(display, 'items-center gap-1', wrap ? 'flex-wrap' : 'shrink-0 flex-nowrap')}
     >
       {LOCALES.map((lng) => {
         const active = i18n.language === lng;
@@ -59,17 +74,17 @@ function Pills({ short, className }: { short?: boolean; className?: string }) {
             className={pill(active)}
           >
             <RoundFlag lng={lng} />
-            {short ? (
+            {label === 'auto' ? (
               <>
-                <span className="2xl:hidden" aria-hidden>
+                <span className="min-[120rem]:hidden" aria-hidden>
                   {LANGS[lng].code}
                 </span>
-                <span className="hidden 2xl:inline" aria-hidden>
+                <span className="hidden min-[120rem]:inline" aria-hidden>
                   {LANGS[lng].name}
                 </span>
               </>
             ) : (
-              <span aria-hidden>{LANGS[lng].name}</span>
+              <span aria-hidden>{label === 'code' ? LANGS[lng].code : LANGS[lng].name}</span>
             )}
           </button>
         );
@@ -156,18 +171,24 @@ function Dropdown() {
 }
 
 /**
- * Language choice. In headers: a compact flag + code dropdown on small
- * screens and pills on wide ones. `full` always shows pills with names
- * (for menus with room).
+ * Language choice. In headers (crowded with the nav, search and account
+ * buttons): a compact flag + code dropdown below 1536px, flag + code pills
+ * from 1536px and flag + name pills from 1920px. `full` always
+ * shows pills with names (for menus with room).
  */
 export function LanguageSwitcher({ className, full }: { className?: string; full?: boolean }) {
-  if (full) return <Pills className={className} />;
+  if (full)
+    return (
+      <div className={className}>
+        <Pills label="name" wrap />
+      </div>
+    );
   return (
-    <div className={className}>
-      <div className="lg:hidden">
+    <div className={cn('flex shrink-0 items-center', className)}>
+      <div className="2xl:hidden">
         <Dropdown />
       </div>
-      <Pills short className="hidden flex-nowrap lg:flex" />
+      <Pills label="auto" display="hidden 2xl:flex" />
     </div>
   );
 }
