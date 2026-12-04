@@ -17,7 +17,6 @@ const NAV = [
   { to: '/uzbekistan', key: 'nav.local' },
   { to: '/search', key: 'nav.search' },
   { to: '/checker', key: 'nav.checker' },
-  { to: '/about', key: 'nav.about' },
 ] as const;
 
 function Counter({ n }: { n: number }) {
@@ -47,9 +46,9 @@ export function Header() {
 
   const linkClass = ({ isActive }: { isActive: boolean }) =>
     cn(
-      'relative rounded-md px-2.5 py-2 text-[15px] font-medium whitespace-nowrap transition-colors',
+      'relative rounded-md px-2 py-2 text-sm font-medium whitespace-nowrap transition-colors',
       isActive
-        ? 'text-ink after:absolute after:inset-x-3 after:-bottom-[13px] after:h-0.5 after:rounded-full after:bg-accent'
+        ? 'text-ink after:absolute after:inset-x-2 after:-bottom-[13px] after:h-0.5 after:rounded-full after:bg-accent'
         : 'text-muted hover:text-ink',
     );
 
@@ -71,7 +70,7 @@ export function Header() {
         <Logo />
         {
           <nav aria-label={t('nav.primary')} className="ml-2 hidden xl:block">
-            <ul className="flex items-center gap-1">
+            <ul className="flex items-center gap-0.5">
               {NAV.map((item) => (
                 <li key={item.to}>
                   <NavLink to={item.to} className={linkClass}>

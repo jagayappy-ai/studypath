@@ -172,8 +172,8 @@ function Dropdown() {
 
 /**
  * Language choice. In headers (crowded with the nav, search and account
- * buttons): a compact flag + code dropdown below 1536px, flag + code pills
- * from 1536px and flag + name pills from 1920px. `full` always
+ * buttons): a compact flag + code dropdown below 1024px, flag + code pills
+ * from 1024px and flag + name pills from 1920px. `full` always
  * shows pills with names (for menus with room).
  */
 export function LanguageSwitcher({ className, full }: { className?: string; full?: boolean }) {
@@ -185,10 +185,10 @@ export function LanguageSwitcher({ className, full }: { className?: string; full
     );
   return (
     <div className={cn('flex shrink-0 items-center', className)}>
-      <div className="2xl:hidden">
+      <div className="lg:hidden">
         <Dropdown />
       </div>
-      <Pills label="auto" display="hidden 2xl:flex" />
+      <Pills label="auto" display="hidden lg:flex" />
     </div>
   );
 }

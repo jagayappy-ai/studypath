@@ -60,7 +60,7 @@ async function headerBoxes(page: Page, header: string): Promise<Box[]> {
 async function checkHeader(page: Page, header: string, label: string) {
   const width = page.viewportSize()!.width;
   const pills = page.locator(`${header} [data-testid="language-pills"]`);
-  const wantPills = width >= 1536;
+  const wantPills = width >= 1024;
   await expect(pills, `${label}: pills shown`).toBeVisible({ visible: wantPills });
   if (wantPills) {
     const buttons = await pills.getByRole('button').all();
