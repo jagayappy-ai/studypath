@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { GraduationCap } from 'lucide-react';
 import { cn } from '@/lib/cn';
+import { photoSrcSet } from '@/lib/photo';
 
 interface PhotoProps {
   src?: string;
@@ -9,10 +10,19 @@ interface PhotoProps {
   /** Text drawn on the fallback when the photo can't load. */
   fallbackLabel?: string;
   eager?: boolean;
+  /** How wide the photo is shown, for picking the right size. */
+  sizes?: string;
 }
 
 /** Image with lazy loading, a fade-in, and a designed fallback if it fails. */
-export function Photo({ src, alt, className, fallbackLabel, eager }: PhotoProps) {
+export function Photo({
+  src,
+  alt,
+  className,
+  fallbackLabel,
+  eager,
+  sizes = '100vw',
+}: PhotoProps) {
   const [loaded, setLoaded] = useState<'loading' | 'loaded' | 'error'>('loading');
   const state = src ? loaded : 'error';
   return (
@@ -20,6 +30,8 @@ export function Photo({ src, alt, className, fallbackLabel, eager }: PhotoProps)
       {state !== 'error' && (
         <img
           src={src}
+          srcSet={photoSrcSet(src)}
+          sizes={sizes}
           alt={alt}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"

@@ -3,7 +3,7 @@
 // the media files in data/media, and the hand-collected seed in
 // scripts/seed (stored as unverified). Rows an admin edited are left alone.
 // Nothing is deleted unless a newer copy of the same source replaces it.
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { build } from './build-data.mjs';
 import { SOURCE_URL as SCORECARD_URL, cipFields } from './fetch-scorecard.mjs';
 import { mapLimit } from './lib/http.mjs';
@@ -31,26 +31,6 @@ function countryName(code, locale) {
   }
 }
 
-/** Documents usually asked abroad: a general list, not a promise of any university. */
-function foreignDocuments(req, fields, degrees) {
-  const docs = [
-    { type: 'transcript', required: true },
-    { type: 'passport', required: true },
-    { type: 'language-certificate', required: true },
-    { type: 'motivation-letter', required: true },
-    { type: 'recommendation-letters', required: true },
-    { type: 'cv', required: false },
-  ];
-  if (req.sat || req.act || req.sat25) docs.push({ type: 'test-scores', required: true });
-  if (fields.some((f) => f === 'architecture' || f === 'design'))
-    docs.push({ type: 'portfolio', required: true });
-  if (degrees.includes('master') || degrees.includes('phd'))
-    docs.push({ type: 'diploma', required: false });
-  if (degrees.includes('phd')) docs.push({ type: 'research-proposal', required: false });
-  docs.push({ type: 'financial-proof', required: false });
-  return docs;
-}
-
 const nowIso = () => new Date().toISOString();
 const dateIso = (d) => (d ? new Date(d).toISOString() : null);
 
@@ -66,14 +46,14 @@ async function uploadMedia(db, log) {
       data.forEach((f) => existing.add(f.name));
       if (data.length < 1000) break;
     }
-    const files = readdirSync(path(`data/media/${dir}`)).filter(
-      (f) => f.endsWith('.webp') && !existing.has(f),
-    );
+    const files = (
+      existsSync(path(`data/media/${dir}`)) ? readdirSync(path(`data/media/${dir}`)) : []
+    ).filter((f) => f.endsWith('.webp') && !existing.has(f));
     await mapLimit(files, 6, async (file) => {
       const body = readFileSync(path(`data/media/${dir}/${file}`));
       const { error } = await db.storage.from('media').upload(`${dir}/${file}`, body, {
         contentType: 'image/webp',
-        cacheControl: '604800',
+        cacheControl: '31536000',
         upsert: true,
       });
       if (error) throw new Error(`upload ${dir}/${file}: ${error.message}`);
@@ -217,15 +197,9 @@ export async function sync({ log = console.log } = {}) {
     ),
   );
   // Universities an admin deleted stay deleted.
-  const deleted = new Set(
-    (await selectAll(db, 'deleted_universities', 'id')).map((r) => r.id),
-  );
+  const deleted = new Set((await selectAll(db, 'deleted_universities', 'id')).map((r) => r.id));
   const scByQid = scorecard?.schools ?? {};
   const all = built.filter((u) => !deleted.has(u.id));
-  const seen = new Set(all.map((u) => u.id));
-  for (const c of seed.curated)
-    if (!seen.has(c.id) && !deleted.has(c.id))
-      all.push({ ...c, section: 'foreign', names: { en: c.name }, notability: 0 });
 
   const uniRows = all.map((g) => {
     const c = curated.get(g.id);
@@ -233,7 +207,6 @@ export async function sync({ log = console.log } = {}) {
     const k = cityKey(g);
     const local = g.section === 'local';
     const branch = g.kind === 'branch';
-    const overlay = branch ? seed.branchOverlays[g.id] : undefined;
     const degreeLevels = c?.degreeLevels ?? g.degreeLevels ?? (local ? ['bachelor'] : []);
     const fields = [...new Set([...(c?.fields ?? []), ...(g.fields ?? [])])];
     let facts = {
@@ -252,24 +225,6 @@ export async function sync({ log = console.log } = {}) {
         facts_source_name: SCORECARD,
         facts_source_url: `https://collegescorecard.ed.gov/school/?${sc.ipeds}`,
         facts_verified: true,
-      };
-    } else if (c?.tuitionUsd || c?.acceptanceRate != null) {
-      facts = {
-        tuition_min_usd: c.tuitionUsd?.min ?? null,
-        tuition_max_usd: c.tuitionUsd?.max ?? null,
-        acceptance_rate: c.acceptanceRate ?? null,
-        facts_source_name: MANUAL,
-        facts_source_url: c.website ?? null,
-        facts_verified: false,
-      };
-    } else if (overlay?.tuitionUsd) {
-      facts = {
-        tuition_min_usd: overlay.tuitionUsd.min,
-        tuition_max_usd: overlay.tuitionUsd.max,
-        acceptance_rate: null,
-        facts_source_name: MANUAL,
-        facts_source_url: g.website ?? null,
-        facts_verified: false,
       };
     } else if (local && g.feeUzs) {
       facts = {
@@ -297,9 +252,9 @@ export async function sync({ log = console.log } = {}) {
       ownership: g.ownership ?? null,
       partner_country: g.partner?.country ?? null,
       partner_name: g.partner?.name ?? null,
-      founded: g.founded ?? c?.founded ?? null,
-      students: sc?.students ?? g.students ?? c?.students ?? null,
-      website: g.website ?? c?.website ?? null,
+      founded: g.founded ?? null,
+      students: sc?.students ?? g.students ?? null,
+      website: g.website ?? null,
       website_source: g.websiteSource ?? null,
       admissions_url: sc?.priceCalculator ?? null,
       phone: g.phone ?? null,
@@ -308,15 +263,15 @@ export async function sync({ log = console.log } = {}) {
       logo_url: mediaUrl(g.logo),
       photo_url: mediaUrl(g.photo),
       photo_credit: g.photoCredit ?? null,
-      description: c?.description ?? null,
+      description: null,
       wiki_description: g.wikiDescription ?? null,
       languages: c?.languages ?? g.languages ?? (local && !branch ? ['uz'] : []),
       degree_levels: degreeLevels,
-      intake_months: c?.intakeMonths ?? (local ? [9] : []),
+      intake_months: [],
       fields,
       fields_source: g.fieldsSource ?? null,
       tests: g.tests ?? [],
-      has_scholarship: local ? !branch : (c?.scholarships?.length ?? 0) > 0,
+      has_scholarship: local && !branch,
       rank: null,
       ...facts,
       fee_min_uzs: g.feeUzs?.[0] ?? null,
@@ -451,42 +406,13 @@ export async function sync({ log = console.log } = {}) {
     counts.scorecardPrograms = await replacePrograms(SCORECARD, scRows);
   }
 
-  const namedRows = seed.curated.flatMap((c) =>
-    known.has(c.id)
-      ? c.programs.map((p) => ({
-          id: `${c.id}-${p.id}`,
-          university_id: c.id,
-          name: p.name,
-          degree: p.degree,
-          language: c.languages?.[0] ?? null,
-          fields: [p.field],
-          duration_years: p.durationYears ?? null,
-          source_name: MANUAL,
-          source_url: c.website ?? null,
-          verified: false,
-        }))
-      : [],
-  );
-  counts.namedPrograms = await upsert(db, 'programs', namedRows, {
-    onConflict: 'id',
-    ignoreDuplicates: true,
-  });
-
   /* ---- Admission requirements ---- */
   // Rows made by the sync are replaced; hand-collected ones are only added once.
   for (const src of [DTM, SCORECARD, GUIDANCE]) {
     const { error } = await db.from('admission_requirements').delete().eq('source_name', src);
     if (error) throw new Error(`requirements delete: ${error.message}`);
   }
-  const manualHave = new Set(
-    (
-      await selectAll(db, 'admission_requirements', 'university_id, country_code', (q) =>
-        q.eq('source_name', MANUAL),
-      )
-    ).map((r) => r.university_id ?? `country:${r.country_code}`),
-  );
   const reqRows = [];
-  const manualRows = [];
   const base = {
     program_id: null,
     country_code: null,
@@ -498,7 +424,6 @@ export async function sync({ log = console.log } = {}) {
   };
   for (const g of all) {
     if (!known.has(g.id)) continue;
-    const c = curated.get(g.id);
     const local = g.section === 'local';
     const branch = g.kind === 'branch';
     const sc = g.qid ? scByQid[g.qid] : undefined;
@@ -530,124 +455,14 @@ export async function sync({ log = console.log } = {}) {
         verified: true,
       });
     }
-    if (c) {
-      if (!manualHave.has(g.id))
-        manualRows.push({
-          ...base,
-          scope: 'university',
-          university_id: g.id,
-          gpa: c.requirements?.gpa ?? null,
-          ielts: c.requirements?.ielts ?? null,
-          toefl: c.requirements?.toefl ?? null,
-          duolingo: c.requirements?.duolingo ?? null,
-          sat_min: c.requirements?.sat ?? null,
-          act_min: c.requirements?.act ?? null,
-          documents: c.documents ?? [],
-          deadlines: c.deadlines ?? [],
-          notes: c.requirements?.notes ?? null,
-          source_name: MANUAL,
-          source_url: c.website ?? null,
-          verified: false,
-        });
-    } else if (branch) {
-      if (!manualHave.has(g.id)) {
-        const o = seed.branchOverlays[g.id]?.requirements ?? { internalExam: true };
-        const a = seed.branchAdmission[g.id];
-        manualRows.push({
-          ...base,
-          scope: 'university',
-          university_id: g.id,
-          gpa: o.gpa ?? null,
-          ielts: a?.english?.ielts ?? o.ielts ?? null,
-          toefl: a?.english?.toefl ?? null,
-          duolingo: a?.english?.duolingo ?? null,
-          internal_exam: true,
-          exams: a?.exams ?? [],
-          accepts: a?.accepts ?? [],
-          language_test: a?.language ?? null,
-          english: a?.english ?? null,
-          details: a ?? null,
-          documents: seed.localDocuments.exam,
-          deadlines: seed.internalCycle,
-          source_name: MANUAL,
-          source_url: g.website ?? null,
-          verified: false,
-        });
-      }
-    } else if (local) {
-      reqRows.push({
-        ...base,
-        scope: 'university',
-        university_id: g.id,
-        documents: seed.localDocuments.dtm,
-        deadlines: seed.dtmCycle,
-        source_name: GUIDANCE,
-        source_url: 'https://my.uzbmb.uz',
-        verified: false,
-      });
-    } else {
-      reqRows.push({
-        ...base,
-        scope: 'university',
-        university_id: g.id,
-        documents: foreignDocuments({ sat25: sc?.sat25 }, g.fields ?? [], g.degreeLevels ?? []),
-        source_name: GUIDANCE,
-        source_url: g.website ?? null,
-        verified: false,
-      });
-    }
-  }
-  for (const [code, rules] of [...Object.entries(seed.countryRules), ['ZZ', seed.defaultRules]]) {
-    if (manualHave.has(`country:${code}`)) continue;
-    manualRows.push({
-      ...base,
-      scope: 'country',
-      university_id: null,
-      program_id: null,
-      country_code: code,
-      details: rules,
-      source_name: MANUAL,
-      source_url: rules.portal?.url ?? null,
-      verified: false,
-    });
   }
   for (let i = 0; i < reqRows.length; i += 500) {
     const { error } = await db.from('admission_requirements').insert(reqRows.slice(i, i + 500));
     if (error) throw new Error(`requirements: ${error.message}`);
   }
-  for (let i = 0; i < manualRows.length; i += 500) {
-    const { error } = await db.from('admission_requirements').insert(manualRows.slice(i, i + 500));
-    if (error) throw new Error(`requirements (manual): ${error.message}`);
-  }
-  counts.requirements = reqRows.length + manualRows.length;
+  counts.requirements = reqRows.length;
 
-  /* ---- Scholarships ---- */
-  const scholarshipRows = Object.values(seed.scholarships).map((s) => ({
-    id: s.id,
-    name: s.name,
-    coverage: s.coverage,
-    amount: s.amount ?? null,
-    description: s.description ?? {},
-    source_name: MANUAL,
-    verified: false,
-  }));
-  await upsert(db, 'scholarships', scholarshipRows, { onConflict: 'id', ignoreDuplicates: true });
-  const dtmScholarships = seed.dtmScholarships.filter(Boolean);
-  const links = [];
-  for (const g of all) {
-    if (!known.has(g.id)) continue;
-    const c = curated.get(g.id);
-    const ids = c
-      ? c.scholarships
-      : g.section === 'local' && g.kind !== 'branch'
-        ? dtmScholarships
-        : [];
-    for (const id of ids ?? []) if (id) links.push({ university_id: g.id, scholarship_id: id });
-  }
-  counts.scholarshipLinks = await upsert(db, 'university_scholarships', links, {
-    onConflict: 'university_id,scholarship_id',
-    ignoreDuplicates: true,
-  });
+  /* ---- Scholarships: none have an official source, so none are stored. ---- */
 
   /* ---- Fields, professions, preparation steps (seeded once, then edited by admins) ---- */
   const fieldRows = seed.fields.map((id, i) => {

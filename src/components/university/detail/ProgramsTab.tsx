@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { useLocale } from '@/hooks/useLocale';
 import { formatUsd } from '@/lib/format';
-import { SourceNote } from '@/components/ui/SourceNote';
 import { DirectionsTab } from './DirectionsTab';
 import { Panel } from './shared';
 
@@ -67,7 +66,6 @@ export function ProgramsTab({ university: u }: { university: University }) {
           </tbody>
         </table>
       </div>
-      <SourceNote approximate website={u.website} className="mt-5" />
     </Panel>
   );
 }

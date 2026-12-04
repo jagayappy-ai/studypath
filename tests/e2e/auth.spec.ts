@@ -2,34 +2,26 @@ import path from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import {
   AUTH_DIR,
-  BASE_URL,
   createUser,
   newUser,
   signIn,
   signUp,
+  track,
   storageState,
   type TestUser,
 } from './support/accounts';
-import { mockMx, mockResend, mockSignUp } from './support/email';
+import { mockSignUp } from './support/email';
 
 const SIZES = [
   { name: 'phone', viewport: { width: 375, height: 812 } },
   { name: 'desktop', viewport: { width: 1280, height: 860 } },
 ];
 
-/** Every page that needs an account. */
-const PROTECTED = [
-  '/universities',
-  '/uzbekistan',
-  '/search?q=dasturchi',
-  '/university/mit',
-  '/university/tuit?tab=programs',
-  '/compare',
-  '/favorites',
-  '/checker',
-  '/about',
-  '/profile',
-];
+/** Pages that need an account. */
+const PROTECTED = ['/compare', '/favorites', '/profile'];
+
+/** Pages anyone can open. */
+const PUBLIC = ['/', '/universities', '/uzbekistan', '/search?q=dasturchi', '/checker', '/about'];
 
 async function openAccountMenu(page: Page) {
   await page.getByRole('button', { name: /^Hisob:/ }).click();
@@ -42,7 +34,7 @@ async function logout(page: Page) {
   const dialog = page.getByRole('alertdialog', { name: 'Hisobdan chiqasizmi?' });
   await expect(dialog).toBeVisible();
   await dialog.getByRole('button', { name: 'Chiqish' }).click();
-  await expect(page).toHaveURL(/\/login$/);
+  await expect(page).toHaveURL(/\/$/);
 }
 
 async function login(page: Page, user: TestUser) {
@@ -59,7 +51,7 @@ async function fillRegister(page: Page, user: TestUser) {
   await page.getByRole('checkbox', { name: /Foydalanish shartlari/ }).check();
 }
 
-/** Every protected page sends a guest to /login and remembers where they were going. */
+/** Account pages send a guest to /login. */
 async function expectBlocked(page: Page) {
   for (const path of PROTECTED) {
     await page.goto(path);
@@ -68,54 +60,44 @@ async function expectBlocked(page: Page) {
   }
 }
 
+const PROMPT = 'Universitet haqidagi toʻliq maʼlumotni koʻrish uchun roʻyxatdan oʻting';
+
 for (const size of SIZES) {
   test.describe(`accounts on ${size.name}`, () => {
     test.use({ viewport: size.viewport });
 
-    test('guests go straight to login; welcome only by its own link', async ({ page }) => {
-      // Every address the app shows, to prove the welcome page never flashes.
-      await page.addInitScript(() => {
-        const seen: string[] = [location.pathname];
-        (window as unknown as { seen: string[] }).seen = seen;
-        for (const name of ['pushState', 'replaceState'] as const) {
-          const original = history[name].bind(history);
-          history[name] = (...args: Parameters<History['pushState']>) => {
-            original(...args);
-            seen.push(location.pathname);
-          };
-        }
-      });
-      for (const path of ['/', '/universities']) {
+    test('guests browse freely; a university asks for an account', async ({ page }) => {
+      for (const path of PUBLIC) {
         await page.goto(path);
-        await expect(page).toHaveURL(/\/login$/);
-        await expect(page.getByRole('heading', { name: 'Xush kelibsiz' })).toBeVisible();
-        const seen = await page.evaluate(() => (window as unknown as { seen: string[] }).seen);
-        expect(seen.filter((p) => p !== path && p !== '/login')).toEqual([]);
+        await expect(page).toHaveURL(new RegExp(`${path.replace('?', '\\?')}$`));
+        await expect(page.locator('main h1').first()).toBeVisible();
       }
-      await expect(page.getByRole('link', { name: 'Roʻyxatdan oʻting' })).toBeVisible();
-      await expect(page.locator('a[href="/welcome"]')).toHaveCount(0);
+      const header = page.locator('header').first();
+      await expect(header.getByRole('link', { name: 'Kirish', exact: true })).toBeVisible();
+      if (size.name === 'desktop')
+        await expect(header.getByRole('link', { name: 'Roʻyxatdan oʻtish' })).toBeVisible();
 
-      // The welcome page still opens from its direct link.
-      await page.goto('/welcome');
-      await expect(page).toHaveURL(/\/welcome$/);
-      await expect(page.getByRole('link', { name: 'Roʻyxatdan oʻtish' })).toBeVisible();
+      // A university card opens the prompt instead of the page.
+      await page.goto('/universities');
+      await page.locator('article a[href^="/university/"]').first().click();
+      const prompt = page.getByTestId('account-prompt');
+      await expect(prompt).toContainText(PROMPT);
+      await expect(page).toHaveURL(/\/universities$/);
+      await page.keyboard.press('Escape');
+      await expect(prompt).toHaveCount(0);
 
-      for (const path of ['/privacy', '/terms']) {
-        await page.goto(path);
-        await expect(page).toHaveURL(new RegExp(`${path}$`));
-        await expect(page.locator('main h1')).toBeVisible();
-      }
-      await expectBlocked(page);
-      await page.goto('/no-such-page');
+      // So does the page's own address.
+      await page.goto('/university/mit');
+      await expect(page.getByTestId('account-prompt')).toContainText(PROMPT);
+      await page.getByTestId('account-prompt').getByRole('link', { name: 'Kirish' }).click();
       await expect(page).toHaveURL(/\/login$/);
+
+      await expectBlocked(page);
     });
 
-    test('register asks to confirm the email first', async ({ page }) => {
+    test('sign-up logs in at once and returns to the university', async ({ page }) => {
       const user = newUser(`reg-${size.name}`);
-      // No real email is sent: Supabase answers as it does when confirmation is on.
-      const signups = await mockSignUp(page);
-      await mockMx(page);
-
+      track(user);
       await page.goto('/register');
       await page.getByRole('button', { name: 'Hisob yaratish' }).click();
       await expect(page.getByText('Ismingizni yozing.')).toBeVisible();
@@ -123,26 +105,24 @@ for (const size of SIZES) {
       await page.getByLabel('Parol', { exact: true }).fill('abcdefgh');
       await expect(page.getByText('Zaif')).toBeVisible();
 
+      await page.goto('/university/mit');
+      await page
+        .getByTestId('account-prompt')
+        .getByRole('link', { name: 'Roʻyxatdan oʻtish' })
+        .click();
+      await expect(page).toHaveURL(/\/register$/);
       await fillRegister(page, user);
       await page.getByRole('button', { name: 'Hisob yaratish' }).click();
-
-      await expect(page.getByRole('heading', { name: 'Pochtangizni tekshiring' })).toBeVisible();
-      await expect(page.getByTestId('sent-to')).toHaveText(user.email);
-      expect(signups).toHaveLength(1);
-      expect(signups[0].url).toContain(
-        `redirect_to=${encodeURIComponent(`${BASE_URL}/auth/callback`)}`,
-      );
-      expect(signups[0].body.email).toBe(user.email);
-      await expect(page).toHaveURL(/\/register$/);
-      await expect(page.getByRole('button', { name: /^Hisob:/ })).toHaveCount(0);
+      await expect(page).toHaveURL(/\/university\/mit$/);
+      await expect(page.getByRole('button', { name: /^Hisob:/ })).toBeVisible();
+      await expect(page.getByTestId('account-prompt')).toHaveCount(0);
     });
 
-    test('a confirmed user logs in; logout blocks pages again; login returns to the page', async ({
+    test('a user logs in; logout keeps the site open; login returns to the page', async ({
       page,
     }) => {
       const user = await createUser(`login-${size.name}`);
-      await page.goto('/');
-      await expect(page).toHaveURL(/\/login$/);
+      await page.goto('/login');
       await login(page, user);
 
       await expect(page).toHaveURL(/\/$/);
@@ -161,14 +141,13 @@ for (const size of SIZES) {
       await expectBlocked(page);
 
       // Wrong password first, then the right one: back to the page the user wanted.
-      await page.goto('/checker');
+      await page.goto('/favorites');
       await expect(page).toHaveURL(/\/login$/);
       await login(page, { ...user, password: 'wrong-Password1' });
       await expect(page.getByRole('alert')).toContainText('Elektron pochta yoki parol notoʻgʻri');
       await page.getByLabel('Parol', { exact: true }).fill(user.password);
       await page.getByRole('button', { name: 'Kirish', exact: true }).click();
-      await expect(page).toHaveURL(/\/checker$/);
-      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      await expect(page).toHaveURL(/\/favorites$/);
     });
 
     test('an email that is already registered: noticed on leaving the field, nothing sent', async ({
@@ -176,7 +155,6 @@ for (const size of SIZES) {
     }) => {
       const taken = await createUser(`taken-${size.name}`);
       const signups = await mockSignUp(page);
-      await mockMx(page);
       await page.goto('/register');
       await page.getByLabel('Elektron pochta').fill(taken.email);
       await page.getByLabel('Ismingiz').focus();
@@ -194,23 +172,6 @@ for (const size of SIZES) {
       await notice.getByRole('link', { name: 'Kirish', exact: true }).click();
       await expect(page).toHaveURL(/\/login$/);
       await expect(page.getByLabel('Elektron pochta')).toHaveValue(taken.email);
-    });
-
-    test('a registered but unconfirmed email offers a new code', async ({ page }) => {
-      const waiting = await createUser(`waiting-${size.name}`, { confirmed: false });
-      const signups = await mockSignUp(page);
-      const resends = await mockResend(page);
-      await mockMx(page);
-      await page.goto('/register');
-      await fillRegister(page, { ...newUser('dup'), email: waiting.email });
-      await page.getByRole('button', { name: 'Hisob yaratish' }).click();
-      const notice = page.getByTestId('email-exists');
-      await expect(notice).toContainText('Bu email roʻyxatdan oʻtgan, lekin tasdiqlanmagan.');
-      expect(signups).toHaveLength(0);
-      await notice.getByRole('button', { name: 'Yangi kod yuborish' }).click();
-      await expect(page.getByTestId('sent-to')).toHaveText(waiting.email);
-      await expect(page.getByTestId('code-input').locator('input')).toHaveCount(6);
-      expect(resends[0].body).toMatchObject({ type: 'signup', email: waiting.email });
     });
 
     test('saved universities are stored in the database', async ({ browser }) => {
@@ -288,7 +249,7 @@ test('language and theme are saved to the profile', async ({ browser }) => {
   });
   const page = await context.newPage();
   await page.goto('/profile');
-  await page.getByRole('button', { name: 'en', exact: true }).click();
+  await page.getByRole('button', { name: 'English', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Change password' })).toBeVisible();
   await page.getByRole('button', { name: 'Switch to night mode' }).click();
   await expect(page.locator('html')).toHaveClass(/dark/);
@@ -312,7 +273,7 @@ test('language and theme are saved to the profile', async ({ browser }) => {
   await login(page2, user);
   await expect(page2.getByRole('heading', { name: /Find|universit/i }).first()).toBeVisible();
   await expect(page2.locator('html')).toHaveClass(/dark/);
-  await expect(page2.getByRole('button', { name: 'en', exact: true })).toHaveAttribute(
+  await expect(page2.getByRole('button', { name: 'English', exact: true })).toHaveAttribute(
     'aria-pressed',
     'true',
   );

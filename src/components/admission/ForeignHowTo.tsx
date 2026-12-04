@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { ExternalLink } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { DegreeLevel, University } from '@/types';
-import { SourceNote } from '@/components/ui/SourceNote';
 import { cn } from '@/lib/cn';
 import { foreignPlan } from '@/lib/admission';
 import { formatDate } from '@/lib/format';
@@ -126,7 +125,6 @@ export function ForeignHowTo({ university: u }: { university: University }) {
           )}
         </div>
       </div>
-      <SourceNote approximate website={u.website} className="mt-6" />
     </section>
   );
 }

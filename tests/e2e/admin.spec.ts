@@ -2,10 +2,10 @@ import { expect, test, type Page } from '@playwright/test';
 import { AUTH_DIR, createUser, newClient, signUp } from './support/accounts';
 
 /**
- * The admin panel (served on port 4174). Needs ADMIN_EMAIL and
+ * The admin panel at /admin on the site. Needs ADMIN_EMAIL and
  * ADMIN_PASSWORD of an account in the admins table, in .env.local.
  */
-const ADMIN_URL = 'http://localhost:4174';
+const ADMIN_URL = '/admin';
 const ADMIN = { email: process.env.ADMIN_EMAIL ?? '', password: process.env.ADMIN_PASSWORD ?? '' };
 const TEST_NAME = 'Playwright Test University';
 
@@ -14,10 +14,10 @@ test.describe.configure({ mode: 'serial' });
 
 async function signInAdmin(page: Page, email: string, password: string) {
   await page.addInitScript(() => localStorage.setItem('studypath.lang', 'uz'));
-  await page.goto(`${ADMIN_URL}/login`);
-  await page.locator('input[type=email]').fill(email);
-  await page.locator('input[autocomplete=current-password]').fill(password);
-  await page.locator('button[type=submit]').click();
+  await page.goto('/login');
+  await page.getByLabel('Elektron pochta').fill(email);
+  await page.getByLabel('Parol', { exact: true }).fill(password);
+  await page.getByRole('button', { name: 'Kirish', exact: true }).click();
 }
 
 /** Removes universities made by these tests, also if a test failed halfway. */
@@ -25,6 +25,9 @@ async function cleanUp() {
   const db = newClient();
   const { error } = await db.auth.signInWithPassword(ADMIN);
   if (error) throw error;
+  // The tests read Uzbek texts: keep the admin's saved language Uzbek.
+  const me = (await db.auth.getUser()).data.user!;
+  await db.from('profiles').update({ preferred_language: 'uz' }).eq('id', me.id);
   const { data } = await db.from('universities').select('id').ilike('name', `${TEST_NAME}%`);
   const ids = (data ?? []).map((r) => r.id);
   const gone = await db
@@ -41,45 +44,58 @@ async function cleanUp() {
 test.beforeAll(cleanUp);
 test.afterAll(cleanUp);
 
-test('a signed-in user who is not an admin is turned away and signed out', async ({ page }) => {
+test('a normal user goes home after login and cannot open the admin panel', async ({ page }) => {
   const user = await signUp('not-admin');
   await signInAdmin(page, user.email, user.password);
-  await expect(page.getByRole('heading', { name: "Ruxsat yo'q" })).toBeVisible();
-  await expect(page).toHaveURL(/\/login$/, { timeout: 15_000 });
-  await expect(page.getByRole('alert')).toContainText("Ruxsat yo'q");
-  await page.goto(`${ADMIN_URL}/`);
-  await expect(page).toHaveURL(/\/login$/);
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.getByRole('button', { name: /^Hisob:/ })).toBeVisible();
+  await page.goto(ADMIN_URL);
+  await expect(page.getByRole('heading', { name: 'Ruxsat yoʻq' })).toBeVisible();
+  await page.goto('/universities');
+  await expect(page.locator('article').first()).toBeVisible();
+  await expect(page.getByTestId('add-university')).toHaveCount(0);
+  await expect(page.getByTestId('delete-university')).toHaveCount(0);
 });
 
 test('a guest is sent to the login page', async ({ page }) => {
-  for (const path of ['/', '/universities', '/users', '/sync']) {
+  for (const path of ['', '/universities', '/users', '/sync']) {
     await page.goto(`${ADMIN_URL}${path}`);
     await expect(page).toHaveURL(/\/login$/);
   }
 });
 
-test('the admin adds a university, it shows on the site, then deletes it', async ({
+test('the admin adds a university, it shows on the site, then deletes it there', async ({
   page,
   browser,
 }) => {
   await signInAdmin(page, ADMIN.email, ADMIN.password);
+  // The admin lands on the panel.
+  await expect(page).toHaveURL(/\/admin$/);
   await expect(page.locator('[data-stat=universities]')).toHaveText(/\d/);
 
-  // Create.
+  // The site lists show the add button to the admin.
+  await page.goto('/universities');
+  await page.getByTestId('add-university').click();
+  await expect(page).toHaveURL(/\/admin\/universities\/new$/);
+
+  // Create (a source link is required).
   const name = `${TEST_NAME} ${Date.now().toString(36)}`;
-  await page.goto(`${ADMIN_URL}/universities/new`);
   await page.locator('input[name=name]').fill(name);
   await page.locator('input[name=name_en]').fill(name);
   await page.locator('select[name=country]').selectOption('DE');
   await page.getByTestId('university-save').click();
+  await expect(page.getByRole('alert').filter({ hasText: 'Manba havolasi' })).toBeVisible();
+  await page.getByLabel('Manba havolasi').fill('https://www.daad.de');
+  await page.getByTestId('university-save').click();
   await expect(page).toHaveURL(/\/universities\/playwright-test-university-[a-z0-9-]+$/);
   const id = page.url().split('/').pop()!;
 
-  // Requirements: IELTS 6.5 and the passport.
-  await page.getByRole('button', { name: "Qo'shish", exact: true }).first().click();
+  // Requirements: IELTS 6.5 and the passport, with their source.
+  await page.getByRole('button', { name: 'Qoʻshish', exact: true }).first().click();
   const form = page.getByTestId('requirement-form');
   await form.getByLabel('IELTS', { exact: true }).fill('6.5');
   await form.getByRole('button', { name: 'Pasport', exact: true }).click();
+  await form.getByLabel('Manba havolasi').fill('https://www.daad.de');
   await page.getByTestId('requirement-save').click();
   await expect(page.getByTestId('requirements-list')).toContainText('IELTS 6.5');
 
@@ -91,9 +107,15 @@ test('the admin adds a university, it shows on the site, then deletes it', async
   await sitePage.getByRole('tab', { name: 'Talablar' }).click();
   await expect(sitePage.getByText('6.5').first()).toBeVisible();
 
-  // Delete.
-  await page.getByRole('button', { name: "O'chirish", exact: true }).first().click();
-  await page.getByRole('button', { name: "Ha, o'chirish" }).click();
+  // Delete from the site page, with the confirm dialog.
+  await page.goto(`/university/${id}`);
+  await expect(page.getByTestId('edit-university')).toHaveAttribute(
+    'href',
+    `/admin/universities/${id}`,
+  );
+  await page.getByTestId('delete-university').click();
+  await expect(page.getByTestId('delete-dialog')).toContainText(name);
+  await page.getByTestId('delete-confirm').click();
   await expect(page).toHaveURL(/\/universities$/);
   await sitePage.reload();
   await expect(sitePage.getByText('Bu universitet topilmadi.')).toBeVisible();
@@ -116,11 +138,12 @@ test('admin pages work on a phone, in dark mode and in every language', async ({
       await page.getByRole('button', { name: /menyu|меню|menu/i }).click();
   };
   for (const path of [
-    '/',
+    '',
     '/universities',
     '/universities/mit',
     '/countries',
     '/fields',
+    '/roadmap',
     '/users',
     '/sync',
   ]) {
@@ -134,26 +157,26 @@ test('admin pages work on a phone, in dark mode and in every language', async ({
   }
 
   // Dark mode, the menu, languages and the logout question.
-  await page.goto(`${ADMIN_URL}/`);
+  await page.goto(ADMIN_URL);
   await openMenu();
   const toggle = nav.getByRole('button', { name: /rejimga oʻtish/ });
   if (!(await page.locator('html').getAttribute('class'))?.includes('dark')) await toggle.click();
   await expect(page.locator('html')).toHaveClass(/dark/);
   await expect(page.locator('[data-stat=users]')).toBeVisible();
   for (const [lang, title] of [
-    ['ru', 'Главная'],
-    ['en', 'Dashboard'],
-    ['uz', 'Bosh sahifa'],
+    ['Русский', 'Главная'],
+    ['English', 'Dashboard'],
+    ['Oʻzbekcha', 'Bosh sahifa'],
   ] as const) {
     await openMenu();
-    await nav.getByRole('button', { name: new RegExp(`^${lang}$`, 'i') }).click();
+    await nav.getByRole('button', { name: lang }).click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(title);
   }
   await page.getByRole('button', { name: 'Chiqish' }).click();
   const dialog = page.getByRole('alertdialog');
   await expect(dialog).toBeVisible();
   await dialog.getByRole('button', { name: 'Chiqish' }).click();
-  await expect(page).toHaveURL(/\/login$/);
+  await expect(page).toHaveURL(/\/$/);
   expect(errors).toEqual([]);
   await context.close();
 });
@@ -188,14 +211,14 @@ test('users list marks unconfirmed emails; the blocked domain list can be edited
   const domain = `pw-${Date.now().toString(36)}.example`;
   const form = page.getByTestId('blocked-form');
   await form.getByLabel('Domen').fill(`Someone@${domain.toUpperCase()}`);
-  await form.getByRole('button', { name: "Qo'shish" }).click();
+  await form.getByRole('button', { name: 'Qoʻshish' }).click();
   const list = page.getByTestId('blocked-list');
   await expect(list.getByText(domain, { exact: true })).toBeVisible();
   const check = await newClient().rpc('email_problem', { p_email: `a@${domain}` });
   expect(check.data).toBe('disposable');
 
   await list.locator('li', { hasText: domain }).getByRole('button').click();
-  await list.getByRole('button', { name: "Ha, o'chirish" }).click();
+  await list.getByRole('button', { name: 'Ha, oʻchirish' }).click();
   await expect(list.getByText(domain, { exact: true })).toHaveCount(0);
   const after = await newClient().rpc('email_problem', { p_email: `a@${domain}` });
   expect(after.data).toBeNull();

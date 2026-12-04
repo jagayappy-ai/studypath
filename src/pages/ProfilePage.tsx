@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { useForm, useWatch } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
+  Award,
+  Building2,
   Bookmark,
   Calculator,
   ChevronRight,
@@ -20,6 +22,8 @@ import { FloatingField, PasswordField } from '@/components/auth/FloatingField';
 import { FormAlert, SubmitButton } from '@/components/auth/FormParts';
 import { PasswordStrength } from '@/components/auth/PasswordStrength';
 import { Button } from '@/components/ui/Button';
+import { Achievements } from '@/components/profile/Achievements';
+import { MyMatches } from '@/components/profile/MyMatches';
 import { useAuth } from '@/context/auth';
 import { useLogout } from '@/context/logout';
 import { useCollections } from '@/context/collections';
@@ -487,6 +491,10 @@ export default function ProfilePage() {
   const { user, displayName } = useAuth();
   const { requestLogout } = useLogout();
   const { favorites, compare } = useCollections();
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [hash]);
   if (!user) return null;
 
   const links = [
@@ -533,6 +541,18 @@ export default function ProfilePage() {
       </aside>
       <div className="min-w-0 space-y-6">
         <DetailsForm />
+        <div id="achievements" className="scroll-mt-24">
+          <Section
+            icon={Award}
+            title={t('achievements.sectionTitle')}
+            text={t('achievements.sectionText')}
+          >
+            <Achievements />
+          </Section>
+        </div>
+        <Section icon={Building2} title={t('myMatches.title')} text={t('myMatches.text')}>
+          <MyMatches />
+        </Section>
         <PasswordForm />
         <SavedLists />
         <DeleteAccount />

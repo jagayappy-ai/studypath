@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { Roadmap } from '@/components/roadmap/Roadmap';
 import {
   BookOpen,
   Briefcase,
@@ -331,6 +332,7 @@ export default function FieldPage() {
             )}
           </Panel>
         </div>
+        <Roadmap fields={[info.id]} className="mt-8" />
         <Universities field={info.id} local={o?.local ?? 0} foreign={o?.foreign ?? 0} />
       </div>
     </>

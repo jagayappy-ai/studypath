@@ -9,6 +9,8 @@ import { ToastProvider } from '@/context/ToastProvider';
 import { AuthLayout } from '@/layouts/AuthLayout';
 import { MainLayout } from '@/layouts/MainLayout';
 import { AuthGate, GuestOnly, RequireAuth } from '@/components/auth/RouteGuards';
+import { AccountPrompt, UniversityGate } from '@/components/auth/AccountPrompt';
+import { AdminGate } from '@/admin/AdminGate';
 import { LogoutProvider } from '@/context/LogoutProvider';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { OfflineBanner } from '@/components/OfflineBanner';
@@ -34,6 +36,17 @@ const ForgotPasswordPage = lazy(() => import('@/pages/auth/ForgotPasswordPage'))
 const ResetPasswordPage = lazy(() => import('@/pages/auth/ResetPasswordPage'));
 const AuthCallbackPage = lazy(() => import('@/pages/auth/AuthCallbackPage'));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'));
+const AdminLayout = lazy(() =>
+  import('@/admin/AdminLayout').then((m) => ({ default: m.AdminLayout })),
+);
+const AdminDashboardPage = lazy(() => import('@/admin/pages/DashboardPage'));
+const AdminUniversitiesPage = lazy(() => import('@/admin/pages/UniversitiesPage'));
+const AdminRoadmapPage = lazy(() => import('@/admin/pages/RoadmapPage'));
+const AdminUniversityEditPage = lazy(() => import('@/admin/pages/UniversityEditPage'));
+const AdminCountriesPage = lazy(() => import('@/admin/pages/CountriesPage'));
+const AdminFieldsPage = lazy(() => import('@/admin/pages/FieldsPage'));
+const AdminUsersPage = lazy(() => import('@/admin/pages/UsersPage'));
+const AdminSyncPage = lazy(() => import('@/admin/pages/SyncPage'));
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -72,34 +85,58 @@ export default function App() {
                               <Route path="reset-password" element={<ResetPasswordPage />} />
                               <Route path="auth/callback" element={<AuthCallbackPage />} />
                             </Route>
+                            <Route path="admin" element={<AdminGate />}>
+                              <Route element={<AdminLayout />}>
+                                <Route index element={<AdminDashboardPage />} />
+                                <Route path="universities" element={<AdminUniversitiesPage />} />
+                                <Route
+                                  path="universities/new"
+                                  element={<AdminUniversityEditPage />}
+                                />
+                                <Route
+                                  path="universities/:id"
+                                  element={<AdminUniversityEditPage />}
+                                />
+                                <Route path="countries" element={<AdminCountriesPage />} />
+                                <Route path="fields" element={<AdminFieldsPage />} />
+                                <Route path="roadmap" element={<AdminRoadmapPage />} />
+                                <Route path="users" element={<AdminUsersPage />} />
+                                <Route path="sync" element={<AdminSyncPage />} />
+                                <Route path="*" element={<AdminDashboardPage />} />
+                              </Route>
+                            </Route>
                             <Route element={<MainLayout />}>
                               <Route path="terms" element={<TermsPage />} />
                               <Route path="privacy" element={<PrivacyPage />} />
-                              <Route element={<RequireAuth />}>
-                                <Route index element={<HomePage />} />
-                                <Route
-                                  path="universities"
-                                  element={<UniversitiesPage section="foreign" />}
-                                />
-                                <Route
-                                  path="uzbekistan"
-                                  element={<UniversitiesPage section="local" />}
-                                />
-                                <Route path="search" element={<SearchPage />} />
+                              {/* Open to everyone; only a university's details need an account. */}
+                              <Route index element={<HomePage />} />
+                              <Route
+                                path="universities"
+                                element={<UniversitiesPage section="foreign" />}
+                              />
+                              <Route
+                                path="uzbekistan"
+                                element={<UniversitiesPage section="local" />}
+                              />
+                              <Route path="search" element={<SearchPage />} />
+                              <Route path="field/:slug" element={<FieldPage />} />
+                              <Route path="checker" element={<CheckerPage />} />
+                              <Route path="about" element={<AboutPage />} />
+                              <Route element={<UniversityGate />}>
                                 <Route path="university/:id" element={<UniversityPage />} />
-                                <Route path="field/:slug" element={<FieldPage />} />
+                              </Route>
+                              <Route element={<RequireAuth />}>
                                 <Route path="compare" element={<ComparePage />} />
                                 <Route path="favorites" element={<FavoritesPage />} />
-                                <Route path="checker" element={<CheckerPage />} />
-                                <Route path="about" element={<AboutPage />} />
                                 <Route path="profile" element={<ProfilePage />} />
-                                <Route path="*" element={<NotFoundPage />} />
                               </Route>
+                              <Route path="*" element={<NotFoundPage />} />
                             </Route>
                           </Route>
                         </Routes>
                       </Suspense>
                     </ErrorBoundary>
+                    <AccountPrompt />
                     <OfflineBanner />
                     <UpdateBanner />
                   </LogoutProvider>

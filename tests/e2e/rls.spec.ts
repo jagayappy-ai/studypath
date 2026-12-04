@@ -150,12 +150,18 @@ test('only admins reach the admin tables and functions', async () => {
   }
 });
 
-test('visitors without an account read no university data', async () => {
+test('visitors without an account read public data, but no user data', async () => {
   const anon = newClient();
-  for (const table of ['universities', 'programs', 'countries', 'abroad_checks'] as const) {
+  for (const table of ['universities', 'programs', 'countries'] as const) {
+    const res = await anon.from(table).select('*').limit(1);
+    expect(res.data ?? [], `anonymous ${table}`).toHaveLength(1);
+  }
+  for (const table of ['abroad_checks', 'favorites', 'profiles', 'achievements'] as const) {
     const res = await anon.from(table).select('*').limit(1);
     expect(res.data ?? [], `anonymous ${table}`).toEqual([]);
   }
+  const write = await anon.from('universities').update({ name: 'x' }).eq('id', 'mit').select();
+  expect(write.data ?? []).toEqual([]);
 });
 
 test('the comparison list holds at most three universities', async () => {

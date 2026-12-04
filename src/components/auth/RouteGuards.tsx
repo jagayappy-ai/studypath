@@ -1,5 +1,6 @@
 import { Navigate, Outlet, useLocation } from 'react-router-dom';
 import { useAuth } from '@/context/auth';
+import { useIsAdmin } from '@/hooks/useIsAdmin';
 import { redirectTarget } from '@/lib/redirect';
 import { LoadingScreen } from './LoadingScreen';
 
@@ -21,10 +22,18 @@ export function RequireAuth() {
   return <Navigate to="/login" replace state={{ from: location }} />;
 }
 
-/** Welcome, login and register: signed-in users go on to the site. */
+/**
+ * Welcome, login and register: signed-in users go on to the page they
+ * wanted, or the home page. The admin goes straight to /admin.
+ */
 export function GuestOnly() {
   const { status } = useAuth();
   const location = useLocation();
-  if (status === 'authenticated') return <Navigate to={redirectTarget(location.state)} replace />;
+  const admin = useIsAdmin();
+  if (status === 'authenticated') {
+    if (admin.isLoading) return <LoadingScreen />;
+    const target = redirectTarget(location.state);
+    return <Navigate to={admin.data && target === '/' ? '/admin' : target} replace />;
+  }
   return <Outlet />;
 }

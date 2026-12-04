@@ -6,10 +6,10 @@ Sayt uch tilda ishlaydi: **oʻzbekcha (lotin, asosiy til)**, **ruscha** va **ing
 
 Saytdagi maʼlumotlar **haqiqiy manbalardan** olinadi va **oʻzi yangilanadi** (pastdagi “Maʼlumotlar” boʻlimiga qarang). Sayt telefonga ilova sifatida oʻrnatiladi (PWA) va 320 px dan katta ekranlargacha toʻgʻri ishlaydi.
 
-> Saytdan foydalanish uchun hisob kerak. Hisobga kirmagan mehmon faqat `/welcome`, `/login`, `/register`, `/privacy` va `/terms` sahifalarini koʻradi. Hisoblar va foydalanuvchi maʼlumotlari **Supabase**da saqlanadi.
+> Saytni hisobsiz ham koʻrish mumkin: bosh sahifa, roʻyxatlar, qidiruv, yoʻnalishlar va «Kira olamanmi?». Universitetning toʻliq sahifasi, saqlash, solishtirish va profil uchun hisob kerak. Hisoblar va foydalanuvchi maʼlumotlari **Supabase**da saqlanadi.
 
 Jonli sayt: **https://studypath-uz.vercel.app**
-Admin panel: **https://studypath-admin.vercel.app** (saytda unga havola yoʻq, faqat administratorlar kira oladi)
+Admin panel: saytning oʻzida, **https://studypath-uz.vercel.app/admin** (faqat administratorlar kira oladi)
 
 ---
 
@@ -37,11 +37,9 @@ Boshqa buyruqlar:
 | `npm run data:update`  | Barcha manbalardan maʼlumotlarni yuklab, Supabase’ga yozish |
 | `npm run data:sync`    | Yuklangan maʼlumotlarni Supabase’ga qayta yozish        |
 | `npm run check:data`   | Saytda maʼlumot fayllari yoʻqligini tekshirish          |
-| `npm run dev:admin`    | Admin panelni ishga tushirish (http://localhost:5174)    |
-| `npm run build:admin`  | Admin panelni `dist-admin/` ga yigʻish                  |
 | `npm run admin:create` | Admin hisobini yaratish (6-boʻlim)                      |
 | `npm run icons`        | Logotipdan favicon va ilova ikonkalarini yaratish       |
-| `npm run test:e2e`     | Playwright testlari (avval `build` va `build:admin`)    |
+| `npm run test:e2e`     | Playwright testlari (avval `build`)                     |
 | `npm run db:push`      | Yangi migratsiyalarni Supabase bazasiga yuborish        |
 | `npm run db:types`     | Bazadan TypeScript turlarini qayta yaratish             |
 
@@ -124,7 +122,7 @@ src/
 ├── services/      # Maʼlumotlarga kirish qatlami: hammasi Supabase’dan oʻqiladi
 └── types/         # TypeScript turlari (database.ts Supabase’dan yaratiladi)
 
-admin/             # Admin panel (alohida ilova, saytning komponentlari va tarjimalaridan foydalanadi)
+src/admin/         # Admin panel (/admin sahifalari)
 
 supabase/
 ├── config.jsonc   # Auth sozlamalari (Site URL, parol uzunligi, tasdiqlashsiz kirish)
@@ -142,13 +140,11 @@ Har bir qatorda manba ustunlari bor: `source_name`, `source_url`, `fetched_at`, 
 | Oʻzbekistondagi 165 ta universitet va filial, 5 919 ta yoʻnalish, test fanlari, kvotalar, kontrakt narxi, 7 638 ta oʻtish bali (yillar boʻyicha) | [my.uzbmb.uz](https://my.uzbmb.uz/university/1) — Bilim va malakalarni baholash agentligi (DTM) | Rasmiy |
 | AQShdagi 69 ta universitet: SAT/ACT oraligʻi, qabul foizi, oʻqish narxi, 10 863 ta dastur | [College Scorecard](https://collegescorecard.ed.gov) — AQSh Taʼlim vazirligi | Rasmiy |
 | Xorijdagi 777 ta universitet (45 davlat): nomlar, shahar, tashkil etilgan yil, talabalar soni, sayt, fakultetlar | [Wikidata](https://www.wikidata.org) | Ochiq maʼlumot |
-| Rasmiy logotiplar va kampus suratlari (muallif va litsenziya bilan) | [Wikimedia Commons](https://commons.wikimedia.org) | Ochiq maʼlumot |
+| Rasmiy logotiplar va kampus suratlari (muallif va litsenziya bilan; muqova faqat asl rasm kamida 1600 px boʻlsa, 640/1280/1920/2560 WebP srcset bilan) | [Wikimedia Commons](https://commons.wikimedia.org) | Ochiq maʼlumot |
 | Wikidata’da yoʻq saytlar, global katalog | [Hipolabs](https://github.com/Hipo/university-domains-list) | Ochiq maʼlumot |
 | Soʻm → dollar kursi | [cbu.uz](https://cbu.uz) — Markaziy bank | Rasmiy |
-| 93 ta universitetning IELTS/TOEFL/SAT talablari, 26 ta dastur, 32 ta stipendiya | Qoʻlda yigʻilgan | **Tekshirilmagan** |
-| Davlatlar boʻyicha odatiy talablar (910 ta universitetga umumiy yoʻl-yoʻriq) | Umumiy qoidalar | **Tekshirilmagan** |
 
-- Rasmiy manbadan olinmagan har bir raqam saytda “Tekshirilmagan” deb belgilanadi. Maʼlumot boʻlmasa, raqam taxmin qilinmaydi: oʻrniga “Rasmiy saytdan tekshiring” va universitetning rasmiy havolasi koʻrsatiladi.
+- Bazada faqat rasmiy yoki ochiq manbadan (DTM, College Scorecard, Wikidata, Hipolabs, CBU) olingan yoki administrator manba havolasi bilan kiritgan maʼlumot saqlanadi. Qoʻlda yigʻilgan va taxminiy qiymatlar oʻchirilgan (953 ta universitet qoldi). Maʼlumot boʻlmasa, maydon koʻrsatilmaydi.
 - Grant oʻtish ballari DTM saytida eʼlon qilinmaydi, shuning uchun koʻrsatilmaydi.
 - DTM test tuzilmasi: 1-fan 30 × 3,1 = 93, 2-fan 30 × 2,1 = 63, majburiy blok 3 × 10 × 1,1 = 33, jami 189 (`src/lib/dtm.ts`).
 - Admin panelda kiritilgan qiymatlar saytda birinchi koʻrsatiladi va avtomatik yangilanishda oʻzgarmaydi.
@@ -192,14 +188,15 @@ Hammasi `Promise` qaytaradi va Supabase’dan oʻqiydi (`src/services/`).
 
 ### Hisob qanday ishlaydi
 
-- Roʻyxatdan oʻtish: ism, elektron pochta va parol (kamida 8 belgi, harf va raqam). Keyin «Pochtangizni tekshiring» oynasi chiqadi: manzil, Spam papkasi haqida eslatma, «Xatni qayta yuborish» (60 soniyada bir marta), «Pochta manzilini oʻzgartirish» va kirish sahifasiga havola. Xatdagi havola `/auth/callback` sahifasini ochadi: pochta tasdiqlanadi, foydalanuvchi hisobga kiradi va bosh sahifaga oʻtadi. Muddati oʻtgan yoki ishlatilgan havolada tushunarli xabar va yangi xat soʻrash imkoni bor.
-- Pochtasi tasdiqlanmagan hisob bilan kirishga urinilsa, sababi aytiladi va xatni qayta yuborish tugmasi chiqadi.
+- Roʻyxatdan oʻtish: ism, elektron pochta va parol (kamida 8 belgi, harf va raqam), parol ikki marta. Pochtani tasdiqlash oʻchirilgan: hisob yaratilishi bilan foydalanuvchi kirgan boʻladi. Bu pochta bilan hisob allaqachon boʻlsa, «Kirish» (pochta yozilgan holda) va «Parolni unutdingizmi?» havolalari chiqadi.
 - Parolni tiklash: kirish sahifasida «Parolni unutdingizmi?» → `/forgot-password`. Javob har doim bir xil («Agar bu email roʻyxatdan oʻtgan boʻlsa, xat yuborildi»), shuning uchun qaysi pochta roʻyxatdan oʻtgani bilinmaydi. Xatdagi havola `/reset-password` ni ochadi: yangi parol (kuchlilik koʻrsatkichi bilan) ikki marta yoziladi, keyin foydalanuvchi hisobga kirgan boʻladi. Parol oʻzgargach «Parolingiz oʻzgartirildi» xabari pochtaga keladi.
-- Soxta pochtalardan himoya: manzil formati saytda va bazada tekshiriladi; vaqtinchalik pochta domenlari (`blocked_email_domains` jadvali, admin panelda tahrirlanadi) bilan roʻyxatdan oʻtib boʻlmaydi. Bu tekshiruv Supabase Auth hook’i (`hook_before_user_created`) orqali ham ishlaydi, yaʼni saytni chetlab API orqali ham oʻtib boʻlmaydi. 48 soat ichida tasdiqlanmagan hisoblar har kuni soat 03:15 (UTC) da `pg_cron` orqali oʻchiriladi (`cleanup_unconfirmed_users()`), ularning barcha qatorlari ham birga oʻchadi.
+- Soxta pochtalardan himoya: manzil formati saytda va bazada tekshiriladi; vaqtinchalik pochta domenlari (`blocked_email_domains` jadvali, admin panelda tahrirlanadi) bilan roʻyxatdan oʻtib boʻlmaydi. Bu tekshiruv Supabase Auth hook’i (`hook_before_user_created`) orqali ham ishlaydi, yaʼni saytni chetlab API orqali ham oʻtib boʻlmaydi. Eski tasdiqlanmagan hisoblar (agar boʻlsa) har kuni soat 03:15 (UTC) da `pg_cron` orqali oʻchiriladi (`cleanup_unconfirmed_users()`).
 - Kirish: elektron pochta va parol. Xatolar (notoʻgʻri parol, juda koʻp urinish, internet yoʻq) uch tilda tushunarli qilib koʻrsatiladi.
 - Sessiya brauzerda saqlanadi: sahifa yangilansa yoki yangi oyna ochilsa ham foydalanuvchi hisobda qoladi. «Meni eslab qol» belgilanmasa, brauzer yopilganda sessiya oʻchadi. «Chiqish» sessiyani butunlay oʻchiradi.
-- Hisobga kirmagan mehmon faqat `/welcome`, `/login`, `/register`, `/forgot-password`, `/reset-password`, `/auth/callback`, `/privacy` va `/terms` ni koʻradi. Boshqa har qanday sahifa (masalan `/university/mit`) `/login` ga yoʻnaltiradi, kirgandan keyin esa oʻsha sahifaga qaytaradi. Sessiya tekshirilguncha kichik yuklanish ekrani chiqadi.
-- `/profile`: ismni oʻzgartirish, parolni almashtirish (avval joriy parol tekshiriladi), saqlangan universitetlar, solishtirish roʻyxati, saqlangan qidiruvlar, «Kira olamanmi?» tekshiruvlari, chiqish va hisobni oʻchirish.
+- Hisobga kirmagan mehmon saytni koʻradi, yuqori burchakda «Kirish» va «Roʻyxatdan oʻtish» tugmalari bor. Universitetga bosilsa (yoki uning manzili ochilsa) «Universitet haqidagi toʻliq maʼlumotni koʻrish uchun roʻyxatdan oʻting» oynasi chiqadi; roʻyxatdan oʻtgach yoki kirgach oʻsha universitet ochiladi. `/compare`, `/favorites` va `/profile` `/login` ga yoʻnaltiradi.
+- `/profile`: ismni oʻzgartirish, «Yutuqlarim» (SAT, ACT, IELTS, TOEFL, Duolingo, Milliy sertifikat, attestat bahosi, DTM sinov balli, olimpiadalar, boshqa sertifikatlar; `achievements` jadvali, RLS: faqat oʻz qatorlari), «Kira oladigan universitetlarim» (tasdiqlangan talablarga mos universitetlar, eng moslari birinchi), parolni almashtirish, saqlangan roʻyxatlar, chiqish va hisobni oʻchirish.
+- Har bir universitet sahifasida «Topshirsam boʻladimi?»: yutuqlar tasdiqlangan talablar bilan solishtiriladi (Mos keladi / Biroz yetmaydi / Mos kelmaydi) va nima yetmasligi aytiladi.
+- «Qanday tayyorlanish kerak» rejasi (`roadmap_steps` jadvali, admin panelda tahrirlanadi): Oʻzbekiston va chet el uchun 8–11-sinflar boʻyicha qadamlar, yoʻnalishning maktab fanlari va «Kech qoldimmi?» maslahatlari. «Kira olamanmi?», universitet va yoʻnalish sahifalarida koʻrinadi.
 - Tanlangan til va mavzu (kunduzgi/tungi) profilga saqlanadi va boshqa qurilmada kirganda ham tiklanadi.
 
 Kod: `src/lib/supabase.ts` (yagona Supabase mijozi), `src/context/AuthProvider.tsx` (sessiya, `useAuth()`), `src/components/auth/RouteGuards.tsx` (sahifalarni himoyalash), `src/services/userData.ts` (bazaga soʻrovlar).
@@ -231,7 +228,7 @@ npm run db:types                                       # src/types/database.ts n
 
 Yangi oʻzgarish kerak boʻlsa: `npx supabase migration new <nom>` bilan fayl yarating, SQL yozing va `npm run db:push` qiling.
 
-Auth sozlamalari (`supabase/config.jsonc`): Site URL — `https://studypath-uz.vercel.app`, qayta yoʻnaltirish manzillari — `https://studypath-uz.vercel.app/**` va `http://localhost:5173/**`, parol kamida 8 belgi, elektron pochtani tasdiqlash **yoqilgan**, soatiga koʻpi bilan 30 ta xat. Xat shablonlari (tasdiqlash, parolni tiklash, pochtani almashtirish, kirish havolasi, «parol oʻzgartirildi») `supabase/templates/` da: avval oʻzbekcha, keyin ruscha va inglizcha. Xatlar Supabase’ga ulangan SMTP (Gmail) orqali yuboriladi.
+Auth sozlamalari (`supabase/config.jsonc`): Site URL — `https://studypath-uz.vercel.app`, qayta yoʻnaltirish manzillari — `https://studypath-uz.vercel.app/**` va `http://localhost:5173/**`, parol kamida 8 belgi, elektron pochtani tasdiqlash **oʻchirilgan**, soatiga koʻpi bilan 30 ta xat. Xat shablonlari (tasdiqlash, parolni tiklash, pochtani almashtirish, kirish havolasi, «parol oʻzgartirildi») `supabase/templates/` da: avval oʻzbekcha, keyin ruscha va inglizcha. Xatlar Supabase’ga ulangan SMTP (Gmail) orqali yuboriladi.
 
 ### Supabase uxlab qolmasligi uchun
 
@@ -240,7 +237,7 @@ Bepul Supabase loyihasi bir hafta soʻrov boʻlmasa toʻxtab qoladi. `.github/wo
 ### Testlar
 
 ```bash
-npm run build && npm run build:admin
+npm run build
 npm run test:e2e
 ```
 
@@ -250,11 +247,11 @@ Testlar haqiqiy Supabase loyihasida vaqtinchalik hisoblar yaratadi va oxirida ul
 
 ## 6. Admin panel
 
-Admin panel — alohida ilova (`admin/`), alohida Vercel loyihasi: **https://studypath-admin.vercel.app**. Saytda unga hech qanday havola yoʻq.
+Admin panel saytning oʻzida, `/admin` manzilida (`src/admin/`). Administrator oddiy `/login` orqali kiradi va toʻgʻridan-toʻgʻri `/admin` ga oʻtadi; boshqa foydalanuvchilar bosh sahifaga oʻtadi. Saytdagi roʻyxatlarda administratorga «Universitet qoʻshish», kartochka va universitet sahifasida «Tahrirlash» va «Oʻchirish» (tasdiqlash oynasi bilan) tugmalari koʻrinadi.
 
-Imkoniyatlari: statistika, universitetlar (3 tilda nom va tavsif, davlat va shahar, sayt, logotip va rasm yuklash, “tekshirilgan” belgisi), qabul talablari (imtihonlar, minimal ballar, fanlar, hujjatlar, muddatlar, narx, manba havolasi), dasturlar va yillar boʻyicha oʻtish ballari, davlatlar (bayroq bilan), yoʻnalishlar va kasblar, foydalanuvchilar roʻyxati (faqat koʻrish) va maʼlumot yangilash jurnali. Uch tilda, kunduzgi/tungi rejimda, telefondan ham ishlaydi.
+Imkoniyatlari: statistika, universitetlar (3 tilda nom va tavsif, davlat va shahar, sayt, logotip va rasm yuklash, “tekshirilgan” belgisi), qabul talablari (imtihonlar, minimal ballar, fanlar, hujjatlar, muddatlar, narx, manba havolasi), dasturlar va yillar boʻyicha oʻtish ballari, davlatlar (bayroq bilan), yoʻnalishlar va kasblar, tayyorgarlik rejasi, foydalanuvchilar roʻyxati (faqat koʻrish) va maʼlumot yangilash jurnali. Universitet, talab va dasturni saqlash uchun manba havolasi majburiy. Muqova rasmi kamida 1600 px kenglikda boʻlishi kerak; u brauzerda 16:9 WebP ga (640/1280/1920/2560) aylantirib yuklanadi. Uch tilda, kunduzgi/tungi rejimda, telefondan ham ishlaydi.
 
-**Kim kira oladi.** Faqat `admins` jadvalidagi hisoblar. Boshqa hisob bilan kirilsa, “Ruxsat yoʻq” chiqadi va hisobdan chiqariladi. Bazadagi RLS ham xuddi shu qoidani tekshiradi.
+**Kim kira oladi.** Faqat `admins` jadvalidagi hisoblar. Boshqa hisob bilan `/admin` ochilsa, “Ruxsat yoʻq” chiqadi. Bazadagi RLS ham xuddi shu qoidani tekshiradi.
 
 **Admin hisobini yaratish** (bir marta, parol kodga yozilmaydi):
 
@@ -264,7 +261,7 @@ ADMIN_EMAIL=... ADMIN_PASSWORD=... npm run admin:create
 
 Skript hisobni yaratadi (yoki parolini yangilaydi) va uni `admins` jadvaliga qoʻshadi.
 
-**Vercel’ga joylash.** Shu repozitoriydan ikkinchi Vercel loyihasi (`studypath-admin`) yaratiladi. Unda `STUDYPATH_APP=admin` oʻzgaruvchisi va saytdagi kabi `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` qoʻyiladi. `scripts/vercel-build.mjs` shu oʻzgaruvchiga qarab sayt yoki admin panelni yigʻadi.
+**Vercel’ga joylash.** Admin panel sayt bilan birga yigʻiladi (`npm run build`), alohida loyiha kerak emas.
 
 ---
 

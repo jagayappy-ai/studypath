@@ -27,3 +27,6 @@ test-results
 playwright-report
 screenshots
 dist-admin
+
+# Cover photos are uploaded to Supabase Storage, not kept in git
+data/media/photos/

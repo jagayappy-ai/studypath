@@ -98,13 +98,13 @@ export async function signUp(tag: string, extra: Partial<TestUser> = {}): Promis
 }
 
 /**
- * The one-time token and 6-digit code that an email would carry, made
- * without sending the email. Open it as /auth/callback or /reset-password?token_hash=...
+ * The one-time token that an email link would carry, made without sending
+ * the email. Open it as /auth/callback or /reset-password?token_hash=...
  */
 export async function emailToken(
   type: 'recovery' | 'signup',
   user: TestUser,
-): Promise<{ tokenHash: string; type: string; code: string }> {
+): Promise<{ tokenHash: string; type: string }> {
   const { data, error } =
     type === 'recovery'
       ? await serverClient().auth.admin.generateLink({ type, email: user.email })
@@ -114,11 +114,7 @@ export async function emailToken(
           password: user.password,
         });
   if (error) throw error;
-  return {
-    tokenHash: data.properties.hashed_token,
-    type: data.properties.verification_type,
-    code: data.properties.email_otp,
-  };
+  return { tokenHash: data.properties.hashed_token, type: data.properties.verification_type };
 }
 
 /** Deletes one account by email, whether it was confirmed or not. */

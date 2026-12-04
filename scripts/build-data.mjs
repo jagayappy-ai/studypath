@@ -100,8 +100,9 @@ const hasFile = (dir, qid) => qid && existsSync(path(`data/media/${dir}/${qid}.w
 function media(qid, credits) {
   const out = {};
   if (hasFile('logos', qid)) out.logo = `logos/${qid}.webp`;
-  if (hasFile('photos', qid)) {
-    out.photo = `photos/${qid}.webp`;
+  const widths = qid ? credits[qid]?.photo?.widths : undefined;
+  if (widths?.length) {
+    out.photo = `photos/${qid}-${Math.max(...widths)}.webp`;
     const c = credits[qid]?.photo;
     if (c)
       out.photoCredit = {

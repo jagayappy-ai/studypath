@@ -4,6 +4,7 @@ import * as data from '@/services/userData';
 import { useAuth } from './auth';
 import { CollectionsContext, MAX_COMPARE } from './collections';
 import { useToast } from './toast';
+import { askForAccount } from '@/lib/accountPrompt';
 
 interface Lists {
   favorites: string[];
@@ -104,7 +105,7 @@ export function CollectionsProvider({ children }: { children: ReactNode }) {
 
   const toggleFavorite = useCallback(
     (id: string) => {
-      if (!userId) return;
+      if (!userId) return askForAccount();
       const saved = current.favorites.includes(id);
       change(
         (prev) => ({
@@ -128,7 +129,10 @@ export function CollectionsProvider({ children }: { children: ReactNode }) {
 
   const toggleCompare = useCallback(
     (id: string) => {
-      if (!userId) return false;
+      if (!userId) {
+        askForAccount();
+        return false;
+      }
       if (current.compare.includes(id)) {
         removeCompare(id);
         return true;

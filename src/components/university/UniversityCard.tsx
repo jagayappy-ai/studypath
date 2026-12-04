@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Users, type LucideIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { DegreeLevel, ProgramMatch, University } from '@/types';
 import { buttonClass } from '@/components/ui/buttonStyles';
@@ -15,6 +15,7 @@ import { foreignPlan } from '@/lib/admission';
 import { formatNumber, formatUsd } from '@/lib/format';
 import { CompareButton, SaveButton } from './CollectionButtons';
 import { RankBadge } from './RankBadge';
+import { UniversityAdminActions } from './AdminActions';
 
 export function TuitionValue({ university }: { university: University }) {
   const { t } = useTranslation();
@@ -40,7 +41,7 @@ export function TuitionValue({ university }: { university: University }) {
 function KeyFacts({ university: u }: { university: University }) {
   const { t } = useTranslation();
   const { locale } = useLocale();
-  const facts: { label: string; value: ReactNode }[] = [];
+  const facts: { label: string; value: ReactNode; icon?: LucideIcon }[] = [];
   if (u.scoreRange) {
     facts.push({
       label: t('card.contractScore', { year: u.scoreYear }),
@@ -55,13 +56,20 @@ function KeyFacts({ university: u }: { university: University }) {
   if (u.kind === 'branch') facts.push({ label: t('card.admission'), value: t('card.ownExam') });
   if (u.founded) facts.push({ label: t('common.founded'), value: u.founded });
   if (u.students)
-    facts.push({ label: t('common.students'), value: formatNumber(u.students, locale) });
+    facts.push({
+      label: t('common.students'),
+      value: formatNumber(u.students, locale),
+      icon: Users,
+    });
   if (facts.length === 0) return null;
   return (
     <dl className="border-line mt-4 grid grid-cols-2 gap-3 border-t pt-4 text-sm">
       {facts.slice(0, 2).map((f) => (
         <div key={f.label} className="min-w-0">
-          <dt className="text-muted truncate text-xs">{f.label}</dt>
+          <dt className="text-muted flex items-center gap-1 truncate text-xs">
+            {f.icon && <f.icon className="size-3.5 shrink-0" aria-hidden />}
+            {f.label}
+          </dt>
           <dd className="text-ink mt-0.5 font-semibold tabular-nums">{f.value}</dd>
         </div>
       ))}
@@ -154,6 +162,7 @@ export function UniversityCard({
           src={university.photo}
           alt={t('card.photoAlt', { name: title })}
           fallbackLabel={university.shortName ?? undefined}
+          sizes="(min-width: 1280px) 400px, (min-width: 640px) 50vw, 100vw"
           className="aspect-[16/9]"
         />
         <RankBadge university={university} className="absolute top-3 left-3" />
@@ -196,6 +205,7 @@ export function UniversityCard({
             <ArrowRight className="size-4" aria-hidden />
           </Link>
         </div>
+        <UniversityAdminActions id={university.id} name={title} compact className="mt-3" />
       </div>
     </article>
   );

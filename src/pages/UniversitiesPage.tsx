@@ -14,6 +14,7 @@ import { useUniversities } from '@/hooks/queries';
 import { useFilterParams } from '@/hooks/useFilterParams';
 import type { Section } from '@/types';
 import { useSeo } from '@/hooks/useSeo';
+import { AddUniversityButton } from '@/components/university/AdminActions';
 
 export default function UniversitiesPage({ section }: { section: Section }) {
   useSeo({ page: section === 'foreign' ? 'foreign' : 'local' });
@@ -46,7 +47,12 @@ export default function UniversitiesPage({ section }: { section: Section }) {
         }
         title={t(`sections.${section}.title`)}
         subtitle={t(`sections.${section}.subtitle`)}
-        aside={<NameSearch className="w-full md:w-96" />}
+        aside={
+          <div className="flex w-full flex-col gap-3 md:w-96">
+            <AddUniversityButton className="self-start md:self-end" />
+            <NameSearch className="w-full" />
+          </div>
+        }
       />
       <div className="container-page py-8">
         <FiltersLayout

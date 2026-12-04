@@ -21,17 +21,11 @@ export default defineConfig({
     baseURL: 'http://localhost:4173',
     ...devices['Desktop Chrome'],
   },
-  // Run `npm run build` and `npm run build:admin` first.
+  // Run `npm run build` first.
   webServer: [
     {
       command: 'npm run preview -- --port 4173 --strictPort',
       url: 'http://localhost:4173',
-      reuseExistingServer: !process.env.CI,
-      timeout: 120_000,
-    },
-    {
-      command: 'npm run preview:admin -- --port 4174 --strictPort',
-      url: 'http://localhost:4174',
       reuseExistingServer: !process.env.CI,
       timeout: 120_000,
     },

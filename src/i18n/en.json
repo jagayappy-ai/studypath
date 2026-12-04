@@ -16,7 +16,8 @@
     "logout": "Log out",
     "account": "Account: {{name}}",
     "accountMenu": "Account menu",
-    "checker": "Can I get in?"
+    "checker": "Can I get in?",
+    "register": "Sign up"
   },
   "theme": {
     "toLight": "Switch to day mode",
@@ -717,9 +718,7 @@
       "haveAccount": "Already have an account?",
       "login": "Log in",
       "loginInstead": "Go to the login page.",
-      "exists": "An account with this email already exists.",
-      "existsUnconfirmed": "This email is registered but not confirmed yet.",
-      "sendCode": "Send a new code"
+      "exists": "An account with this email already exists."
     },
     "notice": {
       "deleted": "Your account and all your data have been deleted."
@@ -756,12 +755,7 @@
       "notConfigured": "The site is not configured: the Supabase address or key is missing. Signing in does not work.",
       "emailNotConfirmed": "Your email is not confirmed yet. Open the email we sent you and click the link.",
       "disposableEmail": "Temporary (disposable) email addresses are not accepted. Please use an address you use every day.",
-      "linkExpired": "This link has expired or has already been used.",
-      "emailNoDomain": "This email address does not exist. Please check it and type it again.",
-      "codeWrong": "Wrong code. Enter the 6-digit code from the email again.",
-      "codeExpired": "This code has expired (10 minutes). Ask for a new one.",
-      "tooManyAttempts": "Too many attempts. Wait a few minutes and try again.",
-      "emailUnconfirmed": "This email is registered but not confirmed yet."
+      "linkExpired": "This link has expired or has already been used."
     },
     "email": {
       "resend": "Resend email",
@@ -771,18 +765,17 @@
     },
     "checkEmail": {
       "title": "Check your email",
-      "text": "We sent a 6-digit code to this address. Enter it here to activate your account. The code works for 10 minutes.",
+      "text": "To activate your account, we sent a link to this address. Open the email and click the link.",
       "change": "Change email",
-      "toLogin": "Go to login",
-      "loginText": "Your account is not confirmed yet. We sent a new 6-digit code to this address. Enter it here."
+      "toLogin": "Go to login"
     },
     "forgot": {
       "title": "Forgot your password?",
-      "subtitle": "Enter the email of your account. We will send you a 6-digit code to reset your password.",
-      "submit": "Send code",
+      "subtitle": "Enter the email of your account. We will send you a link to reset your password.",
+      "submit": "Send link",
       "loading": "Sending…",
       "sentTitle": "Email sent",
-      "sentText": "If this email is registered, we have sent a 6-digit code to it. Enter the code and your new password. The code works for 10 minutes.",
+      "sentText": "If this email is registered, we have sent a message. Use the link in it to set a new password.",
       "remembered": "Remembered your password?"
     },
     "reset": {
@@ -804,12 +797,6 @@
       "resendLabel": "Email",
       "confirmed": "Your email is confirmed. Welcome!",
       "emailChanged": "Your new email address is confirmed."
-    },
-    "code": {
-      "label": "6-digit code from the email",
-      "digit": "Code digit {{n}}",
-      "checking": "Checking the code…",
-      "required": "Enter the full 6-digit code from the email."
     }
   },
   "profile": {
@@ -1347,7 +1334,8 @@
       "countries": "Countries",
       "fields": "Fields and professions",
       "users": "Users",
-      "sync": "Data sync"
+      "sync": "Data sync",
+      "roadmap": "Preparation roadmap"
     },
     "login": {
       "title": "Sign in to the admin panel",
@@ -1355,7 +1343,7 @@
     },
     "denied": {
       "title": "Access denied",
-      "text": "This account is not an administrator. Signing you out."
+      "text": "This account is not an administrator."
     },
     "common": {
       "add": "Add",
@@ -1435,7 +1423,9 @@
       "feeMax": "Contract (UZS) to",
       "sourceText": "Say where the data comes from. If the source is not official, leave the box unticked: the site will mark it as unverified.",
       "factsVerified": "Figures (students, year, price) are checked",
-      "saveHint": "A saved university is not changed by the automatic sync."
+      "saveHint": "A saved university is not changed by the automatic sync.",
+      "photoHint": "At least 1600px wide. Converted to WebP.",
+      "photoTooSmall": "The image is too small ({{width}}px). Upload one at least 1600px wide."
     },
     "countries": {
       "title": "Countries",
@@ -1552,6 +1542,113 @@
       "search": "Search domains",
       "invalid": "Enter a valid domain, for example: tempmail.com",
       "exists": "This domain is already on the list."
+    },
+    "toSite": "Go to the site",
+    "roadmap": {
+      "text": "Grade-by-grade preparation plan, separate for Uzbekistan and abroad.",
+      "stage": "Stage",
+      "position": "Order",
+      "stepTitle": "Title",
+      "stepBody": "Text"
     }
+  },
+  "accountPrompt": {
+    "title": "Sign up to see the full information about this university",
+    "register": "Sign up",
+    "login": "Log in",
+    "close": "Close"
+  },
+  "adminActions": {
+    "add": "Add university",
+    "confirmTitle": "Delete this university?",
+    "confirmText": "“{{name}}” and all its data will be deleted. This cannot be undone."
+  },
+  "achievements": {
+    "sectionTitle": "My achievements",
+    "sectionText": "Test scores, certificates and olympiads. Only you can see them.",
+    "empty": "No achievements yet.",
+    "add": "Add achievement",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "yesDelete": "Yes, delete",
+    "kind": "Type",
+    "score": "Score",
+    "subject": "Subject",
+    "level": "Grade",
+    "olympiadLevel": "Level",
+    "place": "Place",
+    "placeN": "Place {{place}}",
+    "title": "Name",
+    "date": "Date",
+    "scoreRange": "The score must be between {{min}} and {{max}}.",
+    "fillAll": "Fill in all fields.",
+    "kinds": {
+      "ielts": "IELTS",
+      "toefl": "TOEFL iBT",
+      "duolingo": "Duolingo English Test",
+      "sat": "SAT",
+      "act": "ACT",
+      "national_cert": "National certificate",
+      "gpa": "School certificate average",
+      "dtm": "DTM practice score",
+      "olympiad": "Olympiad",
+      "other": "Other certificate"
+    },
+    "olympiadLevels": {
+      "school": "School",
+      "district": "District",
+      "region": "Region",
+      "national": "National",
+      "international": "International"
+    }
+  },
+  "myMatches": {
+    "title": "Universities I can get into",
+    "text": "Universities whose verified requirements match your achievements, best match first.",
+    "needAchievements": "Add your achievements above to see the list.",
+    "none": "No university matches your achievements yet."
+  },
+  "canApply": {
+    "title": "Can I apply?",
+    "button": "Check",
+    "noAchievements": "Add your achievements first to compare.",
+    "addAchievements": "Add achievements",
+    "noRequirements": "This university has no verified requirements. Check its official website.",
+    "missing": "{{test}} {{need}} needed, you have none",
+    "short": "{{test}} {{need}} needed, you have {{have}}",
+    "enough": "{{test}} {{need}} needed, you have {{have}}",
+    "verdict": {
+      "yes": "Good match",
+      "close": "A little short",
+      "no": "Not a match"
+    },
+    "tests": {
+      "ielts": "IELTS",
+      "toefl": "TOEFL",
+      "duolingo": "Duolingo",
+      "sat": "SAT",
+      "act": "ACT",
+      "gpa": "School average",
+      "dtm": "DTM score"
+    }
+  },
+  "roadmap": {
+    "title": "How to prepare",
+    "subtitle": "A short plan, grade by grade.",
+    "track": "Where",
+    "tracks": {
+      "uzbekistan": "In Uzbekistan",
+      "abroad": "Abroad"
+    },
+    "stages": {
+      "grade8": "Grade 8",
+      "grade9": "Grade 9",
+      "grade10": "Grade 10",
+      "grade11": "Grade 11"
+    },
+    "focus": "School subjects to focus on",
+    "late": "Am I too late?"
   }
 }

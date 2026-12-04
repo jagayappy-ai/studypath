@@ -1,6 +1,8 @@
 // Downloads official logos (Wikidata P154) and campus photos (P18) from
-// Wikimedia Commons, converts them to small WebP files in data/media/logos and
-// data/media/photos (uploaded to Supabase Storage by sync-supabase.mjs), and records the author and licence of every photo.
+// Wikimedia Commons and converts them to WebP in data/media (uploaded to
+// Supabase Storage by sync-supabase.mjs), with the author and licence of every
+// photo. Photos are kept only when the original is at least 1600px wide, and
+// are stored in several widths for srcset: photos/<qid>-<width>.webp.
 import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import sharp from 'sharp';
 import { getBuffer, getJson, mapLimit, sleep } from './lib/http.mjs';
@@ -11,6 +13,8 @@ const OUT = `${RAW}/media.json`;
 const COMMONS = 'https://commons.wikimedia.org/w/api.php';
 const LOGO_DIR = path('data/media/logos');
 const PHOTO_DIR = path('data/media/photos');
+const PHOTO_WIDTHS = [640, 1280, 1920, 2560];
+const MIN_PHOTO_WIDTH = 1600;
 
 const stripHtml = (s) =>
   (s ?? '')
@@ -27,7 +31,7 @@ async function imageInfo(files, width) {
   const out = {};
   for (let i = 0; i < files.length; i += 50) {
     const batch = files.slice(i, i + 50);
-    const url = `${COMMONS}?action=query&format=json&formatversion=2&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=${width}&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`;
+    const url = `${COMMONS}?action=query&format=json&formatversion=2&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=${width}&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`;
     const json = await getJson(url);
     const normalized = Object.fromEntries(
       (json.query?.normalized ?? []).map((n) => [n.to, n.from]),
@@ -39,6 +43,7 @@ async function imageInfo(files, width) {
       const meta = info.extmetadata ?? {};
       out[title.replace(/^File:/, '')] = {
         thumb: info.thumburl ?? info.url,
+        width: info.width,
         page: info.descriptionurl,
         author: stripHtml(meta.Artist?.value).slice(0, 120) || null,
         license: stripHtml(meta.LicenseShortName?.value) || null,
@@ -50,21 +55,38 @@ async function imageInfo(files, width) {
   return out;
 }
 
-async function convert(kind, qid, url) {
-  const input = await getBuffer(url, { timeout: 60_000 });
-  const image = sharp(input, { density: 144 }).rotate();
-  const out =
-    kind === 'logo'
-      ? await image
-          .resize(160, 160, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
-          .webp({ quality: 82, alphaQuality: 90 })
-          .toBuffer()
-      : await image
-          .resize(720, 480, { fit: 'cover', position: 'attention' })
-          .webp({ quality: 58 })
-          .toBuffer();
-  writeFileSync(`${kind === 'logo' ? LOGO_DIR : PHOTO_DIR}/${qid}.webp`, out);
+/** Widths a photo is stored in: the standard ones, capped at the original width. */
+const photoWidths = (original) => [...new Set(PHOTO_WIDTHS.map((w) => Math.min(w, original)))];
+
+async function convert(kind, qid, url, width) {
+  const input = await getBuffer(url, { timeout: 120_000 });
+  if (kind === 'logo') {
+    const out = await sharp(input, { density: 144 })
+      .rotate()
+      .resize(160, 160, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
+      .webp({ quality: 82, alphaQuality: 90 })
+      .toBuffer();
+    writeFileSync(`${LOGO_DIR}/${qid}.webp`, out);
+    await sleep(150);
+    return undefined;
+  }
+  const real = (await sharp(input).rotate().metadata()).width ?? width;
+  if (!real || real < MIN_PHOTO_WIDTH) throw new Error(`too small (${real}px)`);
+  const widths = photoWidths(Math.min(real, width ?? real));
+  for (const w of widths) {
+    const out = await sharp(input)
+      .rotate()
+      .resize(w, Math.round((w * 9) / 16), {
+        fit: 'cover',
+        position: 'attention',
+        withoutEnlargement: true,
+      })
+      .webp({ quality: 85, effort: 5 })
+      .toBuffer();
+    writeFileSync(`${PHOTO_DIR}/${qid}-${w}.webp`, out);
+  }
   await sleep(150);
+  return widths;
 }
 
 export async function run() {
@@ -88,29 +110,32 @@ export async function run() {
       .filter((w) => w.file);
     const info = await imageInfo(
       [...new Set(wanted.map((w) => w.file))],
-      kind === 'logo' ? 320 : 960,
+      kind === 'logo' ? 320 : 3840,
     );
     await mapLimit(wanted, 4, async ({ qid, file }) => {
       const before = previous.items[qid]?.[kind];
       const meta = info[file];
-      // Unchanged file already on disk: keep it.
-      if (before?.file === file && existsSync(`${dir}/${qid}.webp`)) {
+      // Unchanged file already processed (photos are already in storage): keep it.
+      const done = kind === 'logo' ? existsSync(`${dir}/${qid}.webp`) : !!before?.widths;
+      if (before?.file === file && done) {
         (items[qid] ??= {})[kind] = before;
         return;
       }
       if (!meta) return;
+      if (kind === 'photo' && (meta.width ?? 0) < MIN_PHOTO_WIDTH) return;
       try {
-        await convert(kind, qid, meta.thumb);
-        (items[qid] ??= {})[kind] = { file, ...meta, thumb: undefined };
+        const widths = await convert(kind, qid, meta.thumb, meta.width);
+        (items[qid] ??= {})[kind] = { file, ...meta, thumb: undefined, width: undefined, widths };
       } catch (error) {
         failures.push(`${kind} ${qid}: ${error.message}`);
-        if (before && existsSync(`${dir}/${qid}.webp`)) (items[qid] ??= {})[kind] = before;
+        if (before && done) (items[qid] ??= {})[kind] = before;
       }
     });
-    // Remove images that are no longer used.
-    for (const [qid, entry] of Object.entries(previous.items)) {
-      if (entry[kind] && !items[qid]?.[kind]) rmSync(`${dir}/${qid}.webp`, { force: true });
-    }
+    // Remove logos that are no longer used.
+    if (kind === 'logo')
+      for (const [qid, entry] of Object.entries(previous.items)) {
+        if (entry.logo && !items[qid]?.logo) rmSync(`${dir}/${qid}.webp`, { force: true });
+      }
   }
   const sorted = Object.fromEntries(
     Object.entries(items).sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true })),

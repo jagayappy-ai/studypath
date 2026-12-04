@@ -14,11 +14,11 @@ const MIN_LOADER_MS = 700;
 /**
  * Sign-out with a confirmation dialog. After "Chiqish" a full-screen loader
  * covers the page while the session ends and the visitor is taken to
- * /login (or redirectTo), so no signed-in page shows in between.
+ * the home page (or redirectTo), so no signed-in page shows in between.
  */
 export function LogoutProvider({
   children,
-  redirectTo = '/login',
+  redirectTo = '/',
 }: {
   children: ReactNode;
   redirectTo?: string;

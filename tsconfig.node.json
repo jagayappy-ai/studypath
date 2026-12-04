@@ -22,7 +22,6 @@
   },
   "include": [
     "vite.config.ts",
-    "vite.admin.config.ts",
     "playwright.config.ts",
     "playwright.live.config.ts",
     "tests"

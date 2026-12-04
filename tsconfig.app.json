@@ -31,8 +31,5 @@
       "vite/client"
     ]
   },
-  "include": [
-    "src",
-    "admin/src"
-  ]
+  "include": ["src"]
 }

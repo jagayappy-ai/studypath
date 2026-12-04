@@ -1,7 +1,6 @@
 import { ExternalLink } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { BranchAdmission, University } from '@/types';
-import { SourceNote } from '@/components/ui/SourceNote';
 import { useLocale } from '@/hooks/useLocale';
 import { branchPlan } from '@/lib/admission';
 import { formatDate, formatNumber, formatUsd } from '@/lib/format';
@@ -76,7 +75,6 @@ export function BranchHowTo({ university: u }: { university: University }) {
           )}
         </div>
       </div>
-      <SourceNote approximate website={u.website} className="mt-6" />
     </section>
   );
 }

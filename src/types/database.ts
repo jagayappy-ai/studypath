@@ -33,6 +33,49 @@ export type Database = {
         };
         Relationships: [];
       };
+      achievements: {
+        Row: {
+          created_at: string;
+          id: string;
+          kind: string;
+          level: string | null;
+          place: number | null;
+          score: number | null;
+          subject: string | null;
+          taken_on: string | null;
+          title: string | null;
+          updated_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          id?: string;
+          kind: string;
+          level?: string | null;
+          place?: number | null;
+          score?: number | null;
+          subject?: string | null;
+          taken_on?: string | null;
+          title?: string | null;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Update: {
+          created_at?: string;
+          id?: string;
+          kind?: string;
+          level?: string | null;
+          place?: number | null;
+          score?: number | null;
+          subject?: string | null;
+          taken_on?: string | null;
+          title?: string | null;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       admins: {
         Row: {
           created_at: string;
@@ -813,6 +856,40 @@ export type Database = {
             referencedColumns: ['id'];
           },
         ];
+      };
+      roadmap_steps: {
+        Row: {
+          body: NonNullable<Json>;
+          id: string;
+          position: number;
+          source_url: string | null;
+          stage: string;
+          title: NonNullable<Json>;
+          track: string;
+          updated_at: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          body: NonNullable<Json>;
+          id?: string;
+          position?: number;
+          source_url?: string | null;
+          stage: string;
+          title: NonNullable<Json>;
+          track: string;
+          updated_at?: string;
+        };
+        Update: {
+          body?: NonNullable<Json>;
+          id?: string;
+          position?: number;
+          source_url?: string | null;
+          stage?: string;
+          title?: NonNullable<Json>;
+          track?: string;
+          updated_at?: string;
+        };
+        Relationships: [];
       };
       saved_searches: {
         Row: {

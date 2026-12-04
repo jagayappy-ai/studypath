@@ -16,7 +16,8 @@
     "logout": "Chiqish",
     "account": "Hisob: {{name}}",
     "accountMenu": "Hisob menyusi",
-    "checker": "Kira olamanmi?"
+    "checker": "Kira olamanmi?",
+    "register": "Roʻyxatdan oʻtish"
   },
   "theme": {
     "toLight": "Kunduzgi rejimga oʻtish",
@@ -587,7 +588,7 @@
     "whyTitle": "Nega yaratdik",
     "whyText": "Qabul haqidagi maʼlumotlar turli tillardagi oʻnlab saytlarga sochilib ketgan. Talabalar vaqt yoʻqotadi va muddatlarni oʻtkazib yuboradi — chunki hech kim hammasini bir joyga yigʻmagan. StudyPath ballar, hujjatlar, muddatlar, narxlar va stipendiyalarni oʻzbek, rus va ingliz tillarida bitta tushunarli koʻrinishda jamlaydi.",
     "dataTitle": "Maʼlumotlar qayerdan olinadi",
-    "dataText": "Oʻzbekistondagi universitetlar, yoʻnalishlar, test fanlari, kvotalar, kontrakt narxlari va oʻtish ballari Bilim va malakalarni baholash agentligining rasmiy portalidan (my.uzbmb.uz) olinadi. Xorijdagi universitetlar haqidagi faktlar (tashkil etilgan yil, talabalar soni, sayt, logotip, surat) Wikidata va Wikimedia Commons'dan olinadi. Maʼlumotlar har oy, qabul mavsumida (iyul–sentabr) esa har kuni avtomatik yangilanadi.",
+    "dataText": "Oʻzbekistondagi universitetlar, yoʻnalishlar, test fanlari, kvotalar, kontrakt narxlari va oʻtish ballari Bilim va malakalarni baholash agentligining rasmiy portalidan (my.uzbmb.uz) olinadi. Xorijdagi universitetlar haqidagi faktlar (tashkil etilgan yil, talabalar soni, sayt, logotip, surat) Wikidata va Wikimedia Commonsʼdan olinadi. Maʼlumotlar har oy, qabul mavsumida (iyul–sentabr) esa har kuni avtomatik yangilanadi.",
     "disclaimerTitle": "Albatta qayta tekshiring",
     "disclaimerText": "Qoidalar va raqamlar har yili oʻzgaradi. StudyPath’dan boshlangʻich nuqta sifatida foydalaning va topshirishdan oldin har doim universitetning rasmiy saytida tekshiring.",
     "next": "Keyingi rejalar",
@@ -599,7 +600,7 @@
       "wikidata": "Nomlar, shahar, tashkil etilgan yil, talabalar soni va rasmiy sayt.",
       "media": "Rasmiy logotiplar va kampus suratlari, muallif va litsenziya bilan.",
       "rates": "Soʻmni dollarga aylantirish uchun Markaziy bank kursi.",
-      "hipolabs": "Wikidata'da sayti boʻlmagan universitetlar uchun sayt manzili va global katalog.",
+      "hipolabs": "Wikidata’da sayti boʻlmagan universitetlar uchun sayt manzili va global katalog.",
       "scorecard": "AQShdagi universitetlar: qabul foizi, SAT/ACT oraligʻi, oʻqish narxi va dasturlar roʻyxati."
     },
     "approxText": "Rasmiy manbasi yoʻq qiymatlar “tekshirilmagan” deb belgilangan: xorijiy universitetlarning IELTS talablari, AQShdan tashqaridagi oʻqish narxi va qabul foizi, muddatlar va stipendiyalar, xalqaro filiallarning talablari. Ular qoʻlda yigʻilgan — topshirishdan oldin rasmiy saytda tekshiring. Reyting koʻrsatilmaydi, chunki uning ochiq rasmiy manbasi yoʻq. Grant oʻtish ballari manbada eʼlon qilinmaydi, shuning uchun koʻrsatilmaydi."
@@ -717,9 +718,7 @@
       "haveAccount": "Hisobingiz bormi?",
       "login": "Kirish",
       "loginInstead": "Kirish sahifasiga oʻting.",
-      "exists": "Bu email bilan akkaunt allaqachon mavjud.",
-      "existsUnconfirmed": "Bu email roʻyxatdan oʻtgan, lekin tasdiqlanmagan.",
-      "sendCode": "Yangi kod yuborish"
+      "exists": "Bu email bilan akkaunt allaqachon mavjud."
     },
     "notice": {
       "deleted": "Hisobingiz va barcha maʼlumotlaringiz oʻchirildi."
@@ -756,12 +755,7 @@
       "notConfigured": "Sayt sozlanmagan: Supabase manzili yoki kaliti berilmagan. Hisobga kirish ishlamaydi.",
       "emailNotConfirmed": "Elektron pochtangiz hali tasdiqlanmagan. Pochtangizga yuborilgan xatdagi havolani bosing.",
       "disposableEmail": "Vaqtinchalik (bir martalik) pochta manzillari qabul qilinmaydi. Doimiy foydalanadigan pochtangizni kiriting.",
-      "linkExpired": "Bu havolaning muddati oʻtgan yoki u allaqachon ishlatilgan.",
-      "emailNoDomain": "Bu pochta manzili mavjud emas. Manzilni tekshirib, qayta yozing.",
-      "codeWrong": "Kod notoʻgʻri. Xatdagi 6 xonali kodni qayta kiriting.",
-      "codeExpired": "Kodning muddati tugagan (10 daqiqa). Yangi kod soʻrang.",
-      "tooManyAttempts": "Juda koʻp urinish boʻldi. Bir necha daqiqa kutib, qayta urinib koʻring.",
-      "emailUnconfirmed": "Bu email roʻyxatdan oʻtgan, lekin tasdiqlanmagan."
+      "linkExpired": "Bu havolaning muddati oʻtgan yoki u allaqachon ishlatilgan."
     },
     "email": {
       "resend": "Xatni qayta yuborish",
@@ -771,18 +765,17 @@
     },
     "checkEmail": {
       "title": "Pochtangizni tekshiring",
-      "text": "Quyidagi manzilga 6 xonali kod yubordik. Hisobni faollashtirish uchun kodni shu yerga kiriting. Kod 10 daqiqa amal qiladi.",
+      "text": "Hisobni faollashtirish uchun quyidagi manzilga havola yubordik. Xatni oching va havolani bosing.",
       "change": "Pochta manzilini oʻzgartirish",
-      "toLogin": "Kirish sahifasiga oʻtish",
-      "loginText": "Hisobingiz hali tasdiqlanmagan. Quyidagi manzilga yangi 6 xonali kod yubordik. Kodni shu yerga kiriting."
+      "toLogin": "Kirish sahifasiga oʻtish"
     },
     "forgot": {
       "title": "Parolni unutdingizmi?",
-      "subtitle": "Hisobingiz elektron pochtasini kiriting. Parolni tiklash uchun 6 xonali kod yuboramiz.",
-      "submit": "Kod yuborish",
+      "subtitle": "Hisobingiz elektron pochtasini kiriting. Parolni tiklash havolasini yuboramiz.",
+      "submit": "Havolani yuborish",
       "loading": "Yuborilmoqda…",
       "sentTitle": "Xat yuborildi",
-      "sentText": "Agar bu email roʻyxatdan oʻtgan boʻlsa, unga 6 xonali kod yuborildi. Kodni va yangi parolni kiriting. Kod 10 daqiqa amal qiladi.",
+      "sentText": "Agar bu email roʻyxatdan oʻtgan boʻlsa, xat yuborildi. Xatdagi havola orqali yangi parol oʻrnating.",
       "remembered": "Parolni esladingizmi?"
     },
     "reset": {
@@ -804,12 +797,6 @@
       "resendLabel": "Elektron pochta",
       "confirmed": "Pochtangiz tasdiqlandi. Xush kelibsiz!",
       "emailChanged": "Yangi pochta manzilingiz tasdiqlandi."
-    },
-    "code": {
-      "label": "Xatdagi 6 xonali kod",
-      "digit": "Kodning {{n}}-raqami",
-      "checking": "Kod tekshirilmoqda…",
-      "required": "Xatdagi 6 xonali kodni toʻliq kiriting."
     }
   },
   "profile": {
@@ -1345,32 +1332,33 @@
       "dashboard": "Bosh sahifa",
       "universities": "Universitetlar",
       "countries": "Davlatlar",
-      "fields": "Yo'nalishlar va kasblar",
+      "fields": "Yoʻnalishlar va kasblar",
       "users": "Foydalanuvchilar",
-      "sync": "Ma'lumot yangilash"
+      "sync": "Maʼlumot yangilash",
+      "roadmap": "Tayyorgarlik rejasi"
     },
     "login": {
       "title": "Admin panelga kirish",
-      "subtitle": "Faqat administratorlar uchun. Oddiy hisob bilan kirib bo'lmaydi."
+      "subtitle": "Faqat administratorlar uchun. Oddiy hisob bilan kirib boʻlmaydi."
     },
     "denied": {
-      "title": "Ruxsat yo'q",
-      "text": "Bu hisob administrator emas. Hisobdan chiqarilyapsiz."
+      "title": "Ruxsat yoʻq",
+      "text": "Bu hisob administrator emas."
     },
     "common": {
-      "add": "Qo'shish",
+      "add": "Qoʻshish",
       "save": "Saqlash",
       "cancel": "Bekor qilish",
       "edit": "Tahrirlash",
-      "delete": "O'chirish",
+      "delete": "Oʻchirish",
       "remove": "Olib tashlash",
       "sure": "Ishonchingiz komilmi?",
-      "yesDelete": "Ha, o'chirish",
-      "no": "Yo'q",
+      "yesDelete": "Ha, oʻchirish",
+      "no": "Yoʻq",
       "upload": "Rasm yuklash",
       "tooBig": "Fayl 5 MB dan katta",
       "saved": "Saqlandi",
-      "deleted": "O'chirildi",
+      "deleted": "Oʻchirildi",
       "name": "Nomi",
       "search": "Qidirish",
       "all": "Hammasi",
@@ -1378,7 +1366,7 @@
       "actions": "Amallar",
       "nothing": "Hech narsa topilmadi",
       "notFound": "Topilmadi",
-      "required": "\"{{field}}\" maydonini to'ldiring",
+      "required": "\"{{field}}\" maydonini toʻldiring",
       "source": "Manba",
       "sourceName": "Manba nomi",
       "sourceUrl": "Manba havolasi",
@@ -1387,11 +1375,11 @@
     },
     "dashboard": {
       "title": "Bosh sahifa",
-      "text": "Bazadagi ma'lumotlar haqida qisqacha.",
+      "text": "Bazadagi maʼlumotlar haqida qisqacha.",
       "users": "Foydalanuvchilar",
       "universities": "Universitetlar",
       "foreign": "Xorijiy",
-      "local": "O'zbekistondagi",
+      "local": "Oʻzbekistondagi",
       "programs": "Dasturlar",
       "countries": "Davlatlar",
       "unverified": "Tekshirilmagan",
@@ -1400,23 +1388,23 @@
     },
     "universities": {
       "title": "Universitetlar",
-      "text": "Qidiring, tahrirlang yoki yangi universitet qo'shing.",
+      "text": "Qidiring, tahrirlang yoki yangi universitet qoʻshing.",
       "count": "{{n}} ta universitet",
       "count_one": "{{n}} ta universitet",
       "count_other": "{{n}} ta universitet",
-      "add": "Universitet qo'shish",
-      "search": "Nomi bo'yicha qidirish",
+      "add": "Universitet qoʻshish",
+      "search": "Nomi boʻyicha qidirish",
       "allCountries": "Barcha davlatlar",
-      "section": "Bo'lim",
+      "section": "Boʻlim",
       "edited": "Admin tahrirlagan",
-      "back": "Universitetlar ro'yxati",
-      "newText": "Ma'lumotlarni to'ldiring va saqlang. Keyin dasturlar va talablarni qo'shishingiz mumkin.",
+      "back": "Universitetlar roʻyxati",
+      "newText": "Maʼlumotlarni toʻldiring va saqlang. Keyin dasturlar va talablarni qoʻshishingiz mumkin.",
       "names": "Nomlar",
       "mainName": "Asosiy nom",
-      "mainNameHint": "Rasmiy nomi, saytda shu ko'rinadi",
+      "mainNameHint": "Rasmiy nomi, saytda shu koʻrinadi",
       "shortName": "Qisqa nomi",
       "place": "Joylashuv",
-      "addCity": "Shahar qo'shish",
+      "addCity": "Shahar qoʻshish",
       "links": "Havolalar",
       "website": "Rasmiy sayt",
       "admissionsUrl": "Qabul sahifasi",
@@ -1425,67 +1413,69 @@
       "logo": "Logotip",
       "photo": "Rasm",
       "description": "Tavsif",
-      "study": "O'qish haqida",
+      "study": "Oʻqish haqida",
       "founded": "Tashkil topgan yil",
       "students": "Talabalar soni",
       "acceptance": "Qabul foizi",
       "tuitionMin": "Kontrakt (USD) dan",
       "tuitionMax": "Kontrakt (USD) gacha",
-      "feeMin": "Kontrakt (so'm) dan",
-      "feeMax": "Kontrakt (so'm) gacha",
-      "sourceText": "Ma'lumot qayerdan olinganini yozing. Rasmiy manba bo'lmasa, belgini qo'ymang: saytda \"tekshirilmagan\" deb ko'rinadi.",
+      "feeMin": "Kontrakt (soʻm) dan",
+      "feeMax": "Kontrakt (soʻm) gacha",
+      "sourceText": "Maʼlumot qayerdan olinganini yozing. Rasmiy manba boʻlmasa, belgini qoʻymang: saytda \"tekshirilmagan\" deb koʻrinadi.",
       "factsVerified": "Raqamlar (talabalar, yil, narx) tekshirilgan",
-      "saveHint": "Saqlangan universitet avtomatik yangilanishda o'zgarmaydi."
+      "saveHint": "Saqlangan universitet avtomatik yangilanishda oʻzgarmaydi.",
+      "photoHint": "Kengligi kamida 1600px boʻlgan rasm. WebP formatiga oʻtkaziladi.",
+      "photoTooSmall": "Rasm juda kichik ({{width}}px). Kengligi kamida 1600px boʻlgan rasm yuklang."
     },
     "countries": {
       "title": "Davlatlar",
       "text": "Davlat nomlari va bayroqlari.",
-      "add": "Davlat qo'shish",
+      "add": "Davlat qoʻshish",
       "edit": "Davlatni tahrirlash",
       "code": "Kod",
       "codeHint": "2 ta lotin harf, masalan DE",
       "flag": "Bayroq",
-      "inUse": "Bu davlatda universitetlar bor, avval ularni o'chiring yoki boshqa davlatga o'tkazing."
+      "inUse": "Bu davlatda universitetlar bor, avval ularni oʻchiring yoki boshqa davlatga oʻtkazing."
     },
     "requirements": {
       "title": "Qabul talablari",
-      "text": "Imtihonlar, minimal ballar, hujjatlar va muddatlar. Admin yozgan qiymatlar saytda birinchi ko'rsatiladi.",
-      "none": "Hali talablar yo'q.",
+      "text": "Imtihonlar, minimal ballar, hujjatlar va muddatlar. Admin yozgan qiymatlar saytda birinchi koʻrsatiladi.",
+      "none": "Hali talablar yoʻq.",
       "new": "Yangi talablar",
       "copy": "Nusxa olib tahrirlash",
-      "noScores": "Ballar ko'rsatilmagan",
+      "noScores": "Ballar koʻrsatilmagan",
       "counts": "{{docs}} hujjat, {{dates}} muddat",
-      "internalExam": "Universitetning o'z imtihoni bor",
+      "internalExam": "Universitetning oʻz imtihoni bor",
       "subjects": "DTM fanlari",
       "documents": "Kerakli hujjatlar",
       "deadlines": "Muddatlar",
       "deadlineType": "Muddat turi",
       "date": "Sana",
-      "addDeadline": "Muddat qo'shish",
+      "addDeadline": "Muddat qoʻshish",
       "notes": "Izoh"
     },
     "programs": {
-      "title": "Dasturlar va o'tish ballari",
-      "text": "Bakalavr va magistratura dasturlari, narxlar va o'tish ballari.",
-      "textLocal": "DTM yo'nalishlari avtomatik yangilanadi; ularga faqat o'tish ballarini qo'shish mumkin. O'zingiz qo'shgan dasturlarni to'liq tahrirlash mumkin.",
-      "none": "Dasturlar yo'q.",
+      "title": "Dasturlar va oʻtish ballari",
+      "text": "Bakalavr va magistratura dasturlari, narxlar va oʻtish ballari.",
+      "textLocal": "DTM yoʻnalishlari avtomatik yangilanadi; ularga faqat oʻtish ballarini qoʻshish mumkin. Oʻzingiz qoʻshgan dasturlarni toʻliq tahrirlash mumkin.",
+      "none": "Dasturlar yoʻq.",
       "name": "Dastur nomi",
       "duration": "Davomiyligi (yil)",
       "tuitionUsd": "Yillik narx (USD)",
-      "contractFee": "Kontrakt (so'm)",
-      "grantQuota": "Grant o'rinlari",
-      "scores": "O'tish ballari",
+      "contractFee": "Kontrakt (soʻm)",
+      "grantQuota": "Grant oʻrinlari",
+      "scores": "Oʻtish ballari",
       "year": "Yil",
       "grant": "Grant",
       "contract": "Kontrakt",
-      "delete": "Dasturni o'chirish",
-      "needField": "Kamida bitta yo'nalishni tanlang.",
-      "syncedText": "Bu dastur \"{{source}}\" dan avtomatik olinadi va har yangilanishda yangilanadi. O'tish ballarini qo'shishingiz mumkin."
+      "delete": "Dasturni oʻchirish",
+      "needField": "Kamida bitta yoʻnalishni tanlang.",
+      "syncedText": "Bu dastur \"{{source}}\" dan avtomatik olinadi va har yangilanishda yangilanadi. Oʻtish ballarini qoʻshishingiz mumkin."
     },
     "fields": {
-      "title": "Yo'nalishlar va kasblar",
-      "text": "Ta'lim yo'nalishlari va ularga bog'langan kasblar.",
-      "fields": "Yo'nalishlar",
+      "title": "Yoʻnalishlar va kasblar",
+      "text": "Taʼlim yoʻnalishlari va ularga bogʻlangan kasblar.",
+      "fields": "Yoʻnalishlar",
       "professions": "Kasblar",
       "professionCount": "{{count}} ta kasb",
       "professionCount_one": "{{count}} ta kasb",
@@ -1493,22 +1483,22 @@
       "about": "Qisqacha",
       "subjects": "Maktab fanlari",
       "exams": "Xorij uchun imtihonlar",
-      "keyword": "Universitetlar katalogi uchun kalit so'z",
+      "keyword": "Universitetlar katalogi uchun kalit soʻz",
       "sort": "Tartib raqami",
       "professionNames": "Kasb nomlari",
       "commaHint": "Bir nechta nomni vergul bilan ajrating",
-      "linkedFields": "Bog'langan yo'nalishlar"
+      "linkedFields": "Bogʻlangan yoʻnalishlar"
     },
     "users": {
       "title": "Foydalanuvchilar",
-      "text": "Ro'yxatdan o'tgan foydalanuvchilar (faqat ko'rish).",
+      "text": "Roʻyxatdan oʻtgan foydalanuvchilar (faqat koʻrish).",
       "count": "{{count}} ta foydalanuvchi",
       "count_one": "{{count}} ta foydalanuvchi",
       "count_other": "{{count}} ta foydalanuvchi",
       "search": "Ism yoki email",
       "name": "Ism",
       "email": "Email",
-      "joined": "Ro'yxatdan o'tgan",
+      "joined": "Roʻyxatdan oʻtgan",
       "lastSeen": "Oxirgi kirish",
       "saved": "Saqlanganlar",
       "show": "Koʻrsatish",
@@ -1516,20 +1506,20 @@
       "unconfirmed": "Tasdiqlanmagan"
     },
     "sync": {
-      "title": "Ma'lumot yangilash",
-      "text": "DTM, College Scorecard, Wikidata, Hipolabs va Markaziy bank ma'lumotlarini yangilash.",
+      "title": "Maʼlumot yangilash",
+      "text": "DTM, College Scorecard, Wikidata, Hipolabs va Markaziy bank maʼlumotlarini yangilash.",
       "start": "Hozir yangilash",
       "waiting": "Yangilanmoqda...",
-      "requested": "So'rov yuborildi. Yangilash 10 daqiqa ichida boshlanadi.",
+      "requested": "Soʻrov yuborildi. Yangilash 10 daqiqa ichida boshlanadi.",
       "history": "Yangilanishlar tarixi",
       "schedule": "Avtomatik: har oy 1-sanada va iyul-sentabr oylarida har kuni.",
-      "none": "Hali yangilanish bo'lmagan.",
+      "none": "Hali yangilanish boʻlmagan.",
       "started": "Boshlangan",
       "trigger": "Kim boshlagan",
       "statusLabel": "Holati",
       "duration": "Davomiyligi",
       "log": "Jurnal",
-      "emptyLog": "Jurnal bo'sh.",
+      "emptyLog": "Jurnal boʻsh.",
       "status": {
         "requested": "Navbatda",
         "running": "Bajarilmoqda",
@@ -1539,7 +1529,7 @@
       "triggers": {
         "admin": "Admin",
         "schedule": "Jadval",
-        "workflow_dispatch": "Qo'lda",
+        "workflow_dispatch": "Qoʻlda",
         "local": "Lokal"
       }
     },
@@ -1552,6 +1542,113 @@
       "search": "Domen qidirish",
       "invalid": "Domenni toʻgʻri kiriting, masalan: tempmail.com",
       "exists": "Bu domen roʻyxatda allaqachon bor."
+    },
+    "toSite": "Saytga oʻtish",
+    "roadmap": {
+      "text": "Sinfma-sinf tayyorgarlik rejasi: Oʻzbekiston va chet el uchun alohida.",
+      "stage": "Bosqich",
+      "position": "Tartib",
+      "stepTitle": "Sarlavha",
+      "stepBody": "Matn"
     }
+  },
+  "accountPrompt": {
+    "title": "Universitet haqidagi toʻliq maʼlumotni koʻrish uchun roʻyxatdan oʻting",
+    "register": "Roʻyxatdan oʻtish",
+    "login": "Kirish",
+    "close": "Yopish"
+  },
+  "adminActions": {
+    "add": "Universitet qoʻshish",
+    "confirmTitle": "Universitetni oʻchirasizmi?",
+    "confirmText": "“{{name}}” va unga tegishli barcha maʼlumotlar oʻchiriladi. Bu amalni qaytarib boʻlmaydi."
+  },
+  "achievements": {
+    "sectionTitle": "Yutuqlarim",
+    "sectionText": "Test natijalari, sertifikatlar va olimpiadalar. Faqat siz koʻrasiz.",
+    "empty": "Hali yutuq qoʻshilmagan.",
+    "add": "Yutuq qoʻshish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "edit": "Tahrirlash",
+    "delete": "Oʻchirish",
+    "yesDelete": "Ha, oʻchirish",
+    "kind": "Turi",
+    "score": "Ball",
+    "subject": "Fan",
+    "level": "Daraja",
+    "olympiadLevel": "Bosqich",
+    "place": "Oʻrin",
+    "placeN": "{{place}}-oʻrin",
+    "title": "Nomi",
+    "date": "Sana",
+    "scoreRange": "Ball {{min}} dan {{max}} gacha boʻlishi kerak.",
+    "fillAll": "Barcha maydonlarni toʻldiring.",
+    "kinds": {
+      "ielts": "IELTS",
+      "toefl": "TOEFL iBT",
+      "duolingo": "Duolingo English Test",
+      "sat": "SAT",
+      "act": "ACT",
+      "national_cert": "Milliy sertifikat",
+      "gpa": "Attestat oʻrtacha bahosi",
+      "dtm": "DTM sinov testi balli",
+      "olympiad": "Olimpiada",
+      "other": "Boshqa sertifikat"
+    },
+    "olympiadLevels": {
+      "school": "Maktab",
+      "district": "Tuman",
+      "region": "Viloyat",
+      "national": "Respublika",
+      "international": "Xalqaro"
+    }
+  },
+  "myMatches": {
+    "title": "Kira oladigan universitetlarim",
+    "text": "Yutuqlaringiz tasdiqlangan talablarga mos keladigan universitetlar, eng moslari birinchi.",
+    "needAchievements": "Roʻyxatni koʻrish uchun yuqorida yutuqlaringizni qoʻshing.",
+    "none": "Hozircha yutuqlaringizga mos universitet topilmadi."
+  },
+  "canApply": {
+    "title": "Topshirsam boʻladimi?",
+    "button": "Tekshirish",
+    "noAchievements": "Solishtirish uchun avval yutuqlaringizni qoʻshing.",
+    "addAchievements": "Yutuqlarni qoʻshish",
+    "noRequirements": "Bu universitet uchun tasdiqlangan talablar yoʻq. Rasmiy saytidan tekshiring.",
+    "missing": "{{test}} {{need}} kerak, sizda yoʻq",
+    "short": "{{test}} {{need}} kerak, sizda {{have}}",
+    "enough": "{{test}} {{need}} kerak, sizda {{have}}",
+    "verdict": {
+      "yes": "Mos keladi",
+      "close": "Biroz yetmaydi",
+      "no": "Mos kelmaydi"
+    },
+    "tests": {
+      "ielts": "IELTS",
+      "toefl": "TOEFL",
+      "duolingo": "Duolingo",
+      "sat": "SAT",
+      "act": "ACT",
+      "gpa": "Attestat bahosi",
+      "dtm": "DTM balli"
+    }
+  },
+  "roadmap": {
+    "title": "Qanday tayyorlanish kerak",
+    "subtitle": "Sinfma-sinf qisqa reja.",
+    "track": "Yoʻnalish",
+    "tracks": {
+      "uzbekistan": "Oʻzbekistonda",
+      "abroad": "Chet elda"
+    },
+    "stages": {
+      "grade8": "8-sinf",
+      "grade9": "9-sinf",
+      "grade10": "10-sinf",
+      "grade11": "11-sinf"
+    },
+    "focus": "Eʼtibor beriladigan maktab fanlari",
+    "late": "Kech qoldimmi?"
   }
 }

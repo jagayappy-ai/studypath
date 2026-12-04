@@ -1,3 +1,4 @@
+import { coverPhoto } from '@/lib/photo';
 import i18n from 'i18next';
 import { supabase } from '@/lib/supabase';
 import type { Database, Json } from '@/types/database';
@@ -257,7 +258,10 @@ function sourceOf(
 }
 
 /** Merges requirement rows: admin values first, then official sources. */
-function mergeRequirements(reqs: RequirementLite[], section: string): Requirement | undefined {
+export function mergeRequirements(
+  reqs: RequirementLite[],
+  section: string,
+): Requirement | undefined {
   if (!reqs.length) return undefined;
   const ordered = [...reqs].sort((a, b) => rank(b) - rank(a));
   const pick = <K extends keyof RequirementLite>(key: K) => {
@@ -364,7 +368,7 @@ export function toUniversity(
     address: undef(row.address),
     sourceUrl: undef(row.source_url),
     logo: undef(row.logo_url),
-    photo: undef(row.photo_url),
+    photo: coverPhoto(row.photo_url),
     photoCredit: (row.photo_credit as University['photoCredit']) ?? undefined,
     students: undef(row.students),
     acceptanceRate: num(row.acceptance_rate),

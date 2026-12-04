@@ -1,5 +1,4 @@
 import type { EmailOtpType } from '@supabase/supabase-js';
-import { authErrorKey, type AuthErrorKey } from './authErrors';
 import { supabase } from './supabase';
 
 /** Seconds before the same email can be sent again (Supabase allows one a minute). */
@@ -19,39 +18,6 @@ export async function checkEmail(email: string): Promise<'invalid' | 'disposable
   return data === 'invalid' || data === 'disposable' ? data : null;
 }
 
-const mailDomains = new Map<string, boolean>();
-
-/**
- * Whether the email's domain has a mail server (an MX record), asked over
- * DNS-over-HTTPS. When the lookup itself fails the answer is true, so a DNS
- * outage never stops anyone from registering.
- */
-export async function mailDomainExists(email: string): Promise<boolean> {
-  const domain = email.trim().toLowerCase().split('@')[1] ?? '';
-  if (!domain) return false;
-  const known = mailDomains.get(domain);
-  if (known !== undefined) return known;
-  try {
-    const res = await fetch(
-      `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(domain)}&type=MX`,
-      { headers: { accept: 'application/dns-json' }, signal: AbortSignal.timeout(5000) },
-    );
-    if (!res.ok) return true;
-    const body = (await res.json()) as {
-      Status: number;
-      Answer?: { type: number; data: string }[];
-    };
-    // A domain with "0 ." as its only MX says it takes no mail at all.
-    const exists =
-      body.Status === 0 &&
-      (body.Answer ?? []).some((a) => a.type === 15 && a.data.trim().split(/\s+/)[1] !== '.');
-    if (body.Status === 0 || body.Status === 3) mailDomains.set(domain, exists);
-    return body.Status === 0 || body.Status === 3 ? exists : true;
-  } catch {
-    return true;
-  }
-}
-
 /**
  * Whether an email already has an account: 'none', 'confirmed' or
  * 'unconfirmed'. Null when the check itself failed.
@@ -62,31 +28,6 @@ export async function emailStatus(
   const { data, error } = await supabase.rpc('email_status', { p_email: email.trim() });
   if (error) return null;
   return data === 'confirmed' || data === 'unconfirmed' || data === 'none' ? data : null;
-}
-
-/* ---------- Codes from emails ---------- */
-
-export const CODE_LENGTH = 6;
-/** How long a code works (auth.email.otp_expiry in supabase/config.jsonc). */
-export const CODE_MINUTES = 10;
-
-/** Checks a 6-digit code; a right one signs the user in. */
-export async function verifyCode(email: string, token: string, type: 'signup' | 'recovery') {
-  const { error } = await supabase.auth.verifyOtp({ email: email.trim(), token, type });
-  if (error) throw error;
-}
-
-/**
- * Supabase answers a wrong and an old code the same way; the time the code
- * was sent (`cooldownKey`) tells them apart.
- */
-export function codeErrorKey(error: unknown, cooldownKey: string): AuthErrorKey {
-  const key = authErrorKey(error);
-  if (key === 'linkExpired') {
-    const at = sentAt(cooldownKey);
-    return at && Date.now() - at > CODE_MINUTES * 60_000 ? 'codeExpired' : 'codeWrong';
-  }
-  return key === 'rateLimited' ? 'tooManyAttempts' : key;
 }
 
 /* ---------- Resend cooldown, kept across reloads of the tab ---------- */

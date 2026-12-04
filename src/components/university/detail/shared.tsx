@@ -21,7 +21,7 @@ export function Panel({
   );
 }
 
-export function Fact({ label, value }: { label: string; value: ReactNode }) {
+export function Fact({ label, value }: { label: ReactNode; value: ReactNode }) {
   return (
     <div className="border-line flex items-baseline justify-between gap-4 border-b py-3 last:border-b-0">
       <dt className="text-muted text-sm">{label}</dt>

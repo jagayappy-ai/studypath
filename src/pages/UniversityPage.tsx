@@ -1,3 +1,5 @@
+import { CanIApply } from '@/components/university/CanIApply';
+import { UniversityAdminActions } from '@/components/university/AdminActions';
 import type { ComponentType, ReactNode } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
@@ -8,11 +10,13 @@ import {
   CalendarDays,
   ClipboardCheck,
   FileText,
-  GraduationCap,
   LayoutGrid,
   MapPin,
   Rocket,
   Wallet,
+  ClipboardList,
+  Users,
+  type LucideIcon,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { ButtonLink } from '@/components/ui/Button';
@@ -87,7 +91,7 @@ export default function UniversityPage() {
       label: u?.kind === 'dtm' ? t('university.tabs.directions') : t('university.tabs.programs'),
       icon: BookOpen,
     },
-    { id: 'admission', label: t('university.tabs.admission'), icon: GraduationCap },
+    { id: 'admission', label: t('university.tabs.admission'), icon: ClipboardList },
     { id: 'documents', label: t('university.tabs.documents'), icon: FileText },
     { id: 'deadlines', label: t('university.tabs.deadlines'), icon: CalendarDays },
     { id: 'costs', label: t('university.tabs.costs'), icon: Wallet },
@@ -96,13 +100,15 @@ export default function UniversityPage() {
   const available = new Set<TabId>(
     !u
       ? []
-      : u.kind === 'dtm'
-        ? ['overview', 'programs', 'admission', 'documents', 'deadlines', 'costs', 'prepare']
-        : u.kind === 'branch'
-          ? ['overview', 'admission', 'documents', 'deadlines', 'costs', 'prepare']
-          : u.curated
-            ? ['overview', 'programs', 'admission', 'documents', 'deadlines', 'costs', 'prepare']
-            : ['overview', 'admission', 'documents', 'prepare'],
+      : [
+          'overview',
+          ...(u.kind === 'dtm' || u.programs.length ? (['programs'] as const) : []),
+          'admission',
+          ...(u.documents.length ? (['documents'] as const) : []),
+          ...(u.deadlines.length ? (['deadlines'] as const) : []),
+          ...(u.feeUzs || u.tuitionUsd || u.scholarships.length ? (['costs'] as const) : []),
+          'prepare',
+        ],
   );
   const tabs = allTabs.filter((x) => available.has(x.id));
   const requested = params.get('tab') as TabId | null;
@@ -142,7 +148,7 @@ export default function UniversityPage() {
 
   const Panel = PANELS[tab];
   const title = name(u);
-  const facts: { label: string; value: ReactNode }[] = [];
+  const facts: { label: string; value: ReactNode; icon?: LucideIcon }[] = [];
   if (u.scoreRange)
     facts.push({
       label: t('card.contractScore', { year: u.scoreYear }),
@@ -157,19 +163,36 @@ export default function UniversityPage() {
     facts.push({ label: t('university.requirements.ielts'), value: u.requirements.ielts });
   if (u.founded) facts.push({ label: t('common.founded'), value: u.founded });
   if (u.students)
-    facts.push({ label: t('common.students'), value: formatNumber(u.students, locale) });
+    facts.push({
+      label: t('common.students'),
+      value: formatNumber(u.students, locale),
+      icon: Users,
+    });
   const backTo = u.section === 'local' ? '/uzbekistan' : '/universities';
 
   return (
     <article>
       <div className="relative">
-        <Photo
-          src={u.photo}
-          alt={t('card.photoAlt', { name: title })}
-          fallbackLabel={u.shortName}
-          eager
-          className="h-56 sm:h-72 lg:h-80"
-        />
+        {u.photo ? (
+          <Photo
+            src={u.photo}
+            alt={t('card.photoAlt', { name: title })}
+            eager
+            className="h-56 sm:h-72 lg:h-96"
+          />
+        ) : (
+          <div
+            data-testid="cover-gradient"
+            className="from-primary relative grid h-40 place-items-center overflow-hidden bg-gradient-to-br to-[#2a3a8f] sm:h-52 lg:h-60"
+          >
+            <UniversityLogo
+              src={u.logo}
+              name={u.name}
+              shortName={u.shortName}
+              className="size-20 opacity-95 sm:size-24"
+            />
+          </div>
+        )}
         <div
           className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/5 to-transparent"
           aria-hidden
@@ -233,19 +256,31 @@ export default function UniversityPage() {
             <div className="flex flex-wrap items-center gap-2">
               <SaveButton id={u.id} name={title} />
               <CompareButton id={u.id} name={title} className="border-line border" />
+              <UniversityAdminActions
+                id={u.id}
+                name={title}
+                leaveTo={u.section === 'local' ? '/uzbekistan' : '/universities'}
+              />
             </div>
           </div>
           {facts.length > 0 && (
             <dl className="border-line mt-6 grid grid-cols-2 gap-4 border-t pt-5 sm:grid-cols-4">
               {facts.slice(0, 4).map((f) => (
                 <div key={f.label} className="min-w-0">
-                  <dt className="text-muted text-xs">{f.label}</dt>
+                  <dt className="text-muted flex items-center gap-1 text-xs">
+                    {f.icon && <f.icon className="size-3.5" aria-hidden />}
+                    {f.label}
+                  </dt>
                   <dd className="mt-0.5 font-semibold tabular-nums">{f.value}</dd>
                 </div>
               ))}
             </dl>
           )}
         </motion.header>
+
+        <div className="mt-6">
+          <CanIApply requirement={u.requirements} />
+        </div>
 
         <div className="border-line bg-bg/95 sticky top-16 z-20 mt-6 border-b backdrop-blur">
           <Tabs

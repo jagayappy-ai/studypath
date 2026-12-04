@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, MapPin, Phone } from 'lucide-react';
+import { Mail, MapPin, Phone, Users, type LucideIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { Badge } from '@/components/ui/Badge';
@@ -46,7 +46,7 @@ export function OverviewTab({ university: u }: { university: University }) {
   const { l, locale } = useLocale();
   const about = useAbout(u);
   const { data: credit } = usePhotoCredit(u.id, !!u.photo);
-  const facts: { label: string; value: ReactNode }[] = [];
+  const facts: { label: string; value: ReactNode; icon?: LucideIcon }[] = [];
   const factsVerified = !!u.factsSource?.verified;
   if (u.rank !== undefined)
     facts.push({
@@ -58,7 +58,11 @@ export function OverviewTab({ university: u }: { university: University }) {
   if (u.partner) facts.push({ label: t('university.partner'), value: u.partner.name });
   if (u.founded) facts.push({ label: t('common.founded'), value: u.founded });
   if (u.students)
-    facts.push({ label: t('common.students'), value: formatNumber(u.students, locale) });
+    facts.push({
+      label: t('common.students'),
+      value: formatNumber(u.students, locale),
+      icon: Users,
+    });
   if (u.acceptanceRate !== undefined)
     facts.push({
       label: t('common.acceptance'),
@@ -138,7 +142,20 @@ export function OverviewTab({ university: u }: { university: University }) {
         {facts.length ? (
           <dl>
             {facts.map((f) => (
-              <Fact key={f.label} label={f.label} value={f.value} />
+              <Fact
+                key={f.label}
+                label={
+                  f.icon ? (
+                    <span className="inline-flex items-center gap-1.5">
+                      <f.icon className="size-4" aria-hidden />
+                      {f.label}
+                    </span>
+                  ) : (
+                    f.label
+                  )
+                }
+                value={f.value}
+              />
             ))}
           </dl>
         ) : (
@@ -151,9 +168,6 @@ export function OverviewTab({ university: u }: { university: University }) {
             officialUrl={u.admissionsUrl ?? u.website}
             className="mt-3"
           />
-        )}
-        {u.curated && !u.factsSource && (
-          <SourceNote approximate website={u.website} className="mt-3" />
         )}
         {credit && (
           <p className="text-muted mt-4 text-xs leading-relaxed">

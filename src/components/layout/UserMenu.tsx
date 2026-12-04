@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Bookmark, GitCompareArrows, LogIn, LogOut, UserRound } from 'lucide-react';
+import { Bookmark, GitCompareArrows, LogIn, LogOut, UserPlus, UserRound } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { buttonClass } from '@/components/ui/buttonStyles';
 import { useAuth } from '@/context/auth';
@@ -52,14 +52,26 @@ export function UserMenu() {
 
   if (status === 'guest' || !user)
     return (
-      <Link
-        to="/login"
-        state={{ from: location }}
-        className={buttonClass('primary', 'md', 'px-3.5 sm:px-4')}
-      >
-        <LogIn className="hidden size-4 sm:block" aria-hidden />
-        {t('nav.login')}
-      </Link>
+      <div className="flex items-center gap-2">
+        <Link
+          to="/login"
+          state={{ from: location }}
+          className={buttonClass('outline', 'md', 'px-3.5 sm:px-4')}
+        >
+          <LogIn className="hidden size-4 sm:block" aria-hidden />
+          {t('nav.login')}
+        </Link>
+        <span className="hidden sm:inline-flex">
+          <Link
+            to="/register"
+            state={{ from: location }}
+            className={buttonClass('primary', 'md', 'px-4')}
+          >
+            <UserPlus className="size-4" aria-hidden />
+            {t('nav.register')}
+          </Link>
+        </span>
+      </div>
     );
 
   const onLogout = () => {

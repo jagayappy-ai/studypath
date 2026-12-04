@@ -69,7 +69,7 @@ export function Header() {
       </a>
       <div className="container-page flex h-16 items-center gap-4">
         <Logo />
-        {signedIn && (
+        {
           <nav aria-label={t('nav.primary')} className="ml-2 hidden xl:block">
             <ul className="flex items-center gap-1">
               {NAV.map((item) => (
@@ -81,9 +81,11 @@ export function Header() {
               ))}
             </ul>
           </nav>
-        )}
+        }
         <div className="ml-auto flex items-center gap-2">
-          {signedIn && <HeaderSearch />}
+          <div className={signedIn ? undefined : 'hidden sm:block'}>
+            <HeaderSearch />
+          </div>
           {signedIn && (
             <div className="hidden items-center gap-1 md:flex">
               <NavLink to="/compare" className={iconLink}>
@@ -141,10 +143,10 @@ export function Header() {
                     { to: '/profile', key: 'nav.profile' } as const,
                   ]
                 : [
+                    { to: '/', key: 'nav.home' } as const,
+                    ...NAV,
                     { to: '/login', key: 'nav.login' } as const,
-                    { to: '/register', key: 'auth.register.submit' } as const,
-                    { to: '/privacy', key: 'footer.privacy' } as const,
-                    { to: '/terms', key: 'footer.terms' } as const,
+                    { to: '/register', key: 'nav.register' } as const,
                   ]
               ).map((item) => (
                 <li key={item.to}>

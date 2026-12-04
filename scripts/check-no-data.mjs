@@ -17,7 +17,7 @@ for (const dir of ['src/data', 'public/data']) {
 }
 
 const IMPORT = /(?:import|export)[^'"]*from\s*['"]([^'"]+)['"]|import\(\s*['"]([^'"]+)['"]\s*\)/g;
-for (const file of [...walk(path('src')), ...walk(path('admin/src'))]) {
+for (const file of walk(path('src'))) {
   const rel = relative(path(), file).split(sep).join('/');
   if (rel.endsWith('.json') && !rel.startsWith('src/i18n/'))
     problems.push(`${rel}: JSON data file in src`);
@@ -31,7 +31,7 @@ for (const file of [...walk(path('src')), ...walk(path('admin/src'))]) {
 
 // Text that only appears in the university data, never in the interface.
 const MARKERS = ['Massachusetts Institute of Technology', 'Toshkent davlat iqtisodiyot', 'dtm-326'];
-for (const out of ['dist', 'dist-admin'].filter((dir) => existsSync(path(dir)))) {
+for (const out of ['dist'].filter((dir) => existsSync(path(dir)))) {
   for (const file of walk(path(out)).filter((f) => /\.(js|json|html)$/.test(f))) {
     const text = readFileSync(file, 'utf8');
     for (const marker of MARKERS)

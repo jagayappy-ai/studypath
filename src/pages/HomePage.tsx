@@ -119,6 +119,7 @@ function HeroVisual() {
           alt={shot(0) ? name(shot(0)) : ''}
           fallbackLabel={shot(0)?.shortName}
           eager
+          sizes="260px"
           className="row-span-2 aspect-[3/4.3] rounded-2xl"
         />
         <Photo
@@ -126,6 +127,7 @@ function HeroVisual() {
           alt={shot(1) ? name(shot(1)) : ''}
           fallbackLabel={shot(1)?.shortName}
           eager
+          sizes="200px"
           className="mt-10 aspect-square rounded-2xl"
         />
         <div className="relative">
@@ -134,6 +136,7 @@ function HeroVisual() {
             alt={shot(2) ? name(shot(2)) : ''}
             fallbackLabel={shot(2)?.shortName}
             eager
+            sizes="200px"
             className="aspect-[4/3.4] rounded-2xl"
           />
         </div>

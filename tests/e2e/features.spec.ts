@@ -128,7 +128,7 @@ test.describe('logout', () => {
     const again = await openDialog();
     await again.getByRole('button', { name: 'Chiqish' }).click();
     await expect(page.getByTestId('logout-loader')).toBeVisible();
-    await expect(page).toHaveURL(/\/login$/);
+    await expect(page).toHaveURL(/\/$/);
     await page.goto('/profile');
     await expect(page).toHaveURL(/\/login$/);
     await context.close();
@@ -149,4 +149,111 @@ test('a new version shows the update banner', async ({ page }) => {
   const banner = page.getByTestId('update-banner');
   await expect(banner).toBeVisible();
   await expect(banner.getByRole('button', { name: 'Qayta yuklash' })).toBeVisible();
+});
+
+test.describe('achievements', () => {
+  test.use({ storageState: { cookies: [], origins: [] } });
+
+  test('add, edit and delete; can I apply; universities I can get into', async ({ browser }) => {
+    test.setTimeout(150_000);
+    const user = await signUp('achieve');
+    const context = await browser.newContext({ storageState: storageState(user.session) });
+    const page = await context.newPage();
+    await page.goto('/profile');
+    const box = page.getByTestId('achievements');
+    await expect(box).toContainText('Hali yutuq qoʻshilmagan.');
+
+    const add = async (kind: string, fill: () => Promise<void>) => {
+      await box.getByTestId('achievement-add').click();
+      const form = box.getByTestId('achievement-form');
+      await form.getByLabel('Turi').selectOption({ label: kind });
+      await fill();
+      await form.getByRole('button', { name: 'Saqlash' }).click();
+      await expect(form).toHaveCount(0);
+    };
+    const form = () => box.getByTestId('achievement-form');
+
+    // A score out of range is refused.
+    await box.getByTestId('achievement-add').click();
+    await form().getByLabel('Ball', { exact: true }).fill('10');
+    await form().getByRole('button', { name: 'Saqlash' }).click();
+    await expect(form().getByRole('alert')).toContainText('0 dan 9 gacha');
+    await form().getByRole('button', { name: 'Bekor qilish' }).click();
+
+    await add('IELTS', () => form().getByLabel('Ball', { exact: true }).fill('6.5'));
+    await add('SAT', () => form().getByLabel('Ball', { exact: true }).fill('1500'));
+    await add('Milliy sertifikat', async () => {
+      await form().getByLabel('Fan', { exact: true }).fill('Matematika');
+      await form().locator('select').nth(1).selectOption({ label: 'A+' });
+    });
+    await expect(box).toContainText('IELTS 6.5');
+    await expect(box).toContainText('Milliy sertifikat: Matematika A+');
+
+    // Edit and delete.
+    await box.getByRole('button', { name: 'Tahrirlash: IELTS 6.5' }).click();
+    await form().getByLabel('Ball', { exact: true }).fill('7');
+    await form().getByRole('button', { name: 'Saqlash' }).click();
+    await expect(box).toContainText('IELTS 7');
+    await box.getByRole('button', { name: /^Oʻchirish: Milliy sertifikat/ }).click();
+    await box.getByRole('button', { name: 'Ha, oʻchirish' }).click();
+    await expect(box).not.toContainText('Matematika');
+
+    // Stored for this user only.
+    const own = await user.client.from('achievements').select('kind, score');
+    expect(own.data).toHaveLength(2);
+    const other = await signUp('achieve-other');
+    const theirs = await other.client.from('achievements').select('id');
+    expect(theirs.data).toEqual([]);
+
+    // Universities whose verified requirements match.
+    await expect(page.getByTestId('my-matches').locator('a').first()).toBeVisible();
+
+    // "Topshirsam boʻladimi?" on a university page.
+    await page.goto('/university/mit');
+    const can = page.getByTestId('can-apply');
+    await can.getByTestId('can-apply-button').click();
+    await expect(can.getByTestId('verdict')).toHaveText(/Mos keladi|Biroz yetmaydi|Mos kelmaydi/);
+    await expect(can).toContainText(/SAT \d+ kerak, sizda 1500/);
+    await context.close();
+  });
+});
+
+test('the preparation roadmap: Uzbekistan, abroad and "am I late"', async ({ page }) => {
+  await page.goto('/checker');
+  const map = page.getByTestId('roadmap');
+  await expect(map.getByRole('heading', { name: 'Qanday tayyorlanish kerak' })).toBeVisible();
+  await expect(map).toContainText('8-sinf');
+  await expect(map).toContainText('DTM');
+  await map.getByRole('button', { name: 'Chet elda' }).click();
+  await expect(map).toContainText('IELTS');
+  await map.getByText('Kech qoldimmi?').click();
+  await expect(map.getByTestId('roadmap-late')).toContainText('Foundation');
+
+  await page.goto('/university/mit?tab=prepare');
+  await expect(page.getByTestId('roadmap')).toBeVisible();
+});
+
+test('cover photos are sharp: sized WebP with srcset, or the gradient header', async ({ page }) => {
+  await page.goto('/universities');
+  const imgs = page.locator('article img[srcset]');
+  await expect(imgs.first()).toBeVisible();
+  for (const img of await imgs.all()) {
+    const src = (await img.getAttribute('src')) ?? '';
+    expect(src).toMatch(/-(\d+)\.webp$/);
+    expect(Number(/-(\d+)\.webp$/.exec(src)![1])).toBeGreaterThanOrEqual(1600);
+    expect(await img.getAttribute('srcset')).toContain('-640.webp 640w');
+  }
+  await page.goto('/university/mit');
+  const hero = page.locator('article img[srcset]').first();
+  await expect(
+    page.locator('article img[srcset], [data-testid=cover-gradient]').first(),
+  ).toBeVisible();
+  if (await hero.count()) {
+    await expect(hero).toHaveAttribute('sizes', '100vw');
+    await expect
+      .poll(() => hero.evaluate((i: HTMLImageElement) => i.naturalWidth))
+      .toBeGreaterThanOrEqual(640);
+  } else {
+    await expect(page.getByTestId('cover-gradient')).toBeVisible();
+  }
 });

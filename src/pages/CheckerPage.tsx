@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import type { InstructionLanguage, StudyForm } from '@/types';
 import { DtmTestScheme } from '@/components/admission/DtmTestScheme';
 import { AbroadChecker } from '@/components/checker/AbroadChecker';
+import { Roadmap } from '@/components/roadmap/Roadmap';
 import { Flag } from '@/components/ui/Flag';
 import { PageHeader } from '@/components/ui/PageHeader';
 import { Select } from '@/components/ui/Select';
@@ -475,6 +476,12 @@ export default function CheckerPage() {
           </section>
         </div>
       )}
+      <div className="container-page pb-12">
+        <Roadmap
+          key={abroad ? 'abroad' : 'uzbekistan'}
+          defaultTrack={abroad ? 'abroad' : 'uzbekistan'}
+        />
+      </div>
     </>
   );
 }
