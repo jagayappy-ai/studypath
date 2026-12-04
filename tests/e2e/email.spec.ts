@@ -4,7 +4,6 @@ import {
   emailToken,
   newClient,
   newUser,
-  serverClient,
   track,
   type TestUser,
 } from './support/accounts';
@@ -282,11 +281,16 @@ test.describe('fake emails', () => {
       password: 'Test-fake-9a-long',
     });
     expect(error?.message).toContain('disposable_email_domain');
-    const admin = await serverClient().auth.admin.createUser({
+    const subdomain = await newClient().auth.signUp({
       email: `someone${Date.now()}@sub.mailinator.com`,
       password: 'Test-fake-9a-long',
     });
-    expect(admin.error?.message).toContain('disposable_email_domain');
+    expect(subdomain.error?.message).toContain('disposable_email_domain');
+    const broken = await newClient().auth.signUp({
+      email: `someone${Date.now()}@gmail`,
+      password: 'Test-fake-9a-long',
+    });
+    expect(broken.error).not.toBeNull();
   });
 
   test('users cannot read the blocked list or run the cleanup', async () => {
