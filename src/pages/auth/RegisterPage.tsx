@@ -1,20 +1,19 @@
-import { useState } from 'react';
-import { PenLine } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { useForm, useWatch } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { Link, useLocation } from 'react-router-dom';
+import { Loader2, MailWarning } from 'lucide-react';
 import { Trans, useTranslation } from 'react-i18next';
 import { AuthCheckbox } from '@/components/auth/AuthCheckbox';
 import { FieldError, FloatingField, PasswordField } from '@/components/auth/FloatingField';
-import { EmailSent } from '@/components/auth/EmailSent';
+import { ConfirmCode } from '@/components/auth/ConfirmCode';
 import { AuthHeading, FormAlert, SubmitButton } from '@/components/auth/FormParts';
 import { PasswordStrength } from '@/components/auth/PasswordStrength';
-import { ResendButton } from '@/components/auth/ResendButton';
 import { useAuth } from '@/context/auth';
 import { useSeo } from '@/hooks/useSeo';
 import { supabaseConfigured } from '@/lib/supabase';
 import { authErrorKey, type AuthErrorKey } from '@/lib/authErrors';
-import { resendConfirmation } from '@/lib/authEmails';
+import { emailStatus, resendConfirmation, startCooldown } from '@/lib/authEmails';
 import { registerSchema, type RegisterValues } from '@/lib/authSchemas';
 
 export default function RegisterPage() {
@@ -25,6 +24,14 @@ export default function RegisterPage() {
   const [serverError, setServerError] = useState<AuthErrorKey | null>(null);
   // Address the confirmation email went to; the form is hidden meanwhile.
   const [sentTo, setSentTo] = useState<string | null>(null);
+  // The email already has an account (checked when the field is left).
+  const [existing, setExisting] = useState<{
+    email: string;
+    confirmed: boolean;
+  } | null>(null);
+  const [sending, setSending] = useState(false);
+  // The email to check, set when the field is left.
+  const [checkFor, setCheckFor] = useState('');
   const {
     register,
     handleSubmit,
@@ -37,6 +44,42 @@ export default function RegisterPage() {
     mode: 'onTouched',
   });
   const password = useWatch({ control, name: 'password' });
+  const emailValue = useWatch({ control, name: 'email' });
+  const shownExisting =
+    existing && existing.email.toLowerCase() === emailValue.trim().toLowerCase() ? existing : null;
+
+  // Leaving the email field: a short pause, then ask whether it is taken.
+  useEffect(() => {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(checkFor)) return;
+    let alive = true;
+    const timer = window.setTimeout(async () => {
+      const status = await emailStatus(checkFor);
+      if (alive && (status === 'confirmed' || status === 'unconfirmed'))
+        setExisting({ email: checkFor, confirmed: status === 'confirmed' });
+    }, 300);
+    return () => {
+      alive = false;
+      window.clearTimeout(timer);
+    };
+  }, [checkFor]);
+
+  // Not confirmed yet: send a new code and open the code screen.
+  const sendNewCode = async (email: string) => {
+    setSending(true);
+    setServerError(null);
+    try {
+      await resendConfirmation(email);
+      startCooldown(`signup:${email.toLowerCase()}`);
+      setSentTo(email);
+    } catch (error) {
+      const key = authErrorKey(error);
+      // A code sent less than a minute ago still works.
+      if (key === 'rateLimited') setSentTo(email);
+      else setServerError(key);
+    } finally {
+      setSending(false);
+    }
+  };
 
   const onSubmit = handleSubmit(async ({ name, email, password }) => {
     setServerError(null);
@@ -46,39 +89,27 @@ export default function RegisterPage() {
       if (confirmEmail) setSentTo(email.trim());
     } catch (error) {
       const key = authErrorKey(error);
+      if (key === 'emailTaken' || key === 'emailUnconfirmed') {
+        setExisting({ email: email.trim(), confirmed: key === 'emailTaken' });
+        setFocus('email');
+        return;
+      }
       setServerError(key);
-      if (key === 'emailTaken' || key === 'disposableEmail' || key === 'emailInvalid')
+      if (key === 'disposableEmail' || key === 'emailInvalid' || key === 'emailNoDomain')
         setFocus('email');
     }
   });
 
   if (sentTo)
     return (
-      <EmailSent title={t('auth.checkEmail.title')} text={t('auth.checkEmail.text')} email={sentTo}>
-        <ResendButton
-          cooldownKey={`signup:${sentTo.toLowerCase()}`}
-          onResend={() => resendConfirmation(sentTo)}
-        />
-        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-sm">
-          <button
-            type="button"
-            onClick={() => {
-              setSentTo(null);
-              window.setTimeout(() => setFocus('email'));
-            }}
-            className="text-primary inline-flex min-h-11 items-center gap-1.5 font-semibold underline-offset-2 hover:underline"
-          >
-            <PenLine className="size-4" aria-hidden />
-            {t('auth.checkEmail.change')}
-          </button>
-          <Link
-            to="/login"
-            className="text-primary inline-flex min-h-11 items-center font-semibold underline-offset-2 hover:underline"
-          >
-            {t('auth.checkEmail.toLogin')}
-          </Link>
-        </div>
-      </EmailSent>
+      <ConfirmCode
+        email={sentTo}
+        text={t('auth.checkEmail.text')}
+        onChangeEmail={() => {
+          setSentTo(null);
+          window.setTimeout(() => setFocus('email'));
+        }}
+      />
     );
 
   return (
@@ -115,8 +146,52 @@ export default function RegisterPage() {
           autoCapitalize="none"
           spellCheck={false}
           error={errors.email?.message}
-          {...register('email')}
+          {...register('email', { onBlur: (e) => setCheckFor(e.target.value.trim()) })}
         />
+        {shownExisting && (
+          <div
+            role="alert"
+            data-testid="email-exists"
+            className="border-accent/40 bg-accent-soft text-ink -mt-2 rounded-xl border px-3.5 py-3 text-sm"
+          >
+            <p className="flex items-start gap-2 font-semibold">
+              <MailWarning className="text-accent-ink mt-0.5 size-4 shrink-0" aria-hidden />
+              {shownExisting.confirmed
+                ? t('auth.register.exists')
+                : t('auth.register.existsUnconfirmed')}
+            </p>
+            <div className="mt-1 flex flex-wrap gap-x-5 pl-6">
+              {shownExisting.confirmed ? (
+                <>
+                  <Link
+                    to="/login"
+                    state={{ ...(location.state as object | null), email: shownExisting.email }}
+                    className="text-primary inline-flex min-h-11 items-center font-semibold underline-offset-2 hover:underline"
+                  >
+                    {t('auth.register.login')}
+                  </Link>
+                  <Link
+                    to="/forgot-password"
+                    state={{ email: shownExisting.email }}
+                    className="text-primary inline-flex min-h-11 items-center font-semibold underline-offset-2 hover:underline"
+                  >
+                    {t('auth.login.forgot')}
+                  </Link>
+                </>
+              ) : (
+                <button
+                  type="button"
+                  disabled={sending}
+                  onClick={() => void sendNewCode(shownExisting.email)}
+                  className="text-primary inline-flex min-h-11 items-center gap-1.5 font-semibold underline-offset-2 hover:underline disabled:opacity-60"
+                >
+                  {sending && <Loader2 className="size-4 animate-spin" aria-hidden />}
+                  {t('auth.register.sendCode')}
+                </button>
+              )}
+            </div>
+          </div>
+        )}
         <div>
           <PasswordField
             label={t('auth.fields.password')}

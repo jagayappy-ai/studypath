@@ -1193,6 +1193,7 @@ export type Database = {
       };
       delete_account: { Args: Record<PropertyKey, never>; Returns: undefined };
       email_problem: { Args: { p_email: string }; Returns: string };
+      email_status: { Args: { p_email: string }; Returns: string };
       field_overview: { Args: { p_field: string }; Returns: Json };
       filter_universities: {
         Args: { f: Json };

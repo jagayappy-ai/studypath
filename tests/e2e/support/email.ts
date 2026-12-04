@@ -86,3 +86,21 @@ export async function endCooldown(page: Page, key: string) {
     key,
   );
 }
+
+/** Answers the mail-server (MX) lookup made before sign-up. */
+export async function mockMx(page: Page, hasMail = true) {
+  await page.route('https://cloudflare-dns.com/dns-query*', (route) =>
+    route.fulfill(
+      json({
+        Status: 0,
+        Answer: hasMail ? [{ name: 'x', type: 15, TTL: 300, data: '10 mx.example.net.' }] : [],
+      }),
+    ),
+  );
+}
+
+/** Types a code the way a person does, box by box. */
+export async function typeCode(page: Page, code: string) {
+  await page.getByTestId('code-input').locator('input').first().click();
+  await page.keyboard.type(code, { delay: 30 });
+}

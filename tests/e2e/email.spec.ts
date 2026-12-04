@@ -12,7 +12,9 @@ import {
   mockPasswordUpdate,
   mockRecover,
   mockResend,
+  mockMx,
   mockSignUp,
+  typeCode,
 } from './support/email';
 
 /**
@@ -27,7 +29,7 @@ const SIZES = [
 ];
 
 const SPAM = 'Xat kelmasa, Spam papkasini tekshiring.';
-const NEUTRAL = 'Agar bu email roʻyxatdan oʻtgan boʻlsa, xat yuborildi.';
+const NEUTRAL = 'Agar bu email roʻyxatdan oʻtgan boʻlsa, unga 6 xonali kod yuborildi.';
 
 async function fillRegister(page: Page, user: TestUser) {
   await page.getByLabel('Ismingiz').fill(user.fullName);
@@ -59,12 +61,19 @@ for (const size of SIZES) {
       const user = newUser(`check-${size.name}`);
       const signups = await mockSignUp(page);
       const resends = await mockResend(page);
+      await mockMx(page);
 
       await page.goto('/register');
       await fillRegister(page, user);
       await page.getByRole('button', { name: 'Hisob yaratish' }).click();
 
       const screen = page.getByTestId('email-sent');
+      // Six boxes under the address, ready for the code from the email.
+      const boxes = page.getByTestId('code-input').locator('input');
+      await expect(boxes).toHaveCount(6);
+      await expect(boxes.first()).toBeFocused();
+      await expect(boxes.first()).toHaveAttribute('autocomplete', 'one-time-code');
+      await expect(boxes.nth(3)).toHaveAttribute('inputmode', 'numeric');
       await expect(screen.getByRole('heading', { name: 'Pochtangizni tekshiring' })).toBeVisible();
       await expect(page.getByTestId('sent-to')).toHaveText(user.email);
       await expect(screen).toContainText(SPAM);
@@ -110,15 +119,18 @@ for (const size of SIZES) {
       await expect(page).toHaveURL(/\/forgot-password$/);
       await expect(page.getByRole('heading', { name: 'Parolni unutdingizmi?' })).toBeVisible();
 
-      await page.getByRole('button', { name: 'Havolani yuborish' }).click();
+      await page.getByRole('button', { name: 'Kod yuborish' }).click();
       await expect(page.getByText('Elektron pochtani yozing.')).toBeVisible();
 
       const address = `nobody-${Date.now()}@studypath-test.dev`;
       await page.getByLabel('Elektron pochta').fill(address);
-      await page.getByRole('button', { name: 'Havolani yuborish' }).click();
+      await page.getByRole('button', { name: 'Kod yuborish' }).click();
 
       const screen = page.getByTestId('email-sent');
       await expect(screen).toContainText(NEUTRAL);
+      await expect(page.getByTestId('code-input').locator('input')).toHaveCount(6);
+      await expect(page.getByLabel('Yangi parol')).toBeVisible();
+      await expect(page.getByLabel('Parolni takrorlang')).toBeVisible();
       await expect(screen).toContainText(SPAM);
       await expect(page.getByTestId('sent-to')).toHaveText(address);
       await expect(page.getByTestId('resend-email')).toBeDisabled();
@@ -142,21 +154,101 @@ test('the real reset request gives the same answer for an unknown address', asyn
   // Supabase does not send anything to an address without an account.
   await page.goto('/forgot-password');
   await page.getByLabel('Elektron pochta').fill(`nobody-${Date.now()}@studypath-test.dev`);
-  await page.getByRole('button', { name: 'Havolani yuborish' }).click();
+  await page.getByRole('button', { name: 'Kod yuborish' }).click();
   await expect(page.getByTestId('email-sent')).toContainText(NEUTRAL);
 });
 
-test('login with an unconfirmed email explains why and offers to resend', async ({ page }) => {
+test('login with an unconfirmed email sends a new code and opens the code screen', async ({
+  page,
+}) => {
   const user = await createUser('unconfirmed', { confirmed: false });
   const resends = await mockResend(page);
   await page.goto('/login');
   await login(page, user);
-  await expect(page.getByRole('alert')).toContainText('Elektron pochtangiz hali tasdiqlanmagan.');
-  await expect(page).toHaveURL(/\/login$/);
-  await page.getByTestId('resend-email').click();
-  await expect(page.getByText('Xat qayta yuborildi. Pochtangizni tekshiring.')).toBeVisible();
+  const screen = page.getByTestId('email-sent');
+  await expect(screen).toContainText('Hisobingiz hali tasdiqlanmagan.');
+  await expect(page.getByTestId('sent-to')).toHaveText(user.email);
   expect(resends[0].body).toMatchObject({ type: 'signup', email: user.email });
-  expect(resends[0].url).toContain(encodeURIComponent('/auth/callback'));
+  await expect(page.getByTestId('resend-email')).toBeDisabled();
+
+  // A wrong code first, then the right one: signed in, home page.
+  await typeCode(page, '000000');
+  await expect(page.getByRole('alert')).toContainText('Kod notoʻgʻri.');
+  await expect(page.getByTestId('code-input').locator('input').first()).toBeFocused();
+  const { code } = await emailToken('signup', user);
+  await typeCode(page, code);
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.getByRole('button', { name: /^Hisob:/ })).toBeVisible();
+});
+
+test('register: the code from the email (pasted) signs in and opens the home page', async ({
+  page,
+}) => {
+  const user = newUser('code');
+  track(user);
+  // Makes the account and its code without sending an email.
+  const { code } = await emailToken('signup', user);
+  await mockResend(page);
+  await mockMx(page);
+  await page.goto('/register');
+  await fillRegister(page, user);
+  await page.getByRole('button', { name: 'Hisob yaratish' }).click();
+  // The account exists (made above) but is not confirmed: ask for a code.
+  await page.getByRole('button', { name: 'Yangi kod yuborish' }).click();
+  const first = page.getByTestId('code-input').locator('input').first();
+  await expect(first).toBeFocused();
+  await first.evaluate((el, text) => {
+    const data = new DataTransfer();
+    data.setData('text/plain', text);
+    el.dispatchEvent(
+      new ClipboardEvent('paste', { clipboardData: data, bubbles: true, cancelable: true }),
+    );
+  }, `Kod: ${code}`);
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.getByRole('button', { name: /^Hisob:/ })).toBeVisible();
+  const { data } = await newClient().auth.signInWithPassword(user);
+  expect(data.user?.email_confirmed_at).toBeTruthy();
+});
+
+test('forgot password: code and new password, then signed in', async ({ page }) => {
+  const user = await createUser('reset-code');
+  await mockRecover(page);
+  const updates = await mockPasswordUpdate(page);
+  await page.goto('/forgot-password');
+  await page.getByLabel('Elektron pochta').fill(user.email);
+  await page.getByRole('button', { name: 'Kod yuborish' }).click();
+  await expect(page.getByTestId('sent-to')).toHaveText(user.email);
+
+  const next = `New-${Date.now().toString(36)}-Pass9`;
+  await page.getByLabel('Yangi parol').fill(next);
+  await page.getByLabel('Parolni takrorlang').fill(next);
+  await page.getByRole('button', { name: 'Parolni saqlash' }).click();
+  await expect(page.getByText('Xatdagi 6 xonali kodni toʻliq kiriting.')).toBeVisible();
+
+  await typeCode(page, '000000');
+  await page.getByRole('button', { name: 'Parolni saqlash' }).click();
+  await expect(page.getByRole('alert')).toContainText('Kod notoʻgʻri.');
+
+  const { code } = await emailToken('recovery', user);
+  await typeCode(page, code);
+  await expect(page.getByLabel('Yangi parol')).toBeFocused();
+  await page.getByRole('button', { name: 'Parolni saqlash' }).click();
+  await expect(page.getByTestId('auth-result-success')).toContainText('Parol oʻzgartirildi');
+  expect(updates[0].body.password).toBe(next);
+  await page.getByRole('link', { name: 'Saytga oʻtish' }).click();
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.getByRole('button', { name: /^Hisob:/ })).toBeVisible();
+});
+
+test('a domain without a mail server is refused before anything is sent', async ({ page }) => {
+  const signups = await mockSignUp(page);
+  await mockMx(page, false);
+  await page.goto('/register');
+  await fillRegister(page, newUser('nomx'));
+  await page.getByRole('button', { name: 'Hisob yaratish' }).click();
+  await expect(page.getByRole('alert')).toContainText('Bu pochta manzili mavjud emas.');
+  await expect(page.getByLabel('Elektron pochta')).toBeFocused();
+  expect(signups).toHaveLength(0);
 });
 
 test('the confirmation link signs the user in and opens the site', async ({ page }) => {

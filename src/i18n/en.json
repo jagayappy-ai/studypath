@@ -716,7 +716,10 @@
       "loading": "Creating…",
       "haveAccount": "Already have an account?",
       "login": "Log in",
-      "loginInstead": "Go to the login page."
+      "loginInstead": "Go to the login page.",
+      "exists": "An account with this email already exists.",
+      "existsUnconfirmed": "This email is registered but not confirmed yet.",
+      "sendCode": "Send a new code"
     },
     "notice": {
       "deleted": "Your account and all your data have been deleted."
@@ -753,7 +756,12 @@
       "notConfigured": "The site is not configured: the Supabase address or key is missing. Signing in does not work.",
       "emailNotConfirmed": "Your email is not confirmed yet. Open the email we sent you and click the link.",
       "disposableEmail": "Temporary (disposable) email addresses are not accepted. Please use an address you use every day.",
-      "linkExpired": "This link has expired or has already been used."
+      "linkExpired": "This link has expired or has already been used.",
+      "emailNoDomain": "This email address does not exist. Please check it and type it again.",
+      "codeWrong": "Wrong code. Enter the 6-digit code from the email again.",
+      "codeExpired": "This code has expired (10 minutes). Ask for a new one.",
+      "tooManyAttempts": "Too many attempts. Wait a few minutes and try again.",
+      "emailUnconfirmed": "This email is registered but not confirmed yet."
     },
     "email": {
       "resend": "Resend email",
@@ -763,17 +771,18 @@
     },
     "checkEmail": {
       "title": "Check your email",
-      "text": "To activate your account, we sent a link to this address. Open the email and click the link.",
+      "text": "We sent a 6-digit code to this address. Enter it here to activate your account. The code works for 10 minutes.",
       "change": "Change email",
-      "toLogin": "Go to login"
+      "toLogin": "Go to login",
+      "loginText": "Your account is not confirmed yet. We sent a new 6-digit code to this address. Enter it here."
     },
     "forgot": {
       "title": "Forgot your password?",
-      "subtitle": "Enter the email of your account. We will send you a link to reset your password.",
-      "submit": "Send link",
+      "subtitle": "Enter the email of your account. We will send you a 6-digit code to reset your password.",
+      "submit": "Send code",
       "loading": "Sending…",
       "sentTitle": "Email sent",
-      "sentText": "If this email is registered, we have sent a message. Use the link in it to set a new password.",
+      "sentText": "If this email is registered, we have sent a 6-digit code to it. Enter the code and your new password. The code works for 10 minutes.",
       "remembered": "Remembered your password?"
     },
     "reset": {
@@ -795,6 +804,12 @@
       "resendLabel": "Email",
       "confirmed": "Your email is confirmed. Welcome!",
       "emailChanged": "Your new email address is confirmed."
+    },
+    "code": {
+      "label": "6-digit code from the email",
+      "digit": "Code digit {{n}}",
+      "checking": "Checking the code…",
+      "required": "Enter the full 6-digit code from the email."
     }
   },
   "profile": {

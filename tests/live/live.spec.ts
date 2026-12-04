@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { createUser, newClient, newUser, deleteTrackedUsers } from '../e2e/support/accounts';
-import { mockSignUp } from '../e2e/support/email';
+import { mockMx, mockSignUp } from '../e2e/support/email';
 
 const ADMIN_URL = process.env.LIVE_ADMIN_URL || 'https://studypath-admin.vercel.app';
 
@@ -31,6 +31,7 @@ test('live site: accounts work end to end', async ({ page }) => {
   // Register: the site asks to confirm the email (the request is answered
   // by the test, so no email goes to a made-up address).
   const signups = await mockSignUp(page);
+  await mockMx(page);
   const draft = newUser('live-draft');
   await page.goto('/register');
   await expect(page.locator('body')).not.toContainText('Sinov rejimi');

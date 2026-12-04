@@ -2,7 +2,13 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import type { User } from '@supabase/supabase-js';
 import { useTranslation } from 'react-i18next';
 import { AuthFailure } from '@/lib/authErrors';
-import { checkEmail, emailLinkUrl, startCooldown } from '@/lib/authEmails';
+import {
+  checkEmail,
+  emailLinkUrl,
+  emailStatus,
+  mailDomainExists,
+  startCooldown,
+} from '@/lib/authEmails';
 import { setRemember, supabase, supabaseConfigured } from '@/lib/supabase';
 import type { Locale } from '@/types';
 import {
@@ -139,6 +145,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const problem = await checkEmail(email);
       if (problem)
         throw new AuthFailure(problem === 'disposable' ? 'disposableEmail' : 'emailInvalid');
+      if (!(await mailDomainExists(email))) throw new AuthFailure('emailNoDomain');
+      // An existing account gets no email at all; the page explains what to do.
+      const existing = await emailStatus(email);
+      if (existing === 'confirmed') throw new AuthFailure('emailTaken');
+      if (existing === 'unconfirmed') throw new AuthFailure('emailUnconfirmed');
       setRemember(true);
       const { data, error } = await supabase.auth.signUp({
         email: email.trim(),

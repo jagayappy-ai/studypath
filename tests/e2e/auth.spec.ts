@@ -10,7 +10,7 @@ import {
   storageState,
   type TestUser,
 } from './support/accounts';
-import { mockSignUp } from './support/email';
+import { mockMx, mockResend, mockSignUp } from './support/email';
 
 const SIZES = [
   { name: 'phone', viewport: { width: 375, height: 812 } },
@@ -114,6 +114,7 @@ for (const size of SIZES) {
       const user = newUser(`reg-${size.name}`);
       // No real email is sent: Supabase answers as it does when confirmation is on.
       const signups = await mockSignUp(page);
+      await mockMx(page);
 
       await page.goto('/register');
       await page.getByRole('button', { name: 'Hisob yaratish' }).click();
@@ -170,14 +171,46 @@ for (const size of SIZES) {
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     });
 
-    test('an email that is already registered', async ({ page }) => {
-      const taken = await signUp(`taken-${size.name}`);
+    test('an email that is already registered: noticed on leaving the field, nothing sent', async ({
+      page,
+    }) => {
+      const taken = await createUser(`taken-${size.name}`);
+      const signups = await mockSignUp(page);
+      await mockMx(page);
       await page.goto('/register');
+      await page.getByLabel('Elektron pochta').fill(taken.email);
+      await page.getByLabel('Ismingiz').focus();
+      const notice = page.getByTestId('email-exists');
+      await expect(notice).toContainText('Bu email bilan akkaunt allaqachon mavjud.');
+      await expect(notice.getByRole('link', { name: 'Parolni unutdingizmi?' })).toBeVisible();
+
+      // Submitting anyway sends nothing.
       await fillRegister(page, { ...newUser('dup'), email: taken.email });
       await page.getByRole('button', { name: 'Hisob yaratish' }).click();
-      await expect(page.getByRole('alert')).toContainText(
-        'Bu elektron pochta bilan hisob allaqachon bor.',
-      );
+      await expect(notice).toBeVisible();
+      expect(signups).toHaveLength(0);
+
+      // "Kirish" opens the login page with the email filled in.
+      await notice.getByRole('link', { name: 'Kirish', exact: true }).click();
+      await expect(page).toHaveURL(/\/login$/);
+      await expect(page.getByLabel('Elektron pochta')).toHaveValue(taken.email);
+    });
+
+    test('a registered but unconfirmed email offers a new code', async ({ page }) => {
+      const waiting = await createUser(`waiting-${size.name}`, { confirmed: false });
+      const signups = await mockSignUp(page);
+      const resends = await mockResend(page);
+      await mockMx(page);
+      await page.goto('/register');
+      await fillRegister(page, { ...newUser('dup'), email: waiting.email });
+      await page.getByRole('button', { name: 'Hisob yaratish' }).click();
+      const notice = page.getByTestId('email-exists');
+      await expect(notice).toContainText('Bu email roʻyxatdan oʻtgan, lekin tasdiqlanmagan.');
+      expect(signups).toHaveLength(0);
+      await notice.getByRole('button', { name: 'Yangi kod yuborish' }).click();
+      await expect(page.getByTestId('sent-to')).toHaveText(waiting.email);
+      await expect(page.getByTestId('code-input').locator('input')).toHaveCount(6);
+      expect(resends[0].body).toMatchObject({ type: 'signup', email: waiting.email });
     });
 
     test('saved universities are stored in the database', async ({ browser }) => {

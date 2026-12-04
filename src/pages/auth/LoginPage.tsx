@@ -6,12 +6,12 @@ import { useTranslation } from 'react-i18next';
 import { AuthCheckbox } from '@/components/auth/AuthCheckbox';
 import { FloatingField, PasswordField } from '@/components/auth/FloatingField';
 import { AuthHeading, FormAlert, SubmitButton } from '@/components/auth/FormParts';
-import { ResendButton } from '@/components/auth/ResendButton';
+import { ConfirmCode } from '@/components/auth/ConfirmCode';
 import { useAuth } from '@/context/auth';
 import { useSeo } from '@/hooks/useSeo';
 import { supabaseConfigured } from '@/lib/supabase';
 import { authErrorKey, type AuthErrorKey } from '@/lib/authErrors';
-import { resendConfirmation } from '@/lib/authEmails';
+import { resendConfirmation, startCooldown } from '@/lib/authEmails';
 import { loginSchema, type LoginValues } from '@/lib/authSchemas';
 
 type Notice = 'deleted';
@@ -23,7 +23,7 @@ export default function LoginPage() {
   useSeo({ page: 'login', path: '/login' });
   const notice = (location.state as { notice?: Notice } | null)?.notice;
   const [serverError, setServerError] = useState<AuthErrorKey | null>(null);
-  // Address that still waits for its confirmation link.
+  // Address that still waits for confirmation: a new code was sent to it.
   const [unconfirmed, setUnconfirmed] = useState<string | null>(null);
   const {
     register,
@@ -32,7 +32,11 @@ export default function LoginPage() {
     formState: { errors, isSubmitting },
   } = useForm<LoginValues>({
     resolver: zodResolver(loginSchema),
-    defaultValues: { email: '', password: '', remember: true },
+    defaultValues: {
+      email: (location.state as { email?: string } | null)?.email ?? '',
+      password: '',
+      remember: true,
+    },
     mode: 'onTouched',
   });
 
@@ -44,11 +48,40 @@ export default function LoginPage() {
       // The route guard sends the user on once the session is set.
     } catch (error) {
       const key = authErrorKey(error);
+      if (key === 'emailNotConfirmed') {
+        const email = values.email.trim();
+        try {
+          await resendConfirmation(email);
+          startCooldown(`signup:${email.toLowerCase()}`);
+        } catch (sendError) {
+          // A code sent less than a minute ago still works.
+          if (authErrorKey(sendError) !== 'rateLimited') {
+            setServerError(authErrorKey(sendError));
+            return;
+          }
+          startCooldown(`signup:${email.toLowerCase()}`);
+        }
+        setServerError(null);
+        setUnconfirmed(email);
+        return;
+      }
       setServerError(key);
-      if (key === 'emailNotConfirmed') setUnconfirmed(values.email.trim());
       if (key === 'invalidCredentials') setFocus('password');
     }
   });
+
+  if (unconfirmed)
+    return (
+      <ConfirmCode
+        email={unconfirmed}
+        text={t('auth.checkEmail.loginText')}
+        showLogin={false}
+        onChangeEmail={() => {
+          setUnconfirmed(null);
+          window.setTimeout(() => setFocus('email'));
+        }}
+      />
+    );
 
   return (
     <>
@@ -58,12 +91,6 @@ export default function LoginPage() {
           <FormAlert tone="error">{t('auth.errors.notConfigured')}</FormAlert>
         )}
         {serverError && <FormAlert tone="error">{t(`auth.errors.${serverError}`)}</FormAlert>}
-        {unconfirmed && (
-          <ResendButton
-            cooldownKey={`signup:${unconfirmed.toLowerCase()}`}
-            onResend={() => resendConfirmation(unconfirmed)}
-          />
-        )}
         {!serverError && notice && (
           <FormAlert tone="success">{t(`auth.notice.${notice}`)}</FormAlert>
         )}

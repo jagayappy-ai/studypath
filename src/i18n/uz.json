@@ -716,7 +716,10 @@
       "loading": "Yaratilmoqda…",
       "haveAccount": "Hisobingiz bormi?",
       "login": "Kirish",
-      "loginInstead": "Kirish sahifasiga oʻting."
+      "loginInstead": "Kirish sahifasiga oʻting.",
+      "exists": "Bu email bilan akkaunt allaqachon mavjud.",
+      "existsUnconfirmed": "Bu email roʻyxatdan oʻtgan, lekin tasdiqlanmagan.",
+      "sendCode": "Yangi kod yuborish"
     },
     "notice": {
       "deleted": "Hisobingiz va barcha maʼlumotlaringiz oʻchirildi."
@@ -753,7 +756,12 @@
       "notConfigured": "Sayt sozlanmagan: Supabase manzili yoki kaliti berilmagan. Hisobga kirish ishlamaydi.",
       "emailNotConfirmed": "Elektron pochtangiz hali tasdiqlanmagan. Pochtangizga yuborilgan xatdagi havolani bosing.",
       "disposableEmail": "Vaqtinchalik (bir martalik) pochta manzillari qabul qilinmaydi. Doimiy foydalanadigan pochtangizni kiriting.",
-      "linkExpired": "Bu havolaning muddati oʻtgan yoki u allaqachon ishlatilgan."
+      "linkExpired": "Bu havolaning muddati oʻtgan yoki u allaqachon ishlatilgan.",
+      "emailNoDomain": "Bu pochta manzili mavjud emas. Manzilni tekshirib, qayta yozing.",
+      "codeWrong": "Kod notoʻgʻri. Xatdagi 6 xonali kodni qayta kiriting.",
+      "codeExpired": "Kodning muddati tugagan (10 daqiqa). Yangi kod soʻrang.",
+      "tooManyAttempts": "Juda koʻp urinish boʻldi. Bir necha daqiqa kutib, qayta urinib koʻring.",
+      "emailUnconfirmed": "Bu email roʻyxatdan oʻtgan, lekin tasdiqlanmagan."
     },
     "email": {
       "resend": "Xatni qayta yuborish",
@@ -763,17 +771,18 @@
     },
     "checkEmail": {
       "title": "Pochtangizni tekshiring",
-      "text": "Hisobni faollashtirish uchun quyidagi manzilga havola yubordik. Xatni oching va havolani bosing.",
+      "text": "Quyidagi manzilga 6 xonali kod yubordik. Hisobni faollashtirish uchun kodni shu yerga kiriting. Kod 10 daqiqa amal qiladi.",
       "change": "Pochta manzilini oʻzgartirish",
-      "toLogin": "Kirish sahifasiga oʻtish"
+      "toLogin": "Kirish sahifasiga oʻtish",
+      "loginText": "Hisobingiz hali tasdiqlanmagan. Quyidagi manzilga yangi 6 xonali kod yubordik. Kodni shu yerga kiriting."
     },
     "forgot": {
       "title": "Parolni unutdingizmi?",
-      "subtitle": "Hisobingiz elektron pochtasini kiriting. Parolni tiklash havolasini yuboramiz.",
-      "submit": "Havolani yuborish",
+      "subtitle": "Hisobingiz elektron pochtasini kiriting. Parolni tiklash uchun 6 xonali kod yuboramiz.",
+      "submit": "Kod yuborish",
       "loading": "Yuborilmoqda…",
       "sentTitle": "Xat yuborildi",
-      "sentText": "Agar bu email roʻyxatdan oʻtgan boʻlsa, xat yuborildi. Xatdagi havola orqali yangi parol oʻrnating.",
+      "sentText": "Agar bu email roʻyxatdan oʻtgan boʻlsa, unga 6 xonali kod yuborildi. Kodni va yangi parolni kiriting. Kod 10 daqiqa amal qiladi.",
       "remembered": "Parolni esladingizmi?"
     },
     "reset": {
@@ -795,6 +804,12 @@
       "resendLabel": "Elektron pochta",
       "confirmed": "Pochtangiz tasdiqlandi. Xush kelibsiz!",
       "emailChanged": "Yangi pochta manzilingiz tasdiqlandi."
+    },
+    "code": {
+      "label": "Xatdagi 6 xonali kod",
+      "digit": "Kodning {{n}}-raqami",
+      "checking": "Kod tekshirilmoqda…",
+      "required": "Xatdagi 6 xonali kodni toʻliq kiriting."
     }
   },
   "profile": {
