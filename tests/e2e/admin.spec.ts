@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { AUTH_DIR, newClient, signUp } from './support/accounts';
+import { AUTH_DIR, createUser, newClient, signUp } from './support/accounts';
 
 /**
  * The admin panel (served on port 4174). Needs ADMIN_EMAIL and
@@ -156,4 +156,47 @@ test('admin pages work on a phone, in dark mode and in every language', async ({
   await expect(page).toHaveURL(/\/login$/);
   expect(errors).toEqual([]);
   await context.close();
+});
+
+test('users list marks unconfirmed emails; the blocked domain list can be edited', async ({
+  page,
+}) => {
+  const waiting = await createUser('admin-unconfirmed', { confirmed: false });
+  const done = await createUser('admin-confirmed');
+  await signInAdmin(page, ADMIN.email, ADMIN.password);
+  await expect(page.locator('[data-stat=universities]')).toHaveText(/\d/);
+  await page.goto(`${ADMIN_URL}/users`);
+
+  const table = page.getByTestId('users-table');
+  const row = (email: string) => table.locator('tr', { hasText: email });
+  await expect(row(waiting.email).getByTestId('unconfirmed-badge')).toHaveText('Tasdiqlanmagan');
+  await expect(row(done.email)).toBeVisible();
+  await expect(row(done.email).getByTestId('unconfirmed-badge')).toHaveCount(0);
+
+  const filter = page.getByTestId('users-filter');
+  await filter.selectOption('unconfirmed');
+  await expect(row(waiting.email)).toBeVisible();
+  await expect(row(done.email)).toHaveCount(0);
+  await expect(table.locator('tbody tr')).toHaveCount(
+    await table.getByTestId('unconfirmed-badge').count(),
+  );
+  await filter.selectOption('confirmed');
+  await expect(row(done.email)).toBeVisible();
+  await expect(row(waiting.email)).toHaveCount(0);
+
+  // Block a domain, check the database refuses it, then remove it again.
+  const domain = `pw-${Date.now().toString(36)}.example`;
+  const form = page.getByTestId('blocked-form');
+  await form.getByLabel('Domen').fill(`Someone@${domain.toUpperCase()}`);
+  await form.getByRole('button', { name: "Qo'shish" }).click();
+  const list = page.getByTestId('blocked-list');
+  await expect(list.getByText(domain, { exact: true })).toBeVisible();
+  const check = await newClient().rpc('email_problem', { p_email: `a@${domain}` });
+  expect(check.data).toBe('disposable');
+
+  await list.locator('li', { hasText: domain }).getByRole('button').click();
+  await list.getByRole('button', { name: "Ha, o'chirish" }).click();
+  await expect(list.getByText(domain, { exact: true })).toHaveCount(0);
+  const after = await newClient().rpc('email_problem', { p_email: `a@${domain}` });
+  expect(after.data).toBeNull();
 });

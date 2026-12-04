@@ -1,7 +1,8 @@
 /**
- * Test accounts on the real Supabase project. Every account made here is
- * written to a list, and global teardown deletes them all with the
- * delete_account() function, so no test users are left behind.
+ * Test accounts on the real Supabase project. Accounts are made with the
+ * server key (SUPABASE_SERVICE_ROLE_KEY in .env.local) so no email has to be
+ * confirmed and no real email is sent. Every account made here is written to
+ * a list, and global teardown deletes them all, so no test users are left.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -40,6 +41,19 @@ export function newClient(): SupabaseClient<Database> {
   });
 }
 
+/**
+ * A client with the server key, for making and deleting test accounts. It
+ * only runs in Node during tests and never reaches the browser.
+ */
+export function serverClient(): SupabaseClient<Database> {
+  const { url } = settings();
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!key) throw new Error('SUPABASE_SERVICE_ROLE_KEY must be set in .env.local for the tests');
+  return createClient<Database>(url, key, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+  });
+}
+
 const domain = process.env.TEST_EMAIL_DOMAIN || 'studypath-test.dev';
 
 /** New account details that no other run uses. */
@@ -61,19 +75,63 @@ export function track(user: TestUser): void {
   );
 }
 
-export async function signUp(tag: string, extra: Partial<TestUser> = {}): Promise<SignedInUser> {
+/** Makes an account without sending an email. Confirmed unless told otherwise. */
+export async function createUser(
+  tag: string,
+  { confirmed = true, ...extra }: Partial<TestUser> & { confirmed?: boolean } = {},
+): Promise<TestUser & { id: string }> {
   const user = { ...newUser(tag), ...extra };
   track(user);
-  const client = newClient();
-  const { data, error } = await client.auth.signUp({
+  const { data, error } = await serverClient().auth.admin.createUser({
     email: user.email,
     password: user.password,
-    options: { data: { full_name: user.fullName, preferred_language: 'uz' } },
+    email_confirm: confirmed,
+    user_metadata: { full_name: user.fullName, preferred_language: 'uz' },
   });
   if (error) throw error;
-  if (!data.session || !data.user)
-    throw new Error('Sign-up returned no session: is "Confirm email" off?');
-  return { ...user, id: data.user.id, session: data.session, client };
+  return { ...user, id: data.user.id };
+}
+
+/** A new confirmed account, signed in. */
+export async function signUp(tag: string, extra: Partial<TestUser> = {}): Promise<SignedInUser> {
+  return signIn(await createUser(tag, extra));
+}
+
+/**
+ * The one-time token that an email link would carry, made without sending
+ * the email. Open it as /auth/callback or /reset-password?token_hash=...
+ */
+export async function emailToken(
+  type: 'recovery' | 'signup',
+  user: TestUser,
+): Promise<{ tokenHash: string; type: string }> {
+  const { data, error } =
+    type === 'recovery'
+      ? await serverClient().auth.admin.generateLink({ type, email: user.email })
+      : await serverClient().auth.admin.generateLink({
+          type,
+          email: user.email,
+          password: user.password,
+        });
+  if (error) throw error;
+  return { tokenHash: data.properties.hashed_token, type: data.properties.verification_type };
+}
+
+/** Deletes one account by email, whether it was confirmed or not. */
+export async function deleteUserByEmail(email: string): Promise<boolean> {
+  const admin = serverClient().auth.admin;
+  for (let page = 1; page < 50; page++) {
+    const { data, error } = await admin.listUsers({ page, perPage: 1000 });
+    if (error) throw error;
+    const found = data.users.find((u) => u.email?.toLowerCase() === email.toLowerCase());
+    if (found) {
+      const res = await admin.deleteUser(found.id);
+      if (res.error) throw res.error;
+      return true;
+    }
+    if (data.users.length < 1000) return false;
+  }
+  return false;
 }
 
 export async function signIn(user: TestUser): Promise<SignedInUser> {
@@ -115,17 +173,24 @@ export async function deleteTrackedUsers(): Promise<{ deleted: number; failed: s
     .map((line) => JSON.parse(line) as TestUser);
   let deleted = 0;
   const failed: string[] = [];
-  for (const user of users) {
-    const client = newClient();
-    const { error } = await client.auth.signInWithPassword(user);
+  const admin = serverClient().auth.admin;
+  const wanted = new Set(users.map((u) => u.email.toLowerCase()));
+  // One pass over all accounts; accounts already deleted by a test are skipped.
+  for (let page = 1; wanted.size > 0 && page < 50; page++) {
+    const { data, error } = await admin.listUsers({ page, perPage: 1000 });
     if (error) {
-      // Already deleted by the test itself, or never created.
-      if (error.code !== 'invalid_credentials') failed.push(`${user.email}: ${error.message}`);
-      continue;
+      failed.push(error.message);
+      break;
     }
-    const res = await client.rpc('delete_account');
-    if (res.error) failed.push(`${user.email}: ${res.error.message}`);
-    else deleted++;
+    for (const u of data.users) {
+      const email = u.email?.toLowerCase();
+      if (!email || !wanted.has(email)) continue;
+      wanted.delete(email);
+      const res = await admin.deleteUser(u.id);
+      if (res.error) failed.push(`${email}: ${res.error.message}`);
+      else deleted++;
+    }
+    if (data.users.length < 1000) break;
   }
   fs.rmSync(USERS_FILE, { force: true });
   return { deleted, failed };

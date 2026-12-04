@@ -208,6 +208,25 @@ export type Database = {
           },
         ];
       };
+      blocked_email_domains: {
+        Row: {
+          created_at: string;
+          domain: string;
+          note: string | null;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          domain: string;
+          note?: string | null;
+        };
+        Update: {
+          created_at?: string;
+          domain?: string;
+          note?: string | null;
+        };
+        Relationships: [];
+      };
       cities: {
         Row: {
           country_code: string;
@@ -1155,6 +1174,7 @@ export type Database = {
       admin_list_users: {
         Args: Record<PropertyKey, never>;
         Returns: {
+          confirmed: boolean;
           created_at: string;
           email: string;
           favorites: number;
@@ -1167,7 +1187,12 @@ export type Database = {
       admin_stats: { Args: Record<PropertyKey, never>; Returns: Json };
       browse_universities: { Args: { f: Json }; Returns: Json };
       checker_rows: { Args: Record<PropertyKey, never>; Returns: Json };
+      cleanup_unconfirmed_users: {
+        Args: { older_than?: string };
+        Returns: number;
+      };
       delete_account: { Args: Record<PropertyKey, never>; Returns: undefined };
+      email_problem: { Args: { p_email: string }; Returns: string };
       field_overview: { Args: { p_field: string }; Returns: Json };
       filter_universities: {
         Args: { f: Json };
@@ -1238,6 +1263,7 @@ export type Database = {
           isSetofReturn: true;
         };
       };
+      hook_before_user_created: { Args: { event: Json }; Returns: Json };
       is_admin: { Args: Record<PropertyKey, never>; Returns: boolean };
       keepalive: { Args: Record<PropertyKey, never>; Returns: string };
       request_sync: { Args: Record<PropertyKey, never>; Returns: number };

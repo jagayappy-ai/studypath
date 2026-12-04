@@ -52,10 +52,23 @@ export const changePasswordSchema = z
   })
   .refine((v) => v.password === v.confirm, { message: 'passwordMismatch', path: ['confirm'] });
 
+/** Password reset: only the address the account was made with. */
+export const forgotSchema = z.object({ email });
+
+/** New password from a reset link. */
+export const resetSchema = z
+  .object({
+    password: newPassword,
+    confirm: z.string().min(1, 'passwordRequired'),
+  })
+  .refine((v) => v.password === v.confirm, { message: 'passwordMismatch', path: ['confirm'] });
+
 export type LoginValues = z.infer<typeof loginSchema>;
 export type RegisterValues = z.infer<typeof registerSchema>;
 export type ProfileValues = z.infer<typeof profileSchema>;
 export type ChangePasswordValues = z.infer<typeof changePasswordSchema>;
+export type ForgotValues = z.infer<typeof forgotSchema>;
+export type ResetValues = z.infer<typeof resetSchema>;
 
 /** 0 (empty) to 4 (strong). */
 export function passwordStrength(value: string): 0 | 1 | 2 | 3 | 4 {

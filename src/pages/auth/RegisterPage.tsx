@@ -1,16 +1,20 @@
 import { useState } from 'react';
+import { PenLine } from 'lucide-react';
 import { useForm, useWatch } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { Link, useLocation } from 'react-router-dom';
 import { Trans, useTranslation } from 'react-i18next';
 import { AuthCheckbox } from '@/components/auth/AuthCheckbox';
 import { FieldError, FloatingField, PasswordField } from '@/components/auth/FloatingField';
+import { EmailSent } from '@/components/auth/EmailSent';
 import { AuthHeading, FormAlert, SubmitButton } from '@/components/auth/FormParts';
 import { PasswordStrength } from '@/components/auth/PasswordStrength';
+import { ResendButton } from '@/components/auth/ResendButton';
 import { useAuth } from '@/context/auth';
 import { useSeo } from '@/hooks/useSeo';
 import { supabaseConfigured } from '@/lib/supabase';
 import { authErrorKey, type AuthErrorKey } from '@/lib/authErrors';
+import { resendConfirmation } from '@/lib/authEmails';
 import { registerSchema, type RegisterValues } from '@/lib/authSchemas';
 
 export default function RegisterPage() {
@@ -19,6 +23,8 @@ export default function RegisterPage() {
   const location = useLocation();
   useSeo({ page: 'register', path: '/register' });
   const [serverError, setServerError] = useState<AuthErrorKey | null>(null);
+  // Address the confirmation email went to; the form is hidden meanwhile.
+  const [sentTo, setSentTo] = useState<string | null>(null);
   const {
     register,
     handleSubmit,
@@ -35,13 +41,45 @@ export default function RegisterPage() {
   const onSubmit = handleSubmit(async ({ name, email, password }) => {
     setServerError(null);
     try {
-      await signUp({ fullName: name, email, password });
+      const { confirmEmail } = await signUp({ fullName: name, email, password });
+      // Without email confirmation the route guard opens the site at once.
+      if (confirmEmail) setSentTo(email.trim());
     } catch (error) {
       const key = authErrorKey(error);
       setServerError(key);
-      if (key === 'emailTaken') setFocus('email');
+      if (key === 'emailTaken' || key === 'disposableEmail' || key === 'emailInvalid')
+        setFocus('email');
     }
   });
+
+  if (sentTo)
+    return (
+      <EmailSent title={t('auth.checkEmail.title')} text={t('auth.checkEmail.text')} email={sentTo}>
+        <ResendButton
+          cooldownKey={`signup:${sentTo.toLowerCase()}`}
+          onResend={() => resendConfirmation(sentTo)}
+        />
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-sm">
+          <button
+            type="button"
+            onClick={() => {
+              setSentTo(null);
+              window.setTimeout(() => setFocus('email'));
+            }}
+            className="text-primary inline-flex min-h-11 items-center gap-1.5 font-semibold underline-offset-2 hover:underline"
+          >
+            <PenLine className="size-4" aria-hidden />
+            {t('auth.checkEmail.change')}
+          </button>
+          <Link
+            to="/login"
+            className="text-primary inline-flex min-h-11 items-center font-semibold underline-offset-2 hover:underline"
+          >
+            {t('auth.checkEmail.toLogin')}
+          </Link>
+        </div>
+      </EmailSent>
+    );
 
   return (
     <>

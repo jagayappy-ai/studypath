@@ -192,10 +192,13 @@ Hammasi `Promise` qaytaradi va Supabase’dan oʻqiydi (`src/services/`).
 
 ### Hisob qanday ishlaydi
 
-- Roʻyxatdan oʻtish: ism, elektron pochta va parol (kamida 8 belgi, harf va raqam). Elektron pochtani tasdiqlash **oʻchirilgan**, shuning uchun foydalanuvchi roʻyxatdan oʻtishi bilan darhol hisobga kiradi va bosh sahifaga (yoki ochmoqchi boʻlgan sahifasiga) oʻtadi.
+- Roʻyxatdan oʻtish: ism, elektron pochta va parol (kamida 8 belgi, harf va raqam). Keyin «Pochtangizni tekshiring» oynasi chiqadi: manzil, Spam papkasi haqida eslatma, «Xatni qayta yuborish» (60 soniyada bir marta), «Pochta manzilini oʻzgartirish» va kirish sahifasiga havola. Xatdagi havola `/auth/callback` sahifasini ochadi: pochta tasdiqlanadi, foydalanuvchi hisobga kiradi va bosh sahifaga oʻtadi. Muddati oʻtgan yoki ishlatilgan havolada tushunarli xabar va yangi xat soʻrash imkoni bor.
+- Pochtasi tasdiqlanmagan hisob bilan kirishga urinilsa, sababi aytiladi va xatni qayta yuborish tugmasi chiqadi.
+- Parolni tiklash: kirish sahifasida «Parolni unutdingizmi?» → `/forgot-password`. Javob har doim bir xil («Agar bu email roʻyxatdan oʻtgan boʻlsa, xat yuborildi»), shuning uchun qaysi pochta roʻyxatdan oʻtgani bilinmaydi. Xatdagi havola `/reset-password` ni ochadi: yangi parol (kuchlilik koʻrsatkichi bilan) ikki marta yoziladi, keyin foydalanuvchi hisobga kirgan boʻladi. Parol oʻzgargach «Parolingiz oʻzgartirildi» xabari pochtaga keladi.
+- Soxta pochtalardan himoya: manzil formati saytda va bazada tekshiriladi; vaqtinchalik pochta domenlari (`blocked_email_domains` jadvali, admin panelda tahrirlanadi) bilan roʻyxatdan oʻtib boʻlmaydi. Bu tekshiruv Supabase Auth hook’i (`hook_before_user_created`) orqali ham ishlaydi, yaʼni saytni chetlab API orqali ham oʻtib boʻlmaydi. 48 soat ichida tasdiqlanmagan hisoblar har kuni soat 03:15 (UTC) da `pg_cron` orqali oʻchiriladi (`cleanup_unconfirmed_users()`), ularning barcha qatorlari ham birga oʻchadi.
 - Kirish: elektron pochta va parol. Xatolar (notoʻgʻri parol, juda koʻp urinish, internet yoʻq) uch tilda tushunarli qilib koʻrsatiladi.
 - Sessiya brauzerda saqlanadi: sahifa yangilansa yoki yangi oyna ochilsa ham foydalanuvchi hisobda qoladi. «Meni eslab qol» belgilanmasa, brauzer yopilganda sessiya oʻchadi. «Chiqish» sessiyani butunlay oʻchiradi.
-- Hisobga kirmagan mehmon faqat `/welcome`, `/login`, `/register`, `/privacy` va `/terms` ni koʻradi. Boshqa har qanday sahifa (masalan `/university/mit`) `/login` ga yoʻnaltiradi, kirgandan keyin esa oʻsha sahifaga qaytaradi. Sessiya tekshirilguncha kichik yuklanish ekrani chiqadi.
+- Hisobga kirmagan mehmon faqat `/welcome`, `/login`, `/register`, `/forgot-password`, `/reset-password`, `/auth/callback`, `/privacy` va `/terms` ni koʻradi. Boshqa har qanday sahifa (masalan `/university/mit`) `/login` ga yoʻnaltiradi, kirgandan keyin esa oʻsha sahifaga qaytaradi. Sessiya tekshirilguncha kichik yuklanish ekrani chiqadi.
 - `/profile`: ismni oʻzgartirish, parolni almashtirish (avval joriy parol tekshiriladi), saqlangan universitetlar, solishtirish roʻyxati, saqlangan qidiruvlar, «Kira olamanmi?» tekshiruvlari, chiqish va hisobni oʻchirish.
 - Tanlangan til va mavzu (kunduzgi/tungi) profilga saqlanadi va boshqa qurilmada kirganda ham tiklanadi.
 
@@ -228,15 +231,11 @@ npm run db:types                                       # src/types/database.ts n
 
 Yangi oʻzgarish kerak boʻlsa: `npx supabase migration new <nom>` bilan fayl yarating, SQL yozing va `npm run db:push` qiling.
 
-Auth sozlamalari (`supabase/config.jsonc`): Site URL — `https://studypath-uz.vercel.app`, qayta yoʻnaltirish manzillari — jonli sayt va `http://localhost:5173`, parol kamida 8 belgi, elektron pochtani tasdiqlash oʻchiq.
+Auth sozlamalari (`supabase/config.jsonc`): Site URL — `https://studypath-uz.vercel.app`, qayta yoʻnaltirish manzillari — `https://studypath-uz.vercel.app/**` va `http://localhost:5173/**`, parol kamida 8 belgi, elektron pochtani tasdiqlash **yoqilgan**, soatiga koʻpi bilan 30 ta xat. Xat shablonlari (tasdiqlash, parolni tiklash, pochtani almashtirish, kirish havolasi, «parol oʻzgartirildi») `supabase/templates/` da: avval oʻzbekcha, keyin ruscha va inglizcha. Xatlar Supabase’ga ulangan SMTP (Gmail) orqali yuboriladi.
 
 ### Supabase uxlab qolmasligi uchun
 
 Bepul Supabase loyihasi bir hafta soʻrov boʻlmasa toʻxtab qoladi. `.github/workflows/keep-supabase-awake.yml` haftada ikki marta (dushanba va payshanba) bazaga kichik soʻrov yuboradi. U GitHub’dagi `SUPABASE_URL` va `SUPABASE_PUBLISHABLE_KEY` repozitoriy oʻzgaruvchilaridan (**Settings → Secrets and variables → Actions → Variables**) foydalanadi.
-
-### Parolni tiklash haqida
-
-Supabase’ning standart pochta xizmati faqat loyiha jamoasi aʼzolariga xat yuboradi, shuning uchun «Parolni unutdingizmi?» funksiyasi hozircha yoʻq. Uni yoqish uchun Supabase’da oʻz SMTP xizmatingizni ulang (**Authentication → Emails → SMTP Settings**).
 
 ### Testlar
 
@@ -245,7 +244,7 @@ npm run build && npm run build:admin
 npm run test:e2e
 ```
 
-Testlar haqiqiy Supabase loyihasida vaqtinchalik hisoblar yaratadi va oxirida ularni oʻchiradi. Ular roʻyxatdan oʻtish, kirish, chiqish oynasi, himoyalangan sahifalar, nom boʻyicha qidiruv, yoʻnalish sahifalari, «Xorijga» tekshiruvi, yangi versiya xabari, barcha ekran oʻlchamlari, RLS va admin panelni (oddiy foydalanuvchi kira olmasligi, universitet qoʻshish saytda koʻrinishi) tekshiradi. Admin testlari uchun `.env.local` da `ADMIN_EMAIL` va `ADMIN_PASSWORD` boʻlishi kerak.
+Testlar haqiqiy Supabase loyihasida vaqtinchalik hisoblar yaratadi va oxirida ularni oʻchiradi. Hisoblar server kaliti bilan yaratiladi (`.env.local` dagi `SUPABASE_SERVICE_ROLE_KEY`), xat yuboradigan soʻrovlarga esa test oʻzi javob beradi, shuning uchun testlar haqiqiy xat yubormaydi. Ular roʻyxatdan oʻtish, kirish, chiqish oynasi, himoyalangan sahifalar, nom boʻyicha qidiruv, yoʻnalish sahifalari, «Xorijga» tekshiruvi, yangi versiya xabari, barcha ekran oʻlchamlari, RLS, pochtani tasdiqlash va parolni tiklash sahifalari, vaqtinchalik pochtalarni bloklash va admin panelni (oddiy foydalanuvchi kira olmasligi, universitet qoʻshish saytda koʻrinishi, «Tasdiqlanmagan» belgisi) tekshiradi. Admin testlari uchun `.env.local` da `ADMIN_EMAIL` va `ADMIN_PASSWORD` boʻlishi kerak.
 
 ---
 

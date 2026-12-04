@@ -66,6 +66,8 @@ export const supabase = createClient<Database>(
       persistSession: true,
       autoRefreshToken: true,
       detectSessionInUrl: false,
+      // Email links are opened by /auth/callback and /reset-password.
+      flowType: 'pkce',
     },
   },
 );

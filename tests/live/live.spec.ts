@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
-import { newClient, newUser, track, deleteTrackedUsers } from '../e2e/support/accounts';
+import { createUser, newClient, newUser, deleteTrackedUsers } from '../e2e/support/accounts';
+import { mockSignUp } from '../e2e/support/email';
 
 const ADMIN_URL = process.env.LIVE_ADMIN_URL || 'https://studypath-admin.vercel.app';
 
@@ -27,17 +28,38 @@ test('live site: accounts work end to end', async ({ page }) => {
   await expect(page.locator('body')).not.toContainText('Sinov rejimi');
   await expect(page.locator('body')).not.toContainText('demo@studypath.uz');
 
-  // Register: signed in at once, home page opens.
-  const user = newUser('live');
-  track(user);
+  // Register: the site asks to confirm the email (the request is answered
+  // by the test, so no email goes to a made-up address).
+  const signups = await mockSignUp(page);
+  const draft = newUser('live-draft');
   await page.goto('/register');
   await expect(page.locator('body')).not.toContainText('Sinov rejimi');
-  await page.getByLabel('Ismingiz').fill(user.fullName);
-  await page.getByLabel('Elektron pochta').fill(user.email);
-  await page.getByLabel('Parol', { exact: true }).fill(user.password);
-  await page.getByLabel('Parolni takrorlang').fill(user.password);
+  await page.getByLabel('Ismingiz').fill(draft.fullName);
+  await page.getByLabel('Elektron pochta').fill(draft.email);
+  await page.getByLabel('Parol', { exact: true }).fill(draft.password);
+  await page.getByLabel('Parolni takrorlang').fill(draft.password);
   await page.getByRole('checkbox', { name: /Foydalanish shartlari/ }).check();
   await page.getByRole('button', { name: 'Hisob yaratish' }).click();
+  await expect(page.getByTestId('sent-to')).toHaveText(draft.email);
+  expect(signups[0].url).toContain(encodeURIComponent('/auth/callback'));
+  await page.unroute('**/auth/v1/signup*');
+
+  // A disposable address is refused.
+  await page.goto('/register');
+  await page.getByLabel('Ismingiz').fill(draft.fullName);
+  await page.getByLabel('Elektron pochta').fill(`x${Date.now()}@mailinator.com`);
+  await page.getByLabel('Parol', { exact: true }).fill(draft.password);
+  await page.getByLabel('Parolni takrorlang').fill(draft.password);
+  await page.getByRole('checkbox', { name: /Foydalanish shartlari/ }).check();
+  await page.getByRole('button', { name: 'Hisob yaratish' }).click();
+  await expect(page.getByRole('alert')).toContainText('Vaqtinchalik');
+
+  // A confirmed account logs in and lands on the home page.
+  const user = await createUser('live');
+  await page.goto('/login');
+  await page.getByLabel('Elektron pochta').fill(user.email);
+  await page.getByLabel('Parol', { exact: true }).fill(user.password);
+  await page.getByRole('button', { name: 'Kirish', exact: true }).click();
   await expect(page).toHaveURL(/\/$/);
   await expect(page.getByRole('button', { name: /^Hisob:/ })).toBeVisible();
   await expect(page.locator('main h1')).toBeVisible();

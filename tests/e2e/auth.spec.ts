@@ -2,13 +2,15 @@ import path from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import {
   AUTH_DIR,
+  BASE_URL,
+  createUser,
   newUser,
   signIn,
   signUp,
   storageState,
-  track,
   type TestUser,
 } from './support/accounts';
+import { mockSignUp } from './support/email';
 
 const SIZES = [
   { name: 'phone', viewport: { width: 375, height: 812 } },
@@ -86,11 +88,10 @@ for (const size of SIZES) {
       await expect(page).toHaveURL(/\/login$/);
     });
 
-    test('register signs in at once; logout blocks pages again; login returns to the page', async ({
-      page,
-    }) => {
+    test('register asks to confirm the email first', async ({ page }) => {
       const user = newUser(`reg-${size.name}`);
-      track(user);
+      // No real email is sent: Supabase answers as it does when confirmation is on.
+      const signups = await mockSignUp(page);
 
       await page.goto('/register');
       await page.getByRole('button', { name: 'Hisob yaratish' }).click();
@@ -102,7 +103,24 @@ for (const size of SIZES) {
       await fillRegister(page, user);
       await page.getByRole('button', { name: 'Hisob yaratish' }).click();
 
-      // No email confirmation: the user lands on the home page, signed in.
+      await expect(page.getByRole('heading', { name: 'Pochtangizni tekshiring' })).toBeVisible();
+      await expect(page.getByTestId('sent-to')).toHaveText(user.email);
+      expect(signups).toHaveLength(1);
+      expect(signups[0].url).toContain(
+        `redirect_to=${encodeURIComponent(`${BASE_URL}/auth/callback`)}`,
+      );
+      expect(signups[0].body.email).toBe(user.email);
+      await expect(page).toHaveURL(/\/register$/);
+      await expect(page.getByRole('button', { name: /^Hisob:/ })).toHaveCount(0);
+    });
+
+    test('a confirmed user logs in; logout blocks pages again; login returns to the page', async ({
+      page,
+    }) => {
+      const user = await createUser(`login-${size.name}`);
+      await page.goto('/login');
+      await login(page, user);
+
       await expect(page).toHaveURL(/\/$/);
       await expect(page.getByRole('button', { name: /^Hisob:/ })).toBeVisible();
       for (const path of ['/universities', '/university/mit', '/profile']) {

@@ -705,7 +705,8 @@
       "submit": "Log in",
       "loading": "Logging in…",
       "noAccount": "No account?",
-      "create": "Create one"
+      "create": "Create one",
+      "forgot": "Forgot your password?"
     },
     "register": {
       "title": "Create an account",
@@ -749,7 +750,51 @@
       "samePassword": "The new password must be different from the old one.",
       "emailInvalid": "This email address was not accepted. Please use another one.",
       "noSession": "Your account was created but you could not be signed in. Please log in.",
-      "notConfigured": "The site is not configured: the Supabase address or key is missing. Signing in does not work."
+      "notConfigured": "The site is not configured: the Supabase address or key is missing. Signing in does not work.",
+      "emailNotConfirmed": "Your email is not confirmed yet. Open the email we sent you and click the link.",
+      "disposableEmail": "Temporary (disposable) email addresses are not accepted. Please use an address you use every day.",
+      "linkExpired": "This link has expired or has already been used."
+    },
+    "email": {
+      "resend": "Resend email",
+      "resendIn": "Resend in {{seconds}} s",
+      "resent": "The email was sent again. Check your inbox.",
+      "spam": "If the email does not arrive, check your Spam folder."
+    },
+    "checkEmail": {
+      "title": "Check your email",
+      "text": "To activate your account, we sent a link to this address. Open the email and click the link.",
+      "change": "Change email",
+      "toLogin": "Go to login"
+    },
+    "forgot": {
+      "title": "Forgot your password?",
+      "subtitle": "Enter the email of your account. We will send you a link to reset your password.",
+      "submit": "Send link",
+      "loading": "Sending…",
+      "sentTitle": "Email sent",
+      "sentText": "If this email is registered, we have sent a message. Use the link in it to set a new password.",
+      "remembered": "Remembered your password?"
+    },
+    "reset": {
+      "title": "Set a new password",
+      "subtitle": "Enter a new password and repeat it.",
+      "submit": "Save password",
+      "loading": "Saving…",
+      "checking": "Checking the link…",
+      "invalidText": "The password reset link has expired or has already been used. Ask for a new one.",
+      "requestNew": "Request a new link",
+      "doneTitle": "Password changed",
+      "doneText": "Your new password is saved and you are signed in.",
+      "toSite": "Go to the site"
+    },
+    "link": {
+      "checking": "Checking the link…",
+      "invalidTitle": "The link did not work",
+      "invalidText": "This link has expired or has already been used. Enter your email and we will send a new one.",
+      "resendLabel": "Email",
+      "confirmed": "Your email is confirmed. Welcome!",
+      "emailChanged": "Your new email address is confirmed."
     }
   },
   "profile": {
@@ -1096,6 +1141,18 @@
     "field": {
       "title": "Field of study",
       "description": "What you study, which careers, which subjects and real passing scores."
+    },
+    "forgotPassword": {
+      "title": "Reset password",
+      "description": "Reset the password of your StudyPath account by email."
+    },
+    "resetPassword": {
+      "title": "New password",
+      "description": "Set a new password for your StudyPath account."
+    },
+    "authCallback": {
+      "title": "Confirm email",
+      "description": "Checking the link from a StudyPath email."
     }
   },
   "fieldPage": {
@@ -1438,7 +1495,10 @@
       "email": "Email",
       "joined": "Joined",
       "lastSeen": "Last sign-in",
-      "saved": "Saved"
+      "saved": "Saved",
+      "show": "Show",
+      "confirmed": "Confirmed",
+      "unconfirmed": "Unconfirmed"
     },
     "sync": {
       "title": "Data sync",
@@ -1467,6 +1527,16 @@
         "workflow_dispatch": "Manual",
         "local": "Local"
       }
+    },
+    "blocked": {
+      "title": "Blocked email domains",
+      "text": "Temporary email services. Nobody can sign up with these domains.",
+      "count": "{{count}} domains. Nobody can sign up with these domains or their subdomains.",
+      "domain": "Domain",
+      "note": "Note (optional)",
+      "search": "Search domains",
+      "invalid": "Enter a valid domain, for example: tempmail.com",
+      "exists": "This domain is already on the list."
     }
   }
 }

@@ -705,7 +705,8 @@
       "submit": "Kirish",
       "loading": "Kirilmoqda…",
       "noAccount": "Hisobingiz yoʻqmi?",
-      "create": "Roʻyxatdan oʻting"
+      "create": "Roʻyxatdan oʻting",
+      "forgot": "Parolni unutdingizmi?"
     },
     "register": {
       "title": "Hisob yaratish",
@@ -749,7 +750,51 @@
       "samePassword": "Yangi parol eskisidan farq qilishi kerak.",
       "emailInvalid": "Bu elektron pochta manzilini qabul qilib boʻlmadi. Boshqasini kiriting.",
       "noSession": "Hisob yaratildi, lekin kirish amalga oshmadi. Kirish sahifasidan kiring.",
-      "notConfigured": "Sayt sozlanmagan: Supabase manzili yoki kaliti berilmagan. Hisobga kirish ishlamaydi."
+      "notConfigured": "Sayt sozlanmagan: Supabase manzili yoki kaliti berilmagan. Hisobga kirish ishlamaydi.",
+      "emailNotConfirmed": "Elektron pochtangiz hali tasdiqlanmagan. Pochtangizga yuborilgan xatdagi havolani bosing.",
+      "disposableEmail": "Vaqtinchalik (bir martalik) pochta manzillari qabul qilinmaydi. Doimiy foydalanadigan pochtangizni kiriting.",
+      "linkExpired": "Bu havolaning muddati oʻtgan yoki u allaqachon ishlatilgan."
+    },
+    "email": {
+      "resend": "Xatni qayta yuborish",
+      "resendIn": "Qayta yuborish {{seconds}} soniyadan keyin",
+      "resent": "Xat qayta yuborildi. Pochtangizni tekshiring.",
+      "spam": "Xat kelmasa, Spam papkasini tekshiring."
+    },
+    "checkEmail": {
+      "title": "Pochtangizni tekshiring",
+      "text": "Hisobni faollashtirish uchun quyidagi manzilga havola yubordik. Xatni oching va havolani bosing.",
+      "change": "Pochta manzilini oʻzgartirish",
+      "toLogin": "Kirish sahifasiga oʻtish"
+    },
+    "forgot": {
+      "title": "Parolni unutdingizmi?",
+      "subtitle": "Hisobingiz elektron pochtasini kiriting. Parolni tiklash havolasini yuboramiz.",
+      "submit": "Havolani yuborish",
+      "loading": "Yuborilmoqda…",
+      "sentTitle": "Xat yuborildi",
+      "sentText": "Agar bu email roʻyxatdan oʻtgan boʻlsa, xat yuborildi. Xatdagi havola orqali yangi parol oʻrnating.",
+      "remembered": "Parolni esladingizmi?"
+    },
+    "reset": {
+      "title": "Yangi parol oʻrnating",
+      "subtitle": "Yangi parolni kiriting va uni takrorlang.",
+      "submit": "Parolni saqlash",
+      "loading": "Saqlanmoqda…",
+      "checking": "Havola tekshirilmoqda…",
+      "invalidText": "Parolni tiklash havolasining muddati oʻtgan yoki u allaqachon ishlatilgan. Yangi havola soʻrang.",
+      "requestNew": "Yangi havola soʻrash",
+      "doneTitle": "Parol oʻzgartirildi",
+      "doneText": "Yangi parol saqlandi va siz hisobingizga kirdingiz.",
+      "toSite": "Saytga oʻtish"
+    },
+    "link": {
+      "checking": "Havola tekshirilmoqda…",
+      "invalidTitle": "Havola ishlamadi",
+      "invalidText": "Bu havolaning muddati oʻtgan yoki u allaqachon ishlatilgan. Pochtangizni kiriting, yangi xat yuboramiz.",
+      "resendLabel": "Elektron pochta",
+      "confirmed": "Pochtangiz tasdiqlandi. Xush kelibsiz!",
+      "emailChanged": "Yangi pochta manzilingiz tasdiqlandi."
     }
   },
   "profile": {
@@ -1096,6 +1141,18 @@
     "field": {
       "title": "Taʼlim yoʻnalishi",
       "description": "Nimani oʻqiysiz, qaysi kasblar, qaysi fanlar va oʻtish ballari."
+    },
+    "forgotPassword": {
+      "title": "Parolni tiklash",
+      "description": "StudyPath hisobingiz parolini elektron pochta orqali tiklang."
+    },
+    "resetPassword": {
+      "title": "Yangi parol",
+      "description": "StudyPath hisobingiz uchun yangi parol oʻrnating."
+    },
+    "authCallback": {
+      "title": "Pochtani tasdiqlash",
+      "description": "StudyPath elektron pochta havolasi tekshirilmoqda."
     }
   },
   "fieldPage": {
@@ -1438,7 +1495,10 @@
       "email": "Email",
       "joined": "Ro'yxatdan o'tgan",
       "lastSeen": "Oxirgi kirish",
-      "saved": "Saqlanganlar"
+      "saved": "Saqlanganlar",
+      "show": "Koʻrsatish",
+      "confirmed": "Tasdiqlangan",
+      "unconfirmed": "Tasdiqlanmagan"
     },
     "sync": {
       "title": "Ma'lumot yangilash",
@@ -1467,6 +1527,16 @@
         "workflow_dispatch": "Qo'lda",
         "local": "Lokal"
       }
+    },
+    "blocked": {
+      "title": "Bloklangan pochta domenlari",
+      "text": "Vaqtinchalik pochta xizmatlari. Bu domenlar bilan roʻyxatdan oʻtib boʻlmaydi.",
+      "count": "{{count}} ta domen. Bu domenlar (va ularning subdomenlari) bilan roʻyxatdan oʻtib boʻlmaydi.",
+      "domain": "Domen",
+      "note": "Izoh (ixtiyoriy)",
+      "search": "Domen qidirish",
+      "invalid": "Domenni toʻgʻri kiriting, masalan: tempmail.com",
+      "exists": "Bu domen roʻyxatda allaqachon bor."
     }
   }
 }

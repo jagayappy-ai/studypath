@@ -1,25 +1,29 @@
 import { useMemo, useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import { Search } from 'lucide-react';
+import { MailWarning, Search } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Badge } from '@/components/ui/Badge';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { formatNumber, normalize } from '@/lib/format';
 import { getUsers } from '../api';
-
-import { Card, ErrorBox, PageTitle, TableWrap, td, th } from '../ui';
+import { BlockedDomains } from '../BlockedDomains';
+import { Card, ErrorBox, PageTitle, SelectField, TableWrap, td, th } from '../ui';
 import { dateTime } from '../helpers';
 
 export default function UsersPage() {
   const { t, i18n } = useTranslation();
   const users = useQuery({ queryKey: ['admin', 'users'], queryFn: getUsers });
   const [q, setQ] = useState('');
+  const [show, setShow] = useState<'all' | 'confirmed' | 'unconfirmed'>('all');
   const list = useMemo(() => {
     const words = normalize(q);
     return (users.data ?? []).filter(
-      (u) => !words || normalize(`${u.full_name} ${u.email}`).includes(words),
+      (u) =>
+        (show === 'all' || u.confirmed === (show === 'confirmed')) &&
+        (!words || normalize(`${u.full_name} ${u.email}`).includes(words)),
     );
-  }, [users.data, q]);
+  }, [users.data, q, show]);
+  const unconfirmed = users.data?.filter((u) => !u.confirmed).length ?? 0;
 
   return (
     <>
@@ -31,19 +35,34 @@ export default function UsersPage() {
       />
       <ErrorBox error={users.error} />
       <Card>
-        <div className="relative mb-4 max-w-sm">
-          <Search
-            className="text-muted pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2"
-            aria-hidden
-          />
-          <input
-            type="search"
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-            placeholder={t('admin.users.search')}
-            aria-label={t('admin.users.search')}
-            className="input pl-9"
-          />
+        <div className="mb-4 flex flex-wrap items-end gap-3">
+          <div className="relative w-full max-w-sm">
+            <Search
+              className="text-muted pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2"
+              aria-hidden
+            />
+            <input
+              type="search"
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              placeholder={t('admin.users.search')}
+              aria-label={t('admin.users.search')}
+              className="input pl-9"
+            />
+          </div>
+          <SelectField
+            label={t('admin.users.show')}
+            value={show}
+            onChange={(e) => setShow(e.target.value as typeof show)}
+            className="w-full sm:w-56"
+            data-testid="users-filter"
+          >
+            <option value="all">{t('admin.common.all')}</option>
+            <option value="confirmed">{t('admin.users.confirmed')}</option>
+            <option value="unconfirmed">
+              {t('admin.users.unconfirmed')} ({unconfirmed})
+            </option>
+          </SelectField>
         </div>
         {!users.data ? (
           <Skeleton className="h-60 w-full" />
@@ -68,7 +87,17 @@ export default function UsersPage() {
                         {u.is_admin && <Badge tone="accent">{t('admin.badge')}</Badge>}
                       </span>
                     </td>
-                    <td className={`${td} max-w-64 truncate`}>{u.email}</td>
+                    <td className={td}>
+                      <span className="block max-w-64 truncate">{u.email}</span>
+                      {!u.confirmed && (
+                        <span className="mt-1 inline-flex" data-testid="unconfirmed-badge">
+                          <Badge tone="accent">
+                            <MailWarning className="mr-1 size-3.5" aria-hidden />
+                            {t('admin.users.unconfirmed')}
+                          </Badge>
+                        </span>
+                      )}
+                    </td>
                     <td className={`${td} whitespace-nowrap`}>
                       {dateTime(u.created_at, i18n.language)}
                     </td>
@@ -85,6 +114,9 @@ export default function UsersPage() {
           </TableWrap>
         )}
       </Card>
+      <div className="mt-4">
+        <BlockedDomains />
+      </div>
     </>
   );
 }

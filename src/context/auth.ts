@@ -24,7 +24,8 @@ export interface AuthContextValue {
   /** Name to show: profile name, else the part of the email before "@". */
   displayName: string;
   signIn: (input: SignInInput) => Promise<void>;
-  signUp: (input: SignUpInput) => Promise<void>;
+  /** confirmEmail: the account waits for the link sent to the address. */
+  signUp: (input: SignUpInput) => Promise<{ confirmEmail: boolean }>;
   signOut: () => Promise<void>;
   updateName: (fullName: string) => Promise<void>;
   updatePassword: (current: string, password: string) => Promise<void>;

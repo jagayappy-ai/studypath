@@ -7,6 +7,9 @@ export type AuthErrorKey =
   | 'weakPassword'
   | 'samePassword'
   | 'emailInvalid'
+  | 'emailNotConfirmed'
+  | 'disposableEmail'
+  | 'linkExpired'
   | 'noSession'
   | 'network'
   | 'notConfigured'
@@ -26,7 +29,17 @@ export function authErrorKey(error: unknown): AuthErrorKey {
   if (error instanceof AuthFailure) return error.key;
   if (typeof navigator !== 'undefined' && navigator.onLine === false) return 'network';
   const e = error as { code?: string; name?: string; status?: number; message?: string } | null;
+  // Refusals from the sign-up hook in the database.
+  if (e?.message?.includes('disposable_email_domain')) return 'disposableEmail';
+  if (e?.message?.includes('invalid_email_format')) return 'emailInvalid';
   switch (e?.code) {
+    case 'email_not_confirmed':
+      return 'emailNotConfirmed';
+    case 'otp_expired':
+    case 'flow_state_not_found':
+    case 'flow_state_expired':
+    case 'bad_code_verifier':
+      return 'linkExpired';
     case 'invalid_credentials':
       return 'invalidCredentials';
     case 'user_already_exists':

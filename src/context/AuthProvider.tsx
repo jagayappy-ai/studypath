@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 import type { User } from '@supabase/supabase-js';
 import { useTranslation } from 'react-i18next';
 import { AuthFailure } from '@/lib/authErrors';
+import { checkEmail, emailLinkUrl, startCooldown } from '@/lib/authEmails';
 import { setRemember, supabase, supabaseConfigured } from '@/lib/supabase';
 import type { Locale } from '@/types';
 import {
@@ -135,18 +136,25 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const signUp = useCallback(
     async ({ fullName, email, password }: SignUpInput) => {
       ensureConfigured();
+      const problem = await checkEmail(email);
+      if (problem)
+        throw new AuthFailure(problem === 'disposable' ? 'disposableEmail' : 'emailInvalid');
       setRemember(true);
       const { data, error } = await supabase.auth.signUp({
         email: email.trim(),
         password,
         options: {
           data: { full_name: fullName.trim(), preferred_language: i18n.language },
-          emailRedirectTo: window.location.origin,
+          emailRedirectTo: emailLinkUrl('/auth/callback'),
         },
       });
       if (error) throw error;
-      // With "Confirm email" switched off Supabase returns a session at once.
-      if (!data.session) throw new AuthFailure('noSession');
+      // An address that already has an account comes back without identities.
+      if (data.user && data.user.identities?.length === 0) throw new AuthFailure('emailTaken');
+      if (data.session) return { confirmEmail: false };
+      if (!data.user) throw new AuthFailure('noSession');
+      startCooldown(`signup:${email.trim().toLowerCase()}`);
+      return { confirmEmail: true };
     },
     [i18n.language],
   );

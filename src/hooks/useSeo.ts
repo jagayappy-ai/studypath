@@ -7,6 +7,9 @@ export type SeoPage =
   | 'welcome'
   | 'login'
   | 'register'
+  | 'forgotPassword'
+  | 'resetPassword'
+  | 'authCallback'
   | 'terms'
   | 'privacy'
   | 'home'
@@ -23,7 +26,7 @@ export type SeoPage =
   | 'notFound';
 
 /** Pages anyone may open; the rest need an account and are kept out of search engines. */
-const PUBLIC: SeoPage[] = ['welcome', 'login', 'register', 'terms', 'privacy'];
+const PUBLIC: SeoPage[] = ['welcome', 'login', 'register', 'forgotPassword', 'terms', 'privacy'];
 
 const OG_LOCALE = { uz: 'uz_UZ', ru: 'ru_RU', en: 'en_US' } as const;
 

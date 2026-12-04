@@ -30,6 +30,9 @@ const PrivacyPage = lazy(() => import('@/pages/PrivacyPage'));
 const WelcomePage = lazy(() => import('@/pages/WelcomePage'));
 const LoginPage = lazy(() => import('@/pages/auth/LoginPage'));
 const RegisterPage = lazy(() => import('@/pages/auth/RegisterPage'));
+const ForgotPasswordPage = lazy(() => import('@/pages/auth/ForgotPasswordPage'));
+const ResetPasswordPage = lazy(() => import('@/pages/auth/ResetPasswordPage'));
+const AuthCallbackPage = lazy(() => import('@/pages/auth/AuthCallbackPage'));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'));
 
 const queryClient = new QueryClient({
@@ -63,6 +66,11 @@ export default function App() {
                                 <Route path="login" element={<LoginPage />} />
                                 <Route path="register" element={<RegisterPage />} />
                               </Route>
+                            </Route>
+                            <Route element={<AuthLayout />}>
+                              <Route path="forgot-password" element={<ForgotPasswordPage />} />
+                              <Route path="reset-password" element={<ResetPasswordPage />} />
+                              <Route path="auth/callback" element={<AuthCallbackPage />} />
                             </Route>
                             <Route element={<MainLayout />}>
                               <Route path="terms" element={<TermsPage />} />

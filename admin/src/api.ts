@@ -70,6 +70,30 @@ export const requestSync = async () => check(await supabase.rpc('request_sync'))
 
 export const getUsers = async () => check(await supabase.rpc('admin_list_users'));
 
+/* ---------- Blocked (disposable) email domains ---------- */
+
+export type BlockedDomain = Tables['blocked_email_domains']['Row'];
+
+export const listBlockedDomains = async () =>
+  check(await supabase.from('blocked_email_domains').select('*').order('domain'));
+
+/** Turns "user@Mail.com", "@mail.com" or "https://mail.com/" into "mail.com". */
+export const cleanDomain = (text: string) =>
+  text
+    .trim()
+    .toLowerCase()
+    .replace(/^[a-z]+:\/\//, '')
+    .replace(/^.*@/, '')
+    .replace(/\/.*$/, '');
+
+export const isDomain = (domain: string) => /^[a-z0-9.-]+\.[a-z]{2,}$/.test(domain);
+
+export const addBlockedDomain = async (domain: string, note: string | null) =>
+  check(await supabase.from('blocked_email_domains').insert({ domain, note }).select().single());
+
+export const deleteBlockedDomain = async (domain: string) =>
+  check(await supabase.from('blocked_email_domains').delete().eq('domain', domain).select());
+
 /* ---------- Universities ---------- */
 
 export interface UniversityListFilter {
