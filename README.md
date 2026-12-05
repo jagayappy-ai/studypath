@@ -9,7 +9,7 @@ Saytdagi maʼlumotlar **haqiqiy manbalardan** olinadi va **oʻzi yangilanadi** (
 > Saytni hisobsiz ham koʻrish mumkin: bosh sahifa, roʻyxatlar, qidiruv, yoʻnalishlar va «Kira olamanmi?». Universitetning toʻliq sahifasi, saqlash, solishtirish va profil uchun hisob kerak. Hisoblar va foydalanuvchi maʼlumotlari **Supabase**da saqlanadi.
 
 Jonli sayt: **https://studypath-uz.vercel.app**
-Admin panel: saytning oʻzida, **https://studypath-uz.vercel.app/admin** (faqat administratorlar kira oladi)
+Admin panel: saytning oʻzida, alohida manzili yoʻq — administrator https://studypath-uz.vercel.app/login orqali kirganda ochiladi
 
 ---
 
@@ -122,7 +122,7 @@ src/
 ├── services/      # Maʼlumotlarga kirish qatlami: hammasi Supabase’dan oʻqiladi
 └── types/         # TypeScript turlari (database.ts Supabase’dan yaratiladi)
 
-src/admin/         # Admin panel (/admin sahifalari)
+src/admin/         # Admin panel (manzilsiz, ichki xotira routeri bilan)
 
 supabase/
 ├── config.jsonc   # Auth sozlamalari (Site URL, parol uzunligi, tasdiqlashsiz kirish)
@@ -247,11 +247,11 @@ Testlar haqiqiy Supabase loyihasida vaqtinchalik hisoblar yaratadi va oxirida ul
 
 ## 6. Admin panel
 
-Admin panel saytning oʻzida, `/admin` manzilida (`src/admin/`). Administrator oddiy `/login` orqali kiradi va toʻgʻridan-toʻgʻri `/admin` ga oʻtadi; boshqa foydalanuvchilar bosh sahifaga oʻtadi. Saytdagi roʻyxatlarda administratorga «Universitet qoʻshish», kartochka va universitet sahifasida «Tahrirlash» va «Oʻchirish» (tasdiqlash oynasi bilan) tugmalari koʻrinadi.
+Admin panelning alohida manzili yoʻq (`/admin` mavjud emas). Administrator oddiy `/login` orqali kirganda panel darhol ochiladi, manzil satrida esa `/` qoladi: panel sahifalari ichki xotiradagi router bilan almashadi va tab uchun saqlanadi (sahifa yangilansa, oʻsha joy qayta ochiladi). «Saytga oʻtish» saytga qaytaradi; boshqa foydalanuvchilar bosh sahifaga oʻtadi. Saytdagi roʻyxatlarda administratorga «Universitet qoʻshish», kartochka va universitet sahifasida «Tahrirlash» (panelni oʻsha universitetda ochadi) va «Oʻchirish» (tasdiqlash oynasi bilan) tugmalari koʻrinadi.
 
 Imkoniyatlari: statistika, universitetlar (3 tilda nom va tavsif, davlat va shahar, sayt, logotip va rasm yuklash, “tekshirilgan” belgisi), qabul talablari (imtihonlar, minimal ballar, fanlar, hujjatlar, muddatlar, narx, manba havolasi), dasturlar va yillar boʻyicha oʻtish ballari, davlatlar (bayroq bilan), yoʻnalishlar va kasblar, tayyorgarlik rejasi, foydalanuvchilar roʻyxati (faqat koʻrish) va maʼlumot yangilash jurnali. Universitet, talab va dasturni saqlash uchun manba havolasi majburiy. Muqova rasmi kamida 1600 px kenglikda boʻlishi kerak; u brauzerda 16:9 WebP ga (640/1280/1920/2560) aylantirib yuklanadi. Uch tilda, kunduzgi/tungi rejimda, telefondan ham ishlaydi.
 
-**Kim kira oladi.** Faqat `admins` jadvalidagi hisoblar. Boshqa hisob bilan `/admin` ochilsa, “Ruxsat yoʻq” chiqadi. Bazadagi RLS ham xuddi shu qoidani tekshiradi.
+**Kim kira oladi.** Faqat `admins` jadvalidagi hisoblar. Boshqa hisoblar uchun panel ochilmaydi. Bazadagi RLS ham xuddi shu qoidani tekshiradi.
 
 **Admin hisobini yaratish** (bir marta, parol kodga yozilmaydi):
 

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import {
   Building2,
@@ -20,6 +20,7 @@ import { ThemeToggle } from '@/components/layout/ThemeToggle';
 import { useAuth } from '@/context/auth';
 import { useLogout } from '@/context/logout';
 import { cn } from '@/lib/cn';
+import { closeAdminPanel, rememberAdminPath } from './panelMode';
 
 const NAV = [
   { to: '/admin', key: 'dashboard', icon: LayoutDashboard },
@@ -37,6 +38,9 @@ export function AdminLayout() {
   const { requestLogout } = useLogout();
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  useEffect(() => {
+    rememberAdminPath(location.pathname + location.search);
+  }, [location.pathname, location.search]);
   const [path, setPath] = useState(location.pathname);
   if (path !== location.pathname) {
     setPath(location.pathname);
@@ -71,14 +75,15 @@ export function AdminLayout() {
             {t('admin.badge')}
           </span>
           <div className="ml-auto flex items-center gap-2">
-            <NavLink
-              to="/"
+            <button
+              type="button"
+              onClick={closeAdminPanel}
               className="text-muted hover:text-ink inline-flex h-11 items-center gap-1.5 rounded-lg px-2 text-sm font-semibold"
             >
               <Globe className="size-4" aria-hidden />
               <span className="hidden md:inline">{t('admin.toSite')}</span>
               <span className="sr-only md:hidden">{t('admin.toSite')}</span>
-            </NavLink>
+            </button>
             <span className="text-muted hidden max-w-48 truncate text-sm xl:inline">
               {user?.email}
             </span>

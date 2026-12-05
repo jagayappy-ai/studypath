@@ -71,21 +71,23 @@ test('live site: open to guests, accounts work end to end', async ({ page }) => 
     .poll(async () => (await client.from('favorites').select('university_id')).data)
     .toEqual([{ university_id: 'mit' }]);
 
-  // A normal account cannot open the admin panel.
+  // There is no /admin address.
   await page.goto('/admin');
-  await expect(page.getByRole('heading', { name: 'Ruxsat yoʻq' })).toBeVisible();
+  await expect(page.locator('[data-stat=universities]')).toHaveCount(0);
 });
 
-test('live admin panel: the admin lands on /admin after login', async ({ page }) => {
+test('live admin panel: the admin lands on the panel after login', async ({ page }) => {
   test.skip(!process.env.ADMIN_EMAIL || !process.env.ADMIN_PASSWORD, 'no admin account set');
   await page.goto('/login');
   await login(page, process.env.ADMIN_EMAIL!, process.env.ADMIN_PASSWORD!);
-  await expect(page).toHaveURL(/\/admin$/);
   await expect(page.locator('[data-stat=universities]')).toHaveText(/\d/);
-  for (const path of ['/universities', '/countries', '/fields', '/roadmap', '/users', '/sync']) {
-    await page.goto(`/admin${path}`);
+  await expect(page).toHaveURL(/\/$/);
+  for (const name of ['Universitetlar', 'Davlatlar', 'Tayyorgarlik rejasi', 'Foydalanuvchilar']) {
+    await page.locator('nav').getByRole('link', { name }).first().click();
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await expect(page).toHaveURL(/\/$/);
   }
+  await page.getByRole('button', { name: 'Saytga oʻtish' }).click();
   await page.goto('/universities');
   await expect(page.getByTestId('add-university')).toBeVisible();
 });

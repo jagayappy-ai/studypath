@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
+import { openAdminPanel } from '@/admin/panelMode';
 import { useQueryClient } from '@tanstack/react-query';
 import { Loader2, Pencil, Plus, Trash2 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -14,14 +15,15 @@ export function AddUniversityButton({ className }: { className?: string }) {
   const admin = useIsAdmin();
   if (!admin.data) return null;
   return (
-    <Link
-      to="/admin/universities/new"
+    <button
+      type="button"
+      onClick={() => openAdminPanel('/admin/universities/new')}
       data-testid="add-university"
       className={buttonClass('primary', 'md', cn('rounded-xl', className))}
     >
       <Plus className="size-4" aria-hidden />
       {t('adminActions.add')}
-    </Link>
+    </button>
   );
 }
 
@@ -154,14 +156,15 @@ export function UniversityAdminActions({
   const size = compact ? 'sm' : 'md';
   return (
     <div className={cn('relative z-10 flex flex-wrap items-center gap-2', className)}>
-      <Link
-        to={`/admin/universities/${id}`}
+      <button
+        type="button"
+        onClick={() => openAdminPanel(`/admin/universities/${id}`)}
         data-testid="edit-university"
         className={buttonClass('outline', size, 'rounded-xl')}
       >
         <Pencil className="size-4" aria-hidden />
         {t('admin.common.edit')}
-      </Link>
+      </button>
       <button
         type="button"
         onClick={() => setAsking(true)}

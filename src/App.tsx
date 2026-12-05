@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { useEffect, type ReactNode } from 'react';
+import { BrowserRouter, MemoryRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MotionConfig } from 'framer-motion';
 import { ThemeProvider } from '@/context/ThemeProvider';
@@ -11,6 +12,9 @@ import { MainLayout } from '@/layouts/MainLayout';
 import { AuthGate, GuestOnly, RequireAuth } from '@/components/auth/RouteGuards';
 import { AccountPrompt, UniversityGate } from '@/components/auth/AccountPrompt';
 import { AdminGate } from '@/admin/AdminGate';
+import { closeAdminPanel, useAdminPanelPath } from '@/admin/panelMode';
+import { useAuth } from '@/context/auth';
+import { useIsAdmin } from '@/hooks/useIsAdmin';
 import { LogoutProvider } from '@/context/LogoutProvider';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { OfflineBanner } from '@/components/OfflineBanner';
@@ -67,80 +71,7 @@ export default function App() {
           <AuthProvider>
             <CollectionsProvider>
               <MotionConfig reducedMotion="user">
-                <BrowserRouter>
-                  <LogoutProvider>
-                    <ErrorBoundary>
-                      <Suspense fallback={<PageLoader />}>
-                        <Routes>
-                          <Route element={<AuthGate />}>
-                            <Route element={<GuestOnly />}>
-                              <Route path="welcome" element={<WelcomePage />} />
-                              <Route element={<AuthLayout />}>
-                                <Route path="login" element={<LoginPage />} />
-                                <Route path="register" element={<RegisterPage />} />
-                              </Route>
-                            </Route>
-                            <Route element={<AuthLayout />}>
-                              <Route path="forgot-password" element={<ForgotPasswordPage />} />
-                              <Route path="reset-password" element={<ResetPasswordPage />} />
-                              <Route path="auth/callback" element={<AuthCallbackPage />} />
-                            </Route>
-                            <Route path="admin" element={<AdminGate />}>
-                              <Route element={<AdminLayout />}>
-                                <Route index element={<AdminDashboardPage />} />
-                                <Route path="universities" element={<AdminUniversitiesPage />} />
-                                <Route
-                                  path="universities/new"
-                                  element={<AdminUniversityEditPage />}
-                                />
-                                <Route
-                                  path="universities/:id"
-                                  element={<AdminUniversityEditPage />}
-                                />
-                                <Route path="countries" element={<AdminCountriesPage />} />
-                                <Route path="fields" element={<AdminFieldsPage />} />
-                                <Route path="roadmap" element={<AdminRoadmapPage />} />
-                                <Route path="users" element={<AdminUsersPage />} />
-                                <Route path="sync" element={<AdminSyncPage />} />
-                                <Route path="*" element={<AdminDashboardPage />} />
-                              </Route>
-                            </Route>
-                            <Route element={<MainLayout />}>
-                              <Route path="terms" element={<TermsPage />} />
-                              <Route path="privacy" element={<PrivacyPage />} />
-                              {/* Open to everyone; only a university's details need an account. */}
-                              <Route index element={<HomePage />} />
-                              <Route
-                                path="universities"
-                                element={<UniversitiesPage section="foreign" />}
-                              />
-                              <Route
-                                path="uzbekistan"
-                                element={<UniversitiesPage section="local" />}
-                              />
-                              <Route path="search" element={<SearchPage />} />
-                              <Route path="field/:slug" element={<FieldPage />} />
-                              <Route path="checker" element={<CheckerPage />} />
-                              <Route path="about" element={<AboutPage />} />
-                              <Route element={<UniversityGate />}>
-                                <Route path="university/:id" element={<UniversityPage />} />
-                              </Route>
-                              <Route element={<RequireAuth />}>
-                                <Route path="compare" element={<ComparePage />} />
-                                <Route path="favorites" element={<FavoritesPage />} />
-                                <Route path="profile" element={<ProfilePage />} />
-                              </Route>
-                              <Route path="*" element={<NotFoundPage />} />
-                            </Route>
-                          </Route>
-                        </Routes>
-                      </Suspense>
-                    </ErrorBoundary>
-                    <AccountPrompt />
-                    <OfflineBanner />
-                    <UpdateBanner />
-                  </LogoutProvider>
-                </BrowserRouter>
+                <Shell />
               </MotionConfig>
             </CollectionsProvider>
           </AuthProvider>
@@ -148,4 +79,106 @@ export default function App() {
       </ThemeProvider>
     </QueryClientProvider>
   );
+}
+
+function SiteApp() {
+  return (
+    <BrowserRouter>
+      <LogoutProvider>
+        <ErrorBoundary>
+          <Suspense fallback={<PageLoader />}>
+            <Routes>
+              <Route element={<AuthGate />}>
+                <Route element={<GuestOnly />}>
+                  <Route path="welcome" element={<WelcomePage />} />
+                  <Route element={<AuthLayout />}>
+                    <Route path="login" element={<LoginPage />} />
+                    <Route path="register" element={<RegisterPage />} />
+                  </Route>
+                </Route>
+                <Route element={<AuthLayout />}>
+                  <Route path="forgot-password" element={<ForgotPasswordPage />} />
+                  <Route path="reset-password" element={<ResetPasswordPage />} />
+                  <Route path="auth/callback" element={<AuthCallbackPage />} />
+                </Route>
+                <Route element={<MainLayout />}>
+                  <Route path="terms" element={<TermsPage />} />
+                  <Route path="privacy" element={<PrivacyPage />} />
+                  {/* Open to everyone; only a university's details need an account. */}
+                  <Route index element={<HomePage />} />
+                  <Route path="universities" element={<UniversitiesPage section="foreign" />} />
+                  <Route path="uzbekistan" element={<UniversitiesPage section="local" />} />
+                  <Route path="search" element={<SearchPage />} />
+                  <Route path="field/:slug" element={<FieldPage />} />
+                  <Route path="checker" element={<CheckerPage />} />
+                  <Route path="about" element={<AboutPage />} />
+                  <Route element={<UniversityGate />}>
+                    <Route path="university/:id" element={<UniversityPage />} />
+                  </Route>
+                  <Route element={<RequireAuth />}>
+                    <Route path="compare" element={<ComparePage />} />
+                    <Route path="favorites" element={<FavoritesPage />} />
+                    <Route path="profile" element={<ProfilePage />} />
+                  </Route>
+                  <Route path="*" element={<NotFoundPage />} />
+                </Route>
+              </Route>
+            </Routes>
+          </Suspense>
+        </ErrorBoundary>
+        <AccountPrompt />
+        <OfflineBanner />
+        <UpdateBanner />
+      </LogoutProvider>
+    </BrowserRouter>
+  );
+}
+
+/** The admin panel: its own in-memory router, so the address bar stays on "/". */
+function AdminApp({ path }: { path: string }) {
+  return (
+    <MemoryRouter initialEntries={[path]}>
+      <LogoutProvider>
+        <ErrorBoundary>
+          <Suspense fallback={<PageLoader />}>
+            <Routes>
+              <Route path="admin" element={<AdminGate />}>
+                <Route element={<AdminLayout />}>
+                  <Route index element={<AdminDashboardPage />} />
+                  <Route path="universities" element={<AdminUniversitiesPage />} />
+                  <Route path="universities/new" element={<AdminUniversityEditPage />} />
+                  <Route path="universities/:id" element={<AdminUniversityEditPage />} />
+                  <Route path="countries" element={<AdminCountriesPage />} />
+                  <Route path="fields" element={<AdminFieldsPage />} />
+                  <Route path="roadmap" element={<AdminRoadmapPage />} />
+                  <Route path="users" element={<AdminUsersPage />} />
+                  <Route path="sync" element={<AdminSyncPage />} />
+                  <Route path="*" element={<AdminDashboardPage />} />
+                </Route>
+              </Route>
+              <Route path="*" element={<Navigate to="/admin" replace />} />
+            </Routes>
+          </Suspense>
+        </ErrorBoundary>
+        <OfflineBanner />
+        <UpdateBanner />
+      </LogoutProvider>
+    </MemoryRouter>
+  );
+}
+
+/** The site, or the admin panel when the admin has opened it in this tab. */
+function Shell(): ReactNode {
+  const path = useAdminPanelPath();
+  const { status } = useAuth();
+  const admin = useIsAdmin();
+  const waiting = status === 'loading' || (status === 'authenticated' && admin.isLoading);
+  // Signing out (or a non-admin account) closes the panel.
+  const closed = !waiting && (status === 'guest' || admin.data !== true);
+  useEffect(() => {
+    if (path && closed) closeAdminPanel();
+  }, [path, closed]);
+  if (!path || closed) return <SiteApp />;
+  if (waiting) return <PageLoader />;
+  return <AdminApp path={path} />;
 }

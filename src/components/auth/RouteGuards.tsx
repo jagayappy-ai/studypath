@@ -1,4 +1,6 @@
+import { useEffect } from 'react';
 import { Navigate, Outlet, useLocation } from 'react-router-dom';
+import { openAdminPanel } from '@/admin/panelMode';
 import { useAuth } from '@/context/auth';
 import { useIsAdmin } from '@/hooks/useIsAdmin';
 import { redirectTarget } from '@/lib/redirect';
@@ -24,16 +26,21 @@ export function RequireAuth() {
 
 /**
  * Welcome, login and register: signed-in users go on to the page they
- * wanted, or the home page. The admin goes straight to /admin.
+ * wanted, or the home page. The admin goes straight to the admin panel
+ * (which has no address of its own; the address bar shows "/").
  */
 export function GuestOnly() {
   const { status } = useAuth();
   const location = useLocation();
   const admin = useIsAdmin();
+  const target = redirectTarget(location.state);
+  const toPanel = status === 'authenticated' && !!admin.data && target === '/';
+  useEffect(() => {
+    if (toPanel) openAdminPanel();
+  }, [toPanel]);
   if (status === 'authenticated') {
-    if (admin.isLoading) return <LoadingScreen />;
-    const target = redirectTarget(location.state);
-    return <Navigate to={admin.data && target === '/' ? '/admin' : target} replace />;
+    if (admin.isLoading || toPanel) return <LoadingScreen />;
+    return <Navigate to={target} replace />;
   }
   return <Outlet />;
 }

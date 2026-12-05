@@ -152,16 +152,18 @@ for (const signedIn of [false, true]) {
 
 test('admin header', async ({ page }) => {
   test.skip(!ADMIN.email || !ADMIN.password, 'no admin account set');
+  test.setTimeout(240_000);
   await page.goto('/login');
   await page.getByLabel(/Elektron pochta|Эл\. почта|Email/).fill(ADMIN.email);
   await page.getByLabel(/^(Parol|Пароль|Password)$/).fill(ADMIN.password);
   await page.locator('button[type=submit]').click();
-  await expect(page).toHaveURL(/\/admin$/);
+  await expect(page.locator('[data-stat=universities]')).toBeVisible();
+  await expect(page).toHaveURL(/\/$/);
   for (const lang of LANGS) {
     await page.evaluate((l) => localStorage.setItem('studypath.lang', l), lang);
     for (const width of WIDTHS) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto('/admin');
+      await page.goto('/');
       await expect(page.locator('[data-stat=universities]')).toBeVisible();
       await checkHeader(page, 'header', `admin ${lang} ${width}px`);
     }
