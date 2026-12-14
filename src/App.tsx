@@ -39,6 +39,15 @@ const RegisterPage = lazy(() => import('@/pages/auth/RegisterPage'));
 const ForgotPasswordPage = lazy(() => import('@/pages/auth/ForgotPasswordPage'));
 const ResetPasswordPage = lazy(() => import('@/pages/auth/ResetPasswordPage'));
 const AuthCallbackPage = lazy(() => import('@/pages/auth/AuthCallbackPage'));
+const ToolsPage = lazy(() => import('@/pages/tools/ToolsPage'));
+const GradesPage = lazy(() => import('@/pages/tools/GradesPage'));
+const InterviewPage = lazy(() => import('@/pages/tools/InterviewPage'));
+const StoryFinderPage = lazy(() => import('@/pages/tools/StoryFinderPage'));
+const StorySubmitPage = lazy(() => import('@/pages/tools/StorySubmitPage'));
+const AmbassadorsPage = lazy(() => import('@/pages/tools/AmbassadorsPage'));
+const ParentLetterPage = lazy(() => import('@/pages/tools/ParentLetterPage'));
+const AdminReviewsPage = lazy(() => import('@/admin/pages/ReviewsPage'));
+const AdminToolsContentPage = lazy(() => import('@/admin/pages/ToolsContentPage'));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'));
 const AdminLayout = lazy(() =>
   import('@/admin/AdminLayout').then((m) => ({ default: m.AdminLayout })),
@@ -112,6 +121,10 @@ function SiteApp() {
                   <Route path="field/:slug" element={<FieldPage />} />
                   <Route path="checker" element={<CheckerPage />} />
                   <Route path="about" element={<AboutPage />} />
+                  <Route path="tools" element={<ToolsPage />} />
+                  <Route path="tools/grades" element={<GradesPage />} />
+                  <Route path="ambassadors" element={<AmbassadorsPage />} />
+                  <Route path="parents/:id" element={<ParentLetterPage />} />
                   <Route element={<UniversityGate />}>
                     <Route path="university/:id" element={<UniversityPage />} />
                   </Route>
@@ -119,6 +132,9 @@ function SiteApp() {
                     <Route path="compare" element={<ComparePage />} />
                     <Route path="favorites" element={<FavoritesPage />} />
                     <Route path="profile" element={<ProfilePage />} />
+                    <Route path="tools/interview" element={<InterviewPage />} />
+                    <Route path="tools/story" element={<StoryFinderPage />} />
+                    <Route path="stories/new" element={<StorySubmitPage />} />
                   </Route>
                   <Route path="*" element={<NotFoundPage />} />
                 </Route>
@@ -151,6 +167,8 @@ function AdminApp({ path }: { path: string }) {
                   <Route path="countries" element={<AdminCountriesPage />} />
                   <Route path="fields" element={<AdminFieldsPage />} />
                   <Route path="roadmap" element={<AdminRoadmapPage />} />
+                  <Route path="reviews" element={<AdminReviewsPage />} />
+                  <Route path="content" element={<AdminToolsContentPage />} />
                   <Route path="users" element={<AdminUsersPage />} />
                   <Route path="sync" element={<AdminSyncPage />} />
                   <Route path="*" element={<AdminDashboardPage />} />

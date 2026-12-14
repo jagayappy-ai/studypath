@@ -1,7 +1,15 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Bookmark, GitCompareArrows, LogIn, LogOut, UserPlus, UserRound } from 'lucide-react';
+import {
+  Bookmark,
+  GitCompareArrows,
+  LogIn,
+  LogOut,
+  UserPlus,
+  UserRound,
+  Wrench,
+} from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { buttonClass } from '@/components/ui/buttonStyles';
 import { useAuth } from '@/context/auth';
@@ -135,6 +143,10 @@ export function UserMenu() {
             <Link role="menuitem" to="/compare" className={cn(itemClass, 'text-ink')}>
               <GitCompareArrows className="text-muted size-4" aria-hidden />
               {t('nav.compare')}
+            </Link>
+            <Link role="menuitem" to="/tools" className={cn(itemClass, 'text-ink')}>
+              <Wrench className="text-muted size-4" aria-hidden />
+              {t('nav.tools')}
             </Link>
             <div className="border-line my-1 border-t" />
             <button

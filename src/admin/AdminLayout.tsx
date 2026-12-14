@@ -12,6 +12,8 @@ import {
   X,
   Globe,
   Route,
+  Inbox,
+  Wrench,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { LanguageSwitcher } from '@/components/layout/LanguageSwitcher';
@@ -28,6 +30,8 @@ const NAV = [
   { to: '/admin/countries', key: 'countries', icon: FlagIcon },
   { to: '/admin/fields', key: 'fields', icon: Layers },
   { to: '/admin/roadmap', key: 'roadmap', icon: Route },
+  { to: '/admin/reviews', key: 'reviews', icon: Inbox },
+  { to: '/admin/content', key: 'content', icon: Wrench },
   { to: '/admin/users', key: 'users', icon: Users },
   { to: '/admin/sync', key: 'sync', icon: RefreshCw },
 ] as const;

@@ -251,6 +251,144 @@ export type Database = {
           },
         ];
       };
+      admission_stories: {
+        Row: {
+          activities: string | null;
+          advice: string | null;
+          consent: boolean;
+          country_code: string;
+          created_at: string;
+          gpa: number | null;
+          id: string;
+          ielts: number | null;
+          result: string;
+          sat: number | null;
+          scholarship: string | null;
+          status: string;
+          university_id: string | null;
+          university_name: string;
+          user_id: string;
+          year: number;
+        };
+        ComputedFields: never;
+        Insert: {
+          activities?: string | null;
+          advice?: string | null;
+          consent: boolean;
+          country_code: string;
+          created_at?: string;
+          gpa?: number | null;
+          id?: string;
+          ielts?: number | null;
+          result: string;
+          sat?: number | null;
+          scholarship?: string | null;
+          status?: string;
+          university_id?: string | null;
+          university_name: string;
+          user_id?: string;
+          year: number;
+        };
+        Update: {
+          activities?: string | null;
+          advice?: string | null;
+          consent?: boolean;
+          country_code?: string;
+          created_at?: string;
+          gpa?: number | null;
+          id?: string;
+          ielts?: number | null;
+          result?: string;
+          sat?: number | null;
+          scholarship?: string | null;
+          status?: string;
+          university_id?: string | null;
+          university_name?: string;
+          user_id?: string;
+          year?: number;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'admission_stories_country_code_fkey';
+            columns: ['country_code'];
+            isOneToOne: false;
+            referencedRelation: 'countries';
+            referencedColumns: ['code'];
+          },
+          {
+            foreignKeyName: 'admission_stories_university_id_fkey';
+            columns: ['university_id'];
+            isOneToOne: false;
+            referencedRelation: 'universities';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
+      ambassador_updates: {
+        Row: {
+          body: string;
+          created_at: string;
+          id: string;
+          status: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          body: string;
+          created_at?: string;
+          id?: string;
+          status?: string;
+          user_id?: string;
+        };
+        Update: {
+          body?: string;
+          created_at?: string;
+          id?: string;
+          status?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      ambassadors: {
+        Row: {
+          approved_at: string | null;
+          contact: string;
+          created_at: string;
+          district: string;
+          first_name: string;
+          id: string;
+          motivation: string;
+          region: string;
+          status: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          approved_at?: string | null;
+          contact: string;
+          created_at?: string;
+          district: string;
+          first_name: string;
+          id?: string;
+          motivation: string;
+          region: string;
+          status?: string;
+          user_id?: string;
+        };
+        Update: {
+          approved_at?: string | null;
+          contact?: string;
+          created_at?: string;
+          district?: string;
+          first_name?: string;
+          id?: string;
+          motivation?: string;
+          region?: string;
+          status?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       blocked_email_domains: {
         Row: {
           created_at: string;
@@ -470,6 +608,51 @@ export type Database = {
         };
         Relationships: [];
       };
+      fact_checks: {
+        Row: {
+          created_at: string;
+          id: string;
+          new_value: string | null;
+          source_url: string | null;
+          status: string;
+          topic: string;
+          university_id: string;
+          user_id: string;
+          verdict: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          id?: string;
+          new_value?: string | null;
+          source_url?: string | null;
+          status?: string;
+          topic: string;
+          university_id: string;
+          user_id?: string;
+          verdict: string;
+        };
+        Update: {
+          created_at?: string;
+          id?: string;
+          new_value?: string | null;
+          source_url?: string | null;
+          status?: string;
+          topic?: string;
+          university_id?: string;
+          user_id?: string;
+          verdict?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'fact_checks_university_id_fkey';
+            columns: ['university_id'];
+            isOneToOne: false;
+            referencedRelation: 'universities';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
       faculties: {
         Row: {
           fetched_at: string | null;
@@ -588,6 +771,101 @@ export type Database = {
           verified?: boolean;
         };
         Relationships: [];
+      };
+      interview_attempts: {
+        Row: {
+          answer: string;
+          checks: NonNullable<Json>;
+          created_at: string;
+          id: string;
+          program: string;
+          question: string;
+          seconds: number;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          answer: string;
+          checks?: NonNullable<Json>;
+          created_at?: string;
+          id?: string;
+          program: string;
+          question: string;
+          seconds?: number;
+          user_id?: string;
+        };
+        Update: {
+          answer?: string;
+          checks?: NonNullable<Json>;
+          created_at?: string;
+          id?: string;
+          program?: string;
+          question?: string;
+          seconds?: number;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      interview_questions: {
+        Row: {
+          id: string;
+          position: number;
+          program: string;
+          question: string;
+          updated_at: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          id?: string;
+          position?: number;
+          program: string;
+          question: string;
+          updated_at?: string;
+        };
+        Update: {
+          id?: string;
+          position?: number;
+          program?: string;
+          question?: string;
+          updated_at?: string;
+        };
+        Relationships: [];
+      };
+      parent_info: {
+        Row: {
+          covered: string | null;
+          housing: string | null;
+          safety: string | null;
+          source_url: string | null;
+          university_id: string;
+          updated_at: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          covered?: string | null;
+          housing?: string | null;
+          safety?: string | null;
+          source_url?: string | null;
+          university_id: string;
+          updated_at?: string;
+        };
+        Update: {
+          covered?: string | null;
+          housing?: string | null;
+          safety?: string | null;
+          source_url?: string | null;
+          university_id?: string;
+          updated_at?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'parent_info_university_id_fkey';
+            columns: ['university_id'];
+            isOneToOne: true;
+            referencedRelation: 'universities';
+            referencedColumns: ['id'];
+          },
+        ];
       };
       passing_scores: {
         Row: {
@@ -970,6 +1248,50 @@ export type Database = {
           },
         ];
       };
+      story_drafts: {
+        Row: {
+          answers: NonNullable<Json>;
+          updated_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          answers?: NonNullable<Json>;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Update: {
+          answers?: NonNullable<Json>;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      story_questions: {
+        Row: {
+          id: string;
+          position: number;
+          question: NonNullable<Json>;
+          theme: string;
+          updated_at: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          id?: string;
+          position?: number;
+          question: NonNullable<Json>;
+          theme: string;
+          updated_at?: string;
+        };
+        Update: {
+          id?: string;
+          position?: number;
+          question?: NonNullable<Json>;
+          theme?: string;
+          updated_at?: string;
+        };
+        Relationships: [];
+      };
       sync_runs: {
         Row: {
           counts: NonNullable<Json>;
@@ -1262,6 +1584,27 @@ export type Database = {
         }[];
       };
       admin_stats: { Args: Record<PropertyKey, never>; Returns: Json };
+      ambassador_list: {
+        Args: Record<PropertyKey, never>;
+        Returns: {
+          approved_at: string;
+          district: string;
+          first_name: string;
+          id: string;
+          region: string;
+        }[];
+      };
+      ambassador_news: {
+        Args: Record<PropertyKey, never>;
+        Returns: {
+          body: string;
+          created_at: string;
+          district: string;
+          first_name: string;
+          id: string;
+          region: string;
+        }[];
+      };
       browse_universities: { Args: { f: Json }; Returns: Json };
       checker_rows: { Args: Record<PropertyKey, never>; Returns: Json };
       cleanup_unconfirmed_users: {
@@ -1271,6 +1614,14 @@ export type Database = {
       delete_account: { Args: Record<PropertyKey, never>; Returns: undefined };
       email_problem: { Args: { p_email: string }; Returns: string };
       email_status: { Args: { p_email: string }; Returns: string };
+      fact_check_summary: {
+        Args: { p_university: string };
+        Returns: {
+          last_confirmed: string;
+          people: number;
+          topic: string;
+        }[];
+      };
       field_overview: { Args: { p_field: string }; Returns: Json };
       filter_universities: {
         Args: { f: Json };
@@ -1344,6 +1695,23 @@ export type Database = {
       hook_before_user_created: { Args: { event: Json }; Returns: Json };
       is_admin: { Args: Record<PropertyKey, never>; Returns: boolean };
       keepalive: { Args: Record<PropertyKey, never>; Returns: string };
+      published_stories: {
+        Args: { p_country?: string; p_university?: string };
+        Returns: {
+          activities: string;
+          advice: string;
+          country_code: string;
+          gpa: number;
+          id: string;
+          ielts: number;
+          result: string;
+          sat: number;
+          scholarship: string;
+          university_id: string;
+          university_name: string;
+          year: number;
+        }[];
+      };
       request_sync: { Args: Record<PropertyKey, never>; Returns: number };
       search_programs: {
         Args: { match_fields: string[]; q: string };

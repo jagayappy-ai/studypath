@@ -16,6 +16,7 @@ import {
   Wallet,
   ClipboardList,
   Users,
+  HeartHandshake,
   type LucideIcon,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -43,6 +44,9 @@ import { useLocale } from '@/hooks/useLocale';
 import { formatNumber } from '@/lib/format';
 import type { University } from '@/types';
 import { useSeo } from '@/hooks/useSeo';
+import { FactCheck } from '@/components/tools/FactCheck';
+import { FeeWaiver } from '@/components/tools/FeeWaiver';
+import { SimilarStories } from '@/components/tools/SimilarStories';
 
 type TabId =
   'overview' | 'admission' | 'documents' | 'deadlines' | 'costs' | 'programs' | 'prepare';
@@ -281,6 +285,18 @@ export default function UniversityPage() {
         <div className="mt-6">
           <CanIApply requirement={u.requirements} />
         </div>
+        <div className="mt-4">
+          <Link
+            to={`/parents/${u.id}`}
+            className={buttonClass('outline', 'md')}
+            data-testid="parent-letter-link"
+          >
+            <HeartHandshake className="size-4" aria-hidden />
+            {t('tools.parent.button')}
+          </Link>
+        </div>
+        <SimilarStories universityId={u.id} />
+        {u.section === 'foreign' && <FeeWaiver university={u.name} />}
 
         <div className="border-line bg-bg/95 sticky top-16 z-20 mt-6 border-b backdrop-blur">
           <Tabs
@@ -306,6 +322,12 @@ export default function UniversityPage() {
             className="mt-6 focus-visible:outline-offset-4"
           >
             <Panel university={u} />
+            {(tab === 'deadlines' || tab === 'admission') && (
+              <FactCheck
+                universityId={u.id}
+                topic={tab === 'deadlines' ? 'deadlines' : 'requirements'}
+              />
+            )}
           </motion.div>
         </AnimatePresence>
 

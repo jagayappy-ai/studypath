@@ -24,6 +24,7 @@ import {
 } from '../api';
 import { CountryForm } from '../CountryForm';
 import { ProgramsEditor } from '../ProgramsEditor';
+import { ParentInfoEditor } from '../ParentInfoEditor';
 import { RequirementsEditor } from '../RequirementsEditor';
 import {
   Card,
@@ -595,6 +596,7 @@ export default function UniversityEditPage() {
           <>
             <RequirementsEditor universityId={row.id} section={row.section} />
             <ProgramsEditor universityId={row.id} section={row.section} fields={fieldOptions} />
+            <ParentInfoEditor universityId={row.id} />
           </>
         )}
       </div>

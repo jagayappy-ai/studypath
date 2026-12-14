@@ -58,6 +58,8 @@ export function Footer() {
                 { to: '/uzbekistan', label: t('sections.local.title') },
                 { to: '/search', label: t('search.pageTitle') },
                 { to: '/checker', label: t('nav.checker') },
+                { to: '/tools', label: t('nav.tools') },
+                { to: '/ambassadors', label: t('tools.amb.title') },
               ]}
             />
             <Column
@@ -76,6 +78,8 @@ export function Footer() {
             links={[
               { to: '/login', label: t('nav.login') },
               { to: '/register', label: t('auth.register.submit') },
+              { to: '/tools', label: t('nav.tools') },
+              { to: '/ambassadors', label: t('tools.amb.title') },
             ]}
           />
         )}

@@ -17,7 +17,8 @@
     "account": "Account: {{name}}",
     "accountMenu": "Account menu",
     "checker": "Can I get in?",
-    "register": "Sign up"
+    "register": "Sign up",
+    "tools": "Useful tools"
   },
   "theme": {
     "toLight": "Switch to day mode",
@@ -1335,7 +1336,9 @@
       "fields": "Fields and professions",
       "users": "Users",
       "sync": "Data sync",
-      "roadmap": "Preparation roadmap"
+      "roadmap": "Preparation roadmap",
+      "reviews": "Review",
+      "content": "Tools"
     },
     "login": {
       "title": "Sign in to the admin panel",
@@ -1550,6 +1553,32 @@
       "position": "Order",
       "stepTitle": "Title",
       "stepBody": "Text"
+    },
+    "reviews": {
+      "text": "Changes sent by students, stories, ambassador applications and updates.",
+      "fact_checks": "Data changes",
+      "admission_stories": "Admission stories",
+      "ambassadors": "Ambassador applications",
+      "ambassador_updates": "Ambassador updates",
+      "empty": "Nothing waiting.",
+      "approve": "Approve",
+      "reject": "Reject"
+    },
+    "content": {
+      "text": "Edit interview questions and story questions.",
+      "interview": "Interview questions",
+      "program": "Programme",
+      "question": "Question",
+      "newQuestion": "New question (in English)",
+      "story": "Story questions",
+      "theme": "Theme"
+    },
+    "parentInfo": {
+      "title": "Parent letter details",
+      "text": "Write in Uzbek, verified facts only.",
+      "covered": "What the grant covers",
+      "housing": "Housing (including for girls)",
+      "safety": "Safety"
     }
   },
   "accountPrompt": {
@@ -1650,5 +1679,197 @@
     },
     "focus": "School subjects to focus on",
     "late": "Am I too late?"
+  },
+  "tools": {
+    "title": "Useful tools",
+    "subtitle": "Grade converter, interview practice, essay themes, student stories and ambassadors.",
+    "copied": "Copied",
+    "copyFailed": "Could not copy",
+    "copyLink": "Copy link",
+    "copyText": "Copy text",
+    "popupBlocked": "The new window was blocked. Allow it in your browser.",
+    "saveFailed": "Could not save. Please try again.",
+    "cards": {
+      "grades": {
+        "title": "Grade converter",
+        "text": "Turn 5-point grades into a US GPA and a German grade."
+      },
+      "interview": {
+        "title": "Interview practice",
+        "text": "Fulbright, Chevening, GKS and DAAD questions, a timer and a self-check."
+      },
+      "story": {
+        "title": "Find your story",
+        "text": "15 questions to find an essay theme and outline."
+      },
+      "stories": {
+        "title": "Share your story",
+        "text": "Share your admission result anonymously and help others."
+      },
+      "ambassadors": {
+        "title": "Ambassadors",
+        "text": "StudyPath ambassadors in your district and local news."
+      }
+    },
+    "parent": {
+      "title": "Letter to parents",
+      "button": "Letter to parents",
+      "intro": "A short, clear letter to your parents about the university (in Uzbek). Only verified data from the database is used.",
+      "shareText": "A short letter to my parents about a university",
+      "note": "Costs are approximate, at the Central Bank rate. Check the final details on the university website."
+    },
+    "check": {
+      "last": "Last confirmed: {{days}} days ago, {{count}} students",
+      "none": "Nobody has confirmed this yet",
+      "confirm": "I confirm",
+      "changed": "It changed",
+      "loginHint": "to confirm this or report a change.",
+      "newValue": "New value",
+      "source": "Source (link)",
+      "send": "Send",
+      "thanks": "Thank you! Your confirmation was counted.",
+      "sent": "Thank you! The change was sent to an admin for review."
+    },
+    "stories": {
+      "similar": "{{count}} students like you",
+      "share": "Share your own story",
+      "results": {
+        "admitted": "Admitted",
+        "rejected": "Rejected",
+        "waitlisted": "Waitlisted"
+      },
+      "title": "Share your admission story",
+      "subtitle": "Your name is not shown. Published after an admin checks it.",
+      "thanks": "Thank you! Your story will be published after review.",
+      "university": "University",
+      "country": "Country code",
+      "year": "Year",
+      "gpa": "GPA (5 or 4 scale)",
+      "result": "Result",
+      "scholarship": "Scholarship (if any)",
+      "activities": "Activities",
+      "advice": "Advice for others",
+      "consent": "I agree to my story being published anonymously on the site.",
+      "submit": "Send"
+    },
+    "waiver": {
+      "title": "Application fee waiver letter",
+      "explain": "Many universities waive the application fee when asked. Fill in the form to get an English letter, edit it and email it to the admissions office.",
+      "fullName": "Full name (Latin letters)",
+      "email": "Email",
+      "program": "Programme",
+      "intake": "Intake (e.g. Fall 2027)",
+      "reason": "Short reason (in English)",
+      "make": "Make the letter",
+      "letter": "Letter text"
+    },
+    "grades": {
+      "title": "Grade converter",
+      "subtitle": "Turn 5-point school grades into a US GPA and a German grade.",
+      "input": "Your grades or average",
+      "hint": "Type grades separated by spaces (for example 5 4 5 4) or a single average (4.6).",
+      "average": "Average (5 scale)",
+      "us": "US GPA (4.0)",
+      "de": "German grade (1.0 is best)",
+      "approx": "The result is approximate. US: 5 = 4.0, 4 = 3.0, 3 = 2.0. Germany: modified Bavarian formula (Nmax = 5, Nmin = 3). The official conversion is done by the university or uni-assist.",
+      "save": "Save to my achievements",
+      "saved": "Saved to achievements",
+      "savedTitle": "Approx.: US GPA {{us}}, German {{de}}",
+      "loginHint": "to save the result to your achievements."
+    },
+    "interview": {
+      "title": "Interview practice",
+      "subtitle": "Pick a question, start the timer, type your answer and check yourself.",
+      "question": "Question {{n}} / {{total}}",
+      "start": "Start",
+      "pause": "Pause",
+      "reset": "Reset",
+      "next": "Next question",
+      "timeHint": "A good answer usually takes 1 to 2 minutes.",
+      "answer": "Your answer",
+      "checkTitle": "Check yourself",
+      "checks": {
+        "answered": "I answered the question directly",
+        "example": "I gave a concrete example",
+        "why": "I said why this programme",
+        "future": "I linked it to my future plans",
+        "time": "I stayed under 2 minutes",
+        "clear": "I spoke simply and clearly"
+      },
+      "save": "Save answer",
+      "saved": "Answer saved to history",
+      "empty": "No questions for this programme yet.",
+      "history": "My answers",
+      "noHistory": "No saved answers yet."
+    },
+    "story": {
+      "title": "Find your story",
+      "subtitle": "Answer in your own words. We suggest a theme and an outline; you write the essay.",
+      "private": "Only you can see your answers.",
+      "save": "Save answers",
+      "saved": "Answers saved",
+      "suggest": "Show themes",
+      "tooShort": "To suggest a theme, answer the questions of at least one area in more detail (15+ words).",
+      "outline": "Outline",
+      "material": "Your material",
+      "noWriting": "StudyPath does not write the essay for you. This is only a direction and an outline.",
+      "steps": {
+        "1": "Opening: start with one specific moment or scene.",
+        "2": "Situation: what happened and why it mattered to you.",
+        "3": "Action: what exactly you did.",
+        "4": "Change: what you learned and how you changed.",
+        "5": "Future: how this connects to the field you chose."
+      },
+      "themes": {
+        "challenge": {
+          "title": "Overcoming a challenge",
+          "why": "You wrote a lot about a hard situation and how you got through it."
+        },
+        "family": {
+          "title": "Family and responsibility",
+          "why": "Your family and your responsibilities shaped you."
+        },
+        "community": {
+          "title": "Giving back",
+          "why": "You wrote about helping the people around you."
+        },
+        "curiosity": {
+          "title": "Curiosity",
+          "why": "A topic that inspires you and self-study stand out."
+        },
+        "identity": {
+          "title": "Who I am",
+          "why": "You wrote about what makes you and your country unique."
+        },
+        "leadership": {
+          "title": "Initiative and leadership",
+          "why": "You started something or led a team."
+        }
+      }
+    },
+    "amb": {
+      "title": "StudyPath ambassadors",
+      "subtitle": "Students who help school pupils in every district.",
+      "apply": "Apply to be an ambassador",
+      "firstName": "First name",
+      "region": "Region",
+      "district": "District or city",
+      "contact": "Telegram or phone",
+      "motivation": "Why do you want to be an ambassador?",
+      "send": "Send application",
+      "applied": "Application sent. An admin will review it.",
+      "pending": "Your application is being reviewed.",
+      "rejected": "Sorry, your application was not approved.",
+      "youAre": "You are the ambassador for {{district}}",
+      "certificate": "Certificate (PDF)",
+      "update": "Local update",
+      "updateSent": "Update sent for review.",
+      "sendUpdate": "Send",
+      "list": "Ambassadors by district",
+      "none": "No approved ambassadors yet.",
+      "news": "Local news",
+      "noNews": "No news yet.",
+      "loginHint": "to apply to be an ambassador."
+    }
   }
 }

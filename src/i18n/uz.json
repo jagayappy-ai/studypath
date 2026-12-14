@@ -17,7 +17,8 @@
     "account": "Hisob: {{name}}",
     "accountMenu": "Hisob menyusi",
     "checker": "Kira olamanmi?",
-    "register": "Roʻyxatdan oʻtish"
+    "register": "Roʻyxatdan oʻtish",
+    "tools": "Foydali vositalar"
   },
   "theme": {
     "toLight": "Kunduzgi rejimga oʻtish",
@@ -1335,7 +1336,9 @@
       "fields": "Yoʻnalishlar va kasblar",
       "users": "Foydalanuvchilar",
       "sync": "Maʼlumot yangilash",
-      "roadmap": "Tayyorgarlik rejasi"
+      "roadmap": "Tayyorgarlik rejasi",
+      "reviews": "Tekshiruv",
+      "content": "Vositalar"
     },
     "login": {
       "title": "Admin panelga kirish",
@@ -1550,6 +1553,32 @@
       "position": "Tartib",
       "stepTitle": "Sarlavha",
       "stepBody": "Matn"
+    },
+    "reviews": {
+      "text": "Talabalar yuborgan oʻzgarishlar, tajribalar, elchi arizalari va yangiliklar.",
+      "fact_checks": "Maʼlumot oʻzgarishlari",
+      "admission_stories": "Qabul tajribalari",
+      "ambassadors": "Elchi arizalari",
+      "ambassador_updates": "Elchilar yangiliklari",
+      "empty": "Kutayotgan narsa yoʻq.",
+      "approve": "Tasdiqlash",
+      "reject": "Rad etish"
+    },
+    "content": {
+      "text": "Suhbat savollari va hikoya savollarini tahrirlang.",
+      "interview": "Suhbat savollari",
+      "program": "Dastur",
+      "question": "Savol",
+      "newQuestion": "Yangi savol (ingliz tilida)",
+      "story": "Hikoya savollari",
+      "theme": "Mavzu"
+    },
+    "parentInfo": {
+      "title": "Ota-onaga xat uchun maʼlumot",
+      "text": "Oʻzbek tilida, faqat tasdiqlangan maʼlumot yozing.",
+      "covered": "Grant nimalarni qoplaydi",
+      "housing": "Yotoqxona (qizlar uchun ham)",
+      "safety": "Xavfsizlik"
     }
   },
   "accountPrompt": {
@@ -1650,5 +1679,197 @@
     },
     "focus": "Eʼtibor beriladigan maktab fanlari",
     "late": "Kech qoldimmi?"
+  },
+  "tools": {
+    "title": "Foydali vositalar",
+    "subtitle": "Baho konvertori, suhbatga tayyorgarlik, insho mavzusi, talabalar tajribasi va elchilar.",
+    "copied": "Nusxalandi",
+    "copyFailed": "Nusxalab boʻlmadi",
+    "copyLink": "Havolani nusxalash",
+    "copyText": "Matnni nusxalash",
+    "popupBlocked": "Yangi oyna bloklandi. Brauzerda ruxsat bering.",
+    "saveFailed": "Saqlab boʻlmadi. Qayta urinib koʻring.",
+    "cards": {
+      "grades": {
+        "title": "Baho konvertori",
+        "text": "5 baholik bahoni AQSh GPA va Germaniya bahosiga aylantiring."
+      },
+      "interview": {
+        "title": "Suhbatga tayyorgarlik",
+        "text": "Fulbright, Chevening, GKS va DAAD savollari, taymer va oʻz-oʻzini tekshirish."
+      },
+      "story": {
+        "title": "Hikoyangizni toping",
+        "text": "15 ta savol orqali insho mavzusi va rejasini toping."
+      },
+      "stories": {
+        "title": "Tajribangizni ulashing",
+        "text": "Qabul natijangizni anonim yozing, boshqalarga yordam bering."
+      },
+      "ambassadors": {
+        "title": "Elchilar",
+        "text": "Tumaningizdagi StudyPath elchilari va mahalliy yangiliklar."
+      }
+    },
+    "parent": {
+      "title": "Ota-onaga xat",
+      "button": "Ota-onaga xat",
+      "intro": "Ota-onangizga universitet haqida qisqa va tushunarli xat. Faqat bazadagi tasdiqlangan maʼlumotlar ishlatiladi.",
+      "shareText": "Ota-onam uchun universitet haqida qisqa xat",
+      "note": "Narxlar Markaziy bank kursi boʻyicha taxminiy hisoblangan. Yakuniy maʼlumotni universitet saytidan tekshiring."
+    },
+    "check": {
+      "last": "Oxirgi tasdiqlangan: {{days}} kun oldin, {{count}} talaba",
+      "none": "Bu maʼlumotni hali hech kim tasdiqlamagan",
+      "confirm": "Tasdiqlayman",
+      "changed": "Oʻzgardi",
+      "loginHint": "va maʼlumotni tasdiqlang yoki oʻzgarishni xabar qiling.",
+      "newValue": "Yangi qiymat",
+      "source": "Manba (havola)",
+      "send": "Yuborish",
+      "thanks": "Rahmat! Tasdiqlashingiz hisobga olindi.",
+      "sent": "Rahmat! Oʻzgarish admin tekshiruviga yuborildi."
+    },
+    "stories": {
+      "similar": "Sizga oʻxshash {{count}} ta talaba",
+      "share": "Oʻz tajribangizni ulashing",
+      "results": {
+        "admitted": "Qabul qilindi",
+        "rejected": "Rad etildi",
+        "waitlisted": "Kutish roʻyxatida"
+      },
+      "title": "Qabul tajribangizni ulashing",
+      "subtitle": "Ismingiz koʻrsatilmaydi. Admin tekshirgach eʼlon qilinadi.",
+      "thanks": "Rahmat! Tajribangiz admin tekshiruvidan keyin eʼlon qilinadi.",
+      "university": "Universitet",
+      "country": "Davlat kodi",
+      "year": "Yil",
+      "gpa": "GPA (5 yoki 4 shkala)",
+      "result": "Natija",
+      "scholarship": "Grant (boʻlsa)",
+      "activities": "Faoliyatlar",
+      "advice": "Keyingilarga maslahat",
+      "consent": "Tajribam anonim holda saytda eʼlon qilinishiga roziman.",
+      "submit": "Yuborish"
+    },
+    "waiver": {
+      "title": "Ariza toʻlovidan ozod qilish xati (fee waiver)",
+      "explain": "Koʻp universitetlar soʻralsa ariza toʻlovini bekor qiladi. Formani toʻldiring: ingliz tilidagi xat tayyor boʻladi, uni tahrirlab, universitet qabul boʻlimiga emailda yuboring.",
+      "fullName": "Toʻliq ismingiz (lotin)",
+      "email": "Email",
+      "program": "Dastur",
+      "intake": "Qabul davri (masalan, Fall 2027)",
+      "reason": "Qisqa sabab (ingliz tilida)",
+      "make": "Xatni tayyorlash",
+      "letter": "Xat matni"
+    },
+    "grades": {
+      "title": "Baho konvertori",
+      "subtitle": "5 baholik maktab baholarini AQSh GPA va Germaniya bahosiga aylantiring.",
+      "input": "Baholaringiz yoki oʻrtacha bahoingiz",
+      "hint": "Baholarni boʻsh joy bilan yozing (masalan: 5 4 5 4) yoki bitta oʻrtacha baho (4.6).",
+      "average": "Oʻrtacha (5 shkala)",
+      "us": "AQSh GPA (4.0)",
+      "de": "Germaniya bahosi (1.0 eng yaxshi)",
+      "approx": "Natija taxminiy. AQSh: 5 = 4.0, 4 = 3.0, 3 = 2.0. Germaniya: modifikatsiyalangan Bavariya formulasi (Nmax = 5, Nmin = 3). Rasmiy hisobni universitet yoki uni-assist qiladi.",
+      "save": "Yutuqlarimga saqlash",
+      "saved": "Yutuqlarga saqlandi",
+      "savedTitle": "Taxminiy: AQSh GPA {{us}}, Germaniya {{de}}",
+      "loginHint": "va natijani yutuqlaringizga saqlang."
+    },
+    "interview": {
+      "title": "Suhbatga tayyorgarlik",
+      "subtitle": "Savolni tanlang, taymerni yoqing, javobingizni yozing va oʻzingizni tekshiring.",
+      "question": "Savol {{n}} / {{total}}",
+      "start": "Boshlash",
+      "pause": "Toʻxtatish",
+      "reset": "Qaytadan",
+      "next": "Keyingi savol",
+      "timeHint": "Yaxshi javob odatda 1–2 daqiqa.",
+      "answer": "Javobingiz",
+      "checkTitle": "Oʻzingizni tekshiring",
+      "checks": {
+        "answered": "Savolga toʻgʻridan-toʻgʻri javob berdim",
+        "example": "Aniq misol keltirdim",
+        "why": "Nima uchun aynan shu dastur ekanini aytdim",
+        "future": "Kelajak rejamni bogʻladim",
+        "time": "2 daqiqadan oshmadi",
+        "clear": "Sodda va aniq gapirdim"
+      },
+      "save": "Javobni saqlash",
+      "saved": "Javob tarixga saqlandi",
+      "empty": "Bu dastur uchun savollar hali yoʻq.",
+      "history": "Mening javoblarim",
+      "noHistory": "Hali saqlangan javob yoʻq."
+    },
+    "story": {
+      "title": "Hikoyangizni toping",
+      "subtitle": "Savollarga oʻz soʻzlaringiz bilan javob bering. Biz mavzu va reja taklif qilamiz, inshoni esa siz yozasiz.",
+      "private": "Javoblaringiz faqat sizga koʻrinadi.",
+      "save": "Javoblarni saqlash",
+      "saved": "Javoblar saqlandi",
+      "suggest": "Mavzularni koʻrish",
+      "tooShort": "Mavzu taklif qilish uchun kamida bitta yoʻnalishdagi savollarga batafsilroq (15+ soʻz) javob yozing.",
+      "outline": "Reja",
+      "material": "Sizning materialingiz",
+      "noWriting": "StudyPath inshoni siz uchun yozmaydi. Bu faqat yoʻnalish va reja.",
+      "steps": {
+        "1": "Kirish: bitta aniq lahza yoki sahna bilan boshlang.",
+        "2": "Vaziyat: nima boʻlgan va nega bu siz uchun muhim edi.",
+        "3": "Harakat: siz aniq nima qildingiz.",
+        "4": "Oʻzgarish: nimani oʻrgandingiz, qanday oʻzgardingiz.",
+        "5": "Kelajak: bu tajriba tanlagan yoʻnalishingiz bilan qanday bogʻliq."
+      },
+      "themes": {
+        "challenge": {
+          "title": "Qiyinchilikni yengish",
+          "why": "Siz qiyin vaziyat va undan chiqish yoʻli haqida koʻp yozdingiz."
+        },
+        "family": {
+          "title": "Oila va masʼuliyat",
+          "why": "Oilangiz va zimmangizdagi masʼuliyat sizni shakllantirgan."
+        },
+        "community": {
+          "title": "Jamiyatga hissa",
+          "why": "Siz atrofingizdagilarga yordam berish haqida yozdingiz."
+        },
+        "curiosity": {
+          "title": "Qiziquvchanlik",
+          "why": "Sizni ilhomlantiradigan mavzu va mustaqil oʻrganish aniq koʻrinadi."
+        },
+        "identity": {
+          "title": "Men kimman",
+          "why": "Siz oʻzingizning va yurtingizning oʻziga xosligi haqida yozdingiz."
+        },
+        "leadership": {
+          "title": "Tashabbus va yetakchilik",
+          "why": "Siz biror ishni boshlagan yoki jamoani boshqargansiz."
+        }
+      }
+    },
+    "amb": {
+      "title": "StudyPath elchilari",
+      "subtitle": "Har bir tumanda maktab oʻquvchilariga yordam beradigan talabalar.",
+      "apply": "Elchi boʻlish uchun ariza",
+      "firstName": "Ismingiz",
+      "region": "Viloyat",
+      "district": "Tuman yoki shahar",
+      "contact": "Telegram yoki telefon",
+      "motivation": "Nega elchi boʻlmoqchisiz?",
+      "send": "Arizani yuborish",
+      "applied": "Ariza yuborildi. Admin koʻrib chiqadi.",
+      "pending": "Arizangiz koʻrib chiqilmoqda.",
+      "rejected": "Afsuski, arizangiz tasdiqlanmadi.",
+      "youAre": "Siz {{district}} elchisisiz",
+      "certificate": "Sertifikat (PDF)",
+      "update": "Mahalliy yangilik",
+      "updateSent": "Yangilik admin tekshiruviga yuborildi.",
+      "sendUpdate": "Yuborish",
+      "list": "Tumanlar boʻyicha elchilar",
+      "none": "Hali tasdiqlangan elchilar yoʻq.",
+      "news": "Mahalliy yangiliklar",
+      "noNews": "Hali yangiliklar yoʻq.",
+      "loginHint": "va elchi boʻlish uchun ariza yuboring."
+    }
   }
 }

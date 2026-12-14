@@ -1,4 +1,6 @@
-import { Award, Wallet } from 'lucide-react';
+import { Award, HeartHandshake, Wallet } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { buttonClass } from '@/components/ui/buttonStyles';
 import { useTranslation } from 'react-i18next';
 import type { University } from '@/types';
 import { Badge } from '@/components/ui/Badge';
@@ -92,6 +94,10 @@ export function CostsTab({ university: u }: { university: University }) {
               ))}
             </ul>
           }
+          <Link to={`/parents/${u.id}`} className={buttonClass('outline', 'md', 'mt-4')}>
+            <HeartHandshake className="size-4" aria-hidden />
+            {t('tools.parent.button')}
+          </Link>
         </Panel>
       )}
     </div>
