@@ -831,37 +831,37 @@ export type Database = {
         };
         Relationships: [];
       };
-      parent_info: {
+      parent_guides: {
         Row: {
-          covered: string | null;
-          housing: string | null;
-          safety: string | null;
-          source_url: string | null;
+          body: NonNullable<Json>;
+          photos: string[];
+          section: string;
+          source_url: string;
           university_id: string;
           updated_at: string;
         };
         ComputedFields: never;
         Insert: {
-          covered?: string | null;
-          housing?: string | null;
-          safety?: string | null;
-          source_url?: string | null;
+          body: NonNullable<Json>;
+          photos?: string[];
+          section: string;
+          source_url: string;
           university_id: string;
           updated_at?: string;
         };
         Update: {
-          covered?: string | null;
-          housing?: string | null;
-          safety?: string | null;
-          source_url?: string | null;
+          body?: NonNullable<Json>;
+          photos?: string[];
+          section?: string;
+          source_url?: string;
           university_id?: string;
           updated_at?: string;
         };
         Relationships: [
           {
-            foreignKeyName: 'parent_info_university_id_fkey';
+            foreignKeyName: 'parent_guides_university_id_fkey';
             columns: ['university_id'];
-            isOneToOne: true;
+            isOneToOne: false;
             referencedRelation: 'universities';
             referencedColumns: ['id'];
           },

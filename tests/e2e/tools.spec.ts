@@ -15,22 +15,39 @@ test('grade converter shows approximate US and German grades', async ({ page }) 
   await expect(page.getByText('Yutuqlarga saqlandi')).toBeVisible();
 });
 
-test('parent letter is in Uzbek with costs in soʻm and share actions', async ({ page }) => {
+test('parent guide: sections with sources, costs in soʻm, share actions', async ({ page }) => {
   await page.goto('/university/mit');
   await page.getByTestId('parent-letter-link').click();
   await expect(page).toHaveURL(/\/parents\/mit$/);
-  const letter = page.getByTestId('parent-letter');
-  await expect(letter).toContainText('Hurmatli ota-onam');
-  await expect(letter).toContainText('soʻm');
-  await expect(letter).toContainText('Yashash joyi va xavfsizlik');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText(
+    'ota-onalar uchun toʻliq maʼlumot',
+  );
+  const guide = page.getByTestId('parent-letter');
+  for (const key of ['about', 'study', 'housing', 'safety', 'health', 'money', 'visa']) {
+    const section = guide.locator(`section[data-section="${key}"]`);
+    await expect(section).toBeVisible();
+    await expect(section.getByRole('link', { name: 'Manba' })).toHaveAttribute('href', /^https:\/\//);
+  }
+  await expect(guide.locator('section[data-section="money"]')).toContainText('soʻm');
+  // Sections without verified data are hidden.
+  await expect(guide.locator('section[data-section="family"]')).toHaveCount(0);
+  await expect(page.getByTestId('guide-footer')).toContainText('StudyPath rasmiy manbalar asosida tayyorladi');
   await expect(page.getByRole('link', { name: 'Telegram' })).toHaveAttribute('href', /t\.me\/share/);
   await expect(page.getByRole('button', { name: 'PDF' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Havolani nusxalash' })).toBeVisible();
 });
 
-test('guests can open the parent letter', async ({ browser }) => {
+test('guests can open the parent guide, in every language', async ({ browser }) => {
   const page = await browser.newPage({ storageState: { cookies: [], origins: [] } });
-  await page.goto('/parents/mit');
-  await expect(page.getByTestId('parent-letter')).toContainText('Hurmatli ota-onam');
+  for (const [id, lang, text] of [
+    ['harvard', 'ru', 'полная информация для родителей'],
+    ['oxford', 'en', 'a complete guide for parents'],
+  ] as const) {
+    await page.addInitScript((l) => localStorage.setItem('studypath.lang', l), lang);
+    await page.goto(`/parents/${id}`);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText(text);
+    await expect(page.locator('section[data-section="attractions"]')).toBeVisible();
+  }
   await page.close();
 });
 

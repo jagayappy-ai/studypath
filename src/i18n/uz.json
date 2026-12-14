@@ -1573,12 +1573,10 @@
       "story": "Hikoya savollari",
       "theme": "Mavzu"
     },
-    "parentInfo": {
-      "title": "Ota-onaga xat uchun maʼlumot",
-      "text": "Oʻzbek tilida, faqat tasdiqlangan maʼlumot yozing.",
-      "covered": "Grant nimalarni qoplaydi",
-      "housing": "Yotoqxona (qizlar uchun ham)",
-      "safety": "Xavfsizlik"
+    "guide": {
+      "title": "Ota-onalar uchun qoʻllanma",
+      "text": "Har bir boʻlim uchun uch tilda matn va rasmiy manba havolasi (majburiy). Boʻsh qoldirsangiz, boʻlim yashiriladi.",
+      "photos": "Rasmlar (har qatorda bitta havola)"
     }
   },
   "accountPrompt": {
@@ -1713,10 +1711,7 @@
     },
     "parent": {
       "title": "Ota-onaga xat",
-      "button": "Ota-onaga xat",
-      "intro": "Ota-onangizga universitet haqida qisqa va tushunarli xat. Faqat bazadagi tasdiqlangan maʼlumotlar ishlatiladi.",
-      "shareText": "Ota-onam uchun universitet haqida qisqa xat",
-      "note": "Narxlar Markaziy bank kursi boʻyicha taxminiy hisoblangan. Yakuniy maʼlumotni universitet saytidan tekshiring."
+      "button": "Ota-onaga xat"
     },
     "check": {
       "last": "Oxirgi tasdiqlangan: {{days}} kun oldin, {{count}} talaba",
@@ -1870,6 +1865,31 @@
       "news": "Mahalliy yangiliklar",
       "noNews": "Hali yangiliklar yoʻq.",
       "loginHint": "va elchi boʻlish uchun ariza yuboring."
+    },
+    "guide": {
+      "title": "{{name}}: ota-onalar uchun toʻliq maʼlumot",
+      "som": "soʻm",
+      "source": "Manba",
+      "footer": "StudyPath rasmiy manbalar asosida tayyorladi",
+      "empty": "Bu universitet uchun tasdiqlangan maʼlumot hali kiritilmagan.",
+      "tuition": "Oʻqish toʻlovi yiliga {{usd}}, yaʼni taxminan {{som}}.",
+      "tuitionUsd": "Oʻqish toʻlovi yiliga {{usd}}.",
+      "contract": "Kontrakt toʻlovi yiliga {{from}} – {{to}} soʻm.",
+      "rate": "Markaziy bank kursi: 1 dollar = {{rate}} soʻm ({{date}}).",
+      "sections": {
+        "about": "Universitet haqida",
+        "study": "Oʻqish",
+        "facilities": "Sharoitlar",
+        "housing": "Yotoqxona",
+        "safety": "Xavfsizlik",
+        "health": "Sogʻliq",
+        "money": "Pul",
+        "attractions": "Qiziqarli joylar",
+        "community": "Oʻzbek va Markaziy Osiyo talabalari",
+        "family": "Oila bilan aloqa",
+        "visa": "Viza",
+        "stories": "Talabalar hikoyalari"
+      }
     }
   }
 }

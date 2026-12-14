@@ -1573,12 +1573,10 @@
       "story": "Story questions",
       "theme": "Theme"
     },
-    "parentInfo": {
-      "title": "Parent letter details",
-      "text": "Write in Uzbek, verified facts only.",
-      "covered": "What the grant covers",
-      "housing": "Housing (including for girls)",
-      "safety": "Safety"
+    "guide": {
+      "title": "Parent guide",
+      "text": "For each section: text in three languages and an official source link (required). Leave empty to hide the section.",
+      "photos": "Photos (one link per line)"
     }
   },
   "accountPrompt": {
@@ -1713,10 +1711,7 @@
     },
     "parent": {
       "title": "Letter to parents",
-      "button": "Letter to parents",
-      "intro": "A short, clear letter to your parents about the university (in Uzbek). Only verified data from the database is used.",
-      "shareText": "A short letter to my parents about a university",
-      "note": "Costs are approximate, at the Central Bank rate. Check the final details on the university website."
+      "button": "Letter to parents"
     },
     "check": {
       "last": "Last confirmed: {{days}} days ago, {{count}} students",
@@ -1870,6 +1865,31 @@
       "news": "Local news",
       "noNews": "No news yet.",
       "loginHint": "to apply to be an ambassador."
+    },
+    "guide": {
+      "title": "{{name}}: a complete guide for parents",
+      "som": "soʻm",
+      "source": "Source",
+      "footer": "Prepared by StudyPath from official sources",
+      "empty": "No verified details have been added for this university yet.",
+      "tuition": "Tuition per year: {{usd}}, about {{som}}.",
+      "tuitionUsd": "Tuition per year: {{usd}}.",
+      "contract": "Contract fee per year: {{from}} – {{to}} soʻm.",
+      "rate": "Central Bank rate: 1 dollar = {{rate}} soʻm ({{date}}).",
+      "sections": {
+        "about": "About the university",
+        "study": "Studying",
+        "facilities": "Facilities",
+        "housing": "Housing",
+        "safety": "Safety",
+        "health": "Health",
+        "money": "Money",
+        "attractions": "Places to see",
+        "community": "Uzbek and Central Asian students",
+        "family": "Staying in touch with family",
+        "visa": "Visa",
+        "stories": "Student stories"
+      }
     }
   }
 }

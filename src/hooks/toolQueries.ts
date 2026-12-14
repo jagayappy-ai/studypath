@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useAuth } from '@/context/auth';
 import { supabase } from '@/lib/supabase';
-import type { ParentInfo, PublishedStory } from '@/lib/letters';
+import type { GuideRow, PublishedStory } from '@/lib/letters';
 import type { StoryQuestion } from '@/lib/storyThemes';
 
 export type Topic = 'deadlines' | 'requirements';
@@ -13,17 +13,16 @@ function must<T>(res: { data: T; error: unknown }): T {
   return res.data;
 }
 
-export function useParentInfo(id: string) {
+export function useParentGuide(id: string) {
   return useQuery({
-    queryKey: ['parent-info', id],
+    queryKey: ['parent-guide', id],
     queryFn: async () =>
       must(
         await supabase
-          .from('parent_info')
-          .select('covered, housing, safety, source_url')
-          .eq('university_id', id)
-          .maybeSingle(),
-      ) as ParentInfo | null,
+          .from('parent_guides')
+          .select('section, body, photos, source_url, updated_at')
+          .eq('university_id', id),
+      ) as unknown as GuideRow[],
   });
 }
 
