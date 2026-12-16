@@ -45,6 +45,13 @@ const InterviewPage = lazy(() => import('@/pages/tools/InterviewPage'));
 const StoryFinderPage = lazy(() => import('@/pages/tools/StoryFinderPage'));
 const StorySubmitPage = lazy(() => import('@/pages/tools/StorySubmitPage'));
 const AmbassadorsPage = lazy(() => import('@/pages/tools/AmbassadorsPage'));
+const ScamCheckPage = lazy(() => import('@/pages/tools/ScamCheckPage'));
+const CountdownPage = lazy(() => import('@/pages/tools/CountdownPage'));
+const AchievementTranslatorPage = lazy(() => import('@/pages/tools/AchievementTranslatorPage'));
+const NextStepsPage = lazy(() => import('@/pages/tools/NextStepsPage'));
+const ScholarshipsPage = lazy(() => import('@/pages/tools/ScholarshipsPage'));
+const MentorsPage = lazy(() => import('@/pages/tools/MentorsPage'));
+const BuddyPage = lazy(() => import('@/pages/tools/BuddyPage'));
 const ParentLetterPage = lazy(() => import('@/pages/tools/ParentLetterPage'));
 const AdminReviewsPage = lazy(() => import('@/admin/pages/ReviewsPage'));
 const AdminToolsContentPage = lazy(() => import('@/admin/pages/ToolsContentPage'));
@@ -124,6 +131,10 @@ function SiteApp() {
                   <Route path="tools" element={<ToolsPage />} />
                   <Route path="tools/grades" element={<GradesPage />} />
                   <Route path="ambassadors" element={<AmbassadorsPage />} />
+                  <Route path="tools/scam" element={<ScamCheckPage />} />
+                  <Route path="tools/next" element={<NextStepsPage />} />
+                  <Route path="scholarships" element={<ScholarshipsPage />} />
+                  <Route path="mentors" element={<MentorsPage />} />
                   <Route path="parents/:id" element={<ParentLetterPage />} />
                   <Route element={<UniversityGate />}>
                     <Route path="university/:id" element={<UniversityPage />} />
@@ -134,6 +145,9 @@ function SiteApp() {
                     <Route path="profile" element={<ProfilePage />} />
                     <Route path="tools/interview" element={<InterviewPage />} />
                     <Route path="tools/story" element={<StoryFinderPage />} />
+                    <Route path="tools/plan" element={<CountdownPage />} />
+                    <Route path="tools/achievement" element={<AchievementTranslatorPage />} />
+                    <Route path="tools/buddy" element={<BuddyPage />} />
                     <Route path="stories/new" element={<StorySubmitPage />} />
                   </Route>
                   <Route path="*" element={<NotFoundPage />} />

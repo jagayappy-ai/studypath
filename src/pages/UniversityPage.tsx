@@ -47,6 +47,8 @@ import { useSeo } from '@/hooks/useSeo';
 import { FactCheck } from '@/components/tools/FactCheck';
 import { FeeWaiver } from '@/components/tools/FeeWaiver';
 import { SimilarStories } from '@/components/tools/SimilarStories';
+import { GirlsInfo } from '@/components/tools/GirlsInfo';
+import { useCostItems } from '@/hooks/costQueries';
 
 type TabId =
   'overview' | 'admission' | 'documents' | 'deadlines' | 'costs' | 'programs' | 'prepare';
@@ -81,6 +83,7 @@ export default function UniversityPage() {
   const where = useWhere();
   const [params, setParams] = useSearchParams();
   const { data: u, isLoading, isError, refetch } = useUniversity(id);
+  const costItems = useCostItems(id);
   useSeo({
     page: 'university',
     path: `/university/${id}`,
@@ -110,7 +113,9 @@ export default function UniversityPage() {
           'admission',
           ...(u.documents.length ? (['documents'] as const) : []),
           ...(u.deadlines.length ? (['deadlines'] as const) : []),
-          ...(u.feeUzs || u.tuitionUsd || u.scholarships.length ? (['costs'] as const) : []),
+          ...(u.feeUzs || u.tuitionUsd || u.scholarships.length || costItems.data?.length
+            ? (['costs'] as const)
+            : []),
           'prepare',
         ],
   );
@@ -285,7 +290,7 @@ export default function UniversityPage() {
         <div className="mt-6">
           <CanIApply requirement={u.requirements} />
         </div>
-        <div className="mt-4">
+        <div className="mt-4 flex flex-wrap gap-2">
           <Link
             to={`/parents/${u.id}`}
             className={buttonClass('outline', 'md')}
@@ -294,7 +299,11 @@ export default function UniversityPage() {
             <HeartHandshake className="size-4" aria-hidden />
             {t('tools.parent.button')}
           </Link>
+          <Link to={`/tools/next?university=${u.id}`} className={buttonClass('ghost', 'md')}>
+            {t('tools.next.link')}
+          </Link>
         </div>
+        <GirlsInfo university={u} />
         <SimilarStories universityId={u.id} />
         {u.section === 'foreign' && <FeeWaiver university={u.name} />}
 

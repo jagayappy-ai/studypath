@@ -425,6 +425,7 @@ export function toScholarship(s: ScholarshipRow): Scholarship {
     description: fullText(s.description),
     url: undef(s.url),
     verified: s.verified,
+    forWomen: s.for_women || undefined,
   };
 }
 

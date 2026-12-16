@@ -1562,7 +1562,10 @@
       "ambassador_updates": "Elchilar yangiliklari",
       "empty": "Kutayotgan narsa yoʻq.",
       "approve": "Tasdiqlash",
-      "reject": "Rad etish"
+      "reject": "Rad etish",
+      "reported_agencies": "Agentlik shikoyatlari",
+      "mentors": "Mentor arizalari",
+      "user_reports": "Foydalanuvchi shikoyatlari"
     },
     "content": {
       "text": "Suhbat savollari va hikoya savollarini tahrirlang.",
@@ -1571,12 +1574,27 @@
       "question": "Savol",
       "newQuestion": "Yangi savol (ingliz tilida)",
       "story": "Hikoya savollari",
-      "theme": "Mavzu"
+      "theme": "Mavzu",
+      "womenText": "Faqat qizlar uchun boʻlgan grantlarni belgilang."
     },
     "guide": {
       "title": "Ota-onalar uchun qoʻllanma",
       "text": "Har bir boʻlim uchun uch tilda matn va rasmiy manba havolasi (majburiy). Boʻsh qoldirsangiz, boʻlim yashiriladi.",
       "photos": "Rasmlar (har qatorda bitta havola)"
+    },
+    "cost": {
+      "text": "Faqat rasmiy manbadagi summalar. Har birida manba havolasi majburiy.",
+      "kind": "Turi",
+      "stage": "Qachon",
+      "stages": {
+        "before": "Qabulgacha",
+        "after": "Qabuldan keyin"
+      },
+      "per": "Davr",
+      "amount": "Summa",
+      "currency": "Valyuta",
+      "note": "Izoh (ixtiyoriy)",
+      "grantCovers": "Grant buni qoplaydi"
     }
   },
   "accountPrompt": {
@@ -1707,6 +1725,34 @@
       "ambassadors": {
         "title": "Elchilar",
         "text": "Tumaningizdagi StudyPath elchilari va mahalliy yangiliklar."
+      },
+      "plan": {
+        "title": "Qabulgacha reja",
+        "text": "Maqsadingizdan orqaga hisoblangan oylik reja."
+      },
+      "scam": {
+        "title": "Firibgarlikni tekshirish",
+        "text": "Agentlik yoki taklifni xavf belgilariga tekshiring."
+      },
+      "scholarships": {
+        "title": "Grantlar",
+        "text": "Barcha tasdiqlangan grantlar, qizlar uchun filtr bilan."
+      },
+      "achievement": {
+        "title": "Yutuq tarjimoni",
+        "text": "Yutugʻingizni Common App uslubida inglizchaga."
+      },
+      "mentors": {
+        "title": "Mentorlar xaritasi",
+        "text": "Chet elda oʻqiyotgan talabalar viloyatlar boʻyicha."
+      },
+      "buddy": {
+        "title": "Oʻqish hamrohi",
+        "text": "Viloyat yoki grant boʻyicha hamroh va umumiy roʻyxat."
+      },
+      "next": {
+        "title": "Rad javobidan keyin",
+        "text": "Keyingi qadamlar, boshqa grantlar va reja."
       }
     },
     "parent": {
@@ -1889,6 +1935,274 @@
         "family": "Oila bilan aloqa",
         "visa": "Viza",
         "stories": "Talabalar hikoyalari"
+      }
+    },
+    "scam": {
+      "title": "Firibgarlikni tekshirish",
+      "subtitle": "Agentlik nomini yozing va taklifni savollar boʻyicha tekshiring.",
+      "name": "Agentlik nomi yoki taklif",
+      "found": "Bu nom boʻyicha tasdiqlangan shikoyatlar: {{count}}",
+      "checklist": "Taklifda nima bor?",
+      "flags": {
+        "upfront": "Natijadan oldin katta pul soʻrashyapti",
+        "guarantee": "\"100% grant kafolati\" deyishyapti",
+        "noWebsite": "Rasmiy sayti yoʻq yoki faqat Telegram",
+        "notRegistered": "Roʻyxatdan oʻtgan tashkilot ekanini koʻrsata olmaydi",
+        "visaSpeed": "Vizani \"tezlashtirish\" uchun pul soʻrashyapti",
+        "pressure": "\"Bugun toʻlamasangiz joy ketadi\" deb shoshiltirishyapti",
+        "keepsPassport": "Pasport yoki asl hujjatlarni oʻzida saqlamoqchi"
+      },
+      "why": {
+        "upfront": "Universitetlar ariza toʻlovini oʻzi qabul qiladi, vositachiga katta pul kerak emas.",
+        "guarantee": "Grantni faqat universitet yoki grant beruvchi beradi, hech kim kafolat bera olmaydi.",
+        "noWebsite": "Rasmiy sayt va manzil boʻlmasa, javobgarlikni tekshirib boʻlmaydi.",
+        "notRegistered": "Roʻyxatdan oʻtmagan tashkilot bilan shartnoma himoya bermaydi.",
+        "visaSpeed": "Viza qarorini faqat elchixona qabul qiladi, uni pulga tezlashtirib boʻlmaydi.",
+        "pressure": "Shoshiltirish – firibgarlarning odatiy usuli.",
+        "keepsPassport": "Pasportingizni hech kimga bermang."
+      },
+      "risk": {
+        "low": "Xavf past",
+        "medium": "Ehtiyot boʻling",
+        "high": "Xavf yuqori"
+      },
+      "verifyTitle": "Rasmiy yoʻl bilan tekshiring",
+      "verify": {
+        "official": "Tashkilotning davlat roʻyxatidan oʻtganini va litsenziyasini soʻrang.",
+        "university": "Universitetning rasmiy saytida agentlar roʻyxatini tekshiring yoki qabul boʻlimiga yozing.",
+        "embassy": "Viza toʻlovlari va tartibini faqat elchixonaning rasmiy saytidan oling.",
+        "contract": "Toʻlovdan oldin yozma shartnoma va pulni qaytarish shartlarini oling.",
+        "cash": "Naqd pul bermang, toʻlovni rasmiy hisob raqamga va chek bilan qiling."
+      },
+      "reportTitle": "Agentlik haqida xabar berish",
+      "reason": "Nima boʻldi?",
+      "proof": "Dalil havolasi (ixtiyoriy)",
+      "report": "Xabar yuborish",
+      "reported": "Rahmat! Admin tekshirgandan keyin roʻyxatga qoʻshiladi.",
+      "loginHint": "va firibgar agentlik haqida xabar bering."
+    },
+    "plan": {
+      "title": "Qabulgacha reja",
+      "subtitle": "Qabul oyini, davlat va darajani tanlang: reja shu sanadan orqaga hisoblanadi.",
+      "intake": "Qabul oyi",
+      "country": "Davlat",
+      "degree": "Daraja",
+      "degrees": {
+        "bachelor": "Bakalavr",
+        "master": "Magistr",
+        "phd": "PhD"
+      },
+      "save": "Profilga saqlash",
+      "saved": "Reja saqlandi",
+      "thisMonth": "Bu oy nima qilish kerak",
+      "nothing": "Bu oy uchun vazifa yoʻq.",
+      "note": "Muddatlar taxminiy. Aniq sanalarni universitet, test markazi va elchixona saytidan tekshiring.",
+      "steps": {
+        "shortlist": {
+          "title": "Universitetlar roʻyxati",
+          "text": "8–12 ta universitet va grantni tanlang, talablarini yozib oling."
+        },
+        "english": {
+          "title": "Ingliz tili",
+          "text": "IELTS yoki boshqa testga tayyorlanishni boshlang."
+        },
+        "testBook": {
+          "title": "Testga yozilish",
+          "text": "IELTS/SAT sanasini tanlab, roʻyxatdan oʻting."
+        },
+        "testTake": {
+          "title": "Testni topshirish",
+          "text": "Testni topshiring; kerak boʻlsa qayta topshirishga vaqt qoladi."
+        },
+        "letters": {
+          "title": "Tavsiyanomalar",
+          "text": "2–3 oʻqituvchidan tavsiyanoma soʻrang."
+        },
+        "essay": {
+          "title": "Insho",
+          "text": "Motivatsion xat va inshoni yozishni boshlang."
+        },
+        "documents": {
+          "title": "Hujjatlar",
+          "text": "Pasport, attestat va baholar varaqasini tayyorlang."
+        },
+        "translations": {
+          "title": "Tarjimalar",
+          "text": "Hujjatlarni ingliz tiliga tarjima qilib, notarial tasdiqlating."
+        },
+        "apply": {
+          "title": "Ariza topshirish",
+          "text": "Arizalarni muddatidan oldin topshiring."
+        },
+        "scholarship": {
+          "title": "Grant arizalari",
+          "text": "Alohida grant arizalarini topshiring."
+        },
+        "results": {
+          "title": "Natijalar",
+          "text": "Javoblarni solishtirib, bitta universitetni tanlang."
+        },
+        "visa": {
+          "title": "Viza",
+          "text": "Qabul xatini olgach, vizaga hujjat topshiring."
+        },
+        "housing": {
+          "title": "Yotoqxona",
+          "text": "Yotoqxonaga ariza bering."
+        },
+        "flight": {
+          "title": "Chipta",
+          "text": "Aviachipta oling va kelish kunini universitetga bildiring."
+        },
+        "packing": {
+          "title": "Yoʻlga tayyorgarlik",
+          "text": "Hujjatlar nusxasi, pul va dorilarni tayyorlang."
+        }
+      }
+    },
+    "cost": {
+      "title": "Toʻliq xarajat (soʻmda)",
+      "covered": "grant qoplaydi",
+      "per": {
+        "once": "bir marta",
+        "year": "yil",
+        "month": "oy"
+      },
+      "kinds": {
+        "tuition": "Oʻqish toʻlovi",
+        "living": "Yashash xarajati",
+        "ielts": "IELTS",
+        "sat": "SAT",
+        "application": "Ariza toʻlovi",
+        "translation": "Tarjima va notarius",
+        "visa": "Viza",
+        "flight": "Birinchi parvoz",
+        "first_month": "Birinchi oy",
+        "insurance": "Tibbiy sugʻurta",
+        "other": "Boshqa"
+      },
+      "totals": {
+        "before": "Qabulgacha",
+        "firstYear": "Qabuldan keyin, 1-yil",
+        "withGrant": "Grant bilan oʻzingiz toʻlaysiz"
+      },
+      "beforeTitle": "Qabulgacha xarajatlar",
+      "afterTitle": "Qabuldan keyingi xarajatlar"
+    },
+    "ach": {
+      "title": "Yutuq tarjimoni",
+      "subtitle": "Yutugʻingizni oʻzbekcha yozing: Common App uslubidagi inglizcha qator va qabul komissiyasi uchun izoh tayyorlaymiz.",
+      "uz": "Yutuq (oʻzbekcha)",
+      "uzExample": "Masalan: matematika fan olimpiadasi",
+      "level": "Bosqich",
+      "place": "Oʻrin",
+      "participants": "Ishtirokchilar soni",
+      "participantsHint": "Faqat aniq bilsangiz yozing.",
+      "year": "Yil",
+      "line": "Common App qatori (inglizcha)",
+      "editHint": "tahrirlash mumkin",
+      "unknown": "Tarjima qilinmagan soʻzlar: {{words}}. Qatorni tekshirib, toʻgʻrilang.",
+      "note": "Qabul komissiyasi uchun izoh",
+      "saved": "Yutuqlarga saqlandi"
+    },
+    "next": {
+      "title": "Rad javobi oldingizmi?",
+      "subtitle": "Bu oxiri emas. Keyingi qadamlar va reja.",
+      "subtitleFor": "{{name}}: keyingi qadamlar va reja.",
+      "link": "Rad javobi oldingizmi?",
+      "whatNow": "Endi nima qilish kerak",
+      "steps": {
+        "feelings": "Bir-ikki kun dam oling: bu sizning qadringizni oʻlchamaydi.",
+        "feedback": "Universitetdan izoh (feedback) soʻrang, baʼzilari javob beradi.",
+        "review": "Arizangizni qayta koʻrib chiqing: test ballari, insho, faoliyatlar.",
+        "other": "Hali ochiq boʻlgan boshqa universitet va grantlarga topshiring.",
+        "gap": "Kerak boʻlsa, bir yil tayyorlanib qayta topshiring."
+      },
+      "planTitle": "Yutuqlaringiz asosida reja",
+      "plan": {
+        "ielts": "IELTSni {{have}} dan {{need}} ga koʻtaring.",
+        "sat": "SATni {{have}} dan {{need}} ga koʻtaring.",
+        "olympiad": "Fan olimpiadasi yoki tanlovda qatnashing.",
+        "activity": "Uzoq davom etadigan bitta faoliyat tanlang (loyiha, volontyorlik).",
+        "essay": "Inshoingizni yangidan yozib, boshqalarga oʻqitib koʻring."
+      },
+      "updateAchievements": "Yutuqlarni yangilash",
+      "reapply": "Qayta topshirish sanalari",
+      "estimated": "taxminiy, keyingi yil",
+      "scholarships": "Oʻxshash grantlar"
+    },
+    "scholarships": {
+      "title": "Grantlar",
+      "subtitle": "Tasdiqlangan grantlar va ularning rasmiy saytlari.",
+      "women": "Qizlar uchun grantlar",
+      "forWomen": "Qizlar uchun",
+      "none": "Hali grantlar yoʻq.",
+      "noneWomen": "Qizlar uchun tasdiqlangan grantlar hali qoʻshilmagan.",
+      "all": "Barcha grantlar"
+    },
+    "girls": {
+      "title": "Qizlar uchun: yotoqxona va xavfsizlik"
+    },
+    "people": {
+      "report": "Shikoyat",
+      "reported": "Shikoyat adminga yuborildi.",
+      "reportReason": "Sabab",
+      "sendReport": "Shikoyat yuborish",
+      "over16": "Men 16 yoshdan kattaman"
+    },
+    "mentors": {
+      "title": "Mentorlar xaritasi",
+      "subtitle": "Chet elda oʻqiyotgan talabalar. Soʻrov yuboring: mentor qabul qilsa, Telegrami koʻrinadi.",
+      "map": "Oʻzbekiston viloyatlari",
+      "none": "Bu yerda hali mentor yoʻq.",
+      "ask": "Soʻrov yuborish",
+      "message": "Qisqa xabar",
+      "send": "Yuborish",
+      "sent": "Soʻrov yuborildi",
+      "contact": "Qabul qilindi. Telegram: {{telegram}}",
+      "status": {
+        "pending": "Soʻrov kutilmoqda",
+        "accepted": "Qabul qilindi",
+        "declined": "Rad etildi"
+      },
+      "apply": "Mentor boʻlish",
+      "telegram": "Telegram",
+      "telegramPrivate": "Telegramingiz faqat siz qabul qilgan talabaga koʻrinadi.",
+      "about": "Oʻzingiz haqingizda (ixtiyoriy)",
+      "incoming": "Kelgan soʻrovlar",
+      "noIncoming": "Hali soʻrov yoʻq.",
+      "accept": "Qabul qilish",
+      "decline": "Rad etish",
+      "loginHint": "va mentorga soʻrov yuboring yoki mentor boʻling."
+    },
+    "buddy": {
+      "title": "Oʻqish hamrohi",
+      "subtitle": "Viloyat yoki grant boʻyicha hamroh toping. Ikkalangiz rozi boʻlmaguncha aloqa maʼlumoti koʻrinmaydi.",
+      "join": "Hamrohlikka qoʻshilish",
+      "scholarship": "Grant (ixtiyoriy)",
+      "contactPrivate": "Ikkalangiz rozi boʻlgandagina koʻrinadi.",
+      "joinButton": "Qoʻshilish",
+      "reminder": "Haftalik eslatma: hamrohingiz bilan umumiy roʻyxatni yangilang.",
+      "yourBuddy": "Hamrohingiz: {{name}}",
+      "contact": "Aloqa: {{contact}}",
+      "waiting": "Siz rozisiz. Hamrohingiz rozi boʻlishini kutyapmiz.",
+      "agree": "Aloqa maʼlumotlarini almashishga roziman",
+      "leave": "Chiqish",
+      "checklist": "Umumiy roʻyxat",
+      "newTask": "Yangi vazifa",
+      "noPair": "Siz roʻyxatdasiz. Hamroh qidirib koʻring.",
+      "find": "Hamroh topish",
+      "nobody": "Hozircha mos hamroh yoʻq. Keyinroq urinib koʻring.",
+      "optOut": "Hamrohlikdan chiqish"
+    },
+    "weekly": {
+      "title": "Haftalik vazifalar",
+      "level": "{{level}}-daraja",
+      "progress": "Bu hafta: {{done}} / {{total}}",
+      "tasks": {
+        "save": "Bitta universitet yoki grantni saqlang",
+        "practice": "Suhbat savoliga javob bering",
+        "achievements": "Yutuqlaringizni yangilang"
       }
     }
   }

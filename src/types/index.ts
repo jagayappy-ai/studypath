@@ -221,6 +221,8 @@ export interface Scholarship {
   description: LocalizedText;
   url?: string;
   verified?: boolean;
+  /** Only for women (e.g. women in STEM). */
+  forWomen?: boolean;
 }
 
 export interface PrepStep {

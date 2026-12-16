@@ -24,6 +24,7 @@ import { PasswordStrength } from '@/components/auth/PasswordStrength';
 import { Button } from '@/components/ui/Button';
 import { Achievements } from '@/components/profile/Achievements';
 import { MyMatches } from '@/components/profile/MyMatches';
+import { WeeklyTasks } from '@/components/profile/WeeklyTasks';
 import { useAuth } from '@/context/auth';
 import { useLogout } from '@/context/logout';
 import { useCollections } from '@/context/collections';
@@ -541,6 +542,7 @@ export default function ProfilePage() {
       </aside>
       <div className="min-w-0 space-y-6">
         <DetailsForm />
+        <WeeklyTasks />
         <div id="achievements" className="scroll-mt-24">
           <Section
             icon={Award}

@@ -60,6 +60,8 @@ export function Footer() {
                 { to: '/checker', label: t('nav.checker') },
                 { to: '/tools', label: t('nav.tools') },
                 { to: '/ambassadors', label: t('tools.amb.title') },
+                { to: '/scholarships', label: t('tools.scholarships.title') },
+                { to: '/mentors', label: t('tools.mentors.title') },
               ]}
             />
             <Column
@@ -80,6 +82,8 @@ export function Footer() {
               { to: '/register', label: t('auth.register.submit') },
               { to: '/tools', label: t('nav.tools') },
               { to: '/ambassadors', label: t('tools.amb.title') },
+              { to: '/scholarships', label: t('tools.scholarships.title') },
+              { to: '/mentors', label: t('tools.mentors.title') },
             ]}
           />
         )}

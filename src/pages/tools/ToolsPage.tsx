@@ -1,5 +1,12 @@
 import { Link } from 'react-router-dom';
 import {
+  Award,
+  CalendarRange,
+  GraduationCap,
+  Handshake,
+  Languages,
+  RotateCcw,
+  ShieldAlert,
   BookOpenText,
   Calculator,
   ChevronRight,
@@ -13,6 +20,13 @@ import { PageHeader } from '@/components/ui/PageHeader';
 import { useSeo } from '@/hooks/useSeo';
 
 const TOOLS: { to: string; key: string; icon: LucideIcon }[] = [
+  { to: '/tools/plan', key: 'plan', icon: CalendarRange },
+  { to: '/tools/scam', key: 'scam', icon: ShieldAlert },
+  { to: '/scholarships', key: 'scholarships', icon: Award },
+  { to: '/tools/achievement', key: 'achievement', icon: Languages },
+  { to: '/mentors', key: 'mentors', icon: GraduationCap },
+  { to: '/tools/buddy', key: 'buddy', icon: Handshake },
+  { to: '/tools/next', key: 'next', icon: RotateCcw },
   { to: '/tools/grades', key: 'grades', icon: Calculator },
   { to: '/tools/interview', key: 'interview', icon: MessagesSquare },
   { to: '/tools/story', key: 'story', icon: BookOpenText },

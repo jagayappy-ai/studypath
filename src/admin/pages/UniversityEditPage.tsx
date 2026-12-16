@@ -25,6 +25,7 @@ import {
 import { CountryForm } from '../CountryForm';
 import { ProgramsEditor } from '../ProgramsEditor';
 import { ParentGuideEditor } from '../ParentGuideEditor';
+import { CostEditor } from '../CostEditor';
 import { RequirementsEditor } from '../RequirementsEditor';
 import {
   Card,
@@ -597,6 +598,7 @@ export default function UniversityEditPage() {
             <RequirementsEditor universityId={row.id} section={row.section} />
             <ProgramsEditor universityId={row.id} section={row.section} fields={fieldOptions} />
             <ParentGuideEditor universityId={row.id} />
+            <CostEditor universityId={row.id} />
           </>
         )}
       </div>

@@ -1562,7 +1562,10 @@
       "ambassador_updates": "Ambassador updates",
       "empty": "Nothing waiting.",
       "approve": "Approve",
-      "reject": "Reject"
+      "reject": "Reject",
+      "reported_agencies": "Agency reports",
+      "mentors": "Mentor applications",
+      "user_reports": "User reports"
     },
     "content": {
       "text": "Edit interview questions and story questions.",
@@ -1571,12 +1574,27 @@
       "question": "Question",
       "newQuestion": "New question (in English)",
       "story": "Story questions",
-      "theme": "Theme"
+      "theme": "Theme",
+      "womenText": "Mark scholarships that are only for women."
     },
     "guide": {
       "title": "Parent guide",
       "text": "For each section: text in three languages and an official source link (required). Leave empty to hide the section.",
       "photos": "Photos (one link per line)"
+    },
+    "cost": {
+      "text": "Only amounts from official sources. A source link is required.",
+      "kind": "Kind",
+      "stage": "When",
+      "stages": {
+        "before": "Before admission",
+        "after": "After admission"
+      },
+      "per": "Period",
+      "amount": "Amount",
+      "currency": "Currency",
+      "note": "Note (optional)",
+      "grantCovers": "The grant covers this"
     }
   },
   "accountPrompt": {
@@ -1707,6 +1725,34 @@
       "ambassadors": {
         "title": "Ambassadors",
         "text": "StudyPath ambassadors in your district and local news."
+      },
+      "plan": {
+        "title": "Countdown plan",
+        "text": "A month-by-month plan counted back from your goal."
+      },
+      "scam": {
+        "title": "Scam check",
+        "text": "Check an agency or offer for red flags."
+      },
+      "scholarships": {
+        "title": "Scholarships",
+        "text": "All verified scholarships, with a filter for women."
+      },
+      "achievement": {
+        "title": "Achievement translator",
+        "text": "Your achievement as a Common App style English line."
+      },
+      "mentors": {
+        "title": "Mentor map",
+        "text": "Students abroad, by region."
+      },
+      "buddy": {
+        "title": "Study buddy",
+        "text": "A buddy by region or scholarship, with a shared checklist."
+      },
+      "next": {
+        "title": "After a rejection",
+        "text": "Next steps, other scholarships and a plan."
       }
     },
     "parent": {
@@ -1889,6 +1935,274 @@
         "family": "Staying in touch with family",
         "visa": "Visa",
         "stories": "Student stories"
+      }
+    },
+    "scam": {
+      "title": "Scam check",
+      "subtitle": "Enter an agency name and check the offer against the questions.",
+      "name": "Agency name or offer",
+      "found": "Verified reports for this name: {{count}}",
+      "checklist": "What does the offer include?",
+      "flags": {
+        "upfront": "They ask for a large payment before any result",
+        "guarantee": "They promise a \"100% scholarship guarantee\"",
+        "noWebsite": "No official website, only Telegram",
+        "notRegistered": "They cannot show they are a registered organisation",
+        "visaSpeed": "They ask for money to \"speed up\" the visa",
+        "pressure": "They rush you: \"pay today or lose the place\"",
+        "keepsPassport": "They want to keep your passport or original documents"
+      },
+      "why": {
+        "upfront": "Universities take application fees themselves; no large payment to a middleman is needed.",
+        "guarantee": "Only the university or funder awards a scholarship; nobody can guarantee it.",
+        "noWebsite": "Without a website and address there is no accountability.",
+        "notRegistered": "A contract with an unregistered organisation gives no protection.",
+        "visaSpeed": "Only the embassy decides on a visa; it cannot be sped up for money.",
+        "pressure": "Pressure to pay fast is a common scam tactic.",
+        "keepsPassport": "Never hand your passport to anyone."
+      },
+      "risk": {
+        "low": "Low risk",
+        "medium": "Be careful",
+        "high": "High risk"
+      },
+      "verifyTitle": "Verify the official way",
+      "verify": {
+        "official": "Ask for their registration certificate and licence.",
+        "university": "Check the agent list on the university website or email its admissions office.",
+        "embassy": "Take visa fees and steps only from the embassy's official website.",
+        "contract": "Get a written contract and refund terms before paying.",
+        "cash": "Do not pay cash; pay to an official account and keep the receipt."
+      },
+      "reportTitle": "Report an agency",
+      "reason": "What happened?",
+      "proof": "Link to proof (optional)",
+      "report": "Send report",
+      "reported": "Thank you! It is listed only after an admin reviews it.",
+      "loginHint": "to report a scam agency."
+    },
+    "plan": {
+      "title": "Countdown plan",
+      "subtitle": "Pick the intake month, country and degree: the plan counts back from that date.",
+      "intake": "Intake month",
+      "country": "Country",
+      "degree": "Degree",
+      "degrees": {
+        "bachelor": "Bachelor's",
+        "master": "Master's",
+        "phd": "PhD"
+      },
+      "save": "Save to profile",
+      "saved": "Plan saved",
+      "thisMonth": "What to do this month",
+      "nothing": "Nothing due this month.",
+      "note": "Timings are approximate. Check exact dates with the university, test centre and embassy.",
+      "steps": {
+        "shortlist": {
+          "title": "Shortlist",
+          "text": "Pick 8 to 12 universities and scholarships and note their requirements."
+        },
+        "english": {
+          "title": "English",
+          "text": "Start preparing for IELTS or another test."
+        },
+        "testBook": {
+          "title": "Book your tests",
+          "text": "Choose IELTS/SAT dates and register."
+        },
+        "testTake": {
+          "title": "Take the tests",
+          "text": "Take the test, leaving time for a retake."
+        },
+        "letters": {
+          "title": "Recommendation letters",
+          "text": "Ask 2 or 3 teachers for letters."
+        },
+        "essay": {
+          "title": "Essays",
+          "text": "Start your motivation letter and essays."
+        },
+        "documents": {
+          "title": "Documents",
+          "text": "Prepare your passport, certificate and transcript."
+        },
+        "translations": {
+          "title": "Translations",
+          "text": "Translate documents into English and notarise them."
+        },
+        "apply": {
+          "title": "Apply",
+          "text": "Submit applications before the deadlines."
+        },
+        "scholarship": {
+          "title": "Scholarship applications",
+          "text": "Submit separate scholarship applications."
+        },
+        "results": {
+          "title": "Decisions",
+          "text": "Compare offers and choose one university."
+        },
+        "visa": {
+          "title": "Visa",
+          "text": "After your offer letter, apply for the visa."
+        },
+        "housing": {
+          "title": "Housing",
+          "text": "Apply for housing."
+        },
+        "flight": {
+          "title": "Flight",
+          "text": "Book your flight and tell the university your arrival date."
+        },
+        "packing": {
+          "title": "Get ready",
+          "text": "Pack document copies, money and medicine."
+        }
+      }
+    },
+    "cost": {
+      "title": "Full cost (in soʻm)",
+      "covered": "covered by grant",
+      "per": {
+        "once": "once",
+        "year": "year",
+        "month": "month"
+      },
+      "kinds": {
+        "tuition": "Tuition",
+        "living": "Living costs",
+        "ielts": "IELTS",
+        "sat": "SAT",
+        "application": "Application fee",
+        "translation": "Translation and notary",
+        "visa": "Visa",
+        "flight": "First flight",
+        "first_month": "First month",
+        "insurance": "Health insurance",
+        "other": "Other"
+      },
+      "totals": {
+        "before": "Before admission",
+        "firstYear": "After admission, year 1",
+        "withGrant": "Out of pocket with a grant"
+      },
+      "beforeTitle": "Costs before admission",
+      "afterTitle": "Costs after admission"
+    },
+    "ach": {
+      "title": "Achievement translator",
+      "subtitle": "Write your achievement in Uzbek to get a Common App style line and a note for admissions.",
+      "uz": "Achievement (in Uzbek)",
+      "uzExample": "For example: matematika fan olimpiadasi",
+      "level": "Level",
+      "place": "Place",
+      "participants": "Number of participants",
+      "participantsHint": "Only if you know it for sure.",
+      "year": "Year",
+      "line": "Common App line (English)",
+      "editHint": "you can edit it",
+      "unknown": "Words not translated: {{words}}. Check and fix the line.",
+      "note": "Note for admissions",
+      "saved": "Saved to achievements"
+    },
+    "next": {
+      "title": "Got a rejection?",
+      "subtitle": "It is not the end. Next steps and a plan.",
+      "subtitleFor": "{{name}}: next steps and a plan.",
+      "link": "Got a rejection?",
+      "whatNow": "What to do now",
+      "steps": {
+        "feelings": "Take a day or two: a rejection does not measure your worth.",
+        "feedback": "Ask the university for feedback; some do reply.",
+        "review": "Review your application: scores, essays, activities.",
+        "other": "Apply to other universities and scholarships that are still open.",
+        "gap": "If needed, prepare for a year and reapply."
+      },
+      "planTitle": "A plan from your achievements",
+      "plan": {
+        "ielts": "Raise IELTS from {{have}} to {{need}}.",
+        "sat": "Raise SAT from {{have}} to {{need}}.",
+        "olympiad": "Take part in an olympiad or competition.",
+        "activity": "Pick one long-term activity (a project, volunteering).",
+        "essay": "Rewrite your essay and ask others to read it."
+      },
+      "updateAchievements": "Update achievements",
+      "reapply": "Reapply dates",
+      "estimated": "estimated, next year",
+      "scholarships": "Similar scholarships"
+    },
+    "scholarships": {
+      "title": "Scholarships",
+      "subtitle": "Verified scholarships and their official websites.",
+      "women": "Scholarships for women",
+      "forWomen": "For women",
+      "none": "No scholarships yet.",
+      "noneWomen": "No verified scholarships for women have been added yet.",
+      "all": "All scholarships"
+    },
+    "girls": {
+      "title": "For girls: housing and safety"
+    },
+    "people": {
+      "report": "Report",
+      "reported": "Report sent to the admins.",
+      "reportReason": "Reason",
+      "sendReport": "Send report",
+      "over16": "I am 16 or older"
+    },
+    "mentors": {
+      "title": "Mentor map",
+      "subtitle": "Students studying abroad. Send a request: if the mentor accepts, you see their Telegram.",
+      "map": "Regions of Uzbekistan",
+      "none": "No mentors here yet.",
+      "ask": "Send a request",
+      "message": "Short message",
+      "send": "Send",
+      "sent": "Request sent",
+      "contact": "Accepted. Telegram: {{telegram}}",
+      "status": {
+        "pending": "Request pending",
+        "accepted": "Accepted",
+        "declined": "Declined"
+      },
+      "apply": "Become a mentor",
+      "telegram": "Telegram",
+      "telegramPrivate": "Only students whose request you accept see your Telegram.",
+      "about": "About you (optional)",
+      "incoming": "Incoming requests",
+      "noIncoming": "No requests yet.",
+      "accept": "Accept",
+      "decline": "Decline",
+      "loginHint": "to message a mentor or become one."
+    },
+    "buddy": {
+      "title": "Study buddy",
+      "subtitle": "Find a buddy by region or scholarship. Contacts stay hidden until you both agree.",
+      "join": "Join study buddies",
+      "scholarship": "Scholarship (optional)",
+      "contactPrivate": "Shown only when you both agree.",
+      "joinButton": "Join",
+      "reminder": "Weekly reminder: update your shared checklist with your buddy.",
+      "yourBuddy": "Your buddy: {{name}}",
+      "contact": "Contact: {{contact}}",
+      "waiting": "You agreed. Waiting for your buddy.",
+      "agree": "I agree to share contacts",
+      "leave": "Leave",
+      "checklist": "Shared checklist",
+      "newTask": "New task",
+      "noPair": "You are in. Try to find a buddy.",
+      "find": "Find a buddy",
+      "nobody": "No match yet. Try again later.",
+      "optOut": "Opt out"
+    },
+    "weekly": {
+      "title": "Weekly tasks",
+      "level": "Level {{level}}",
+      "progress": "This week: {{done}} / {{total}}",
+      "tasks": {
+        "save": "Save a university or scholarship",
+        "practice": "Practise an interview question",
+        "achievements": "Update your achievements"
       }
     }
   }

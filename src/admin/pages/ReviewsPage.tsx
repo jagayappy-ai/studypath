@@ -9,7 +9,14 @@ import { useLocale } from '@/hooks/useLocale';
 import { supabase } from '@/lib/supabase';
 import { Card, ErrorBox, PageTitle } from '../ui';
 
-type Table = 'fact_checks' | 'admission_stories' | 'ambassadors' | 'ambassador_updates';
+type Table =
+  | 'fact_checks'
+  | 'admission_stories'
+  | 'ambassadors'
+  | 'ambassador_updates'
+  | 'reported_agencies'
+  | 'mentors'
+  | 'user_reports';
 interface Item {
   id: string;
   table: Table;
@@ -20,13 +27,17 @@ interface Item {
 }
 
 async function loadPending(): Promise<Item[]> {
-  const [checks, stories, ambassadors, updates] = await Promise.all([
+  const [checks, stories, ambassadors, updates, agencies, mentors, reports] = await Promise.all([
     supabase.from('fact_checks').select('*').eq('status', 'pending').order('created_at'),
     supabase.from('admission_stories').select('*').eq('status', 'pending').order('created_at'),
     supabase.from('ambassadors').select('*').eq('status', 'pending').order('created_at'),
     supabase.from('ambassador_updates').select('*').eq('status', 'pending').order('created_at'),
+    supabase.from('reported_agencies').select('*').eq('status', 'pending').order('created_at'),
+    supabase.from('mentors').select('*').eq('status', 'pending').order('created_at'),
+    supabase.from('user_reports').select('*').eq('status', 'pending').order('created_at'),
   ]);
-  for (const r of [checks, stories, ambassadors, updates]) if (r.error) throw r.error;
+  for (const r of [checks, stories, ambassadors, updates, agencies, mentors, reports])
+    if (r.error) throw r.error;
   return [
     ...(checks.data ?? []).map((c) => ({
       id: c.id,
@@ -68,6 +79,28 @@ async function loadPending(): Promise<Item[]> {
       title: '',
       lines: [u.body],
     })),
+    ...(agencies.data ?? []).map((a) => ({
+      id: a.id,
+      table: 'reported_agencies' as const,
+      created_at: a.created_at,
+      title: a.name,
+      lines: [a.reason],
+      link: a.source_url ?? undefined,
+    })),
+    ...(mentors.data ?? []).map((m) => ({
+      id: m.id,
+      table: 'mentors' as const,
+      created_at: m.created_at,
+      title: `${m.first_name} · ${m.region} · ${m.university_name} (${m.country_code})`,
+      lines: [m.telegram, m.about ?? ''].filter(Boolean),
+    })),
+    ...(reports.data ?? []).map((r) => ({
+      id: r.id,
+      table: 'user_reports' as const,
+      created_at: r.created_at,
+      title: `${r.target_kind} · ${r.target_id}`,
+      lines: [r.reason],
+    })),
   ];
 }
 
@@ -98,7 +131,15 @@ export default function ReviewsPage() {
     await client.invalidateQueries({ queryKey: ['admin-reviews'] });
   };
 
-  const tables: Table[] = ['fact_checks', 'admission_stories', 'ambassadors', 'ambassador_updates'];
+  const tables: Table[] = [
+    'fact_checks',
+    'admission_stories',
+    'ambassadors',
+    'ambassador_updates',
+    'reported_agencies',
+    'mentors',
+    'user_reports',
+  ];
   return (
     <>
       <PageTitle title={t('admin.nav.reviews')} text={t('admin.reviews.text')} />

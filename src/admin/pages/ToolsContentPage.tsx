@@ -1,5 +1,7 @@
 import { useState } from 'react';
-import { useQueryClient } from '@tanstack/react-query';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { useLocale } from '@/hooks/useLocale';
+import type { LocalizedText } from '@/types';
 import { Plus, Save } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/Button';
@@ -13,7 +15,7 @@ import {
 } from '@/hooks/toolQueries';
 import { THEMES, type StoryQuestion, type Theme } from '@/lib/storyThemes';
 import { supabase } from '@/lib/supabase';
-import { Card, DeleteButton, PageTitle, SelectField, TextField } from '../ui';
+import { Card, CheckField, DeleteButton, PageTitle, SelectField, TextField } from '../ui';
 
 function useRefresh() {
   const client = useQueryClient();
@@ -219,7 +221,46 @@ export default function ToolsContentPage() {
             </ul>
           )}
         </Card>
+        <WomenScholarships />
       </div>
     </>
+  );
+}
+
+function WomenScholarships() {
+  const { t } = useTranslation();
+  const { l } = useLocale();
+  const refresh = useRefresh();
+  const { data = [] } = useQuery({
+    queryKey: ['scholarships-all'],
+    queryFn: async () => {
+      const { data, error } = await supabase
+        .from('scholarships')
+        .select('id, name, for_women')
+        .order('id');
+      if (error) throw error;
+      return data as unknown as { id: string; name: LocalizedText; for_women: boolean }[];
+    },
+  });
+  return (
+    <Card title={t('tools.scholarships.women')} text={t('admin.content.womenText')}>
+      <ul className="grid gap-1 sm:grid-cols-2">
+        {data.map((s) => (
+          <li key={s.id}>
+            <CheckField
+              label={l(s.name)}
+              checked={s.for_women}
+              onChange={async (v) => {
+                const { error } = await supabase
+                  .from('scholarships')
+                  .update({ for_women: v })
+                  .eq('id', s.id);
+                await refresh('scholarships-all', error);
+              }}
+            />
+          </li>
+        ))}
+      </ul>
+    </Card>
   );
 }

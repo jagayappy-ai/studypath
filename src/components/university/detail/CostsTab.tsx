@@ -10,6 +10,7 @@ import { SourceNote } from '@/components/ui/SourceNote';
 import { DataSource } from '@/components/ui/DataSource';
 import { useDataMeta } from '@/hooks/queries';
 import { Panel } from './shared';
+import { FullCost } from '@/components/tools/FullCost';
 
 export function CostsTab({ university: u }: { university: University }) {
   const { t } = useTranslation();
@@ -100,6 +101,7 @@ export function CostsTab({ university: u }: { university: University }) {
           </Link>
         </Panel>
       )}
+      <FullCost universityId={u.id} className="lg:col-span-2" />
     </div>
   );
 }

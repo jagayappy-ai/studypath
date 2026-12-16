@@ -408,6 +408,107 @@ export type Database = {
         };
         Relationships: [];
       };
+      buddy_pairs: {
+        Row: {
+          a_agreed: boolean;
+          b_agreed: boolean;
+          created_at: string;
+          id: string;
+          status: string;
+          user_a: string;
+          user_b: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          a_agreed?: boolean;
+          b_agreed?: boolean;
+          created_at?: string;
+          id?: string;
+          status?: string;
+          user_a: string;
+          user_b: string;
+        };
+        Update: {
+          a_agreed?: boolean;
+          b_agreed?: boolean;
+          created_at?: string;
+          id?: string;
+          status?: string;
+          user_a?: string;
+          user_b?: string;
+        };
+        Relationships: [];
+      };
+      buddy_profiles: {
+        Row: {
+          active: boolean;
+          contact: string;
+          created_at: string;
+          first_name: string;
+          over16: boolean;
+          region: string;
+          scholarship: string | null;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          active?: boolean;
+          contact: string;
+          created_at?: string;
+          first_name: string;
+          over16: boolean;
+          region: string;
+          scholarship?: string | null;
+          user_id?: string;
+        };
+        Update: {
+          active?: boolean;
+          contact?: string;
+          created_at?: string;
+          first_name?: string;
+          over16?: boolean;
+          region?: string;
+          scholarship?: string | null;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      buddy_tasks: {
+        Row: {
+          created_by: string;
+          done: boolean;
+          id: string;
+          pair_id: string;
+          text: string;
+          updated_at: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_by?: string;
+          done?: boolean;
+          id?: string;
+          pair_id: string;
+          text: string;
+          updated_at?: string;
+        };
+        Update: {
+          created_by?: string;
+          done?: boolean;
+          id?: string;
+          pair_id?: string;
+          text?: string;
+          updated_at?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'buddy_tasks_pair_id_fkey';
+            columns: ['pair_id'];
+            isOneToOne: false;
+            referencedRelation: 'buddy_pairs';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
       cities: {
         Row: {
           country_code: string;
@@ -477,6 +578,85 @@ export type Database = {
           created_at?: string;
           position?: number;
           university_id?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      cost_items: {
+        Row: {
+          amount: number;
+          currency: string;
+          grant_covers: boolean;
+          id: string;
+          kind: string;
+          note: Json | null;
+          per: string;
+          source_url: string;
+          stage: string;
+          university_id: string;
+          updated_at: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          amount: number;
+          currency?: string;
+          grant_covers?: boolean;
+          id?: string;
+          kind: string;
+          note?: Json | null;
+          per?: string;
+          source_url: string;
+          stage: string;
+          university_id: string;
+          updated_at?: string;
+        };
+        Update: {
+          amount?: number;
+          currency?: string;
+          grant_covers?: boolean;
+          id?: string;
+          kind?: string;
+          note?: Json | null;
+          per?: string;
+          source_url?: string;
+          stage?: string;
+          university_id?: string;
+          updated_at?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'cost_items_university_id_fkey';
+            columns: ['university_id'];
+            isOneToOne: false;
+            referencedRelation: 'universities';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
+      countdown_plans: {
+        Row: {
+          country_code: string;
+          degree: string;
+          done: string[];
+          intake: string;
+          updated_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          country_code: string;
+          degree: string;
+          done?: string[];
+          intake: string;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Update: {
+          country_code?: string;
+          degree?: string;
+          done?: string[];
+          intake?: string;
+          updated_at?: string;
           user_id?: string;
         };
         Relationships: [];
@@ -831,6 +1011,88 @@ export type Database = {
         };
         Relationships: [];
       };
+      mentor_requests: {
+        Row: {
+          created_at: string;
+          id: string;
+          mentor_id: string;
+          message: string;
+          over16: boolean;
+          status: string;
+          student_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          id?: string;
+          mentor_id: string;
+          message: string;
+          over16: boolean;
+          status?: string;
+          student_id?: string;
+        };
+        Update: {
+          created_at?: string;
+          id?: string;
+          mentor_id?: string;
+          message?: string;
+          over16?: boolean;
+          status?: string;
+          student_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'mentor_requests_mentor_id_fkey';
+            columns: ['mentor_id'];
+            isOneToOne: false;
+            referencedRelation: 'mentors';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
+      mentors: {
+        Row: {
+          about: string | null;
+          country_code: string;
+          created_at: string;
+          first_name: string;
+          id: string;
+          over16: boolean;
+          region: string;
+          status: string;
+          telegram: string;
+          university_name: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          about?: string | null;
+          country_code: string;
+          created_at?: string;
+          first_name: string;
+          id?: string;
+          over16: boolean;
+          region: string;
+          status?: string;
+          telegram: string;
+          university_name: string;
+          user_id?: string;
+        };
+        Update: {
+          about?: string | null;
+          country_code?: string;
+          created_at?: string;
+          first_name?: string;
+          id?: string;
+          over16?: boolean;
+          region?: string;
+          status?: string;
+          telegram?: string;
+          university_name?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       parent_guides: {
         Row: {
           body: NonNullable<Json>;
@@ -1135,6 +1397,37 @@ export type Database = {
           },
         ];
       };
+      reported_agencies: {
+        Row: {
+          created_at: string;
+          id: string;
+          name: string;
+          reason: string;
+          source_url: string | null;
+          status: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          id?: string;
+          name: string;
+          reason: string;
+          source_url?: string | null;
+          status?: string;
+          user_id?: string;
+        };
+        Update: {
+          created_at?: string;
+          id?: string;
+          name?: string;
+          reason?: string;
+          source_url?: string | null;
+          status?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       roadmap_steps: {
         Row: {
           body: NonNullable<Json>;
@@ -1201,6 +1494,7 @@ export type Database = {
           coverage: string;
           description: NonNullable<Json>;
           fetched_at: string | null;
+          for_women: boolean;
           id: string;
           name: NonNullable<Json>;
           source_name: string | null;
@@ -1216,6 +1510,7 @@ export type Database = {
           coverage: string;
           description?: NonNullable<Json>;
           fetched_at?: string | null;
+          for_women?: boolean;
           id: string;
           name: NonNullable<Json>;
           source_name?: string | null;
@@ -1230,6 +1525,7 @@ export type Database = {
           coverage?: string;
           description?: NonNullable<Json>;
           fetched_at?: string | null;
+          for_women?: boolean;
           id?: string;
           name?: NonNullable<Json>;
           source_name?: string | null;
@@ -1557,6 +1853,56 @@ export type Database = {
           },
         ];
       };
+      user_reports: {
+        Row: {
+          created_at: string;
+          id: string;
+          reason: string;
+          reporter: string;
+          status: string;
+          target_id: string;
+          target_kind: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          id?: string;
+          reason: string;
+          reporter?: string;
+          status?: string;
+          target_id: string;
+          target_kind: string;
+        };
+        Update: {
+          created_at?: string;
+          id?: string;
+          reason?: string;
+          reporter?: string;
+          status?: string;
+          target_id?: string;
+          target_kind?: string;
+        };
+        Relationships: [];
+      };
+      weekly_progress: {
+        Row: {
+          tasks: string[];
+          user_id: string;
+          week_start: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          tasks?: string[];
+          user_id?: string;
+          week_start: string;
+        };
+        Update: {
+          tasks?: string[];
+          user_id?: string;
+          week_start?: string;
+        };
+        Relationships: [];
+      };
     };
     Views: {
       checker_pairs: {
@@ -1606,6 +1952,8 @@ export type Database = {
         }[];
       };
       browse_universities: { Args: { f: Json }; Returns: Json };
+      buddy_agree: { Args: { p_pair: string }; Returns: undefined };
+      buddy_leave: { Args: { p_pair: string }; Returns: undefined };
       checker_rows: { Args: Record<PropertyKey, never>; Returns: Json };
       cleanup_unconfirmed_users: {
         Args: { older_than?: string };
@@ -1692,9 +2040,57 @@ export type Database = {
           isSetofReturn: true;
         };
       };
+      find_buddy: { Args: Record<PropertyKey, never>; Returns: string };
+      find_reported_agencies: {
+        Args: { p_query: string };
+        Returns: {
+          created_at: string;
+          id: string;
+          name: string;
+          reason: string;
+          source_url: string;
+        }[];
+      };
       hook_before_user_created: { Args: { event: Json }; Returns: Json };
       is_admin: { Args: Record<PropertyKey, never>; Returns: boolean };
       keepalive: { Args: Record<PropertyKey, never>; Returns: string };
+      mentor_is_open: { Args: { p_mentor: string }; Returns: boolean };
+      mentor_list: {
+        Args: Record<PropertyKey, never>;
+        Returns: {
+          about: string;
+          country_code: string;
+          first_name: string;
+          id: string;
+          region: string;
+          university_name: string;
+        }[];
+      };
+      my_buddy: {
+        Args: Record<PropertyKey, never>;
+        Returns: {
+          contact: string;
+          created_at: string;
+          first_name: string;
+          i_agreed: boolean;
+          pair_id: string;
+          region: string;
+          scholarship: string;
+          they_agreed: boolean;
+        }[];
+      };
+      my_mentor_requests: {
+        Args: Record<PropertyKey, never>;
+        Returns: {
+          created_at: string;
+          first_name: string;
+          id: string;
+          mentor_id: string;
+          status: string;
+          telegram: string;
+          university_name: string;
+        }[];
+      };
       published_stories: {
         Args: { p_country?: string; p_university?: string };
         Returns: {
